@@ -1,105 +1,108 @@
-# Верифікація
+# Verification
 
-## Контрольний запит
+## The control query
 
-Нульовий результат нічого не означає, поки не доведено, що запит працює.
+A nil result means nothing until the query itself is shown to work.
 
-Перед тим як записати «нічого не знайдено», я запускаю пошук за суб'єктом,
-який свідомо присутній у цій базі. Якщо контрольний запит повертає результат —
-база працює, і нуль за моїм суб'єктом є фактом. Якщо не повертає — зламаний
-пошук, а не чиста історія.
+Before recording "nothing found", I run the same search against a subject known
+to be in that database. If the control query returns a result, the search works
+and the nil on my subject is a finding. If it does not, what I have is a broken
+search, not a clean history.
 
-Що саме ламається на практиці: транслітерація не збігається з тією, яку
-використовує база; пошук вимагає точного збігу, а я ввів частковий; фільтр за
-датою відсікає період; база відповідає порожнім результатом замість помилки,
-коли сервіс недоступний.
+What actually breaks in practice: the transliteration does not match the one the
+database uses; the search demands an exact match and I gave a partial one; a
+date filter cuts off the period; the service is down and answers with an empty
+result set instead of an error.
 
-Контрольний запит фіксується у звіті разом з його результатом. Без цього рядок
-«у санкційних списках не значиться» не має ваги.
+The control query goes into the report together with its result. Without it, the
+line "does not appear on sanctions lists" carries no weight.
 
-## Шкала ймовірності
+## Probability scale
 
-Замість «підтверджено / не підтверджено» — калібрована шкала. Я користуюся
-формулюваннями зі стандарту ICD 203, бо вони однозначні й зрозумілі читачеві,
-який працював з аналітичними документами.
+Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
+from ICD 203 because it is unambiguous and familiar to anyone who has worked
+with analytic products.
 
-| Формулювання | Діапазон |
+| Term | Range |
 |---|---|
-| майже напевно | 95–99% |
-| дуже ймовірно | 80–95% |
-| ймовірно | 55–80% |
-| приблизно рівні шанси | 45–55% |
-| малоймовірно | 20–45% |
-| дуже малоймовірно | 5–20% |
-| майже напевно ні | 1–5% |
+| almost certainly | 95–99% |
+| very likely | 80–95% |
+| likely | 55–80% |
+| roughly even chance | 45–55% |
+| unlikely | 20–45% |
+| very unlikely | 5–20% |
+| almost certainly not | 1–5% |
 
-Оцінка завжди супроводжується причинами. «Ймовірно (55–80%)» без обґрунтування
-не краще за «мабуть».
+An estimate always carries its reasons. "Likely (55–80%)" with nothing behind it
+is no better than "probably".
 
-## Рівень впевненості — окремо від ймовірності
+## Confidence — separate from probability
 
-Ймовірність — наскільки ймовірно, що твердження істинне. Впевненість — наскільки
-надійна сама оцінка. Це різні величини, і їх не можна зливати.
+Probability is how likely the statement is to be true. Confidence is how sound
+the estimate itself is. These are different quantities and must not be merged.
 
-**Високий** — кілька незалежних джерел, узгоджені між собою, первинні.
-**Середній** — джерела є, але частина вторинна, або є незакриті розбіжності.
-**Низький** — одне джерело, непідтверджене, або висновок спирається переважно
-на міркування, а не на дані.
+**High** — several independent sources, consistent with each other, primary.
+**Moderate** — sources exist, but some are secondary, or discrepancies remain
+open.
+**Low** — a single source, unconfirmed, or a conclusion resting mostly on
+reasoning rather than data.
 
-Можлива оцінка «дуже ймовірно, впевненість низька»: логіка веде до висновку,
-але даних під ним мало. Це чесна позиція, і її треба вміти написати.
+"Very likely, low confidence" is a valid position: the logic points one way but
+there is little underneath it. Being able to write that sentence matters.
 
-## Три стани твердження
+## Three states of a statement
 
-Кожен рядок у звіті належить до одного з трьох станів, і стан вказується явно.
+Every line in a report belongs to one of three states, and the state is stated
+explicitly.
 
-**Встановлений факт** — підтверджений первинним джерелом, яке назване.
-**Твердження сторони** — хтось це стверджує. Фіксується хто, де і коли, без
-оцінки правдивості.
-**Припущення** — моє власне міркування. Позначається як припущення навіть тоді,
-коли виглядає очевидним.
+**Established fact** — confirmed by a named primary source.
+**A party's assertion** — someone claims this. Who, where and when is recorded;
+the truth of it is not assessed here.
+**Assumption** — my own reasoning. Marked as an assumption even when it looks
+obvious.
 
-Змішування цих трьох станів — найпоширеніша помилка в аналітичних звітах. Текст,
-де не видно межі між тим, що встановлено, і тим, що хтось сказав, не можна
-перевірити, а отже він не має цінності.
+Blurring these three is the most common failure in analytic writing. A text
+where the line between what is established and what someone said is invisible
+cannot be checked, and therefore has no value.
 
-## Два пороги впевненості
+## Two confidence thresholds
 
-Поріг залежить від ціни помилки, а не від зручності.
+The threshold follows the cost of being wrong, not convenience.
 
-**Дослідницький поріг.** Коли мета — зрозуміти картину, працює сукупність
-ознак. Кілька слабких збігів разом дають робочу версію, з якою можна рухатися
-далі.
+**Research threshold.** When the goal is to understand the picture, a weight of
+indicators works. Several weak matches together give a working version to move
+forward with.
 
-**Атрибуційний поріг.** Коли результатом буде прив'язка конкретного запису до
-конкретної людини, сукупності ознак недостатньо. Потрібен спільний ідентифікатор.
-Деталі — у [attribution.md](attribution.md).
+**Attribution threshold.** When the output is a link between a specific record
+and a specific person, a weight of indicators is not enough. A shared identifier
+is required. See [attribution.md](attribution.md).
 
-Різниця між порогами тримається на асиметрії наслідків: не знайти своє — втрата
-часу, приписати чуже — зіпсоване життя людини й зруйнована робота.
+The gap between the thresholds rests on asymmetry: failing to find what is yours
+costs time; attributing what is someone else's damages a person's life and
+destroys the work.
 
-## Перевірка ключових припущень
+## Key assumptions check
 
-Перед формулюванням висновку я виписую окремо, що приймаю на віру, і що
-зміниться, якщо припущення хибне.
+Before writing a conclusion I list separately what I am taking on trust and what
+changes if an assumption is wrong.
 
-Типові приховані припущення: що профіль веде та сама людина, що й рік тому; що
-дата публікації дорівнює даті зйомки; що однакове написання імені означає ту
-саму особу; що реєстр оновлюється; що відсутність запису означає відсутність
-факту.
+Common hidden assumptions: that the account is run by the same person as a year
+ago; that the publication date equals the capture date; that identical spelling
+of a name means the same individual; that the registry is being updated; that
+the absence of a record means the absence of the fact.
 
-Припущення, від якого залежить висновок, а перевірити його неможливо, йде в
-розділ про межі дослідження.
+An assumption the conclusion depends on, and which cannot be checked, goes into
+the limitations section.
 
-## Межі дослідження
+## Limitations of the research
 
-Окремий розділ у кожному звіті. Що в ньому:
+A standalone section in every report:
 
-- реєстри, які були недоступні, і з якої причини
-- дані, які платні й не куплені
-- джерела, до яких не дійшли руки
-- періоди, за які даних немає
-- припущення, які не вдалося перевірити
+- registries that were unavailable, and why
+- data behind a paywall that was not bought
+- sources not worked through
+- periods for which no data exists
+- assumptions that could not be verified
 
-Звіт без цього розділу читається як вичерпний, хоча таким не є. Це не
-скромність, а точність.
+A report without this section reads as exhaustive when it is not. This is not
+modesty, it is precision.

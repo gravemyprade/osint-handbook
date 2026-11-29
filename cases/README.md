@@ -1,25 +1,25 @@
-# Кейси
+# Cases
 
-Розбори навчальних вправ, виконані за шаблоном
+Write-ups of training exercises, following
 [templates/case.md](../templates/case.md).
 
-## Правила цього розділу
+## Rules for this section
 
-Тільки навчальні завдання з опублікованим розв'язком або анонімізовані
-структури, де важливе міркування, а не суб'єкт. Жодних реальних осіб і
-компаній, яких я перевіряв на практиці.
+Training exercises with a published solution, or anonymised structures where
+the reasoning matters and the subject does not. No real people or companies I
+have checked in practice.
 
-Розділ «глухі кути» не прибирається з жодного розбору. Шлях, на якому не було
-помилкових поворотів, означає не майстерність, а відредагований текст.
+The "dead ends" section is not removed from any write-up. A path with no wrong
+turns means an edited text, not mastery.
 
-Висновок без розділу про межі дослідження неповний.
+A conclusion without a limitations section is incomplete.
 
-## Список
+## Index
 
-_Порожньо. Перший кейс у роботі._
+_Empty. First case in progress._
 
 <!--
-| № | Назва | Тип | Джерело завдання | Дата |
+| # | Title | Type | Exercise source | Date |
 |---|---|---|---|---|
 | 001 | | | | |
 -->

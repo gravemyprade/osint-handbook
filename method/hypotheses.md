@@ -1,67 +1,66 @@
-# Конкуруючі гіпотези
+# Competing hypotheses
 
-Метод аналізу конкуруючих гіпотез (ACH, Річардс Гойєр) — спосіб міркувати так,
-щоб не підганяти дані під версію, яка сподобалася першою.
+Analysis of Competing Hypotheses (ACH, Richards Heuer) is a way of reasoning
+that stops you fitting the data to whichever version you liked first.
 
-## Проблема, яку він вирішує
+## The problem it solves
 
-Типовий хід: з'являється правдоподібна версія, далі шукаються підтвердження,
-і вони знаходяться. Проблема в тому, що підтвердження знаходяться майже завжди
-— для будь-якої версії. Дані, які їй суперечать, при цьому не шукаються і не
-помічаються.
+The usual course: a plausible version appears, confirmation is sought, and
+confirmation is found. The trouble is that confirmation is found almost always,
+for any version. Data that contradicts it is neither sought nor noticed.
 
-ACH перевертає логіку: гіпотези не підтверджуються, а **відсіюються**.
-Перемагає не та, за яку найбільше доказів, а та, проти якої найменше
-суперечностей.
+ACH inverts the logic: hypotheses are not confirmed, they are **eliminated**.
+The winner is not the one with the most evidence for it, but the one with the
+fewest contradictions against it.
 
-## Порядок
+## Procedure
 
-**1. Виписати всі гіпотези.** Включно з тими, що виглядають слабкими, і
-обов'язково з «нульовою» — збіг, помилка, технічний артефакт. Пропущена на
-цьому кроці гіпотеза далі не з'явиться.
+**1. List every hypothesis.** Including the weak-looking ones, and always the
+null one — coincidence, error, technical artefact. A hypothesis missed at this
+step will not appear later.
 
-**2. Виписати всі свідчення.** Не тільки знахідки, а й значущі відсутності:
-чого немає там, де воно мало б бути.
+**2. List every piece of evidence.** Not only findings, but significant
+absences: what is not there where it should be.
 
-**3. Побудувати матрицю.** Гіпотези — колонки, свідчення — рядки. У клітинці:
-сумісне, несумісне, нейтральне.
+**3. Build the matrix.** Hypotheses as columns, evidence as rows. In each cell:
+consistent, inconsistent, neutral.
 
-**4. Читати по рядках, а не по колонках.** Це головне. Питання не «що
-підтверджує гіпотезу А», а «яке свідчення розрізняє гіпотези між собою».
-Свідчення, сумісне з усіма гіпотезами, не має діагностичної цінності — скільки
-б його не було.
+**4. Read across rows, not down columns.** This is the heart of it. The question
+is not "what supports hypothesis A" but "which piece of evidence discriminates
+between the hypotheses". Evidence consistent with every hypothesis has no
+diagnostic value, however much of it there is.
 
-**5. Відкидати.** Гіпотеза з несумісними свідченнями вибуває. Якщо вибули всі,
-крім однієї — це результат. Якщо лишилося кілька, вони лишаються кількома, і
-звіт це прямо каже.
+**5. Eliminate.** A hypothesis with inconsistent evidence drops out. If all but
+one drop out, that is the result. If several survive, they survive as several,
+and the report says so.
 
-**6. Назвати, що зламало б висновок.** Яка знахідка перекинула б результат. Це
-і є точка для подальшої перевірки.
+**6. Name what would break the conclusion.** Which finding would overturn the
+result. That is the point to test next.
 
-## Матриця
+## The matrix
 
 ```
-                        | H1  | H2  | H3
-------------------------|-----|-----|-----
-Свідчення 1             |  +  |  +  |  -
-Свідчення 2             |  +  |  -  |  -
-Свідчення 3 (відсутн.)  |  н  |  +  |  +
+                          | H1  | H2  | H3
+--------------------------|-----|-----|-----
+Evidence 1                |  +  |  +  |  -
+Evidence 2                |  +  |  -  |  -
+Evidence 3 (absence of X) |  n  |  +  |  +
 ```
 
-`+` сумісне · `-` несумісне · `н` нейтральне
+`+` consistent · `-` inconsistent · `n` neutral
 
-Колонка з «мінусами» вибуває. Рядок з самими «плюсами» викреслюється — він
-нічого не розрізняє.
+A column carrying minuses drops out. A row of nothing but pluses is struck
+through — it discriminates nothing.
 
-## Де це видно в роботі
+## How it shows in the work
 
-У звіті ACH проявляється розділом «розглянуті версії» з причинами відсіювання.
-Читач бачить не лише висновок, а й те, що саме було відкинуто і чому. Висновок
-без цього розділу неможливо оцінити — невідомо, чи розглядалися альтернативи
-взагалі.
+In a report, ACH appears as a "versions considered" section with the reasons for
+eliminating each. The reader sees not only the conclusion but what was ruled out
+and why. A conclusion without that section cannot be assessed — there is no way
+to tell whether alternatives were considered at all.
 
-## Обмеження
+## Limits
 
-ACH не рятує від гіпотези, яка не спала на думку, і від систематично хибного
-джерела, яке однаково спотворює всі свідчення. Він дисциплінує міркування, а не
-замінює дані.
+ACH does not save you from a hypothesis that never occurred to you, or from a
+systematically wrong source that distorts all the evidence the same way. It
+disciplines reasoning; it does not substitute for data.

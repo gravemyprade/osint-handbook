@@ -1,55 +1,57 @@
-# Робота з ШІ в дослідженні
+# Working with AI in research
 
-Мовна модель прискорює окремі етапи і псує інші. Нижче — де саме проходить межа
-і за якими правилами я її тримаю.
+A language model speeds up some stages and ruins others. Below is where the
+line runs and the rules I hold it with.
 
-## Де застосовую
+## Where I use it
 
-Структурування вже зібраного матеріалу. Переклад і робота з джерелами мовами,
-якими володію гірше. Формулювання пошукових запитів і варіантів транслітерації.
-Чернетка звіту за наявними даними. Перевірка власного міркування на пропущені
-гіпотези.
+Structuring material already collected. Translation, and work with sources in
+languages I handle less well. Phrasing search queries and transliteration
+variants. A draft report from data already in hand. Checking my own reasoning
+for hypotheses I have missed.
 
-## Де не застосовую
+## Where I do not
 
-Як джерело фактів. Як інструмент атрибуції. Як заміну первинному джерелу.
-Будь-яке твердження, яке йде у звіт, має власне джерело, перевірене мною.
+As a source of facts. As an instrument of attribution. As a substitute for a
+primary source. Every statement that goes into a report has its own source,
+checked by me.
 
-## Чому: механіка помилки
+## Why: the mechanics of the error
 
-Мовна модель генерує найімовірніше продовження тексту, а не істинне. Коли
-даних бракує, вона не повідомляє про брак — вона добудовує правдоподібне.
-Вигадана норма закону, неіснуюче рішення суду з правильно оформленим номером,
-посилання на реєстр із коректною структурою URL і неробочим ідентифікатором.
+A language model generates the most probable continuation of a text, not the
+true one. When data is missing it does not report the gap — it completes the
+plausible shape. An invented statutory provision; a non-existent court decision
+with a correctly formatted case number; a registry link with a valid URL
+structure and a dead identifier.
 
-Небезпека саме в правдоподібності. Явна дурниця помітна, а вигаданий номер
-справи виглядає рівно так, як виглядає справжній.
+The danger lies in the plausibility. Obvious nonsense is visible; a fabricated
+case number looks exactly like a real one.
 
-Друга властивість: модель підлаштовується під формулювання запиту. Питання
-«підтвердь, що X пов'язаний з Y» і «чи є зв'язок між X і Y» дають різні
-відповіді на тих самих даних. Запит, який уже містить висновок, отримає його
-назад.
+A second property: the model adapts to how the question is framed. "Confirm
+that X is linked to Y" and "is there a link between X and Y" produce different
+answers from the same data. A query that already contains the conclusion will
+get it back.
 
-## Правила
+## Rules
 
-**Людина в контурі на кожному твердженні.** Модель пропонує, я перевіряю за
-первинним джерелом. Неперевірене у звіт не потрапляє — ні в якому вигляді,
-навіть з позначкою.
+**A human in the loop on every statement.** The model proposes, I verify
+against the primary source. Nothing unverified enters the report, in any form,
+not even flagged.
 
-**Жодних ідентифікаторів у запиті.** РНОКПП, ЄДРПОУ, повні ПІБ фігурантів,
-адреси, номери телефонів у зовнішній сервіс не передаються. Для роботи з
-моделлю задача переформульовується знеособлено: структура, а не конкретні дані.
+**No identifiers in the prompt.** Tax numbers, company registration numbers,
+full names of subjects, addresses and phone numbers do not go to an external
+service. The task is reformulated impersonally: the structure, not the data.
 
-**Нейтральне формулювання.** Запит не містить висновку, який я хочу отримати.
+**Neutral framing.** The prompt does not contain the conclusion I want.
 
-**Фіксація використання.** У звіті зазначено, на яких етапах застосовувався ШІ
-і що саме він давав. Читач має розуміти походження тексту.
+**Disclosure.** The report states at which stages AI was used and what it
+produced. The reader is entitled to know where the text comes from.
 
-**Нуль — не відповідь.** «Модель нічого не знайшла» не є результатом пошуку.
-Результатом є пошук у джерелі, з контрольним запитом.
+**A nil is not an answer.** "The model found nothing" is not a search result. A
+search result is a query against a source, with a control query.
 
-## Чого тут немає
+## What is not here
 
-Це не інструкція з автоматизації OSINT і не перелік промптів. Автоматизований
-збір без перевірки кожного твердження дає швидкий звіт, який неможливо
-захистити — а звіт, який неможливо захистити, не має сенсу складати.
+This is not a guide to automating OSINT and not a prompt collection. Automated
+collection without verifying every statement produces a fast report that cannot
+be defended — and a report that cannot be defended is not worth writing.

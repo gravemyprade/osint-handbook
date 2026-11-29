@@ -1,84 +1,85 @@
-# Атрибуція
+# Attribution
 
-Атрибуція — прив'язка запису, акаунта або дії до конкретної особи. Це місце,
-де робиться найбільше шкоди, і єдине, де я тримаю найсуворіший поріг.
+Attribution is the act of tying a record, an account or an action to a specific
+person. It is where the most damage gets done, and the only place where I hold
+the strictest threshold.
 
-## Основне правило
+## The rule
 
-Без спільного ідентифікатора запис не атрибутується.
+No attribution without a shared identifier.
 
-Збіг за ПІБ — не ідентифікатор. Збіг за містом — не ідентифікатор. Збіг за
-роком народження — не ідентифікатор. Усе це разом теж не ідентифікатор, хоча
-виглядає переконливо.
+A name match is not an identifier. A city match is not an identifier. A year of
+birth is not an identifier. All of them together are still not an identifier,
+however convincing they look.
 
-Ідентифікатором є те, що унікальне за призначенням: РНОКПП, ЄДРПОУ, номер
-запису в реєстрі, номер справи, підтверджена адреса електронної пошти, номер
-телефону, підтверджений двома незалежними джерелами.
+An identifier is something unique by design: a tax number, a company
+registration number, a registry entry number, a case number, a confirmed email
+address, a phone number confirmed by two independent sources.
 
-## Правило трьох збігів — і чому воно неповне
+## The three-match rule — and why it is incomplete
 
-Поширене практичне правило: три незалежні ознаки, що збігаються, дають робочу
-атрибуцію. Воно працює, але з двома застереженнями.
+A common working rule: three independent matching attributes give a workable
+attribution. It holds, with two caveats.
 
-Ознаки мають бути **незалежними**. Місто, область і поштовий індекс — це одна
-ознака, записана тричі.
+The attributes must be **independent**. City, region and postcode are one
+attribute written three times.
 
-Ознаки мають бути **нетиповими**. Три збіги за поширеними характеристиками в
-великій вибірці дають багато хибних пар. Це наслідок розміру вибірки, а не
-слабкості доказів.
+The attributes must be **non-generic**. Three matches on common characteristics
+across a large population produce many false pairs. That is a consequence of
+sample size, not of weak evidence.
 
-Тому правило трьох збігів я застосовую на дослідницькому порозі. На
-атрибуційному — лише ідентифікатор.
+So I apply the three-match rule at the research threshold. At the attribution
+threshold, only an identifier will do.
 
-## ФОП: перевірка на множинність
+## Sole proprietors: the multiplicity check
 
-Робочий приклад того, як формальний збіг знімається структурною перевіркою.
+A worked example of a formal match being broken by a structural check.
 
-Правило реєстрації: одна фізична особа має один активний запис ФОП, прив'язаний
-до її РНОКПП. Повторна реєстрація можлива лише після припинення попередньої.
+The registration rule in Ukraine: one natural person holds one active sole
+proprietor record, tied to their tax number. Re-registration is possible only
+after the previous record is terminated.
 
-Звідси перевірка: якщо під одним ПІБ у реєстрі кілька **активних** записів ФОП —
-це різні люди. Не одна людина з кількома бізнесами. Різні люди з однаковим ПІБ.
+Hence the check: if several **active** sole-proprietor records exist under one
+full name, those are different people. Not one person with several businesses.
+Different people who share a name.
 
-Як застосовувати: знайшовши в агрегаторі зв'язок особи з низкою компаній за
-збігом ПІБ, подивитися в ЄДР усі записи ФОП під цим ПІБ і їхній статус. Кілька
-активних — агрегатор склеїв різних людей, і весь побудований на цьому ланцюг
-зв'язків розсипається.
+How to use it: having found an aggregator linking a person to a string of
+companies on a name match, look up every sole-proprietor record under that name
+in the state registry, with its status. Several active ones mean the aggregator
+has merged different people, and the whole chain of links built on it collapses.
 
-Перевірка дешева, займає хвилини, і знімає цілі хибні конструкції.
+The check is cheap, takes minutes, and removes entire false constructions.
 
-Обмеження: вона доводить множинність осіб, але не каже, який саме запис
-належить потрібній людині. Для цього все одно потрібен ідентифікатор.
+Its limit: it proves that several people exist, but not which record belongs to
+the person in question. That still requires an identifier.
 
-## Правило 50% в санкційному скринінгу
+## The 50 percent rule in sanctions screening
 
-Окремий випадок, де атрибуція має юридичні наслідки.
+A special case where attribution carries legal consequences.
 
-За правилом OFAC, юридична особа, яка на 50% або більше сукупно належить
-підсанкційним особам, сама вважається заблокованою — навіть якщо її немає в
-жодному списку. Сукупно означає, що частки кількох підсанкційних власників
-додаються.
+Under OFAC's rule, an entity owned 50 percent or more, in the aggregate, by
+blocked persons is itself blocked — even if it appears on no list. In the
+aggregate means the stakes of several blocked owners are added together.
 
-Практичний наслідок: перевірка компанії за назвою в санкційному списку
-недостатня. Треба розкрити структуру власності й перевірити власників.
+The practical consequence: checking a company name against a sanctions list is
+not sufficient. Ownership has to be unwound and the owners checked.
 
-Частка нижче 50% не створює автоматичного блокування, але контроль може
-здійснюватися й іншими способами — через управління, право вето, фактичний
-вплив. Це фіксується як ризик, а не як факт блокування.
+A stake below 50 percent creates no automatic block, but control can be
+exercised by other means — through management, veto rights, or de facto
+influence. That is recorded as a risk, not as a fact of blocking.
 
-## Що фіксувати при атрибуції
+## What to record for each attribution
 
-Для кожної атрибуції у звіті:
+- which identifier holds it
+- in which primary source that identifier is confirmed
+- which alternative explanations were considered, and what ruled them out
+- the confidence level, on the scale in [verification.md](verification.md)
 
-- який саме ідентифікатор її тримає
-- у якому первинному джерелі він підтверджений
-- які альтернативні пояснення розглянуто і чим відкинуто
-- рівень впевненості за шкалою з [verification.md](verification.md)
+An attribution without those four lines is a guess wearing a confident face.
 
-Атрибуція без цих чотирьох рядків — це здогадка з упевненим виглядом.
+## The boundary
 
-## Межа
-
-Я не атрибутую записи приватним особам поза професійним контекстом із законною
-метою — комплаєнс, due diligence, журналістика, безпека. Публікація
-встановлених даних про приватну особу не входить у жоден з цих контекстів.
+I do not attribute records to private individuals outside a professional
+context with a lawful purpose — compliance, due diligence, journalism,
+security. Publishing established data about a private individual falls under
+none of those.

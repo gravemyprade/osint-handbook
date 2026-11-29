@@ -1,66 +1,71 @@
-# Джерела
+# Sources
 
-## Ієрархія
+## Hierarchy
 
-**1. Первинне джерело.** Реєстр, який веде запис. Судове рішення в оригіналі.
-Документ, виданий органом. Те, що є самим фактом, а не розповіддю про нього.
+**1. Primary source.** The registry that holds the record. The court decision
+itself. The document issued by the authority. The thing that *is* the fact,
+rather than an account of it.
 
-**2. Офіційна похідна.** Витяг, довідка, офіційна публікація на основі
-первинного запису. Може відставати від оригіналу в часі.
+**2. Official derivative.** An extract, a certificate, an official publication
+built on the primary record. May lag behind the original.
 
-**3. Агрегатор.** Сервіс, який зібрав дані з багатьох реєстрів. Зручний для
-пошуку, непридатний для висновку.
+**3. Aggregator.** A service that has collected data from many registries.
+Convenient for searching, unsuitable for concluding.
 
-**4. Вторинне джерело.** Публікація, стаття, допис. Джерело версії, не факту.
+**4. Secondary source.** An article, a publication, a post. A source of a
+version, not of a fact.
 
-Правило: агрегатор породжує гіпотезу, первинне джерело її закриває. У звіт іде
-посилання на первинне.
+The rule: an aggregator generates a hypothesis, a primary source closes it. The
+citation in the report points at the primary one.
 
-## Чому агрегатор не є доказом
+## Why an aggregator is not evidence
 
-Агрегатор склеює записи за алгоритмом, і алгоритм зазвичай збігає за ПІБ.
-Для української вибірки це означає систематичні хибні зв'язки: однакові ПІБ
-поширені, а агрегатор про це не попереджає — він показує одну картку.
+An aggregator merges records by an algorithm, and the algorithm usually merges
+on the name. For a Ukrainian dataset this produces systematic false links:
+identical full names are common, and the aggregator does not warn about it — it
+shows one card.
 
-Агрегатор також не повідомляє, коли саме підтягнув дані. Запис може бути
-актуальним, а може відображати стан дворічної давнини.
+An aggregator also does not say when it last pulled the data. A record may be
+current, or it may reflect the state of two years ago.
 
-## Розбіжності
+## Discrepancies
 
-Коли джерела суперечать одне одному, розбіжність фіксується у звіті разом з
-обома значеннями і датами. Вона не згладжується вибором «правдоподібнішого».
+When sources contradict each other, the discrepancy goes into the report with
+both values and both dates. It is not smoothed over by picking the more
+plausible one.
 
-Порядок дій: визначити, яке з джерел первинне; перевірити дати обох записів;
-якщо розбіжність лишається після звірки з первинним — винести її у звіт як
-окремий пункт.
+The order of work: establish which source is primary; check the dates on both
+records; if the discrepancy survives the check against the primary source, carry
+it into the report as its own item.
 
-Розбіжність сама по собі буває знахідкою. Дані, які розійшлися саме в момент
-зміни власника або незадовго до санкційного рішення, варті окремої уваги.
+A discrepancy can itself be the finding. Data that diverged at the moment of a
+change of ownership, or shortly before a sanctions decision, deserves attention
+on its own.
 
-## Оцінка надійності джерела — до аналізу, не після
+## Assessing source reliability — before the analysis, not after
 
-Перш ніж працювати з матеріалом, я оцінюю сам матеріал:
+Before working with material, I assess the material itself:
 
-- хто автор і що про нього відомо
-- коли опубліковано і чи збігається з датою події
-- чи є первинне походження, чи це передрук
-- який інтерес має автор у тому, щоб це виглядало саме так
-- чи можна перевірити хоч один елемент незалежно
+- who the author is and what is known about them
+- when it was published, and whether that matches the date of the event
+- whether there is a primary origin, or whether this is a reprint
+- what interest the author has in it looking this way
+- whether any single element can be checked independently
 
-Результат — оцінка за шкалою з [verification.md](verification.md), з причинами.
-Вона записується на початку роботи, а не підганяється під висновок.
+The output is an estimate on the scale in [verification.md](verification.md),
+with reasons. It is written down at the start of the work, not fitted to the
+conclusion afterwards.
 
-## Дата перевірки
+## Date of checking
 
-Кожне посилання на джерело супроводжується датою, коли його перевіряли.
-Реєстри закриваються, змінюють умови доступу і вимагають авторизації там, де
-вчора не вимагали. Довідник джерел без дат суперечить сам собі.
+Every reference to a source carries the date it was checked. Registries close,
+change their access conditions, and start demanding authentication where
+yesterday they did not. A source reference without dates contradicts itself.
 
-## Збереження
+## Preservation
 
-Сторінка, на яку я посилаюся, може зникнути. Перед тим як внести її у звіт:
-зберегти копію локально, перевірити наявність в архіві, за потреби зафіксувати
-хеш файлу.
+A page I cite can disappear. Before it goes into a report: save a local copy,
+check for an archived version, and where appropriate record the file hash.
 
-Для матеріалів, які можуть мати юридичну перспективу, цього недостатньо —
-там діють вимоги до ланцюга зберігання, описані в Берклійському протоколі.
+For material that may have a legal future this is not enough — there the
+chain-of-custody requirements set out in the Berkeley Protocol apply.

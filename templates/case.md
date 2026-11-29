@@ -1,44 +1,46 @@
-# Case NNN — <назва>
+# Case NNN — <title>
 
-**Джерело завдання:** <платформа, посилання, чи є опублікований розв'язок>
-**Дата роботи:** <YYYY-MM-DD>
-**Витрачено часу:** <годин>
+**Exercise source:** <platform, link, whether a published solution exists>
+**Date of work:** <YYYY-MM-DD>
+**Time spent:** <hours>
 
 ---
 
-## Вхідні дані
+## Input
 
-Що було дано. Дослівно, нічого крім цього.
+What was given. Verbatim, and nothing beyond it.
 
-## Оцінка джерела
+## Source assessment
 
-Чи можна довіряти вхідним даним і чому. Оцінка за шкалою ймовірності з
-причинами — не «надійне».
+Whether the input can be trusted, and why. An estimate on the probability scale
+with reasons — not "reliable".
 
-## Гіпотези
+## Hypotheses
 
-Усі розглянуті версії, включно з нульовою (збіг, помилка, артефакт).
+Every version considered, including the null one (coincidence, error,
+artefact).
 
-## Хід роботи
+## Working through
 
-Крок за кроком: що зробив, що отримав, що це змінило в картині.
+Step by step: what I did, what came back, what it changed in the picture.
 
-## Глухі кути
+## Dead ends
 
-Що не спрацювало і чому. Які версії відкинуто і на підставі чого.
+What did not work and why. Which versions were eliminated and on what grounds.
 
-Цей розділ не прибирається. Він показує процес, а не відполірований результат.
+This section is not removed. It shows the process rather than a polished
+result.
 
-## Висновок
+## Conclusion
 
-Що встановлено. Окремо — ймовірність і рівень впевненості для кожного
-твердження.
+What is established. Probability and confidence stated separately for each
+claim.
 
-## Межі дослідження
+## Limitations
 
-Чого не перевірено, які джерела були недоступні, які припущення лишилися
-неперевіреними, що зламало б цей висновок.
+What was not checked, which sources were unavailable, which assumptions remain
+unverified, and what would break this conclusion.
 
-## Що винесено на майбутнє
+## Carried forward
 
-Прийом, інструмент або помилка, яку варто запам'ятати.
+A technique, a tool or a mistake worth remembering.

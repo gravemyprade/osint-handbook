@@ -1,94 +1,94 @@
-# Перевірка фізичної особи
+# Person check
 
-Процедура з суворішим порогом, ніж перевірка юридичної особи, і з обмеженнями,
-яких там немає.
+A stricter procedure than the legal entity check, with constraints that do not
+apply there.
 
 ---
 
-## Перед початком: підстава і обсяг
+## Before starting: lawful basis and scope
 
-- [ ] Яка законна підстава для перевірки
-- [ ] Який конкретний факт потрібно встановити
-- [ ] Які дані для цього достатні — і не збирати нічого понад них
-- [ ] Чи є відомості, які не збираються за жодних обставин у цій задачі
+- [ ] What the lawful basis for this check is
+- [ ] Which specific fact has to be established
+- [ ] What data is sufficient for that — and collect nothing beyond it
+- [ ] Which categories are not collected at all in this task
 
-Принцип мінімізації не декларативний. Перевірка кандидата на посаду і перевірка
-контрагента на санкційний ризик мають різні законні обсяги, і те, що доречне в
-одній, не стає доречним в іншій.
+Minimisation is not a slogan. Screening a job candidate and screening a
+counterparty for sanctions risk have different lawful scopes, and what belongs
+in one does not become acceptable in the other.
 
-Завдання без сформульованої підстави не береться.
+A task with no stated basis is not taken on.
 
-## 1. Вихідні дані
+## 1. Starting data
 
-- [ ] Що саме дано: ПІБ, дата народження, ідентифікатор, контакт
-- [ ] Хто надав і наскільки надійне це джерело
-- [ ] Чи є серед наданого унікальний ідентифікатор
+- [ ] What is given: name, date of birth, identifier, contact
+- [ ] Who supplied it and how reliable that source is
+- [ ] Whether a unique identifier is among it
 
-Без ідентифікатора перевірка лишається дослідницькою і не дає атрибуції.
-Це фіксується одразу, а не з'ясовується наприкінці.
+Without an identifier the check stays at the research level and yields no
+attribution. That is recorded at the outset, not discovered at the end.
 
-## 2. Оцінка поширеності ПІБ
+## 2. How common the name is
 
-- [ ] Наскільки поширені прізвище та ім'я
-- [ ] Скільки записів під цим ПІБ у реєстрах
-- [ ] Чи є серед записів ФОП кілька активних
+- [ ] How common the surname and given name are
+- [ ] How many registry records exist under this name
+- [ ] Whether several active sole-proprietor records exist
 
-Кілька активних записів ФОП під одним ПІБ означає різних людей. Перевірка
-дешева і знімає цілі хибні ланцюги зв'язків:
+Several active sole-proprietor records under one name mean different people.
+The check is cheap and removes whole chains of false links:
 [method/attribution.md](../method/attribution.md).
 
-## 3. Реєстрові ролі
+## 3. Registry roles
 
-- [ ] Записи ФОП: статус, дати, КВЕД
-- [ ] Участь у юридичних особах як засновник
-- [ ] Посади керівника
-- [ ] Для кожного запису — чим підтверджено належність саме цій особі
+- [ ] Sole-proprietor records: status, dates, activity codes
+- [ ] Shareholdings in legal entities
+- [ ] Directorships
+- [ ] For each record, what confirms it belongs to this person
 
-Останній пункт головний. Запис, прив'язаний лише за збігом ПІБ, позначається
-як неатрибутований і таким лишається, поки не з'явиться ідентифікатор.
+The last point is the one that matters. A record tied only by a name match is
+marked unattributed and stays that way until an identifier appears.
 
-## 4. Санкційна перевірка
+## 4. Sanctions screening
 
-- [ ] Національні та міжнародні бази
-- [ ] Варіанти транслітерації
-- [ ] Контрольний запит у кожній базі
-- [ ] Дата і час кожної перевірки
+- [ ] National and international databases
+- [ ] Transliteration variants
+- [ ] A control query in each database
+- [ ] Date and time of each check
 
-## 5. Судова присутність
+## 5. Litigation presence
 
-- [ ] Сторона у справах
-- [ ] Згадки без участі — окремо
-- [ ] Первинні тексти рішень для значущих справ
+- [ ] Cases where the person is a party
+- [ ] Mentions without participation, recorded separately
+- [ ] Primary texts of decisions for significant cases
 
-## 6. Публічний цифровий слід
+## 6. Public digital footprint
 
-Тільки в межах обсягу, визначеного на початку.
+Only within the scope defined at the start.
 
-- [ ] Профілі, належність яких підтверджена, не припущена
-- [ ] Підтвердження через спільний ідентифікатор: пошта, телефон, посилання з
-      підтвердженого ресурсу
-- [ ] Що саме особа публікує про себе сама
+- [ ] Accounts whose ownership is confirmed, not assumed
+- [ ] Confirmation through a shared identifier: email, phone, a link from a
+      confirmed resource
+- [ ] What the person publishes about themselves
 
-Кореляція акаунтів за збігом нікнейма — гіпотеза. Нікнейми повторюються,
-передаються і вигадуються незалежно.
+Correlating accounts by a matching username is a hypothesis. Usernames repeat,
+get transferred, and get invented independently.
 
-## Межі
+## Boundaries
 
-Не збирається і не фіксується, незалежно від технічної доступності:
+Not collected and not recorded, regardless of technical availability:
 
-- дані про стан здоров'я, релігійні та політичні погляди, етнічне походження,
-  сексуальну орієнтацію — поза вузькими випадками, де це прямо входить у
-  законну підставу перевірки
-- відомості про родичів, якщо вони не є предметом завдання
-- домашня адреса і геолокація поточного перебування
-- будь-що про неповнолітніх
+- health data, religious and political views, ethnic origin, sexual
+  orientation — outside the narrow cases where this falls directly within the
+  lawful basis of the check
+- information about relatives, unless they are the subject of the task
+- home address and current location
+- anything concerning minors
 
-Результат перевірки не публікується і передається лише замовнику в межах
-підстави.
+The result is not published, and is passed only to the client, within the
+basis.
 
-## Оформлення
+## Writing it up
 
-- [ ] Кожен запис — з позначкою, атрибутований він чи ні
-- [ ] Для атрибутованих — який ідентифікатор це тримає
-- [ ] Альтернативні пояснення, які розглянуто
-- [ ] Межі дослідження
+- [ ] Each record marked as attributed or not
+- [ ] For attributed ones, which identifier holds it
+- [ ] Alternative explanations considered
+- [ ] Limitations of the research

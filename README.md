@@ -42,11 +42,6 @@ paid, which sources were not worked.
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | The case write-up template |
 
-## Language
-
-This README is in English. The body is in Ukrainian, because its subject —
-Ukrainian registries and Ukrainian-language sources — is.
-
 ## Licence and intended use
 
 Published for lawful research: compliance, due diligence, journalism, security

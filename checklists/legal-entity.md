@@ -1,109 +1,111 @@
-# Перевірка юридичної особи
+# Legal entity check
 
-Процедура. Чому саме так — у [method/](../method/).
+A procedure. The reasoning behind it is in [method/](../method/).
 
-Порядок кроків не довільний: кожен наступний спирається на дані, підтверджені
-попереднім. Зокрема, санкційний скринінг має сенс тільки після того, як
-розкрито структуру власності — інакше перевіряється назва, а не особи, які
-за нею стоять.
+The order of steps is not arbitrary: each one rests on data confirmed by the
+one before. In particular, sanctions screening only makes sense after ownership
+has been unwound — otherwise what gets screened is a name, not the people
+behind it.
 
 ---
 
-## 1. Базові дані
+## 1. Base data
 
-- [ ] Повна назва і скорочена назва
-- [ ] Код ЄДРПОУ
-- [ ] Дата реєстрації
-- [ ] Організаційно-правова форма
-- [ ] Юридична адреса
-- [ ] Види діяльності за КВЕД, основний окремо
-- [ ] Поточний статус: зареєстровано, в стані припинення, припинено
+- [ ] Full and short legal name
+- [ ] Company registration number
+- [ ] Date of registration
+- [ ] Legal form
+- [ ] Registered address
+- [ ] Activity codes, principal activity separately
+- [ ] Current status: registered, in termination, terminated
 
-Джерело — ЄДР. Дані, надані самою компанією, фіксуються окремо від
-реєстрових: вони потрібні для звірки, а не як підтвердження.
+Source: the state registry. Data supplied by the company itself is recorded
+separately from registry data: it is there to be checked against, not to serve
+as confirmation.
 
-## 2. Звірка з первинним реєстром
+## 2. Verification against the primary registry
 
-- [ ] Назва і код збігаються з тим, що заявлено
-- [ ] Статус активний
-- [ ] Адреса збігається
-- [ ] Керівник збігається
-- [ ] Дата останньої реєстраційної дії
+- [ ] Name and number match what was claimed
+- [ ] Status is active
+- [ ] Address matches
+- [ ] Director matches
+- [ ] Date of the last registration action
 
-Розбіжності не виправляються на користь правдоподібного — виносяться у звіт
-з обома значеннями і датами.
+Discrepancies are not resolved in favour of the plausible — they go into the
+report with both values and both dates.
 
-## 3. Структура власності й кінцевий бенефіціар
+## 3. Ownership structure and ultimate beneficial owner
 
-- [ ] Перелік засновників, частки у відсотках
-- [ ] Для засновників-юридичних осіб — розкрити наступний рівень
-- [ ] Повторювати до фізичних осіб на кожній гілці
-- [ ] Кінцевий бенефіціарний власник за даними ЄДР
-- [ ] Звірка заявленого КБВ з розрахованим за частками
-- [ ] Контроль без володіння: право вето, управління, фактичний вплив
+- [ ] Founders and their stakes as percentages
+- [ ] For corporate founders, unwind the next layer
+- [ ] Repeat down every branch until natural persons are reached
+- [ ] The UBO as recorded in the registry
+- [ ] Reconcile the declared UBO against the one computed from the stakes
+- [ ] Control without ownership: veto rights, management, de facto influence
 
-Поріг 25% — орієнтир, прийнятий у законодавстві ЄС і України. Він визначає,
-кого треба розкрити обов'язково, а не межу, за якою перевірка припиняється.
+The 25 percent threshold, used in EU and Ukrainian law, defines who must be
+disclosed. It is not the point at which the check stops.
 
-Ознаки, що вимагають додаткової уваги: номінальні засновники без розкриття, на
-чию користь діють; адреса реєстрації, спільна з десятками незв'язаних
-компаній; кругова або багатошарова структура без комерційного сенсу;
-засновник, що фігурує в багатьох незв'язаних компаніях; зміна власності
-незадовго до санкційного рішення.
+Indicators that warrant closer attention: nominee founders with no disclosure
+of whom they act for; a registered address shared with dozens of unrelated
+entities; circular or multi-layered structures with no commercial rationale; a
+founder appearing across many unrelated companies; a change of ownership
+shortly before a sanctions decision.
 
-Жодна з ознак сама по собі нічого не доводить. Кілька разом — підстава для
-поглибленої перевірки.
+No single indicator proves anything. Several together are grounds for enhanced
+due diligence.
 
-## 4. Санкційний скринінг
+## 4. Sanctions screening
 
-- [ ] Компанія за всіма відомими назвами, включно з попередніми
-- [ ] Керівник
-- [ ] Усі засновники
-- [ ] Кінцеві бенефіціари
-- [ ] Контрольний запит у кожній базі перед тим, як трактувати нуль
-- [ ] Варіанти транслітерації для латиничних баз
+- [ ] The company under every known name, including former ones
+- [ ] The director
+- [ ] All founders
+- [ ] Ultimate beneficial owners
+- [ ] A control query in each database before treating a nil as a nil
+- [ ] Transliteration variants for Latin-script databases
 
-Застосувати правило 50%: компанія, на 50% і більше сукупно підконтрольна
-підсанкційним особам, вважається заблокованою навіть за відсутності в списках.
-Деталі — [method/attribution.md](../method/attribution.md).
+Apply the 50 percent rule: an entity owned 50 percent or more in the aggregate
+by blocked persons is itself treated as blocked, even if absent from every
+list. See [method/attribution.md](../method/attribution.md).
 
-Бази — у [registries/ukraine.md](../registries/ukraine.md).
+Databases: [registries/ukraine.md](../registries/ukraine.md).
 
-## 5. Судова історія
+## 5. Litigation history
 
-- [ ] Пошук за кодом ЄДРПОУ
-- [ ] Пошук за назвою, з урахуванням варіантів написання
-- [ ] Розділити справи, де компанія є стороною, і де лише згадується
-- [ ] Для значущих справ — первинний текст рішення, не анотація
-- [ ] Зафіксувати статус: розглядається, рішення, набрало чинності
+- [ ] Search by registration number
+- [ ] Search by name, allowing for spelling variants
+- [ ] Separate cases where the company is a party from cases where it is merely
+      mentioned
+- [ ] For significant cases, the primary text of the decision, not a summary
+- [ ] Record the status: pending, decided, in force
 
-Згадка в рішенні не робить компанію учасником спору. Це розмежування
-проводиться явно.
+Being mentioned in a decision does not make a company a party to the dispute.
+That distinction is drawn explicitly.
 
-## 6. Публічні фінанси й закупівлі
+## 6. Public spending and procurement
 
-- [ ] Участь у публічних закупівлях
-- [ ] Статус учасника: переможець, скарги, дискваліфікації
-- [ ] Рішення антимонопольного органу
-- [ ] Бюджетні платежі на користь компанії
+- [ ] Participation in public procurement
+- [ ] Status as a participant: awards, complaints, disqualifications
+- [ ] Decisions of the competition authority
+- [ ] Budget payments made to the company
 
-## 7. Оцінка ризику
+## 7. Risk assessment
 
-- [ ] Юрисдикція
-- [ ] Галузь
-- [ ] Складність структури власності
-- [ ] Наявність публічно значущих осіб серед власників або керівництва
-- [ ] Близькість до санкційних осіб
-- [ ] Негативні публікації з перевіреним первинним походженням
+- [ ] Jurisdiction
+- [ ] Sector
+- [ ] Complexity of the ownership structure
+- [ ] Politically exposed persons among owners or management
+- [ ] Proximity to sanctioned persons
+- [ ] Adverse media with a verified primary origin
 
-Оцінка записується разом з обґрунтуванням. Висновок «ризик середній» без
-переліку чинників не можна ні перевірити, ні оскаржити.
+The rating is recorded together with its reasoning. "Medium risk" without the
+factors behind it can neither be checked nor challenged.
 
-## 8. Оформлення
+## 8. Writing it up
 
-- [ ] Кожне твердження позначене як факт, твердження сторони або припущення
-- [ ] Для кожного твердження — джерело і дата перевірки
-- [ ] Ймовірність і рівень впевненості там, де висновок не прямий
-- [ ] Розділ розбіжностей між джерелами
-- [ ] Розділ меж дослідження
-- [ ] Зазначено, на яких етапах застосовувався ШІ
+- [ ] Every statement marked as fact, a party's assertion, or assumption
+- [ ] Source and date of checking for each statement
+- [ ] Probability and confidence wherever the conclusion is not direct
+- [ ] A section on discrepancies between sources
+- [ ] A section on the limitations of the research
+- [ ] A note on which stages used AI

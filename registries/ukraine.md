@@ -1,84 +1,83 @@
-# Реєстри та бази: Україна
+# Registries and databases: Ukraine
 
-Статус кожного джерела перевіряється вручну. Запис без дати перевірки не
-вважається підтвердженим — це правило з [method/sources.md](../method/sources.md),
-і воно діє в тому числі на цей файл.
+Every source here is checked by hand. An entry without a date of checking is
+not treated as confirmed — that rule comes from
+[method/sources.md](../method/sources.md), and it applies to this file too.
 
-**Стан файлу:** перевірено 1 джерело з 9. Решта позначені як неперевірені й
-чекають на перевірку. Описи під ними — попередні, з робочих нотаток, і не є
-підтвердженими.
-
----
-
-## ЄДР — Єдиний державний реєстр юридичних осіб, ФОП та громадських формувань
-
-**Перевірено: 2026-11-29** · `usr.minjust.gov.ua/ua/freesearch`
-
-**Що дає без авторизації.** Безкоштовний пошук відомостей про фізичну
-особу-підприємця, юридичну особу, відокремлений підрозділ юридичної особи та
-відокремлений підрозділ юридичної особи, утвореної за законодавством іноземної
-держави.
-
-**Правова підстава.** Стаття 11 Закону України «Про державну реєстрацію
-юридичних осіб, фізичних осіб-підприємців та громадських формувань» — зазначена
-безпосередньо на сторінці безкоштовного пошуку.
-
-**Що потребує КЕП.** Повний витяг.
-
-**Розпорядник.** Міністерство юстиції України. Технічна підтримка — ДП
-«Національні інформаційні системи».
-
-**Для чого використовую.** Базові дані юридичної особи, структура засновників,
-кінцевий бенефіціар, статус запису, перевірка ФОП на множинність
-([method/attribution.md](../method/attribution.md)).
+**State of this file:** 1 source of 9 checked. The rest are marked unchecked
+and are waiting. The descriptions under them are provisional, taken from
+working notes, and are not confirmed.
 
 ---
 
-## Неперевірені
+## USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations
 
-Нижче — джерела з робочого списку, доступність і умови яких ще не перевірені.
-До перевірки вони не є частиною довідника.
+**Checked: 2026-11-29** · `usr.minjust.gov.ua/ua/freesearch`
 
-### Єдиний державний реєстр судових рішень
-`reyestr.court.gov.ua` — судові рішення. **Перевірку не проведено.**
+**What it gives without authentication.** Free search of records on a sole
+proprietor, a legal entity, a separate subdivision of a legal entity, and a
+separate subdivision of a legal entity formed under the law of a foreign state.
+
+**Legal basis.** Article 11 of the Law of Ukraine "On State Registration of
+Legal Entities, Sole Proprietors and Public Formations", cited on the free
+search page itself.
+
+**What requires a qualified electronic signature.** The full extract.
+
+**Custodian.** Ministry of Justice of Ukraine. Technical operator: the state
+enterprise National Information Systems.
+
+**What I use it for.** Base data on a legal entity, founder structure,
+ultimate beneficial owner, record status, and the sole-proprietor multiplicity
+check ([method/attribution.md](../method/attribution.md)).
+
+---
+
+## Unchecked
+
+Sources from the working list whose availability and access conditions have not
+yet been verified. Until they are, they are not part of this reference.
+
+### Unified State Register of Court Decisions
+`reyestr.court.gov.ua` — court decisions. **Not checked.**
 
 ### Prozorro
-`prozorro.gov.ua` — публічні закупівлі. **Перевірку не проведено.**
+`prozorro.gov.ua` — public procurement. **Not checked.**
 
-### АМКУ
-Рішення Антимонопольного комітету. **Перевірку не проведено.**
+### Antimonopoly Committee of Ukraine
+Decisions of the competition authority. **Not checked.**
 
-### Є-Data
-`spending.gov.ua` — використання публічних коштів. **Перевірку не проведено.**
+### E-Data
+`spending.gov.ua` — use of public funds. **Not checked.**
 
-### ДРС РНБО
-`drs.nsdc.gov.ua` — державний реєстр санкцій. **Перевірку не проведено.**
+### NSDC sanctions register
+`drs.nsdc.gov.ua` — the state register of sanctions. **Not checked.**
 
-### War&Sanctions, ГУР МО
-Санкційний портал Головного управління розвідки. **Перевірку не проведено.**
+### War&Sanctions, Defence Intelligence of Ukraine
+Sanctions portal of the Main Directorate of Intelligence. **Not checked.**
 
 ### OFAC Sanctions List Search
-`sanctionssearch.ofac.treas.gov` — санкційні списки Мінфіну США. Має повзунок
-мінімального збігу імені, що суттєво впливає на результат. **Перевірку не
-проведено.**
+`sanctionssearch.ofac.treas.gov` — US Treasury sanctions lists. Carries a
+minimum name score slider that materially changes the result set.
+**Not checked.**
 
 ### EU Sanctions Map
-`sanctionsmap.eu` — санкційні режими ЄС. **Перевірку не проведено.**
+`sanctionsmap.eu` — EU sanctions regimes. **Not checked.**
 
-### Держлікслужба
-Ліцензійний реєстр. За робочими нотатками, був недоступний на час воєнного
-стану. **Потребує повторної перевірки.**
+### State Service of Ukraine on Medicines and Drugs Control
+Licensing register. Working notes record it as unavailable under martial law.
+**Needs re-checking.**
 
 ---
 
-## Формат запису
+## Entry format
 
-Кожне перевірене джерело описується за такою схемою:
+Each checked source is described as:
 
-- що дає без авторизації
-- чого не дає
-- що потребує авторизації чи оплати, і якої саме
-- правова підстава доступу, якщо зазначена
-- розпорядник
-- відомі обмеження та підводні камені пошуку
-- дата перевірки
+- what it gives without authentication
+- what it does not give
+- what requires authentication or payment, and of what kind
+- the legal basis for access, where stated
+- the custodian
+- known limitations and search pitfalls
+- date of checking
