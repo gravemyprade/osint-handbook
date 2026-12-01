@@ -1,0 +1,68 @@
+# Admissibility
+
+Most open-source material written for practitioners answers one question: can I
+find this. The work I do answers a second one first: may I collect it, and will
+the result survive scrutiny.
+
+The techniques overlap almost entirely. What differs is what is allowed into the
+report, and that difference decides whether the work is usable.
+
+## Why the distinction exists
+
+A finding obtained outside the lawful basis of the task is not a weak finding.
+It is an unusable one. It cannot go into a report that may be read by a
+regulator, a court or a client's compliance function, and its presence
+contaminates everything around it — a reader who sees one inadmissible item
+stops trusting the method behind the rest.
+
+So admissibility is checked before collection, not after.
+
+## Three questions before collecting
+
+**On what basis.** What makes this check lawful: a contract, a client mandate,
+a compliance obligation, a published journalistic purpose. A task without a
+stated basis is not started.
+
+**What is sufficient.** Which specific fact has to be established, and what is
+the minimum data that establishes it. Everything beyond that minimum is not
+collected, even when it is one click away and would be interesting.
+
+**What is excluded.** Which categories stay out of this particular task
+regardless of availability. The list is written down before the work begins,
+because deciding mid-search is deciding under temptation.
+
+## What stays out, in my work
+
+**Breach and leak data.** Aggregators of stolen credentials and personal data
+are widely used in hobbyist open-source research. They are closed for compliance
+and due diligence work: the data is unlawfully obtained, its use is restricted
+under data-protection law, and most clients prohibit it outright. A finding
+sourced there cannot be cited, so collecting it has no purpose.
+
+**Misrepresentation to obtain access.** Registering under false particulars to
+reach a restricted dataset, or circumventing a platform's identity verification,
+converts a research step into a fraudulent one. The data obtained is unusable and
+the method is indefensible.
+
+**People around the subject.** Relatives, friends and colleagues are not
+collected unless they are themselves the subject of the task. A subject's
+network is often the easiest route to information about them, which is exactly
+why the boundary has to be set in advance.
+
+**Circumventing access controls.** A login wall, a paywall, a privacy setting
+and a robots directive are the holder's decision about who sees the material.
+Working around them moves the activity outside open-source collection.
+
+**Interaction with the subject.** Contacting a subject under a pretext, joining
+a closed group, or any other active step is a different discipline with
+different rules. Open-source work is observation of what is already published.
+
+## What follows from this
+
+Several standard open-source techniques are available to me only in a narrower
+form than they appear in general guides. That narrowing is not caution for its
+own sake: it is what makes a report usable by the people who commission it.
+
+Where a technique is excluded, the report says what was not done, in the
+limitations section. A reader must be able to see the shape of the search,
+including its deliberate gaps.

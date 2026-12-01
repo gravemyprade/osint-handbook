@@ -36,11 +36,12 @@ paid, which sources were not worked.
 
 | Section | What it holds |
 |---|---|
-| [`method/`](method/) | The rules: verification, source hierarchy, attribution, competing hypotheses, working with AI |
+| [`method/`](method/) | The rules: verification, source hierarchy, attribution, competing hypotheses, admissibility, working with AI |
 | [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked |
 | [`checklists/`](checklists/) | Procedures for a legal entity check and a person check |
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | The case write-up template |
+| [`references.md`](references.md) | Where the rules come from |
 
 ## Licence and intended use
 
