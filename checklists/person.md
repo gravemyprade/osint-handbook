@@ -27,6 +27,13 @@ A task with no stated basis is not taken on.
 Without an identifier the check stays at the research level and yields no
 attribution. That is recorded at the outset, not discovered at the end.
 
+This does not stop the search. In Ukrainian sources the tax number is generally
+not published, so steps 2–5 below are run by name regardless — they produce a
+**candidate set**, and the report presents it as one, with its size. What turns
+a candidate into an attribution without a published identifier is set out in
+[method/attribution.md](../method/attribution.md). Where nothing does, the
+deliverable is the candidate set and the stated limit.
+
 ## 2. How common the name is
 
 - [ ] How common the surname and given name are

@@ -68,4 +68,11 @@ A page I cite can disappear. Before it goes into a report: save a local copy,
 check for an archived version, and where appropriate record the file hash.
 
 For material that may have a legal future this is not enough — there the
-chain-of-custody requirements set out in the Berkeley Protocol apply.
+chain-of-custody requirements set out in the Berkeley Protocol apply: who
+captured the item, when, with what tool, what hash it carries, where the
+reference copy is held, and an unbroken record of every hand it passed through.
+
+I have not worked a case under those requirements, and this repository holds no
+chain-of-custody procedure. The Protocol is cited here as the standard that
+governs such work, not as something I have practised. A case intended for legal
+use needs that procedure written and followed first.

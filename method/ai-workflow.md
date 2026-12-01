@@ -39,8 +39,30 @@ against the primary source. Nothing unverified enters the report, in any form,
 not even flagged.
 
 **No identifiers in the prompt.** Tax numbers, company registration numbers,
-full names of subjects, addresses and phone numbers do not go to an external
-service. The task is reformulated impersonally: the structure, not the data.
+addresses, phone numbers and account identifiers do not go to an external
+service, ever. The task is reformulated impersonally: the structure, not the
+data.
+
+**Names are the hard case, and the rule above used to contradict itself.** A
+transliteration variant of a subject's name cannot be generated without the
+name; neither can a draft report about a named entity. So the boundary is drawn
+differently for names than for identifiers:
+
+- transliteration is done by rule rather than by model wherever the rule is
+  known — the standard systems are published, and a table is more reliable than
+  a generation anyway
+- where a model is used on a name, it is the name alone, never a name together
+  with an identifier, a role, an address or an allegation; a bare string carries
+  no case
+- a draft report is written from anonymised placeholders, with real names
+  substituted locally afterwards
+- a subject's name goes to an external service only where none of the above
+  works, and the report records that it happened
+
+The reason for the asymmetry: a name on its own is weak data and frequently
+public. A name attached to a tax number, a role, an address or a suspicion is a
+dossier, and sending that outside is an unauthorised disclosure regardless of
+what the service does with it.
 
 **Neutral framing.** The prompt does not contain the conclusion I want.
 

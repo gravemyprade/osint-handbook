@@ -31,6 +31,32 @@ sample size, not of weak evidence.
 So I apply the three-match rule at the research threshold. At the attribution
 threshold, only an identifier will do.
 
+## When the identifier is not published
+
+In Ukrainian open sources the tax number of a natural person is generally not
+published: not in the company register, not in the sanctions register, not in
+most court decisions. Applied naively, the rule above would make attribution
+impossible in the jurisdiction I work in most.
+
+The resolution is that searching by name is **discovery**, not attribution. A
+name search produces a candidate set. Every record in it stays marked
+unattributed, and the report presents it as a candidate set, with its size.
+
+What converts a candidate into an attribution without a published tax number:
+
+- a registry entry number or company registration number that ties the record to
+  a document naming the subject
+- a court document that carries identifying particulars the public summary omits
+- ownership or corporate filings where the subject is named with a role and a
+  date that match an independently established fact
+- convergence of several non-generic attributes that are independent of each
+  other — registered address, activity, dates of registration actions — when
+  that convergence is itself improbable, stated as a probability with reasons
+
+Where none of this is available, the output is a candidate set and a stated
+limit, not a name. That is an acceptable deliverable. A false attribution is
+not.
+
 ## Sole proprietors: the multiplicity check
 
 A worked example of a formal match being broken by a structural check.
@@ -50,8 +76,22 @@ has merged different people, and the whole chain of links built on it collapses.
 
 The check is cheap, takes minutes, and removes entire false constructions.
 
-Its limit: it proves that several people exist, but not which record belongs to
-the person in question. That still requires an identifier.
+**Where the check fails.**
+
+It is one-directional. Several active records prove several people. A *single*
+active record proves nothing about whose it is: the subject may never have
+registered as a sole proprietor at all, and the one record found may belong to a
+namesake. The inverse reading — one record, therefore it is him — is the error
+this check is supposed to prevent, committed with the check's own authority.
+
+It must be run against the state register, not an aggregator. Aggregators update
+with a lag, so two records can both show as active when one was terminated and
+the change has not propagated. Run against stale data, the check manufactures
+the multiplicity it claims to detect.
+
+And it proves that several people exist, not which record belongs to the person
+in question. That still requires an identifier, or the convergence described
+above.
 
 ## The 50 percent rule in sanctions screening
 
@@ -67,6 +107,18 @@ not sufficient. Ownership has to be unwound and the owners checked.
 A stake below 50 percent creates no automatic block, but control can be
 exercised by other means — through management, veto rights, or de facto
 influence. That is recorded as a risk, not as a fact of blocking.
+
+**The threshold is not the same across regimes, and they must not be merged.**
+OFAC's rule is 50 percent or more. The UK ownership limb is worded as *more
+than* 50 percent, which excludes an exact half. The EU wording and its treatment
+of control need checking against the Commission's own guidance before any figure
+from this file is relied on for an EU determination; I have not done that check,
+and a secondary source is not sufficient for a legal threshold.
+
+Practical consequence: a screening result is stated per regime, never as a
+single verdict. "Blocked under OFAC" and "not blocked under OFAC" are different
+findings from "blocked in the EU", and an exact 50 percent holding is precisely
+where they diverge.
 
 ## What to record for each attribution
 

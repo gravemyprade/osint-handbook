@@ -53,6 +53,25 @@ why the boundary has to be set in advance.
 and a robots directive are the holder's decision about who sees the material.
 Working around them moves the activity outside open-source collection.
 
+Two boundaries inside this one need drawing, because they are genuinely close.
+
+*Registration is not misrepresentation.* Creating an ordinary account with
+truthful particulars, where the platform asks for one to show material it
+publishes to any registered user, is not circumvention — the holder set
+registration as the condition and it was met. What is excluded is false
+particulars, a false identity, or defeating a verification step the platform
+uses to decide who may register.
+
+*Archives are not a workaround, until the holder acts.* A page captured by a
+public archive while it was open is a record of what was public at that time,
+and consulting it is legitimate — [sources.md](sources.md) requires it. What is
+different is material a holder has since withdrawn and asked to have removed, or
+content that was never public and reached an archive through someone else's
+breach of access. The test is not whether the copy is reachable but whether the
+original was public when it was taken, and whether the holder has since acted to
+withdraw it. Where that is unclear, the item is reported with its archive date
+and the uncertainty stated.
+
 **Interaction with the subject.** Contacting a subject under a pretext, joining
 a closed group, or any other active step is a different discipline with
 different rules. Open-source work is observation of what is already published.

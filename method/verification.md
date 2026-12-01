@@ -17,6 +17,20 @@ result set instead of an error.
 The control query goes into the report together with its result. Without it, the
 line "does not appear on sanctions lists" carries no weight.
 
+**What the control query does not establish.** It tests the service, not the
+query string. A database with fuzzy name matching — OFAC's search is the obvious
+case — will return the control subject because that name is spelled the way the
+database holds it, while the subject in hand returns nothing because the
+transliteration does not reach the matching threshold. A working control query
+and a nil result on a non-Latin name are compatible, and the nil still means
+nothing. Where the search is fuzzy, the transliteration variants are the test,
+not the control query.
+
+It is also unavailable where the database holds no subject known in advance to
+be present, or where the search accepts only an exact unique identifier that I
+have no valid specimen of. In those cases the nil is recorded as untested, and
+that is what the report says.
+
 ## Probability scale
 
 Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
@@ -41,11 +55,24 @@ is no better than "probably".
 Probability is how likely the statement is to be true. Confidence is how sound
 the estimate itself is. These are different quantities and must not be merged.
 
-**High** — several independent sources, consistent with each other, primary.
+Confidence follows the authority of the source for *that specific fact*, not
+the number of sources.
+
+**High** — the fact comes from the register of record for it, or from several
+independent sources that agree. A single extract from the state company
+register is high confidence for the fact of registration: that register is
+where the fact lives, and a second source could only copy it.
+
 **Moderate** — sources exist, but some are secondary, or discrepancies remain
-open.
-**Low** — a single source, unconfirmed, or a conclusion resting mostly on
-reasoning rather than data.
+open, or the register is authoritative for a neighbouring fact rather than this
+one.
+
+**Low** — a single source that is not the register of record, unconfirmed, or a
+conclusion resting mostly on reasoning rather than data.
+
+Independence matters where no register of record exists. Where one does,
+counting sources measures how widely a record has been copied, not how true it
+is.
 
 "Very likely, low confidence" is a valid position: the logic points one way but
 there is little underneath it. Being able to write that sentence matters.

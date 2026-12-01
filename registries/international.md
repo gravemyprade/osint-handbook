@@ -7,7 +7,12 @@ Same rule as [ukraine.md](ukraine.md): an entry without a date of checking is
 not confirmed.
 
 **State of this file:** 0 of 5 checked. Everything below is on the working list
-and has not been verified. Descriptions are provisional.
+and has not been verified.
+
+The descriptions under the unchecked entries come from working notes and
+general knowledge, not from use. Treating them as established would break the
+same rule the file opens with, so they are statements about what each source is
+*said* to do, pending the check.
 
 ---
 
@@ -33,11 +38,17 @@ presence changed hands or was rebuilt. Registrant data is largely redacted after
 GDPR, so historical records often carry more than current ones.
 **Not checked.**
 
-### Email attribution
-`epieos.com` — checks which services an address is registered with, used to
-confirm that an address belongs to the subject before anything is built on it.
-Confirmation, not discovery: it answers whether an identifier holds, which is
-the precondition for attribution ([method/attribution.md](../method/attribution.md)).
+### Email: services registered to an address
+`epieos.com` — shows which services an address is registered with and may
+surface a profile name or avatar.
+
+What it does **not** do, and an earlier version of this file overstated: it does
+not establish that an address belongs to a named person. A profile name is set
+by whoever holds the account and can be anything. The output is a stronger or
+weaker lead, never the confirmed identifier that
+[method/attribution.md](../method/attribution.md) requires. Confirming an
+address against a subject takes something the subject controls and published, or
+a document that ties the two.
 **Not checked.**
 
 ### Username reuse

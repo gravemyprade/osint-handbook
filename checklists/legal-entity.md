@@ -64,9 +64,12 @@ due diligence.
 - [ ] A control query in each database before treating a nil as a nil
 - [ ] Transliteration variants for Latin-script databases
 
-Apply the 50 percent rule: an entity owned 50 percent or more in the aggregate
-by blocked persons is itself treated as blocked, even if absent from every
-list. See [method/attribution.md](../method/attribution.md).
+Apply the ownership rule for each regime separately. Under OFAC, an entity owned
+50 percent or more in the aggregate by blocked persons is itself treated as
+blocked, even if absent from every list. The UK and EU thresholds are worded
+differently and an exact half is where they diverge — the finding is recorded
+per regime, never as one verdict. See
+[method/attribution.md](../method/attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 
