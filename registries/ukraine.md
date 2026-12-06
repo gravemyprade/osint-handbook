@@ -4,7 +4,7 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 4 sources of 7 checked. What exists beyond these seven
+**State of this file:** 5 sources of 7 checked. What exists beyond these seven
 is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
 the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
@@ -196,6 +196,49 @@ checked against its identifier before it counts.
 **It indexes individuals as well as legal entities.** Natural persons appear
 in the same result set.
 
+---
+
+## State Register of Sanctions — National Security and Defence Council
+
+**Checked: 2026-12-07** · `drs.nsdc.gov.ua`
+
+**What it gives without authentication.** Everything, including a generated
+extract. No account, no payment, no identification of the reader. An extract
+can be produced with or without an electronic signature on it, so the source
+yields a citable document rather than a screenshot.
+
+**Two views of the same data, and the second is the one a report needs.**
+*Підсанкційні суб'єкти* answers who is listed. *Санкційні дії* answers what was
+done, when, and under which instrument: 37,810 actions, each carrying the
+presidential decree with its number and date, the annex and the position within
+it, the term of application with an end date, and, where the listing was
+amended, a link to the earlier decree it replaced. That is the primary
+citation, from the register itself.
+
+**Status is three-valued, and the distinction is the whole point.** Under
+sanctions, term of application expired, sanctions cancelled — counted
+separately, with filters for current and non-current actions and for
+application, amendment and cancellation. A subject absent from the current list
+may still be in the register with an expired or cancelled listing. "Not
+sanctioned now" and "never sanctioned" are different answers, and only this
+register separates them.
+
+**Identifiers are carried in the record.** For a natural person: date of birth,
+citizenship, identity document number, tax number where known. For a legal
+entity: country of registration, registration number, tax number. Both carry
+the subject's name in several spellings and scripts at once, Latin, Cyrillic
+and others, as a field of the record. The manual transliteration variants
+required elsewhere are supplied here by the source.
+
+**Subject types include assets.** Legal entities, natural persons, vessels and
+aircraft.
+
+**Matching is fuzzy, as on the Defence Intelligence portal.** A Latin-script
+surname returns phonetically similar names belonging to other people. Every hit
+is opened and checked against its identifiers.
+
+**Custodian.** Office of the National Security and Defence Council of Ukraine.
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
@@ -204,14 +247,8 @@ yet been verified. Until they are, they are not part of this reference.
 ### Prozorro
 `prozorro.gov.ua` — public procurement. **Not checked.**
 
-### Antimonopoly Committee of Ukraine
-Decisions of the competition authority. **Not checked.**
-
 ### E-Data
 `spending.gov.ua` — use of public funds. **Not checked.**
-
-### NSDC sanctions register
-`drs.nsdc.gov.ua` — the state register of sanctions. **Not checked.**
 
 Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are in
 [international.md](international.md).
