@@ -6,7 +6,7 @@ counterparty leads abroad.
 Same rule as [ukraine.md](ukraine.md): an entry without a date of checking is
 not confirmed.
 
-**State of this file:** 0 of 5 checked. Everything below is on the working list
+**State of this file:** 0 of 7 checked. Everything below is on the working list
 and has not been verified.
 
 The descriptions under the unchecked entries come from working notes and
@@ -49,6 +49,23 @@ weaker lead, never the confirmed identifier that
 [method/attribution.md](../method/attribution.md) requires. Confirming an
 address against a subject takes something the subject controls and published, or
 a document that ties the two.
+**Not checked.**
+
+### OFAC Sanctions List Search
+`sanctionssearch.ofac.treas.gov` — US Treasury sanctions lists. Carries a
+minimum name score slider that materially changes the result set: a nil at a
+high threshold and a nil at a low one are different findings, and the threshold
+used belongs in the report. Name matching is fuzzy, so a working control query
+does not rule out a miss on a transliterated name —
+[method/verification.md](../method/verification.md).
+**Not checked.**
+
+### EU Sanctions Map
+`sanctionsmap.eu` — EU sanctions regimes, by regime rather than by person. The
+ownership and control wording differs from the OFAC rule, and the difference
+matters at exactly 50 percent; the Commission's own guidance governs and has
+not been checked against this file —
+[method/attribution.md](../method/attribution.md).
 **Not checked.**
 
 ### Username reuse

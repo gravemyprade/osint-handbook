@@ -1,0 +1,120 @@
+# Identification check
+
+A procedure for the identification track: establishing who, which unit, where
+or when, starting from material or an account rather than from a name.
+
+The reasoning behind each step is in [method/](../method/), and the order and
+its decision points are in [method/flow.md](../method/flow.md). This file is
+the working list.
+
+Steps run in this order for a reason: the quiet work is spent before anything
+that can announce a researcher, and the material is established before a person
+is looked for.
+
+---
+
+## Before starting: subject and restraint
+
+- [ ] The subject is conduct in an armed aggression, or an actor in an
+      information operation — not a private individual
+- [ ] What specifically is to be established: who, which unit, where, when
+- [ ] Which categories stay out of this task regardless of availability
+- [ ] Where the output goes, and what happens to it afterwards
+
+A task that is personal dislike wearing a public purpose is not taken. Neither
+is one whose output would be published as a dossier on a person.
+
+## Preparation
+
+- [ ] Clean environment for this case: browser profile, virtual machine, VPN or
+      proxy, no reuse from another case, no connection to personal accounts
+- [ ] The question broken into sub-questions, each with the sources where its
+      answer could be
+- [ ] A record started: source, query, time, result
+
+## 1. The material itself
+
+Before who — what.
+
+- [ ] Origin: where it was first published and by whom; whether anything
+      earlier exists
+- [ ] Place: landmarks, terrain, road layout, signage, vegetation; satellite
+      imagery, and imagery from other periods
+- [ ] Time: shadows and sun position, weather, state of construction or damage
+      dated elsewhere
+- [ ] Integrity: surviving metadata, signs of editing, whether the frame fits
+      the claim attached to it
+- [ ] Archived copy taken, with the time of capture
+
+A claim that fails this step does not proceed. Genuine but undated material
+carries the date as unestablished.
+
+## 2. Quiet discovery — nothing touches the subject's surface
+
+- [ ] Search operators against indexed content
+- [ ] Archives, caches, search snapshots
+- [ ] Reverse image search, on a fragment rather than the whole frame
+- [ ] Username and pseudonym reuse across platforms
+- [ ] Username permutation: added digit, changed separator, substituted
+      character, transliteration variant, uncorrected typo
+- [ ] Address permutation on the same principle, each form tested for existence
+- [ ] Whether an address is real and in use — the fact of a breach, never its
+      contents
+
+Every hit here is a hypothesis. None of it is a link yet.
+
+## 3. The subject's own surface — minimal trace
+
+- [ ] What a disposable account subscribes to, and who subscribes to it
+- [ ] Overlap between two accounts' audiences
+- [ ] Comment and reply history rather than posts
+- [ ] Content reuse: the same image, phrase or file under two identities
+- [ ] Writing style, dialect markers, keyboard-layout artefacts
+- [ ] Posting times across a long period: time zone, routine
+- [ ] Metadata of published files where the platform leaves it
+
+## 4. Counter-detection
+
+- [ ] Has anything done so far been visible to the subject
+- [ ] Does any remaining step produce a notification
+- [ ] Is the sequence being run in its default order where the subject is
+      likely to be aware of it
+- [ ] Does any finding look placed — too convenient, too neat, too easily found
+
+A subject who learns of the check stops being observable, and everything
+collected afterwards describes the reaction.
+
+## 5. Records
+
+- [ ] Sanctions and wanted registers
+- [ ] Published personnel and unit data
+- [ ] Procurement or corporate records where a role connects to one
+- [ ] The subject's own side's publications — a party's assertion, not a fact
+- [ ] A control query in each source before a nil is read as a nil
+
+## 6. Attribution
+
+- [ ] For each record: what ties it to this subject
+- [ ] A facial likeness is not an identifier; neither is a name, a city or a
+      year of birth, nor all three together
+- [ ] Where no identifier exists, the output is a candidate set with its size
+      stated
+
+## 7. Versions
+
+- [ ] Every version listed, including coincidence, error and artefact
+- [ ] Including: this was placed to be found
+- [ ] Which evidence discriminates between versions, and which is consistent
+      with all of them
+- [ ] What finding would overturn the conclusion
+
+## 8. Writing it up
+
+- [ ] Each statement marked as fact, a party's assertion, or assumption
+- [ ] Probability and confidence separately, per claim
+- [ ] The route from material to person reproducible from the record
+- [ ] Dead ends recorded: which line, which sources, what would reopen it
+- [ ] Limitations as a section of its own
+- [ ] Which stages used AI
+
+Nothing is published. The output goes to the project it was made for.

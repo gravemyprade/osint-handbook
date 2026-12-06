@@ -24,6 +24,19 @@ artefact).
 
 Step by step: what I did, what came back, what it changed in the picture.
 
+Each source carries the time it was read and, where it can disappear, an
+archived copy. A nil carries the control query that validated it, or a note
+that none was available.
+
+## Search record
+
+| Time | Source | Query | Result |
+|---|---|---|---|
+|  |  |  |  |
+
+Kept for any case whose conclusions will be relied on. A quick lookup does not
+need it — [method/flow.md](../method/flow.md).
+
 ## Dead ends
 
 What did not work and why. Which versions were eliminated and on what grounds.

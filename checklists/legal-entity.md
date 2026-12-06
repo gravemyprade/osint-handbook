@@ -43,8 +43,11 @@ report with both values and both dates.
 - [ ] Reconcile the declared UBO against the one computed from the stakes
 - [ ] Control without ownership: veto rights, management, de facto influence
 
-The 25 percent threshold, used in EU and Ukrainian law, defines who must be
-disclosed. It is not the point at which the check stops.
+A 25 percent threshold is the common disclosure trigger in EU and Ukrainian
+law — **the Ukrainian provision is on the working list and has not been checked
+against the statute, so the figure is carried here as working knowledge, not as
+a verified norm.** Whatever the figure, it defines who must be disclosed and is
+not the point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
 of whom they act for; a registered address shared with dozens of unrelated
