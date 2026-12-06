@@ -14,17 +14,33 @@ working notes, and are not confirmed.
 
 ## USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations
 
-**Checked: 2026-11-29** · `usr.minjust.gov.ua/ua/freesearch`
+**Checked: 2026-12-06** · `usr.minjust.gov.ua/content/free-search`
 
-**What it gives without authentication.** Free search of records on a sole
-proprietor, a legal entity, a separate subdivision of a legal entity, and a
-separate subdivision of a legal entity formed under the law of a foreign state.
+**What it gives without authentication.** The search form, and nothing else.
+Four record types can be chosen — sole proprietor, legal entity, separate
+subdivision, separate subdivision of a foreign-law entity — and the form states
+which fields it accepts. Submitting the search returns the qualified electronic
+signature screen, not results.
+
+**Free means free of charge, not free of identification.** This correction is
+the whole point of the entry. An earlier version of this file said the search
+itself was open; it is not, and the error survived here for a week because the
+page had been read rather than used. A register entry written from a landing
+page is not a checked entry.
 
 **Legal basis.** Article 11 of the Law of Ukraine "On State Registration of
-Legal Entities, Sole Proprietors and Public Formations", cited on the free
-search page itself.
+Legal Entities, Sole Proprietors and Public Formations", cited on the search
+page itself.
 
-**What requires a qualified electronic signature.** The full extract.
+**What requires a qualified electronic signature.** The search, and the full
+extract. The signature is made in the browser through a web-signature library
+that has to be installed locally; without it the page fails before any
+identification happens.
+
+**What this means for the researcher.** Every query is bound to a certificate
+that names a real person. Queries here are attributable, and the attribution is
+to me. This is a register where the cost of a lookup is not money but a record
+of who looked ([method/flow.md](../method/flow.md), section 2a).
 
 **Custodian.** Ministry of Justice of Ukraine. Technical operator: the state
 enterprise National Information Systems.
