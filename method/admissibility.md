@@ -62,7 +62,18 @@ why the boundary has to be set in advance.
 and a robots directive are the holder's decision about who sees the material.
 Working around them moves the activity outside open-source collection.
 
-Two boundaries inside this one need drawing, because they are genuinely close.
+Three boundaries inside this one need drawing, because they are genuinely
+close.
+
+*What a recovery form displays is not an access attempt — but it is not
+collection from a commissioned check either.* An account recovery screen shows
+masked fragments of a linked phone or address to anyone who reaches it; reading
+what the service chooses to display is not circumvention, and no access is
+attempted. It is still excluded here, for a different reason: the step touches
+the subject's account infrastructure rather than published material, some
+platforms notify the holder, and a check the subject learns about is a check
+that has contacted them. In identification work I use it, bounded as set out in
+[flow.md](flow.md). In a commissioned check I do not.
 
 *Registration is not misrepresentation.* Creating an ordinary account with
 truthful particulars, where the platform asks for one to show material it

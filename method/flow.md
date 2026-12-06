@@ -1,0 +1,415 @@
+# How a case runs
+
+The entry point to the method. The other files in `method/` set out individual
+rules; this one shows the order they are applied in, where the decisions are,
+and where the two kinds of work I do diverge.
+
+---
+
+## One method, two contexts
+
+The analytical logic is shared. What differs is operational: where the task
+comes from, what may be collected, and what the output is. The table covers the
+main divergences; individual steps below are marked where they apply to one
+track only.
+
+|  | Identification | Commissioned check |
+|---|---|---|
+| **Where the task comes from** | Own initiative, documentation of aggression | Client mandate, compliance obligation, contract |
+| **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
+| **Admissible sources** | Open sources and public archives, including archived content of accounts later closed, with the provenance limitation stated | The [admissibility.md](admissibility.md) list applies: no breach data, no withdrawn archives, no misrepresentation, no interaction with the subject |
+| **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
+| **Who receives it** | The project the work was done for | The client, within the basis |
+
+Shared across both: the source hierarchy, the two confidence thresholds,
+competing hypotheses, the three states of a statement, the limitations section,
+and the three rules below.
+
+---
+
+## Rules that run throughout
+
+These are not steps. They apply inside every step that touches a source.
+
+**Validate the search before reading a nil.** A nil result means nothing until
+the query is shown to work: the same search is run against a subject known to
+be present in that source, at the moment the nil appears, not at the end of the
+case. A working control query makes the nil a finding; a failing one means a
+broken search. Where a source matches names loosely, the test is the
+transliteration variants instead.
+
+The rule has a limit: it needs a subject known in advance to be present in that
+source. A reverse image search, and most of Tier 1 below, cannot be controlled
+this way. There the nil is recorded as untested, and the report says so. Set
+out in [verification.md](verification.md).
+
+**Record the state, not just the fact.** A register extract is true on a date;
+a profile is true at the moment it was read. Every finding carries the time it
+was captured and, where the source can disappear, an archived copy. Without
+this the report describes a world that has since moved.
+
+**Keep a running record.** Source, query, time, result — a line per request.
+This is what turns "nothing was found" into a statement that can be checked
+rather than an assurance that has to be believed. *Being introduced case by
+case rather than applied throughout: a quick lookup does not need the same
+apparatus as a check whose conclusions will be relied on.*
+
+---
+
+## The sequence
+
+```mermaid
+flowchart TD
+    A1[Identification:<br/>material or account] --> B1{Subject and restraint<br/>settled?}
+    A2[Commissioned check:<br/>name or code] --> B2{Basis and scope<br/>settled?}
+    B1 -- no --> X[Not taken]
+    B2 -- no --> X
+    B1 -- yes --> P[Prepare]
+    B2 -- yes --> P
+    P --> C[1 · Intake:<br/>what was given,<br/>verify the material itself]
+    C --> D[2 · Discovery,<br/>quiet techniques first]
+    D --> E[3 · Records<br/>and registries]
+    E --> H{4 · Does it attach<br/>to the subject?}
+    H -- identifier, or improbable<br/>convergence --> I[Attribution]
+    H -- name or likeness only --> J[Candidate set,<br/>size stated]
+    J --> F{5 · Another axis<br/>available?}
+    F -- yes --> G[Change the axis,<br/>record the line tried]
+    G --> C
+    G --> D
+    G --> E
+    F -- no --> K
+    I --> K{More than one<br/>explanation?}
+    K -- yes --> L[6 · Eliminate versions,<br/>don't confirm one]
+    K -- no --> M[7 · Probability and<br/>confidence, separately]
+    L --> M
+    M --> N[Output, with limits]
+```
+
+---
+
+# Opening
+
+## A · Commissioned check
+
+Establishes whether the task is taken at all.
+
+- on what basis this work is lawful
+- which specific fact has to be established
+- what data is sufficient for that — nothing beyond it is collected
+- which categories are excluded regardless of availability
+- a deadline matched to the complexity
+
+**Refused:** private curiosity in place of a professional context. A client who
+wants attribution and will accept a guess in its place.
+
+The boundary is set by the basis, not by the client's wishes. A client may state
+wider limits than they are entitled to.
+
+## B · Identification
+
+There is no client and no mandate. What makes the work legitimate is its
+subject and its restraint, and both have to be settled before collection
+starts.
+
+- the subject is a person's conduct in an armed aggression, or an actor in an
+  information operation — not a private individual and not their life
+- what specifically is to be established: who, which unit, where, when
+- what is not collected: family, private life, anyone around the subject who is
+  not themselves the subject, anything concerning minors
+- where the output goes, and what happens to it afterwards
+
+**Refused:** a request that is personal dislike wearing a public purpose. A
+subject who is a private individual. Any task whose output would be published
+as a dossier on a person.
+
+## Preparation
+
+The target protocol, with its current state of implementation stated rather
+than implied.
+
+**Isolated environment** — *in use, informally.* A clean environment for the
+case: separate browser profile, virtual machine, VPN or proxy, no reuse between
+cases and no connection to personal accounts. Set up before the first request
+reaches the subject's infrastructure. What is missing is a written per-case
+setup rather than the practice itself.
+
+**Collection plan** — *not yet standard.* The question broken into
+sub-questions, each assigned the sources where its answer could be, before any
+searching. At the end it shows which sub-question went unanswered instead of
+leaving a general impression of having looked.
+
+---
+
+# Working
+
+## 1 · Intake and verification of the material
+
+What was given, who gave it, how reliable that source is, and whether a unique
+identifier is among it. If there is no identifier, that is recorded now rather
+than discovered at the end: a search by name is discovery, and its output is a
+candidate set.
+
+**Where the input is a photograph, a video or a publication** — always in
+identification, and in a commissioned check wherever a claim rests on one — the
+material is verified before any person is looked for. Before "who is this"
+comes "what is this".
+
+- origin: where it was first published, by whom, and whether anything earlier
+  exists — a reposted frame is not a source
+- place: landmarks, terrain, road layout, signage, vegetation; comparison with
+  satellite imagery and with imagery from other periods
+- time: shadows and sun position, weather, state of construction or damage
+  visible in other dated material
+- integrity: metadata where it survives, signs of editing, whether the frame is
+  consistent with the claim attached to it
+
+A claim that fails this step does not proceed. Material that is genuine but
+undated is carried forward with the date stated as unestablished.
+
+## 2 · Discovery from the trace
+
+Establishes the extent of the public trace, not who the person is.
+
+The entry point is whatever was given — an account, an address, a number. It
+may be disposable; it is still connected to the subject by something, and the
+work runs from it towards data that is not disposable.
+
+Techniques are spent in order of how loudly they announce themselves. The
+reason is in [2a](#2a--the-subject-may-be-looking-back).
+
+**Tier 1 — nothing touches the subject's surface.**
+
+- search operators against indexed content
+- archives, caches and search snapshots
+- reverse image search, on a fragment of a frame rather than the whole image
+- username and pseudonym reuse across platforms; tools and their limits in
+  [registries/international.md](../registries/international.md)
+- **username permutation.** A person rarely keeps one exact handle. The same
+  name recurs with a digit added, a separator changed, one character
+  substituted, a transliteration variant, or a keyboard-adjacent typo that was
+  never corrected. Variants are generated and checked in turn; a hit on a
+  variant is a hypothesis, not a link
+- address permutation on the same principle: the likely forms of an address
+  built from a name, each tested for existence rather than guessed at
+- whether an address is real and in use — the fact of a breach, never its
+  contents
+
+**Tier 2 — reading the subject's own surface, leaving a minimal trace.**
+
+- what a disposable account is subscribed to, and who subscribes to it. A main
+  account belonging to the same person is a common find, and an overlap between
+  two accounts' audiences is a correlation signal in its own right
+- comment and reply history rather than posts. Comments are less curated than a
+  profile, and they survive in other people's threads after the original is gone
+- content reuse: the same photograph, phrase or file appearing under two
+  identities
+- writing style, dialect markers and keyboard-layout artefacts as correlation
+  signals, never as proof
+- posting times across a long period, as an indication of time zone and routine
+- metadata of published files, where the platform leaves it intact
+
+**Tier 3 — borderline. Identification track only, and last.**
+
+- **what a recovery form discloses.** Account recovery screens display masked
+  fragments of a linked phone number or address: the last digits, the first
+  character, the domain. Read across several platforms, these fragments
+  intersect and narrow a candidate set.
+
+  Bounded as follows. The form is read, never submitted past the point of
+  disclosure; nothing is reset and no access is attempted. Where the service
+  notifies the account holder, the step is not taken. Excluded from a
+  commissioned check: see [admissibility.md](admissibility.md).
+
+  The weak point is the condition itself: platforms differ in when they log or
+  notify — some at the moment a hint is displayed, others only when a code is
+  requested — and I do not currently establish that per service before using
+  the technique. Listed under [Not yet in this method](#not-yet-in-this-method).
+
+In the identification track, mapping the circle around a subject is part of the
+work and produces hypotheses about connections and affiliation. In a
+commissioned check it is excluded unless those people are themselves the
+subject.
+
+No conclusions are drawn at this step.
+
+## 2a · The subject may be looking back
+
+*Identification track. Assume the subject knows how this is done.*
+
+A person whose conduct makes them worth identifying is often the kind of person
+who has been told how identification works. That changes three things.
+
+**Order follows exposure.** Quiet techniques are spent first, and anything that
+can produce a notification is last or not at all. The reason is practical
+before it is ethical — once the subject knows, everything after that describes
+a person who is now performing.
+
+**What announces a researcher:** a platform that shows who viewed a profile;
+following, joining, reacting; a recovery form that notifies; repeated access
+from one address or one browser fingerprint; a question asked in a group the
+subject watches. None of these is an interaction in the sense
+[admissibility.md](admissibility.md) excludes, and all of them are visible.
+
+**A fixed procedure is itself a signature.** A sequence run the same way every
+time is recognisable to anyone who has seen it once, and this method is
+published. That is a known cost of publishing it: the order here is a default,
+not a script, and where the subject is likely to be aware, the order changes.
+
+**And the material may be placed.** An aware subject can leave a trail intended
+to be found: a plausible account, a convenient coincidence, a document that
+answers the question too neatly. Evidence that arrives too easily is graded
+down rather than up, and the hypothesis "this was left for me" belongs in the
+list at [hypotheses.md](hypotheses.md) alongside the others.
+
+## 3 · Records and registries
+
+*Which registers depends on the track. The logic does not.*
+
+**Commissioned check.** How common the name is and how many records exist under
+it; sole-proprietor records and their status — several active records under one
+name mean several different people ([attribution.md](attribution.md));
+shareholdings, directorships, dates of registration actions; litigation, as a
+party or merely mentioned.
+
+**Identification.** Sanctions and wanted registers; published personnel and unit
+data; procurement and corporate records where a subject's role connects to one;
+the subject's own side's open publications, treated as a party's assertion
+rather than as fact.
+
+In both tracks this step runs early. It costs minutes, it comes from a register
+of record, and it can collapse an entire construction at once.
+
+## 4 · Decision point: does it attach to the subject
+
+The step where the most damage is done.
+
+**Research threshold** — a weight of indicators carries a working version
+forward. Three independent and non-generic attributes work here.
+
+**Attribution threshold** — a shared identifier is required. A match on name,
+city and year of birth is not an identifier, not even all three together. A
+facial likeness is not an identifier either.
+
+Where no identifier is published, the output is a candidate set with its size
+stated. That is an acceptable deliverable. A false attribution is not.
+
+## 5 · Dead ends
+
+Reached from the step above, and that is where most dead ends appear: the
+candidates exist and nothing available separates them. The line runs out more
+often than it closes, and what happens then is a decision, not a pause.
+
+The axis of the search changes rather than the pressure on the data. From a
+person to an object, an event, a place, a document, or the network around a
+confirmed node — whichever of these the existing findings actually support. The
+question being answered stays the same; the route to it does not.
+
+A dead end is recorded as a dead end: which line was tried, against which
+sources, and what would reopen it. A line abandoned without that record
+reappears later as an assumption that nobody remembers making.
+
+What does not happen here: lowering the attribution threshold because nothing
+else worked.
+
+## 6 · Competing hypotheses
+
+Runs whenever more than one explanation fits, which is most of the time.
+Procedure in [hypotheses.md](hypotheses.md).
+
+Versions are eliminated, not confirmed. Evidence consistent with every version
+discriminates nothing. If several versions survive, they are reported as
+several.
+
+## 7 · Assessment
+
+Probability on the ICD 203 scale, with reasons. Confidence stated separately,
+set by the authority of the source for that specific fact rather than by the
+number of sources. Every line marked as an established fact, a party's
+assertion, or an assumption.
+
+---
+
+# Output
+
+## Commissioned report
+
+Conclusions in the client's format. Discrepancies between sources recorded with
+both values and both dates. A date of checking against every source. The limits
+of the research as a section of its own. AI involvement disclosed.
+
+## Identification dossier
+
+The same evidentiary discipline, and one addition: what is handed over is the
+reasoning, not only the conclusion. Each step from the material to the person is
+reproducible from the record, because the reader of such a dossier has to be
+able to take it apart.
+
+Nothing is published. The output goes to the project it was made for.
+
+An absence of findings is a result in both tracks, when the extent of the search
+is stated.
+
+---
+
+## Under time pressure
+
+Most requests arrive with less time than the full procedure takes. The
+procedure scales; three things in it do not.
+
+**Not negotiable at any deadline.** The search is validated before a nil is
+reported. The attribution threshold does not move. The limits of what was done
+are stated, and stated specifically enough that the reader knows which sources
+were not reached.
+
+**Compressed first.** The number of sources swept, the depth of the digital
+trace, the breadth of the candidate set, the formality of the record.
+
+**What a short deadline changes in the output** is its scope, never its
+confidence. Two hours produce a narrower answer, not a less careful one. A
+conclusion that would need another day is delivered as a candidate set with the
+work remaining named — which is a usable result, unlike a conclusion reached by
+skipping the step that would have broken it.
+
+## What stops the work
+
+- the question is answered — there is no basis to keep collecting
+- what is needed next is an identifier that open sources do not publish
+- every available axis has been tried and recorded
+- the next step would fall outside admissible collection
+- the agreed time is spent, and what was done is reported with its extent stated
+
+## Where this breaks
+
+- a systematically wrong source distorts all the evidence the same way, and
+  competing hypotheses will not catch it
+- a hypothesis nobody thought of
+- an aggregator lagging behind the register, so the multiplicity check reports a
+  multiplicity that no longer exists
+- the researcher's own trace: where anonymity fails, the subject can learn of
+  the check, change behaviour, and from that point the data describes the
+  reaction rather than the subject
+
+## Not yet in this method
+
+Named here because a method that does not state its own gaps is not a method.
+
+- **Capture discipline.** Hash, URL, timestamp, tool and operator recorded at
+  the moment of capture, with a reference copy and a log of every transfer. The
+  Berkeley Protocol standard; cited in [sources.md](sources.md), not practised.
+- **Two-axis source grading.** Source reliability and information credibility
+  graded separately, as in the Admiralty scale. Confidence here is single-axis.
+- **Review by a second person.** No report leaves a serious team until someone
+  else has walked the attribution chain. Not available to me; stated rather than
+  pretended.
+- **Retention and disposal.** How long collected data is kept, where, and when
+  it is destroyed. The admissibility rules govern collection and say nothing
+  about what follows.
+- **Escalation.** What is done when the work surfaces an imminent risk to life,
+  material involving minors, or evidence of a crime. This has to be written
+  before it is needed.
+- **Graphic material.** Limits on exposure, rotation, and what is done
+  afterwards. Standard in organisations that document atrocities. Absent here.
+- **Per-platform notification behaviour.** Before a recovery form is used, the
+  service's behaviour should be established on an account of my own: whether a
+  hint being displayed is logged, and at what point the holder is told. The rule
+  in step 2 depends on knowing this, and at present I do not.
