@@ -4,7 +4,7 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 2 sources of 7 checked. What exists beyond these seven
+**State of this file:** 3 sources of 7 checked. What exists beyond these seven
 is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
 the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
@@ -89,13 +89,53 @@ procurement belong to this collection at all, or are published only on the
 Prozorro side. Not established.
 
 
+---
+
+## USRCD — Unified State Register of Court Decisions
+
+**Checked: 2026-12-07** · `reyestr.court.gov.ua`
+
+**What it gives without authentication.** Everything the public mode holds. No
+account, no payment, no signature. 139,994,802 documents in the system at the
+time of checking. A separate "Повний доступ" mode sits behind a login; what it
+adds was not established.
+
+**Its own warning, carried on every page.** The register runs in a test
+(limited) mode, and access to the register or to individual decisions may be
+restricted to prevent threats to the life and health of judges and
+participants, or on signs of a cyber threat. A document missing here may have
+been withheld rather than never filed.
+
+**The trap, and it is the reason this entry exists. A two-word query returns a
+nil.** With nothing else changed — same field, same button, same session —
+`Нафтогаз` returns 397,695 documents and `Нафтогаз України` returns none. The
+context field matches a single token, not a phrase. Every search for a
+person's full name, or for a company name of more than one word, comes back
+empty and looks like an absence of records.
+
+Consequence for the method: in this register a nil is worthless unless the
+query was a single distinctive token. Narrowing is done with the structured
+filters, never by adding words.
+
+**Untested.** Whether quotation marks or another operator make a phrase work.
+
+**Filters that do work.** Court region, court name, instance, judge's name,
+decision registration number, period of adoption, period of arrival, form of
+decision, form of judiciary, case category, case number, status of the parties.
+
+**What a result row carries.** Decision number, form of decision, date of
+adoption, date of entry into force, form of judiciary, case number, court,
+judge.
+
+**Custodian.** State Judicial Administration of Ukraine.
+
+**Not yet looked at.** How personal data appears inside a decision text, and
+what the anonymisation actually removes.
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
 yet been verified. Until they are, they are not part of this reference.
-
-### Unified State Register of Court Decisions
-`reyestr.court.gov.ua` — court decisions. **Not checked.**
 
 ### Prozorro
 `prozorro.gov.ua` — public procurement. **Not checked.**
