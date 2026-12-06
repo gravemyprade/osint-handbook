@@ -80,7 +80,7 @@ silently is a hole in the report.
 |---|---|
 | [**`method/flow.md`**](method/flow.md) | **Start here.** How a case runs: the order the rules are applied in, where the decisions are, and where identification and a commissioned check diverge |
 | [`method/`](method/) | The rules themselves: verification, source hierarchy, attribution, competing hypotheses, admissibility, working with AI |
-| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked |
+| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked — plus an index of what exists but is not checked |
 | [`checklists/`](checklists/) | Procedures: identification, a legal entity check, a person check |
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | The case write-up template |

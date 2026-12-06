@@ -4,7 +4,9 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 1 source of 7 checked. The rest are marked unchecked
+**State of this file:** 1 source of 7 checked. What exists beyond these seven
+is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
+the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
 working notes, and are not confirmed.
 
