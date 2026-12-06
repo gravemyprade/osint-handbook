@@ -65,7 +65,9 @@ due diligence.
 - [ ] All founders
 - [ ] Ultimate beneficial owners
 - [ ] A control query in each database before treating a nil as a nil
-- [ ] Transliteration variants for Latin-script databases
+- [ ] Transliteration variants, where the database matches literally
+- [ ] Every hit opened and checked against an identifier, not a name
+- [ ] Three states recorded, not two: listed, listing expired, listing cancelled
 
 Apply the ownership rule for each regime separately. Under OFAC, an entity owned
 50 percent or more in the aggregate by blocked persons is itself treated as
@@ -73,6 +75,20 @@ blocked, even if absent from every list. The UK and EU thresholds are worded
 differently and an exact half is where they diverge — the finding is recorded
 per regime, never as one verdict. See
 [method/attribution.md](../method/attribution.md).
+
+**Transliteration is not always the analyst's job.** Some sanctions sources
+match fuzzily across scripts and carry the subject's name in several spellings
+as a field of the record; there, generating variants by hand adds nothing. What
+fuzzy matching does add is noise: a result set is mostly lookalikes, and the
+only thing that separates the subject from them is a registration or tax
+number. The check is identifier-first in either case.
+
+**"Not sanctioned" has three possible meanings.** A register of record
+distinguishes a current listing, a listing whose term has expired, and a
+listing that was cancelled. A search of the current list alone answers only
+the first, and a counterparty who was listed and is no longer is a different
+risk from one who never was. Which of the three was established is written
+down.
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 

@@ -285,6 +285,31 @@ rather than as fact.
 In both tracks this step runs early. It costs minutes, it comes from a register
 of record, and it can collapse an entire construction at once.
 
+**How a register's search behaves is part of the register.** Checked against
+the Ukrainian sources in [registries/ukraine.md](../registries/ukraine.md), a
+multi-word query failed in three different ways on three different sites: one
+returned nothing for a two-word name while returning hundreds of thousands for
+one word of it; one returned phonetically similar names belonging to other
+parties; one matched the words in the wrong field, returning products whose
+titles carried the name of the organisation being searched for. All three look
+like answers. A nil looks like an absence and a long list looks like
+confirmation.
+
+So: search a multi-word name one distinctive token at a time, use the
+structured filters to narrow rather than adding words, and open every hit
+before counting it. Where a register offers a party filter that resolves to a
+registered entity with its code, that filter is the search and the text box is
+not.
+
+**Some registers answer, and name the asker.** Access to a register may be
+free of charge and still require a qualified electronic signature, which binds
+every query to a named person and logs it. In a commissioned check that is
+ordinary. In identification it makes the register one of the loudest steps
+available, not one of the quietest, and it belongs with the techniques in
+[2a](#2a--the-subject-may-be-looking-back) rather than with the routine ones
+here.
+
+
 ## 4 · Decision point: does it attach to the subject
 
 The step where the most damage is done.
