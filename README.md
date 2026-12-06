@@ -1,9 +1,14 @@
 # OSINT Handbook
 
+**English** · [Українська](uk/README.md)
+
 A working method for open-source research and due diligence: how sources are
 verified, what each registry does and does not give, where attribution stops.
 
 Maintained by Yaroslav Hlushko — [github.com/gravemyprade](https://github.com/gravemyprade)
+
+The Ukrainian tree in [`uk/`](uk/) is a translation of this one. Where the two
+differ, the English text is the current one.
 
 ## What this repository is
 
