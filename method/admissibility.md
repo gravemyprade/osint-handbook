@@ -31,13 +31,22 @@ collected, even when it is one click away and would be interesting.
 regardless of availability. The list is written down before the work begins,
 because deciding mid-search is deciding under temptation.
 
-## What stays out, in my work
+## What stays out of a commissioned check
+
+This list governs commissioned work: compliance, due diligence, counterparty and
+personnel screening — any task whose report may be read by a regulator, a court
+or a client's compliance function. The boundary moves with the lawful basis, and
+the three questions above settle that basis before collection starts.
+Documentation carried out on another basis is not governed by this list, and
+this repository does not set the boundary for it. Where material is intended to
+be cited in a report, the list applies.
 
 **Breach and leak data.** Aggregators of stolen credentials and personal data
 are widely used in hobbyist open-source research. They are closed for compliance
 and due diligence work: the data is unlawfully obtained, its use is restricted
 under data-protection law, and most clients prohibit it outright. A finding
-sourced there cannot be cited, so collecting it has no purpose.
+sourced there cannot be cited in a commissioned report, so collecting it serves
+no purpose in this work.
 
 **Misrepresentation to obtain access.** Registering under false particulars to
 reach a restricted dataset, or circumventing a platform's identity verification,
