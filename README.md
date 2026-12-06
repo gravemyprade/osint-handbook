@@ -50,6 +50,25 @@ the person asking would like. The same technique can be admissible in one
 context and excluded in another, and the context is settled before collection
 starts.
 
+## This document changes
+
+A working method, not a finished standard. It is rewritten as my own practice
+rewrites it: a rule that failed in a case is rewritten from that case, a
+registry entry is replaced when the registry changes, and anything I have not
+actually done stays marked as not done. Every file carries the state it is in
+and the date it was checked. The text will differ from one month to the next,
+and in places it will contradict an earlier version of itself — the later
+version is the one that survived contact with work.
+
+A method is not a script. A sequence applied the same way regardless of the
+subject is a procedure, and a procedure fails in two directions: it misses what
+the particular case needed and does not notice, and repeated unchanged it
+becomes recognisable, because a fixed order of steps is itself a signature.
+What the method fixes is which questions are asked and which thresholds hold.
+Which steps apply, in what order, and which are skipped is decided case by case.
+A step skipped with the reason recorded is part of the method. A step skipped
+silently is a hole in the report.
+
 ## Contents
 
 | Section | What it holds |
