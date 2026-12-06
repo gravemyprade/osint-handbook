@@ -4,11 +4,14 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 6 sources of 7 checked. What exists beyond these seven
-is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
-the same as being checked here. The rest are marked unchecked
-and are waiting. The descriptions under them are provisional, taken from
-working notes, and are not confirmed.
+**State of this file:** seven sources checked by hand, each with a control
+query. One source, the medicines regulator, is reachable only intermittently
+and stays below, with the observations recorded as observations.
+
+What exists beyond these is indexed in
+[ukraine-index.md](ukraine-index.md). Being listed there is not the same as
+being checked here, and the difference is the whole point of keeping two
+files.
 
 ---
 
@@ -300,34 +303,51 @@ described above.
 complaints collegium — the question left open under AMCU — and whether the text
 box accepts a registration code as it claims.
 
+---
+
+## E-Data — payments from the treasury account
+
+**Checked: 2026-12-07** · `spending.gov.ua`
+
+**What it gives without authentication.** Everything, including export of a
+result set. A public API is documented, and the content is published under a
+Creative Commons Attribution licence.
+
+**Two modes.** Search by transactions, and search by spending units.
+
+**The landing form hides most of the search.** On the front page the only
+fields are the registration code of the payer and of the recipient, over a date
+range that defaults to a single day. The full search page carries the rest:
+code and name separately for each party, payment purpose, amount from and to,
+state or local budget, results per page, and **the Prozorro procurement
+identifier**. That last field is the bridge between the two sources — a
+procurement announced in one, against the money actually paid in the other.
+
+**What a row carries.** Date of payment, payer with registration code,
+recipient with registration code, amount and currency, and the full text of the
+payment purpose, which usually names the contract and its date. Identifiers on
+both sides of every transaction.
+
+**The purpose text is partly redacted.** Some dates inside it appear as `xxxx`
+— "договору РКО від 12.04.xxxx", "за листопад xxxxр." The field is published
+but not published whole.
+
+**Control queries, and what they establish.** With no filters and the default
+single day, the search returns transactions, so the engine works. A search
+filtered to one payer's registration code returned nothing over eleven months.
+Which of the two — a wrong code, or an entity that does not appear in this
+dataset — was not isolated. The lesson is the shape of the trap here: a nil
+under a code filter says nothing until the code itself has been controlled,
+and the single-day default window will produce a nil for almost any subject
+before the code is even reached.
+
+**Custodian.** Ministry of Finance of Ukraine; the portal is run alongside the
+E-data platform and the state institution Open Public Finances.
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
 yet been verified. Until they are, they are not part of this reference.
-
-### E-Data
-`spending.gov.ua` — payments from the single treasury account.
-
-**Opened 2026-12-07; no positive control obtained, so not checked.** The
-structure was recorded, the behaviour was not: a search returned "no
-transactions for the selected parameters", and whether that was the code, the
-date window or something else was not isolated.
-
-What is visible without authentication: the landing form searches by the
-registration code of payer or recipient only, with no name field, over a date
-range that defaults to a single day. The full search page carries wider
-filters — code and name separately for payer and recipient, payment purpose,
-amount from and to, state or local budget, results per page, an export
-control, and **the Prozorro procurement identifier**. That last one links the
-two sources with a single key: a procurement announced there against the money
-actually paid here.
-
-The default one-day window is the obvious trap and the first thing to test: a
-query left as it opens will return nothing for almost any subject, and the
-nothing looks like an absence of payments.
-
-Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are in
-[international.md](international.md).
 
 ### State Service of Ukraine on Medicines and Drugs Control
 `dls.gov.ua` — licensing registers for the manufacture and import of medicines
