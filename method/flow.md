@@ -4,6 +4,12 @@ The entry point to the method. The other files in `method/` set out individual
 rules; this one shows the order they are applied in, where the decisions are,
 and where the two kinds of work I do diverge.
 
+Working lists for each track are in `checklists/`:
+[identification](../checklists/identification.md),
+[person](../checklists/person.md),
+[legal entity](../checklists/legal-entity.md). This page is the reasoning
+behind their order; they are what gets ticked off during a case.
+
 ---
 
 ## One method, two contexts

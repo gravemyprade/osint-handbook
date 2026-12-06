@@ -7,19 +7,31 @@ Maintained by Yaroslav Hlushko — [github.com/gravemyprade](https://github.com/
 
 ## What this repository is
 
-Method, not findings. It documents the rules I work by, the procedures I follow
-and the write-ups of exercises where those rules were applied.
+Method, not findings. It documents the rules I work by and the procedures I
+follow, with case write-ups as they are completed.
+
+The work runs on two tracks and the method is the same for both. **Identification**
+starts from material or an account and establishes who, which unit, where or
+when; it is volunteer work, on my own initiative. **A commissioned check** starts
+from a name or a registration code and answers a client's question under a
+stated basis. What differs between them is operational — where the task comes
+from, what may be collected, what the output is — and
+[method/flow.md](method/flow.md) sets out exactly where they diverge.
 
 ## What is not here
 
 No real subjects. No names, photographs, profile links or identifying details of
 any person or company I have researched. Open-source does not mean publishable:
 compiling public fragments into a dossier about a living person and putting it
-on the internet is doxxing, whatever the sources were. Case write-ups use
-training exercises with published solutions, or anonymised structures where the
-reasoning matters and the subject does not.
+on the internet is doxxing, whatever the sources were.
 
-## Three principles
+Case write-ups are training exercises with published solutions, anonymised
+structures where the reasoning matters and the subject does not, or work
+against an operation — a fraud scheme, a fake recruiter — published only where
+no living person can be identified from the text. The rule in full is in
+[cases/README.md](cases/README.md).
+
+## Four principles
 
 **A primary source outranks an aggregator.** An aggregator is a lead, not a
 finding. Where sources disagree, the disagreement is recorded, not smoothed over.
@@ -31,6 +43,12 @@ to a person is a worse failure than finding nothing.
 **The absence of a finding is a finding, if the scope of the search is stated.**
 Every report carries its own limits: which registries were closed, which data was
 paid, which sources were not worked.
+
+**The boundary moves with the lawful basis.** What may be collected is decided
+by what makes the task lawful, not by what is technically reachable or by what
+the person asking would like. The same technique can be admissible in one
+context and excluded in another, and the context is settled before collection
+starts.
 
 ## Contents
 
