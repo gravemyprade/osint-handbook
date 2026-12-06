@@ -4,7 +4,7 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 1 source of 7 checked. What exists beyond these seven
+**State of this file:** 2 sources of 7 checked. What exists beyond these seven
 is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
 the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
@@ -50,6 +50,44 @@ ultimate beneficial owner, record status, and the sole-proprietor multiplicity
 check ([method/attribution.md](../method/attribution.md)).
 
 ---
+
+## AMCU — Antimonopoly Committee of Ukraine
+
+**Checked: 2026-12-07** · `amcu.gov.ua`
+
+**What it gives without authentication.** Everything it has. No account, no
+payment, no signature, no identification of the reader.
+
+**Three search surfaces, different scopes.** The portal search that opens by
+default searches news items — press releases about decisions, not the decisions
+themselves. A second surface searches normative documents. The third, under
+Законодавство → Рішення АМКУ, is the official document search and the only one
+worth using: 8,288 decisions and 101 orders, the most recent dated 19.11.2026.
+
+**What the keyword field actually indexes: titles, not text.** Established with
+two control queries. `штраф`, a word that appears in decision titles, returns
+833. `товариство`, a word that is in the body of nearly every decision and in
+almost no title, returns zero against a collection of 8,288. The field works;
+the bodies are not indexed.
+
+**What follows, and it is the point of this entry.** Decision titles describe
+the subject matter — "Про розстрочення сплати штрафу" — and never name the
+party. So a counterparty cannot be found here by name. A nil on a company name
+means nothing at all: it is not evidence that no decision concerns that
+company. This was confirmed from the other direction — the news search returns
+two 2014 items about complaint decisions concerning a named company, while the
+decision search returns zero for that same name.
+
+**What it is good for.** Confirming a decision already known by number or date,
+and reading its text. Entry to it comes from elsewhere: a procurement complaint
+through Prozorro, or an appealed decision through the court register.
+
+**Custodian.** Antimonopoly Committee of Ukraine.
+
+**Still open.** Whether decisions of the complaints collegium in public
+procurement belong to this collection at all, or are published only on the
+Prozorro side. Not established.
+
 
 ## Unchecked
 
