@@ -1,0 +1,75 @@
+# Status of the rules
+
+Which rules in this repository have practice behind them, and which do not.
+Stated because a method document that does not separate the two is a wish list.
+
+**Of twenty-five rules: sixteen in practice, five accepted, four planned.**
+
+- **In practice** — applied in real work.
+- **Accepted** — the rule holds; the occasion to use it has not come up.
+- **Planned** — not yet in use.
+
+Updated as the work changes it. A rule that moves from planned to practice
+moves here on the day it is first used, not when it is written down.
+
+---
+
+## method/verification.md
+
+| Rule | |
+|---|---|
+| A control query before reading a nil | In practice |
+| Two thresholds: research and attribution | In practice |
+| The ICD 203 probability scale | Accepted |
+| Probability and confidence stated separately | In practice |
+| Key assumptions checked before the conclusion | In practice |
+
+## method/sources.md
+
+| Rule | |
+|---|---|
+| A primary source outranks an aggregator | In practice |
+| Source assessed before the work, not to fit the conclusion | In practice |
+| A date of checking on every source reference | Planned |
+
+## method/attribution.md
+
+| Rule | |
+|---|---|
+| No attribution without a shared identifier | Accepted |
+| The three-match rule, with its caveats | Accepted |
+| A candidate set with its size stated | In practice |
+
+## method/hypotheses.md
+
+| Rule | |
+|---|---|
+| Eliminating versions rather than confirming one | In practice |
+| The null hypothesis: coincidence, error, artefact | Accepted |
+
+## method/admissibility.md
+
+| Rule | |
+|---|---|
+| Three questions before collecting: basis, sufficiency, exclusions | In practice |
+| The exclusion list for commissioned work | Accepted |
+
+## method/flow.md
+
+| Rule | |
+|---|---|
+| Two tracks and the five points where they diverge | In practice |
+| Tiers ordered by how loudly a technique announces itself | In practice |
+| 2a — the subject may be looking back | In practice |
+| Changing the axis at a dead end | Planned |
+| The search log | Planned |
+| Recording the state, not just the fact | In practice |
+
+## checklists and template
+
+| Rule | |
+|---|---|
+| The identification checklist | In practice |
+| The person checklist | In practice |
+| The legal entity checklist | In practice |
+| The case template, with its limits and dead ends sections | Planned |

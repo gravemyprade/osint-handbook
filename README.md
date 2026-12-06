@@ -95,6 +95,7 @@ stages used AI — a rule I write for reports, applied to this text.
 | [`checklists/`](checklists/) | Procedures: identification, a legal entity check, a person check |
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | The case write-up template |
+| [`STATUS.md`](STATUS.md) | Which rules have practice behind them |
 | [`references.md`](references.md) | Where the rules come from |
 
 ## Licence and intended use
