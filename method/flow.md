@@ -74,6 +74,7 @@ flowchart TD
     B2 -- yes --> P
     P --> C[1 · Intake:<br/>what was given,<br/>verify the material itself]
     C --> D[2 · Discovery,<br/>quiet techniques first]
+    R[[2a · The subject may be<br/>looking back:<br/>order by exposure]] -.-> D
     D --> E[3 · Records<br/>and registries]
     E --> H{4 · Does it attach<br/>to the subject?}
     H -- identifier, or improbable<br/>convergence --> I[Attribution]
@@ -88,7 +89,21 @@ flowchart TD
     K -- yes --> L[6 · Eliminate versions,<br/>don't confirm one]
     K -- no --> M[7 · Probability and<br/>confidence, separately]
     L --> M
-    M --> N[Output, with limits]
+    M --> O1[Commissioned report]
+    M --> O2[Identification dossier]
+```
+
+Stopping is not failure, and it is not silence. Every stop produces an output
+whose extent is stated.
+
+```mermaid
+flowchart LR
+    S1[The question is answered] --> Z
+    S2[What is needed next is an identifier<br/>open sources do not publish] --> Z
+    S3[Every axis has been tried<br/>and recorded] --> Z
+    S4[The next step would fall outside<br/>admissible collection] --> Z
+    S5[The agreed time is spent] --> Z
+    Z{{Stop}} --> V[Output, with the extent<br/>of the search stated]
 ```
 
 ---
