@@ -160,11 +160,24 @@ Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are 
 and for activity involving controlled substances, and the state register of
 medicines.
 
-**2026-12-07, 00:15 — did not load.** One observation, from one network, at one
-moment. The working notes previously recorded the service as unavailable under
-martial law; that is a claim about a cause, and nothing here supports it. It is
-withdrawn until an unreachable state is confirmed from a second network and
-against archived snapshots.
+Two observations, and they do not agree.
+
+**Earlier, during casework (date not recorded).** The site opened, but returned
+no data from 2022 onwards. The register was reachable; what had stopped was
+publication.
+
+**2026-12-07, 00:15.** The site did not load at all, from one network.
+
+The working notes compressed the first of these into "unavailable under martial
+law". That is an inference about a cause, and it swallowed the observation that
+was worth keeping — a register that answers but stops in 2022 is a different
+finding from a register that is down, and only the first can be used in a
+report. The inference is recorded as an inference, not as the state of the
+source.
+
+That the earlier observation cannot be dated is itself the finding: there was
+no search log at the time, so the strongest thing known about this source is
+undated.
 
 The state register of medicines is also published by the Ministry of Health,
 separately from this site. **Not checked.**
