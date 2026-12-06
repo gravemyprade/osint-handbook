@@ -4,7 +4,7 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 5 sources of 7 checked. What exists beyond these seven
+**State of this file:** 6 sources of 7 checked. What exists beyond these seven
 is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
 the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
@@ -239,13 +239,71 @@ is opened and checked against its identifiers.
 
 **Custodian.** Office of the National Security and Defence Council of Ukraine.
 
+---
+
+## Prozorro — public procurement
+
+**Checked: 2026-12-07** · `prozorro.gov.ua`
+
+**What it gives without authentication.** Everything. Registration exists but
+is not needed to search or to read a record.
+
+**Six datasets, not one.** Tenders, contracts, plans, selections, goods, and EU
+procurement, each a separate tab with its own filters. A query in one says
+nothing about the others.
+
+**Counts are capped in the interface.** Every large result set reads "more than
+1,000". No exact total is shown, so a statement of volume has to come from the
+filters or the open data, never from the result header.
+
+**Free text searches item titles as well as party names.** A query for a buyer
+returns procurements whose *product* names contain the words — a search for the
+Ministry of Defence returns stationery branded with its name, bought by a
+military unit. Party-based search goes through the Замовник, Учасник and
+Постачальник filters, not the text box. This is the third distinct behaviour of
+a multi-word query across the sources checked here: the court register returns
+nothing, the Defence Intelligence portal returns lookalikes, this one returns
+the right words in the wrong field.
+
+**What a record carries.** Buyer with registration code, location and category;
+contact person with name, telephone numbers and email, published openly;
+expected value; classifier code; delivery terms and payment schedule; the
+tender documentation and decision protocols as PDFs; the disclosure protocol;
+the winning offer; and the contract with its own identifier and value.
+Identifiers are citable: `UA-YYYY-MM-DD-NNNNNN-a` for a procurement, the same
+with `-a1` for its contract, `UA-P-` for a plan.
+
+**Defence procurement is published, with the supplier removed.** A defence
+procurement carries the markers "закупівля без використання електронної
+системи" and "оборонна закупівля", names the buyer, the sum, the subject, and
+the ground for not competing — in the case examined, a numbered subparagraph of
+Cabinet Resolution No. 1275 of 11 November 2022 on defence procurement under
+martial law — together with the written justification, the protocols and the
+contract. What is withheld is the counterparty: the winner appears as
+"Оборонний постачальник" under the placeholder code 88888888.
+
+This replaces the note previously carried in these files, that defence
+procurement under martial law is unpublished. It is published. The spending is
+visible and the recipient is not, which for a counterparty check is a different
+and more specific limit.
+
+**The Замовник filter resolves names to legal entities.** It autocompletes
+against a list of buyers and returns each with its registration code, so the
+selection is an entity rather than a string. Typing the name of the Ministry of
+Defence offers the ministry itself, its Defence Procurement Agency and a
+sports base belonging to it — three separate legal entities whose names all
+contain the same words, separated by their codes. This is the route for any
+party-based question, and the only one that survives the text box's behaviour
+described above.
+
+**Still open.** Whether the Скарги filter carries the decisions of the
+complaints collegium — the question left open under AMCU — and whether the text
+box accepts a registration code as it claims.
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
 yet been verified. Until they are, they are not part of this reference.
-
-### Prozorro
-`prozorro.gov.ua` — public procurement. **Not checked.**
 
 ### E-Data
 `spending.gov.ua` — use of public funds. **Not checked.**
