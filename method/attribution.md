@@ -4,6 +4,10 @@ Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
 the strictest threshold.
 
+Separating records that share a name — entity disambiguation — is most of the
+work this file describes. What follows is the tests I apply, in the order I
+apply them, and the point at which each of them stops being reliable.
+
 ## The rule
 
 No attribution without a shared identifier.
