@@ -4,7 +4,7 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 3 sources of 7 checked. What exists beyond these seven
+**State of this file:** 4 sources of 7 checked. What exists beyond these seven
 is indexed in [ukraine-index.md](ukraine-index.md); being listed there is not
 the same as being checked here. The rest are marked unchecked
 and are waiting. The descriptions under them are provisional, taken from
@@ -132,6 +132,58 @@ judge.
 **Not yet looked at.** How personal data appears inside a decision text, and
 what the anonymisation actually removes.
 
+---
+
+## War and Sanctions — Defence Intelligence of Ukraine
+
+**Checked: 2026-12-07** · `war-sanctions.gur.gov.ua`
+
+Not a state register. A published portal of the Defence Intelligence of
+Ukraine, listed here because the work uses it.
+
+**What it gives without authentication.** Everything. No account, no payment,
+no signature, no identification of the reader. Sections: components in
+weapons, logistics of the war, sanctions lists of partners, legal entities
+under sanctions.
+
+**It carries identifiers, not just names.** An entity card gives the full and
+short legal name, the Russian taxpayer number, the registration number, the
+country and the registered address, with a reasoned basis for inclusion.
+Control query: `Ростех` returns the state corporation, taxpayer number
+7704274402, registration number 1077799030847. This is a source that meets the
+attribution threshold by itself rather than producing a name to be matched
+elsewhere ([method/attribution.md](../method/attribution.md)).
+
+**Sanctions are recorded per jurisdiction, with the document.** The card shows
+each jurisdiction separately — a marker with the date of listing and a link to
+the instrument where sanctions exist, an empty marker where they do not yet.
+The link goes to the issuing authority's own publication. The portal points at
+the primary source rather than standing in for it, which is what the legal
+entity checklist requires ([checklists/legal-entity.md](../checklists/legal-entity.md)).
+
+**It is also a working example of entity disambiguation.** `Молния` returns
+three distinct legal entities sharing the name — a research and production
+association, a Ufa research and production enterprise, and a Chelyabinsk watch
+factory. Separately, ТОВ «РУСТЕХ ТД», taxpayer number 7811631539, is a
+different entity from the state corporation «Ростех» despite the near-identical
+name. Names collide here exactly as the method says they do, and the
+identifiers are what separate them.
+
+**Custodian.** Main Directorate of Intelligence, Ministry of Defence of
+Ukraine.
+
+**A two-word query over-returns, and the target may not be in the result.**
+`Texas Instruments` returns 23 records, none of them Texas Instruments. The
+query is split into tokens and matched loosely, so the output fills with
+unrelated entities whose names carry one of the words. This is the opposite
+failure to the court register, where two words return nothing, and it is the
+more deceptive of the two: a nil is obviously a nil, while 23 results look
+like an answer. A multi-word name is searched here one distinctive token at a
+time, and every hit is opened before it is counted.
+
+**Untested.** Whether the search crosses scripts — `Rostec` in Latin against
+`Ростех` in Cyrillic.
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
@@ -148,9 +200,6 @@ Decisions of the competition authority. **Not checked.**
 
 ### NSDC sanctions register
 `drs.nsdc.gov.ua` — the state register of sanctions. **Not checked.**
-
-### War&Sanctions, Defence Intelligence of Ukraine
-Sanctions portal of the Main Directorate of Intelligence. **Not checked.**
 
 Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are in
 [international.md](international.md).
