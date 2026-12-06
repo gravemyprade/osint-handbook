@@ -74,6 +74,17 @@ Which steps apply, in what order, and which are skipped is decided case by case.
 A step skipped with the reason recorded is part of the method. A step skipped
 silently is a hole in the report.
 
+## How this was written
+
+This repository was written with AI assistance, and the commit history shows
+it. What is mine is the method: which questions get asked, where the
+thresholds sit, what may be collected and under what basis, and the practice
+all of that came out of. The registry checks are mine, done by hand, with
+control queries and dates. The AI contributed structure, editing, the English
+version, and the search for contradictions between files. The split is stated
+because [method/ai-workflow.md](method/ai-workflow.md) requires marking which
+stages used AI — a rule I write for reports, applied to this text.
+
 ## Contents
 
 | Section | What it holds |
