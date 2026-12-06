@@ -156,8 +156,18 @@ Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are 
 [international.md](international.md).
 
 ### State Service of Ukraine on Medicines and Drugs Control
-Licensing register. Working notes record it as unavailable under martial law.
-**Needs re-checking.**
+`dls.gov.ua` — licensing registers for the manufacture and import of medicines
+and for activity involving controlled substances, and the state register of
+medicines.
+
+**2026-12-07, 00:15 — did not load.** One observation, from one network, at one
+moment. The working notes previously recorded the service as unavailable under
+martial law; that is a claim about a cause, and nothing here supports it. It is
+withdrawn until an unreachable state is confirmed from a second network and
+against archived snapshots.
+
+The state register of medicines is also published by the Ministry of Health,
+separately from this site. **Not checked.**
 
 ---
 
