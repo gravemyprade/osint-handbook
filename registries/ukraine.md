@@ -306,7 +306,25 @@ Sources from the working list whose availability and access conditions have not
 yet been verified. Until they are, they are not part of this reference.
 
 ### E-Data
-`spending.gov.ua` — use of public funds. **Not checked.**
+`spending.gov.ua` — payments from the single treasury account.
+
+**Opened 2026-12-07; no positive control obtained, so not checked.** The
+structure was recorded, the behaviour was not: a search returned "no
+transactions for the selected parameters", and whether that was the code, the
+date window or something else was not isolated.
+
+What is visible without authentication: the landing form searches by the
+registration code of payer or recipient only, with no name field, over a date
+range that defaults to a single day. The full search page carries wider
+filters — code and name separately for payer and recipient, payment purpose,
+amount from and to, state or local budget, results per page, an export
+control, and **the Prozorro procurement identifier**. That last one links the
+two sources with a single key: a procurement announced there against the money
+actually paid here.
+
+The default one-day window is the obvious trap and the first thing to test: a
+query left as it opens will return nothing for almost any subject, and the
+nothing looks like an absence of payments.
 
 Sanctions databases outside Ukrainian jurisdiction — OFAC, the EU map — are in
 [international.md](international.md).
