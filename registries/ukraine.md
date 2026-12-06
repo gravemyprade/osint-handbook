@@ -181,8 +181,20 @@ more deceptive of the two: a nil is obviously a nil, while 23 results look
 like an answer. A multi-word name is searched here one distinctive token at a
 time, and every hit is opened before it is counted.
 
-**Untested.** Whether the search crosses scripts — `Rostec` in Latin against
-`Ростех` in Cyrillic.
+**The search crosses scripts, and it matches loosely.** `Rostec` in Latin
+returns the Cyrillic card of the state corporation as the first of ten
+results. The other nine are near-names — ROSTSHIPSERVICE, RICHTEK HONGKONG,
+RASTKHAN, «РУСТАКТ», «РУСТЕХДРОН» — so the matching is fuzzy rather than
+literal.
+
+Two consequences, pulling in opposite directions. The manual transliteration
+variants that the legal entity checklist requires for sanctions screening are
+redundant here: the engine generates them. And a hit means nothing on its own,
+because a fuzzy result set is mostly lookalikes — every hit is opened and
+checked against its identifier before it counts.
+
+**It indexes individuals as well as legal entities.** Natural persons appear
+in the same result set.
 
 ## Unchecked
 
