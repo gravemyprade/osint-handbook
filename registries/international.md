@@ -1,85 +1,153 @@
 # Registries and databases: international
 
-Sources outside Ukrainian jurisdiction, used when an ownership chain or a
-counterparty leads abroad.
+Sources whose coverage is global or continental. A national register, however
+useful, is out of scope here: it is opened when a chain of ownership leads to
+that jurisdiction, and it does not belong in a reference of international
+sources.
 
-Same rule as [ukraine.md](ukraine.md): an entry without a date of checking is
-not confirmed.
+The rule from the Ukrainian file applies: an entry without a date of checking
+is not confirmed.
 
-**State of this file:** 0 of 7 checked. Everything below is on the working list
-and has not been verified.
+**State of this file:** 0 of 21 checked — fourteen sources and seven aggregators. Everything below is on the working
+list. The descriptions come from working notes and general knowledge, not from
+use — they are statements of what each source is said to do, until checked.
 
-The descriptions under the unchecked entries come from working notes and
-general knowledge, not from use. Treating them as established would break the
-same rule the file opens with, so they are statements about what each source is
-*said* to do, pending the check.
+Sources and aggregators are kept apart. A source of record holds the fact and
+can be cited. An aggregator compiles what others hold, and is a direction to
+look ([method/sources.md](../method/sources.md)).
 
 ---
 
-## Unchecked
+## Sources of record
 
-### OpenCorporates
-`opencorporates.com` — aggregated company records across many jurisdictions.
-An aggregator by construction, so a lead rather than a finding: entries are
-compiled from national registries with varying freshness and coverage.
-Confirmation goes back to the national registry.
+### UN Security Council Consolidated List
+`un.org/securitycouncil/content/un-sc-consolidated-list` — the sanctions list
+binding on all member states. The baseline against which national regimes are
+additions, not substitutes. **Not checked.**
+
+### EU Consolidated Financial Sanctions List
+The list itself, published by the Commission as a data file, is the source;
+the EU Sanctions Map explains regimes and is not the list. The ownership and
+control wording differs from OFAC and the difference matters at exactly 50
+percent; the Commission's own guidance governs, and it has not been read
+against this file. **Not checked.**
+
+### OFAC — SDN and Consolidated lists
+`sanctionssearch.ofac.treas.gov` — US Treasury. Issued by one state, global in
+coverage. The minimum name-match slider changes the result set, and the
+threshold used belongs in the report. Name matching is fuzzy, so a working
+control query does not rule out missing a transliterated name. **Not checked.**
+
+### OFSI Consolidated List
+UK Treasury. Issued by one state, global in coverage. The UK ownership
+threshold is worded "more than 50 percent", which is not the same test as
+OFAC's "50 percent or more". **Not checked.**
+
+### Interpol notices
+`interpol.int/How-we-work/Notices` — published notices only; the full database
+is not public. An absence here means nothing about whether a person is wanted.
 **Not checked.**
+
+### World Bank listing of debarred firms
+Firms and individuals barred from Bank-financed contracts, with the ground and
+the period. Cross-debarment agreements extend some entries to the other
+multilateral development banks. A hit is a documented finding of misconduct,
+not an allegation. **Not checked.**
+
+### IMO GISIS
+`gisis.imo.org` — IMO numbers, flag history, ownership and management of
+vessels. Registration required. A vessel's IMO number does not change with
+reflagging or renaming, which is what makes it an identifier.
+**Not checked.**
+
+### Equasis
+`equasis.org` — vessel particulars, ownership and management, inspection
+history, free with registration. Overlaps GISIS and sometimes disagrees with
+it; the disagreement is recorded, not resolved by preference.
+**Not checked.**
+
+### TED — Tenders Electronic Daily
+`ted.europa.eu` — EU public procurement notices and awards. Continental
+coverage of who sells to European public bodies. **Not checked.**
+
+### EU Transparency Register
+Organisations seeking to influence EU policy, with declared clients and
+budgets. Self-declared data in a register of record: the declaration is a
+party's assertion, its presence in the register is the fact.
+**Not checked.**
+
+### CURIA and HUDOC
+`curia.europa.eu` and `hudoc.echr.coe.int` — case law of the Court of Justice
+of the EU and of the European Court of Human Rights. Continental, full text.
+**Not checked.**
+
+### UN Comtrade
+`comtrade.un.org` — official trade statistics by country, commodity and
+partner. Aggregated flows, not shipments: it answers what moved between
+countries, never who shipped it. **Not checked.**
+
+### WIPO Global Brand Database
+`branddb.wipo.int` — trademarks across national and international offices.
+Applicant names and addresses link corporate identities that share nothing
+else visible. **Not checked.**
 
 ### OpenOwnership
-`openownership.org` — beneficial ownership data submitted under national
-disclosure regimes. Coverage follows which countries publish, so absence of a
-record says more about the jurisdiction than about the company.
+`openownership.org` — beneficial ownership declared under national disclosure
+regimes. Coverage follows which countries publish, so an absence says more
+about the jurisdiction than about the company. Listed as a source rather than
+an aggregator because it publishes the declarations themselves.
 **Not checked.**
+
+---
+
+## Aggregators
+
+Directions to look. None of these is cited as the origin of a fact; each hit
+is followed to the register or document that holds it.
+
+### OpenSanctions
+`opensanctions.org` — consolidated sanctions and politically exposed person
+data from many official lists, with the originating list shown per entity.
+Its value is telling you which official list to open. **Not checked.**
+
+### OpenCorporates
+`opencorporates.com` — company records compiled across jurisdictions, with
+differing freshness and completeness. Confirmation returns to the national
+register. **Not checked.**
+
+### OCCRP Aleph
+`aleph.occrp.org` — documents, leaks and scraped registers in one index.
+Material of mixed provenance: what it surfaces has to be traced to its origin
+before use, and some of it cannot lawfully enter a commissioned report
+([method/admissibility.md](../method/admissibility.md)). **Not checked.**
+
+### ICIJ Offshore Leaks database
+`offshoreleaks.icij.org` — entities and officers from the offshore leak
+investigations. Historic by nature: an entry describes a structure at the time
+of the leak. **Not checked.**
 
 ### Historical WHOIS and DNS
-`viewdns.info`, `whoxy.com`, `dnshistory.org` — previous domain registrants,
-name server changes, infrastructure history. Useful where a company's public
-presence changed hands or was rebuilt. Registrant data is largely redacted after
-GDPR, so historical records often carry more than current ones.
+`viewdns.info`, `whoxy.com`, `dnshistory.org` — previous registrants, name
+server changes, infrastructure history. Registrant data is largely redacted
+after GDPR, so historical records often carry more than current ones.
 **Not checked.**
 
-### Email: services registered to an address
-`epieos.com` — shows which services an address is registered with and may
-surface a profile name or avatar.
-
-What it does **not** do, and an earlier version of this file overstated: it does
-not establish that an address belongs to a named person. A profile name is set
-by whoever holds the account and can be anything. The output is a stronger or
-weaker lead, never the confirmed identifier that
-[method/attribution.md](../method/attribution.md) requires. Confirming an
-address against a subject takes something the subject controls and published, or
-a document that ties the two.
-**Not checked.**
-
-### OFAC Sanctions List Search
-`sanctionssearch.ofac.treas.gov` — US Treasury sanctions lists. Carries a
-minimum name score slider that materially changes the result set: a nil at a
-high threshold and a nil at a low one are different findings, and the threshold
-used belongs in the report. Name matching is fuzzy, so a working control query
-does not rule out a miss on a transliterated name —
-[method/verification.md](../method/verification.md).
-**Not checked.**
-
-### EU Sanctions Map
-`sanctionsmap.eu` — EU sanctions regimes, by regime rather than by person. The
-ownership and control wording differs from the OFAC rule, and the difference
-matters at exactly 50 percent; the Commission's own guidance governs and has
-not been checked against this file —
-[method/attribution.md](../method/attribution.md).
+### Email to registered services
+`epieos.com` — which services an address is registered with, sometimes with a
+profile name or avatar. It does not establish that the address belongs to a
+named person: a profile name is set by whoever holds the account.
 **Not checked.**
 
 ### Username reuse
 `whatsmyname.app`, `usersearch.org`, `idcrawl.com` for current accounts;
-`memory.lol` and `spoonbill.io` for historical and changed usernames.
-All are aggregators with both false positives and false negatives: a listed hit
-is opened and read, an absent platform is checked by hand when there is reason
-to expect it. Strength of the lead scales with how unusual the string is.
-**Not checked.**
+`memory.lol` and `spoonbill.io` for historical and changed handles. False
+positives in both directions; the strength of the lead depends on how unusual
+the string is. **Not checked.**
 
 ---
 
-## Entry format
+## Record format
 
-As in [ukraine.md](ukraine.md): what it gives without authentication, what it
-does not, what requires payment or an account, the custodian, known pitfalls,
-and the date of checking.
+As in the Ukrainian file: what it gives without authentication, what it does
+not, what requires payment or an account, the custodian, known traps, whether
+the source identifies the researcher, and the date of checking.
