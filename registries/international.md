@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 1 of 21 checked — fourteen sources and seven aggregators. Everything below is on the working
+**State of this file:** 1 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -163,24 +163,6 @@ before use, and some of it cannot lawfully enter a commissioned report
 `offshoreleaks.icij.org` — entities and officers from the offshore leak
 investigations. Historic by nature: an entry describes a structure at the time
 of the leak. **Not checked.**
-
-### Historical WHOIS and DNS
-`viewdns.info`, `whoxy.com`, `dnshistory.org` — previous registrants, name
-server changes, infrastructure history. Registrant data is largely redacted
-after GDPR, so historical records often carry more than current ones.
-**Not checked.**
-
-### Email to registered services
-`epieos.com` — which services an address is registered with, sometimes with a
-profile name or avatar. It does not establish that the address belongs to a
-named person: a profile name is set by whoever holds the account.
-**Not checked.**
-
-### Username reuse
-`whatsmyname.app`, `usersearch.org`, `idcrawl.com` for current accounts;
-`memory.lol` and `spoonbill.io` for historical and changed handles. False
-positives in both directions; the strength of the lead depends on how unusual
-the string is. **Not checked.**
 
 ---
 
