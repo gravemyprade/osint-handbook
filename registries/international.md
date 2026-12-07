@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 1 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
+**State of this file:** 2 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -82,9 +82,41 @@ threshold is worded "more than 50 percent", which is not the same test as
 OFAC's "50 percent or more". **Not checked.**
 
 ### Interpol notices
-`interpol.int/How-we-work/Notices` — published notices only; the full database
-is not public. An absence here means nothing about whether a person is wanted.
-**Not checked.**
+
+**Checked: 2026-12-07** ·
+`interpol.int/How-we-work/Notices/Red-Notices/View-Red-Notices`
+
+**What it gives without authentication.** The public extracts. No account, no
+payment, no identification of the reader. Filters: family name, forename,
+nationality, gender, current age range, wanted by, and a keyword field. A
+result row carries the name, age and nationality; the notice itself adds more.
+
+**Size, stated by the site.** 6,370 public Red Notices in circulation. The
+search displays at most 160 per result set, so a broad filter cannot be
+enumerated — the number is a count, not a listing.
+
+**What is published, and what that means for a nil.** Interpol states that the
+majority of Red Notices are restricted to law enforcement, and that extracts
+are published at the request of the member country concerned, where public
+help may be needed or the person may pose a threat. The public set is
+therefore a subset chosen by the requesting state. An absence here is not
+evidence that a person is not wanted, and the report says so in those words.
+
+**A usage restriction, and it is unusual enough to record.** The site's own
+disclaimer states that the information may only be used for its designated
+purpose — alerting the public and seeking information from the public — and
+not for any other purpose or any commercial purpose. Most sources used in this
+work carry no such term. Whether a Red Notice extract can go into a paid
+counterparty report is therefore a question to settle before collecting, not
+after ([method/admissibility.md](../method/admissibility.md)), and this file
+does not settle it.
+
+**Other notice types** — yellow for missing persons, and the UN Security
+Council Special Notices, which correspond to entries on the consolidated list
+— have their own pages. **Not checked.**
+
+**Custodian.** INTERPOL General Secretariat, on information supplied by the
+requesting member countries.
 
 ### World Bank listing of debarred firms
 Firms and individuals barred from Bank-financed contracts, with the ground and
