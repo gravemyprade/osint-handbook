@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 2 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
+**State of this file:** 3 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -71,10 +71,56 @@ percent; the Commission's own guidance governs, and it has not been read
 against this file. **Not checked.**
 
 ### OFAC — SDN and Consolidated lists
-`sanctionssearch.ofac.treas.gov` — US Treasury. Issued by one state, global in
-coverage. The minimum name-match slider changes the result set, and the
-threshold used belongs in the report. Name matching is fuzzy, so a working
-control query does not rule out missing a transliterated name. **Not checked.**
+
+**Checked: 2026-12-07** · `sanctionssearch.ofac.treas.gov`
+
+**What it gives without authentication.** Everything, including bulk download
+of the SDN list and the Consolidated Non-SDN list. No account, no payment, no
+identification of the reader. One search covers the SDN list and the other
+lists OFAC administers: Foreign Sanctions Evaders, the Non-SDN Iran Sanctions
+Act list, Sectoral Sanctions Identifications, the correspondent-account list,
+and the Non-SDN Palestinian Legislative Council list.
+
+**Currency is stated to the second.** The page footer carries the moment each
+list was last updated, separately for SDN and Non-SDN. No other source checked
+here is that precise about its own freshness.
+
+**The slider is the finding. The same query, three thresholds:**
+
+| Minimum name score | Results |
+|---|---|
+| 100 | 166 |
+| 85 | 239 |
+| 50 | 359 |
+
+One query, `Vladimir`, nothing else changed. Dropping the threshold from 100
+to 50 more than doubles the result set. A nil in this source is a function of
+where the slider was left, and a report that does not state the threshold has
+not stated its search. OFAC says as much itself: the tool uses approximate
+string matching, it **gives no recommendation on what threshold is
+appropriate**, and it is not a substitute for due diligence. The choice, and
+the responsibility for it, are the analyst's.
+
+**Search fields.** Type, name, ID number or digital currency address, program,
+address, city, state, country, list. The digital currency address field is an
+entry point no other source in this file offers.
+
+**What a record carries.** Date and place of birth, nationality, national
+identification number, passport number with its expiry date, gender, and
+addresses. Identifiers of attribution strength, in the record itself.
+
+**It grades its own aliases.** Each a.k.a. carries a category — `strong` or
+weak. This is the second source in this file to separate aliases sufficient
+for identification from those that are not; the UN list does the same under
+different words ([method/attribution.md](../method/attribution.md)).
+
+**Program codes name the instrument, not the country.** `UKRAINE-EO13660`,
+`BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`. One person often sits under
+several at once, and which one matters: the programmes differ in what they
+prohibit. The Program Code Key is published alongside the search.
+
+**Custodian.** Office of Foreign Assets Control, US Department of the
+Treasury.
 
 ### OFSI Consolidated List
 UK Treasury. Issued by one state, global in coverage. The UK ownership

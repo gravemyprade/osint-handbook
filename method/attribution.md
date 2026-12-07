@@ -8,6 +8,14 @@ Separating records that share a name — entity disambiguation — is most of th
 work this file describes. What follows is the tests I apply, in the order I
 apply them, and the point at which each of them stops being reliable.
 
+**A source may grade its own aliases, and the grading is evidence.** The UN
+consolidated list separates a *good quality* alias, sufficient on its own for
+a positive identification, from a *low quality* one that is not; OFAC marks
+each alias `strong` or weak. Where a source makes that distinction, it is
+carried into the report rather than flattened: a match on a weak alias is a
+lead, a match on a strong one is closer to an identifier. Where a source makes
+no such distinction, every alias is treated as the weak kind.
+
 ## The rule
 
 No attribution without a shared identifier.
