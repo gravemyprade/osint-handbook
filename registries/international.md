@@ -271,6 +271,22 @@ to Taiwan, Hong Kong and Argentina. Almost none of them will be the person a
 searcher had in mind. The database is a working example of why a name is not
 an identifier ([method/attribution.md](../method/attribution.md)).
 
+**What an entity card carries, and the trap inside it.** Jurisdiction of
+registration, linked countries, the agent that incorporated it, the date of
+incorporation, and a status. A relationship graph shows typed edges —
+*shareholder of*, *intermediary of* — with an officer table giving role, from
+and to dates, and the investigation each relationship came from.
+
+The trap is the status. A card reading **Active** sits next to a line saying
+the dataset it comes from is current through a year now long past. The status
+is true as at the leak, not as at today, and an empty "to" date on a
+shareholding means unknown at that moment rather than continuing. Copying
+either into a present-tense report states something the source never said.
+This is the clearest example in these files of why a finding carries the date
+of the state it describes ([method/flow.md](../method/flow.md), the rules
+that run throughout). The database knows it too: each card offers a link out
+to a live corporate aggregator for the current position.
+
 **An open question, not settled here.** The material originates in leaks.
 This repository's exclusion list closes breach and leak aggregators for
 commissioned work ([method/admissibility.md](../method/admissibility.md)),
