@@ -96,6 +96,34 @@ and the uncertainty stated.
 a closed group, or any other active step is a different discipline with
 different rules. Open-source work is observation of what is already published.
 
+## This standard is stricter than the practice around it
+
+It is worth saying plainly, because a method document that pretends otherwise
+is describing a profession that does not exist.
+
+In Ukrainian open-source work, and most of all in volunteer work against the
+aggressor, the working norm is simpler than anything written here: if a thing
+can be reached, it is taken, and it goes into the dossier. Questions of basis,
+proportionality and admissible origin are asked rarely. That is the
+environment this handbook is written in, not a strawman of it.
+
+I hold the stricter standard for two reasons, and neither of them is caution.
+
+The first is that it is the only version that survives the move into paid
+work. In volunteer research the absence of a basis costs the researcher
+nothing. In commissioned work it costs the client, and a method that collapses
+the moment money is involved was never a method.
+
+The second is that a rule which holds only while it is convenient is not a
+rule. The point of writing the boundary down is to be bound by it on the day
+it is inconvenient.
+
+**And I stand on both sides of this gap.** My own volunteer practice has used
+techniques that this list excludes. I am not describing myself as compliant
+with the standard I am writing; I am describing where the work is going, which
+is not the same as where it has been. [STATUS.md](../STATUS.md) exists so that
+the difference between the two is visible rather than implied, rule by rule.
+
 ## What follows from this
 
 Several standard open-source techniques are available to me only in a narrower
