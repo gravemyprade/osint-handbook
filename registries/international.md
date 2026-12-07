@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 3 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
+**State of this file:** 4 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -238,9 +238,47 @@ before use, and some of it cannot lawfully enter a commissioned report
 ([method/admissibility.md](../method/admissibility.md)). **Not checked.**
 
 ### ICIJ Offshore Leaks database
-`offshoreleaks.icij.org` — entities and officers from the offshore leak
-investigations. Historic by nature: an entry describes a structure at the time
-of the leak. **Not checked.**
+
+**Checked: 2026-12-07** · `offshoreleaks.icij.org`
+
+**What it gives without authentication.** Everything. No account, no payment,
+no identification of the reader. More than 810,000 offshore companies,
+foundations and trusts drawn from the consortium's investigations — Offshore
+Leaks, Bahamas Leaks, Panama Papers, Paradise Papers and Pandora Papers, with
+the Paradise material split further by the firm or corporate registry it came
+from.
+
+**Four categories, counted separately.** Entities, officers, intermediaries
+and addresses. A query returns a count for each, so the shape of a hit is
+visible before any of it is opened: an address match is not an officer match.
+
+**A result row.** Entity, jurisdiction, what it is linked to, and which
+investigation the data came from. The linkage column is a country, not a
+person — it says where the connection runs, not who owns what. Unknown values
+appear as "Not identified" rather than blank.
+
+**The disclaimer states three of this method's own rules, in the source's
+words.** That inclusion is not intended to suggest illegal or improper
+conduct; that many people and entities share the same or similar names, and
+identities should be confirmed through addresses or other identifiable
+information; and that each dataset covers a defined period and some
+information has changed since. A hit here is a lead whose age is known and
+whose meaning is not wrongdoing.
+
+**Demonstrated on the control query.** A common surname returned 37 entities
+across the British Virgin Islands, Panama and Saint Kitts, linked variously
+to Taiwan, Hong Kong and Argentina. Almost none of them will be the person a
+searcher had in mind. The database is a working example of why a name is not
+an identifier ([method/attribution.md](../method/attribution.md)).
+
+**An open question, not settled here.** The material originates in leaks.
+This repository's exclusion list closes breach and leak aggregators for
+commissioned work ([method/admissibility.md](../method/admissibility.md)),
+while published journalistic investigations are routinely cited in that same
+work. Which side of the line this database falls on is decided before
+collecting, per task, and this file does not decide it.
+
+**Custodian.** International Consortium of Investigative Journalists.
 
 ---
 
