@@ -81,20 +81,17 @@ Not confirmed against the custodian's own page in this pass. Everything below
 is what I believe exists, which is the weakest of the three states and is
 recorded as such.
 
-**Courts and law enforcement.** Єдиний державний реєстр судових рішень
-(`reyestr.court.gov.ua`, State Judicial Administration). Єдиний реєстр
-досудових розслідувань (Office of the Prosecutor General) — closed, no public
-search.
+**Checked and moved out of this list.** The court decisions register, the
+NSDC sanctions register, Prozorro, E-Data, the Antimonopoly Committee and the
+Defence Intelligence sanctions portal are no longer working-list entries: they
+were opened by hand with control queries and now live in
+[ukraine.md](ukraine.md) with their access conditions and traps recorded.
+
+**Courts and law enforcement.** Єдиний реєстр досудових розслідувань (Office
+of the Prosecutor General) — closed, no public search.
 
 **Anti-corruption.** Реєстр декларацій and Єдиний державний реєстр осіб, які
 вчинили корупційні правопорушення (НАЗК). POLITDATA, party finance reporting.
-
-**Sanctions.** Державний реєстр санкцій (РНБО, `drs.nsdc.gov.ua`). The War and
-Sanctions portal of the Defence Intelligence is published material, not a state
-register, and is listed separately.
-
-**Public money.** Prozorro (`prozorro.gov.ua`), Є-Data (`spending.gov.ua`),
-decisions of the Antimonopoly Committee.
 
 **Land and construction.** Державний земельний кадастр and its public
 cadastral map. Єдина державна електронна система у сфері будівництва.
