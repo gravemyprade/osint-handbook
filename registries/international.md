@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 0 of 21 checked — fourteen sources and seven aggregators. Everything below is on the working
+**State of this file:** 1 of 21 checked — fourteen sources and seven aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -21,9 +21,47 @@ look ([method/sources.md](../method/sources.md)).
 ## Sources of record
 
 ### UN Security Council Consolidated List
-`un.org/securitycouncil/content/un-sc-consolidated-list` — the sanctions list
-binding on all member states. The baseline against which national regimes are
-additions, not substitutes. **Not checked.**
+
+**Checked: 2026-12-07** · `scsanctions.un.org/consolidated` ·
+search at `search.sanctions.un.org`
+
+**What it gives without authentication.** Everything. No account, no payment,
+no identification of the reader. The published page redirects to
+`main.un.org`; the data itself sits on `scsanctions.un.org` as HTML, XML and
+PDF, in two orderings — by name and by permanent reference number. The XML
+endpoints are the machine-readable version, so bulk work needs no scraping.
+
+**Size and currency.** 733 individuals and 274 entities, last updated
+20 November 2026, stated on the page itself.
+
+**The permanent reference number is an identifier, and it carries the
+regime.** `QDi.001` is an individual under the Al-Qaida regime, `TAe.001` an
+entity under the Taliban regime, and so on across fourteen committees. The
+number does not change when a name is transliterated differently.
+
+**The record grades its own aliases.** Besides four separate name fields, the
+original script, date and place of birth, nationality, passport and national
+identification numbers, address and date of listing, each entry separates
+*good quality a.k.a.* — aliases sufficient for a positive identification —
+from *low quality a.k.a.*, which are not. Missing information is marked `na`,
+meaning the committee has not obtained it, rather than left blank.
+
+**The search is scored, and shows the score.** A control query on `Taliban`
+returned 90 records banded high, medium and low, each with its numeric score,
+record type, reference number and regime. Unlike a hidden match threshold, the
+figure the analyst relied on can be quoted.
+
+**The limit that matters most here, and it is not a small one: there is no
+Russia or Belarus regime.** The fourteen committees cover Al-Qaida and ISIL,
+the Taliban, Iraq, the DRC, Sudan and South Sudan, the DPRK, Iran, Libya,
+Guinea-Bissau, Yemen, Haiti, Somalia and the Central African Republic. A
+subject connected to the war against Ukraine will not appear on this list, and
+an absence here says nothing whatever about them. The reason is structural —
+listings require the Security Council — and it will not change. For that work
+this list is a formality to be completed, never a finding.
+
+**Custodian.** The Security Council committees; the Secretariat maintains the
+consolidated version.
 
 ### EU Consolidated Financial Sanctions List
 The list itself, published by the Commission as a data file, is the source;
