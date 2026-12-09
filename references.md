@@ -31,7 +31,7 @@ practitioner reference. Technique-level; the admissibility boundaries in
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Council of the EU, document 11623/24, 3 July 2024.
 Paragraph 63 sets the ownership criterion used in
-[method/attribution.md](method/attribution.md); paragraphs 66 and 68 make it a
+[method/attribution.md](method/attribution.md); paragraph 66 makes it a
 rebuttable presumption. Not legally binding.
 `data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf`
 

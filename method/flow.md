@@ -41,8 +41,8 @@ These are not steps. They apply inside every step that touches a source.
 the query is shown to work: the same search is run against a subject known to
 be present in that source, at the moment the nil appears, not at the end of the
 case. A working control query makes the nil a finding; a failing one means a
-broken search. Where a source matches names loosely, the test is the
-transliteration variants instead.
+broken search. Where a source scores names against a match threshold, the
+test is the transliteration variants instead.
 
 The rule has a limit: it needs a subject known in advance to be present in that
 source. A reverse image search, and most of Tier 1 below, cannot be controlled
@@ -212,8 +212,9 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   variant is a hypothesis, not a link
 - address permutation on the same principle: the likely forms of an address
   built from a name, each tested for existence rather than guessed at
-- whether an address is real and in use — the fact of a breach, never its
-  contents
+- whether an address is real and in use; in volunteer identification only,
+  the fact of a breach, never its contents
+  ([admissibility.md](admissibility.md))
 
 **Tier 2 — reading the subject's own surface, leaving a minimal trace.**
 
@@ -304,8 +305,8 @@ of record, and it can collapse an entire construction at once.
 the Ukrainian sources in [registries/ukraine.md](../registries/ukraine.md), a
 multi-word query failed in three different ways on three different sites: one
 returned nothing for a two-word name while returning hundreds of thousands for
-one word of it; one returned phonetically similar names belonging to other
-parties; one matched the words in the wrong field, returning products whose
+one word of it; one split the name into words and returned other parties that
+carried one of them; one matched the words in the wrong field, returning products whose
 titles carried the name of the organisation being searched for. All three look
 like answers. A nil looks like an absence and a long list looks like
 confirmation.

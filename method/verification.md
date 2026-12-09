@@ -23,8 +23,8 @@ case — will return the control subject because that name is spelled the way th
 database holds it, while the subject in hand returns nothing because the
 transliteration does not reach the matching threshold. A working control query
 and a nil result on a non-Latin name are compatible, and the nil still means
-nothing. Where the search is fuzzy, the transliteration variants are the test,
-not the control query.
+nothing. Where the search scores names against a threshold, the
+transliteration variants are the test, not the control query.
 
 It is also unavailable where the database holds no subject known in advance to
 be present, or where the search accepts only an exact unique identifier that I

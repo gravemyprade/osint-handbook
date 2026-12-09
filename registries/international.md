@@ -55,10 +55,11 @@ figure the analyst relied on can be quoted.
 Russia or Belarus regime.** The fourteen committees cover Al-Qaida and ISIL,
 the Taliban, Iraq, the DRC, Sudan and South Sudan, the DPRK, Iran, Libya,
 Guinea-Bissau, Yemen, Haiti, Somalia and the Central African Republic. A
-subject connected to the war against Ukraine will not appear on this list, and
-an absence here says nothing whatever about them. The reason is structural —
-listings require the Security Council — and it will not change. For that work
-this list is a formality to be completed, never a finding.
+subject connected to the war against Ukraine will not appear on this list for
+that conduct, and an absence here says nothing whatever about them. The reason
+is structural — listings require the Security Council, where Russia holds a
+veto. For that work this list is a formality to be completed, never a
+finding.
 
 **Custodian.** The Security Council committees; the Secretariat maintains the
 consolidated version.
@@ -103,8 +104,8 @@ appropriate**, and it is not a substitute for due diligence. The choice, and
 the responsibility for it, are the analyst's.
 
 **Search fields.** Type, name, ID number or digital currency address, program,
-address, city, state, country, list. The digital currency address field is an
-entry point no other source in this file offers.
+address, city, state, country, list. The digital currency address is a
+search field of its own here.
 
 **What a record carries.** Date and place of birth, nationality, national
 identification number, passport number with its expiry date, gender, and
@@ -151,11 +152,10 @@ help may be needed or the person may pose a threat. The public set is
 therefore a subset chosen by the requesting state. An absence here is not
 evidence that a person is not wanted, and the report says so in those words.
 
-**A usage restriction, and it is unusual enough to record.** The site's own
+**A usage restriction.** The site's own
 disclaimer states that the information may only be used for its designated
 purpose — alerting the public and seeking information from the public — and
-not for any other purpose or any commercial purpose. Most sources used in this
-work carry no such term. Whether a Red Notice extract can go into a paid
+not for any other purpose or any commercial purpose. Whether a Red Notice extract can go into a paid
 counterparty report is therefore a question to settle before collecting, not
 after ([method/admissibility.md](../method/admissibility.md)), and this file
 does not settle it.
@@ -239,8 +239,9 @@ generates no revenue", and the free key programme does not cover "OSINT
 research done as a business or for clients". The commercial FAQ adds that
 the website "is free to use in your browser, but we do not offer it as a
 commercial service". The conclusion is mine: a browser search on this site
-is not a route the publisher offers for commissioned work. The only other
-source checked in this file with a comparable restriction is Interpol, above.
+is not a route the publisher offers for commissioned work. Two other sources
+checked in this file carry comparable restrictions: Interpol, above, and
+OpenCorporates, below.
 
 **The search reads the whole record, not the name.** The control query
 `Putin` returned 1,134 results. Among the first twenty-five are people with
@@ -273,8 +274,8 @@ after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
 dataset carry the tag `non-official source` on the card.
 
 **Three dates per record, none of them the date of listing.** First seen,
-last change, last processed. The documentation: "last_change marks when
-OpenSanctions discovered the change, not when the source published it". On
+last change, last processed. The FAQ: "This marks when the system discovered
+the change, not when published at source" (opensanctions.org/faq/81). On
 the control record the EU row reads start date 2022-02-25 and first seen
 2026-09-15; the likeliest reading is that the dataset was re-imported, which
 is an assumption. Copying first seen into a report as the date of

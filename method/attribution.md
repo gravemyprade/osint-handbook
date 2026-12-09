@@ -46,8 +46,10 @@ threshold, only an identifier will do.
 ## When the identifier is not published
 
 In Ukrainian open sources the tax number of a natural person is generally not
-published: not in the company register, not in the sanctions register, not in
-most court decisions. Applied naively, the rule above would make attribution
+published: not in the company register, not in most court decisions. The NSDC
+sanctions register carries it only where it is known
+([registries/ukraine.md](../registries/ukraine.md)) — a route to attribution
+when it is there, and no help when it is not. Applied naively, the rule above would make attribution
 impossible in the jurisdiction I work in most.
 
 The resolution is that searching by name is **discovery**, not attribution. A
@@ -126,8 +128,7 @@ the Council's best-practices guidance, updated on 3 July 2024 (document
 11623/24, paragraph 63), names "the possession of 50% or more of the
 proprietary rights of an entity or having majority interest in it", and the
 aggregated ownership of the entity should "also be taken into account". In the
-EU this is a presumption that can be rebutted case by case (paragraphs 66 and
-68). The guidance is not binding, and before July 2024 it read "more than 50%"
+EU this is a presumption that can be rebutted case by case (paragraph 66). The guidance is not binding, and before July 2024 it read "more than 50%"
 — a screening record older than that may reflect the old test.
 
 The UK differs in two places. Its ownership limb is worded as *more than* 50
