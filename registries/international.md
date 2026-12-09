@@ -297,9 +297,9 @@ jurisdiction, registered address, alternative names. Two things on the card
 need an account: the officers ("1 officer available, please log in to see
 this data") and the whole "Data source and freshness" block — last update
 from source, last change recorded, next update, source. Without an account
-there is no way to see how old the record is, which is the one thing an
-aggregator record has to say. Search is behind a browser verification:
-automated access is refused before the query runs.
+there is no way to see how old the record is. Search is behind a browser
+verification: on 2026-12-09 a search opened from an automated browser met a
+verification page (HTTP 403) instead of results.
 
 **Terms.** The database is under the Open Database License, with attribution:
 "Use of any data must be accompanied by a hyperlink reading 'from
@@ -307,7 +307,9 @@ OpenCorporates'". Free access through the website is "for personal use only
 and not for the benefit of a corporation or company"; anyone else "must enter
 into a separate contract". The terms also say: "we cannot make any promises
 as to the accuracy or quality of company data." The API is paid only; free
-access for journalists, NGOs and academics is by request.
+access for journalists, NGOs and universities is by request. For
+commissioned work, then, free use of the website is not covered: a contract
+is.
 
 **Coverage is uneven, and the site shows it.** Its register table lists 307
 registers; 144 carry a company count, 163 are blank. Russia is listed — the
@@ -315,15 +317,14 @@ Unified State Register of Legal Entities — with no companies. Ukraine: the
 Ministry of Justice register, 1,824,146 companies, 1,657,956 officers, an
 openness score of 75.
 
-**Demonstrated on the control queries.** By number, a Ukrainian company
-whose record is known from the USR returned exactly one result, with status,
-type, address and trading name matching. By name, `Ростех` returned three
+**Demonstrated on the control queries.** By number, a Ukrainian company returned exactly one result, and the card
+matched the Ukrainian state register (USR) on the fields it shows. By name, `Ростех` returned three
 companies — in Bulgaria, Belarus and Ukraine, two inactive — and `Rostec`
-returned 32 across about a dozen jurisdictions, some matched on a former
+returned 32 across at least fourteen jurisdictions, some matched on a former
 name. Neither returned the Russian state corporation, and the jurisdiction
-filter had no Russia. This is worse than a nil: the result looks like an
-answer, and it is a list of namesakes from jurisdictions that are covered
-standing in for one that is not. Inactive companies are shown by default.
+filter had no Russia. A nil would be read as no record; this result reads as an answer, and it is
+a list of namesakes from other jurisdictions standing in for one that has no
+companies in the site's table. Inactive companies are shown by default.
 
 **Custodian.** OpenCorporates Ltd, registered in England, per the terms of
 use. An aggregator: confirmation returns to the national register.
