@@ -29,7 +29,7 @@ No real subjects. No names, photographs, profile links or identifying details of
 any person or company I have researched in volunteer or commissioned work.
 Control queries in the registry entries use listed, state or widely known
 companies, public figures, or generic names and words; none of them is a
-subject of my work. Open-source does not mean publishable:
+subject of my volunteer or commissioned work. Open-source does not mean publishable:
 compiling public fragments into a dossier about a living person and putting it
 on the internet is doxxing, whatever the sources were.
 

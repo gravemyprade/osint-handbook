@@ -84,8 +84,8 @@ is recorded per regime, never as one verdict. See
 carry the subject's name in several spellings as a field of the record; there,
 once a hit is found, generating variants by hand to confirm it adds little. A
 nil is still tested with variants: without a record there are no spellings to
-rely on. Fuzzy matching on its own is not that
-case: a search that scores names against a threshold, as OFAC's does, can still
+rely on. Fuzzy matching on its own does not remove the need for variants: a
+search that scores names against a threshold, as OFAC's does, can still
 miss a spelling, and there the variants are the test
 ([method/verification.md](../method/verification.md)). What fuzzy matching does
 add is noise: a result set is mostly lookalikes, and the
