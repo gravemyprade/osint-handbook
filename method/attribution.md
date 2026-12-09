@@ -131,12 +131,14 @@ EU this is a presumption that can be rebutted case by case (paragraphs 66 and
 — a screening record older than that may reflect the old test.
 
 The UK differs in two places. Its ownership limb is worded as *more than* 50
-percent, which excludes an exact half. And OFSI "would not aggregate different
-designated persons' shareholdings in a company, unless" the persons hold them
-under a joint arrangement or one controls the other's rights (UK financial
-sanctions FAQ 4, page updated 24 November 2026). Two designated owners with 30
-and 25 percent make a company owned under OFAC and EU guidance, and not under
-the UK test.
+percent, which excludes an exact half. And under the UK's Russia regulations
+OFSI "would not aggregate different designated persons' shareholdings in a
+company, unless, for example," the persons hold them under a joint arrangement
+or one controls the other's rights (UK financial sanctions FAQ 4, page updated
+24 November 2026). Two designated owners with 30 and 25 percent make a company
+owned under OFAC and EU guidance, and not owned under the UK test — on
+ownership; evidence of control can still bring it under UK sanctions, as the
+same FAQ says.
 
 Practical consequence: a screening result is stated per regime, never as a
 single verdict. "Blocked under OFAC" and "not blocked under OFAC" are different

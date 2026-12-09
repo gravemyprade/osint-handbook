@@ -126,9 +126,9 @@ Treasury.
 ### OFSI Consolidated List
 UK Treasury. Issued by one state, global in coverage. The UK ownership
 threshold is worded "more than 50 percent", which is not the same test as
-OFAC's "50 percent or more", and OFSI does not add different designated
-owners' stakes together without a joint arrangement (UK financial sanctions FAQ
-4). **Not checked.**
+OFAC's "50 percent or more", and under the Russia regulations OFSI does not
+add different designated owners' stakes together unless, for example, they hold
+under a joint arrangement (UK financial sanctions FAQ 4). **Not checked.**
 
 ### Interpol notices
 
