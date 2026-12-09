@@ -99,8 +99,10 @@ otherwise, is a different discipline with different rules. Open-source work is
 observation of what is already published. Following an account, joining a
 group or reacting are not interaction in this sense and are permitted: their
 cost is that they are visible ([flow.md](flow.md)), not that they are
-inadmissible. Joining under a false identity, or answering a group's admission
-questions falsely, is a pretext and falls under the first sentence.
+inadmissible. Joining a closed group under true particulars, where an
+administrator accepts the request, is the holder's decision, not a way around a
+privacy setting. Joining under a false identity, or answering a group's
+admission questions falsely, is misrepresentation to obtain access, above.
 
 ## This standard is stricter than the practice around it
 

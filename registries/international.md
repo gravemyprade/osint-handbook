@@ -57,8 +57,8 @@ the Taliban, Iraq, the DRC, Sudan and South Sudan, the DPRK, Iran, Libya,
 Guinea-Bissau, Yemen, Haiti, Somalia and the Central African Republic. A
 subject connected to the war against Ukraine will not appear on this list for
 that conduct, and an absence here says nothing whatever about them. The reason
-is structural — listings require the Security Council, where Russia holds a
-veto. For that work this list is a formality to be completed, never a
+is structural — a Russia regime would need a Council resolution, which Russia
+can veto, and the committees list by consensus. For that work this list is a formality to be completed, never a
 finding.
 
 **Custodian.** The Security Council committees; the Secretariat maintains the

@@ -154,9 +154,9 @@ under sanctions.
 short legal name, the Russian taxpayer number, the registration number, the
 country and the registered address, with a reasoned basis for inclusion.
 Control query: `Ростех` returns the state corporation, taxpayer number
-7704274402, registration number 1077799030847. It carries identifiers that can
-be confirmed in the instrument it links to, rather than only a name to be
-matched elsewhere ([method/attribution.md](../method/attribution.md)).
+7704274402, registration number 1077799030847. These can be confirmed in the
+instrument the card links to, rather than leaving only a name to be matched
+elsewhere ([method/attribution.md](../method/attribution.md)).
 
 **Sanctions are recorded per jurisdiction, with the document.** The card shows
 each jurisdiction separately — a marker with the date of listing and a link to
@@ -233,8 +233,9 @@ separates them in its own records.
 citizenship, identity document number, tax number where known. For a legal
 entity: country of registration, registration number, tax number. Both carry
 the subject's name in several spellings and scripts at once, Latin, Cyrillic
-and others, as a field of the record. The manual transliteration variants
-required elsewhere are supplied here by the source.
+and others, as a field of the record. Once a hit is found, the spellings that
+manual variants would otherwise supply are in the record; a nil is still tested
+with variants.
 
 **Subject types include assets.** Legal entities, natural persons, vessels and
 aircraft.

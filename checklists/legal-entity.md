@@ -65,7 +65,7 @@ due diligence.
 - [ ] All founders
 - [ ] Ultimate beneficial owners
 - [ ] A control query in each database before treating a nil as a nil
-- [ ] Transliteration variants, unless the record itself carries the subject's spellings
+- [ ] Transliteration variants for every nil; a hit whose record carries the subject's spellings needs none
 - [ ] Every hit opened and checked against an identifier, not a name
 - [ ] Three states recorded, not two: listed, listing expired, listing cancelled
 
@@ -82,7 +82,9 @@ is recorded per regime, never as one verdict. See
 
 **Transliteration is not always the analyst's job.** Some sanctions sources
 carry the subject's name in several spellings as a field of the record; there,
-generating variants by hand adds little. Fuzzy matching on its own is not that
+once a hit is found, generating variants by hand to confirm it adds little. A
+nil is still tested with variants: without a record there are no spellings to
+rely on. Fuzzy matching on its own is not that
 case: a search that scores names against a threshold, as OFAC's does, can still
 miss a spelling, and there the variants are the test
 ([method/verification.md](../method/verification.md)). What fuzzy matching does
