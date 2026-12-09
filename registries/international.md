@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 4 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
+**State of this file:** 6 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -222,14 +222,112 @@ Directions to look. None of these is cited as the origin of a fact; each hit
 is followed to the register or document that holds it.
 
 ### OpenSanctions
-`opensanctions.org` — consolidated sanctions and politically exposed person
-data from many official lists, with the originating list shown per entity.
-Its value is telling you which official list to open. **Not checked.**
+
+**Checked: 2026-12-09** · `opensanctions.org`
+
+**What it gives without authentication.** Search and entity pages in the
+browser, with no account. The search page states the date the data is
+current as of. The licence is the condition that matters: Creative Commons
+BY-NC 4.0, and the search page says "free for non-commercial users.
+Businesses must acquire a data license to use the dataset." The page on
+free use is more direct: "Any use inside a for-profit business requires a
+data license", "Compliance screening is a commercial use even though it
+generates no revenue", and the free key programme does not cover "OSINT
+research done as a business or for clients". The commercial FAQ adds that
+the website "is free to use in your browser, but we do not offer it as a
+commercial service". The conclusion is mine: a browser search on this site
+is not a route the publisher offers for commissioned work. The only other
+source checked in this file with a comparable restriction is Interpol, above.
+
+**The search reads the whole record, not the name.** The control query
+`Putin` returned 1,134 results. Among the first twenty-five are people with
+other surnames and an organisation named after the subject: the match can
+sit anywhere in a record, including its relationships. A hit says the word
+occurs somewhere, not that the name matched. The search page says so itself:
+"We recommend using the /match API function when implementing a screening
+system." This is the redundant-results
+mechanism from the Defence Intelligence portal, in a stronger form.
+
+**Where each fact comes from.** An entity card lists every sanctions listing
+as a row: country, authority, programme, start and end date. Opening a row
+shows the programme identifier, the scope (asset freeze), the reason in the
+words of the listing, a record number, and links out to the official
+publication. The link is to the legal instrument, not to the act that added
+the name: the EU row on the control record points to the base regulation.
+The aggregator says which list to open; finding the listing act is still the
+analyst's work.
+
+**A count of sources is not a count of decisions.** The control record shows
+twenty-five sources. One EU designation appears as several rows — the
+Council, a Commission directorate, and two member states that republish the
+EU list — and the national rows carry no start date.
+
+**It grades aliases.** Name, alias and weak alias are kept apart, each with
+the number of sources behind it. The third source in these files to do so,
+after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
+
+**Non-official sources are labelled.** Wikidata and a research institute's
+dataset carry the tag `non-official source` on the card.
+
+**Three dates per record, none of them the date of listing.** First seen,
+last change, last processed. The documentation: "last_change marks when
+OpenSanctions discovered the change, not when the source published it". On
+the control record the EU row reads start date 2022-02-25 and first seen
+2026-09-15; the likeliest reading is that the dataset was re-imported, which
+is an assumption. Copying first seen into a report as the date of
+designation would be wrong by more than four years.
+
+**A tag that reads as its opposite.** `Counter-sanctioned` marks designation
+by "sanctions lists from non-democratic countries which issue their own
+sanctions designations, often including pro-democracy activists, journalists,
+and human rights proponents". On the control record it sits beside two US
+public figures in the associations table, in the same place and style as
+`Sanctioned`.
+
+**Custodian.** OpenSanctions Datenbanken GmbH, Berlin, per the site's Impressum. An aggregator: every hit is
+followed to the list that holds it.
 
 ### OpenCorporates
-`opencorporates.com` — company records compiled across jurisdictions, with
-differing freshness and completeness. Confirmation returns to the national
-register. **Not checked.**
+
+**Checked: 2026-12-09** · `opencorporates.com`
+
+**What it gives without authentication.** A company search across what the
+home page calls 140+ jurisdictions, and a company card: number, status, type,
+jurisdiction, registered address, alternative names. Two things on the card
+need an account: the officers ("1 officer available, please log in to see
+this data") and the whole "Data source and freshness" block — last update
+from source, last change recorded, next update, source. Without an account
+there is no way to see how old the record is. Search is behind a browser
+verification: on 2026-12-09 a search opened from an automated browser met a
+verification page (HTTP 403) instead of results.
+
+**Terms.** The database is under the Open Database License, with attribution:
+"Use of any data must be accompanied by a hyperlink reading 'from
+OpenCorporates'". Free access through the website is "for personal use only
+and not for the benefit of a corporation or company"; anyone else "must enter
+into a separate contract". The terms also say: "we cannot make any promises
+as to the accuracy or quality of company data." The API is paid only; free
+access for journalists, NGOs and universities is by request. For
+commissioned work, then, free use of the website is not covered: a contract
+is.
+
+**Coverage is uneven, and the site shows it.** Its register table lists 307
+registers; 144 carry a company count, 163 are blank. Russia is listed — the
+Unified State Register of Legal Entities — with no companies. Ukraine: the
+Ministry of Justice register, 1,824,146 companies, 1,657,956 officers, an
+openness score of 75.
+
+**Demonstrated on the control queries.** By number, a Ukrainian company returned exactly one result, and the card
+matched the Ukrainian state register (USR) on the fields it shows. By name, `Ростех` returned three
+companies — in Bulgaria, Belarus and Ukraine, two inactive — and `Rostec`
+returned 32 across at least fourteen jurisdictions, some matched on a former
+name. Neither returned the Russian state corporation, and the jurisdiction
+filter had no Russia. A nil would be read as no record; this result reads as an answer, and it is
+a list of namesakes from other jurisdictions standing in for one that has no
+companies in the site's table. Inactive companies are shown by default.
+
+**Custodian.** OpenCorporates Ltd, registered in England, per the terms of
+use. An aggregator: confirmation returns to the national register.
 
 ### OCCRP Aleph
 `aleph.occrp.org` — documents, leaks and scraped registers in one index.
