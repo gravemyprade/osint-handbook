@@ -8,7 +8,7 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 4 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
+**State of this file:** 5 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
 list. The descriptions come from working notes and general knowledge, not from
 use — they are statements of what each source is said to do, until checked.
 
@@ -222,9 +222,63 @@ Directions to look. None of these is cited as the origin of a fact; each hit
 is followed to the register or document that holds it.
 
 ### OpenSanctions
-`opensanctions.org` — consolidated sanctions and politically exposed person
-data from many official lists, with the originating list shown per entity.
-Its value is telling you which official list to open. **Not checked.**
+
+**Checked: 2026-12-09** · `opensanctions.org`
+
+**What it gives without authentication.** Search and entity pages in the
+browser, with no account. The site states the data is current as of the day
+of the search. The licence is the condition that matters: Creative Commons
+Attribution-NonCommercial 4.0. The site says it is "free for non-commercial
+users" and that "OSINT research done as a business or for clients" is not
+covered by its free access; "compliance screening is a commercial use even
+though it generates no revenue". For commissioned work the browser search is
+therefore not the access route the publisher offers. No other source checked
+in these files puts a condition of this kind on use.
+
+**The search reads the whole record, not the name.** The control query
+`Putin` returned 1,134 results. Among the first twenty-five are people with
+other surnames and an organisation named after the subject: the match can
+sit anywhere in a record, including its relationships. A hit says the word
+occurs somewhere, not that the name matched. The site itself recommends its
+separate matching function for screening. This is the redundant-results
+mechanism from the Defence Intelligence portal, in a stronger form.
+
+**Where each fact comes from.** An entity card lists every sanctions listing
+as a row: country, authority, programme, start and end date. Opening a row
+shows the programme identifier, the scope (asset freeze), the reason in the
+words of the listing, a record number, and links out to the official
+publication. The link is to the legal instrument, not to the act that added
+the name: the EU row on the control record points to the base regulation.
+The aggregator says which list to open; finding the listing act is still the
+analyst's work.
+
+**A count of sources is not a count of decisions.** The control record shows
+twenty-five sources. One EU designation appears as several rows — the
+Council, a Commission directorate, and two member states that republish the
+EU list — and the national rows carry no dates.
+
+**It grades aliases.** Name, alias and weak alias are kept apart, each with
+the number of sources behind it. The third source in these files to do so,
+after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
+
+**Non-official sources are labelled.** Wikidata and a research institute's
+dataset carry the tag `non-official source` on the card.
+
+**Three dates per record, none of them the date of listing.** First seen,
+last change, last processed. The documentation: "last_change marks when
+OpenSanctions discovered the change, not when the source published it". On
+the control record the EU row reads start date 2022-02-25 and first seen
+2026-09-15 — the dataset was re-imported. Copying first seen into a report as
+the date of designation would be wrong by four years.
+
+**A tag that reads as its opposite.** `Counter-sanctioned` marks designation
+by "sanctions lists from non-democratic countries which issue their own
+sanctions designations". On the control record it sits beside two Western
+politicians in the associations table, in the same place and style as
+`Sanctioned`.
+
+**Custodian.** OpenSanctions Datenbanken GmbH, Berlin, per the site's Impressum. An aggregator: every hit is
+followed to the list that holds it.
 
 ### OpenCorporates
 `opencorporates.com` — company records compiled across jurisdictions, with
