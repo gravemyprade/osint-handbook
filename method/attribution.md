@@ -124,16 +124,25 @@ influence. That is recorded as a risk, not as a fact of blocking.
 OFAC's rule is 50 percent or more, in the aggregate. The EU's is now the same:
 the Council's best-practices guidance, updated on 3 July 2024 (document
 11623/24, paragraph 63), names "the possession of 50% or more of the
-proprietary rights of an entity or having majority interest in it" and says
-that aggregated ownership "should also be taken into account". The guidance is
-not binding, and before July 2024 it read "more than 50%" — a screening record
-older than that may reflect the old test. The UK ownership limb is worded as
-*more than* 50 percent, which excludes an exact half.
+proprietary rights of an entity or having majority interest in it", and the
+aggregated ownership of the entity should "also be taken into account". In the
+EU this is a presumption that can be rebutted case by case (paragraphs 66 and
+68). The guidance is not binding, and before July 2024 it read "more than 50%"
+— a screening record older than that may reflect the old test.
+
+The UK differs in two places. Its ownership limb is worded as *more than* 50
+percent, which excludes an exact half. And OFSI "would not aggregate different
+designated persons' shareholdings in a company, unless" the persons hold them
+under a joint arrangement or one controls the other's rights (UK financial
+sanctions FAQ 4, page updated 24 November 2026). Two designated owners with 30
+and 25 percent make a company owned under OFAC and EU guidance, and not under
+the UK test.
 
 Practical consequence: a screening result is stated per regime, never as a
 single verdict. "Blocked under OFAC" and "not blocked under OFAC" are different
-findings from "blocked in the EU" or "blocked in the UK", and an exact 50
-percent holding is where the UK result can diverge from the US and EU ones.
+findings from "blocked in the EU" or "blocked in the UK". An exact half, and
+any stake reached only by adding different owners together, are where the UK
+result can diverge from the US and EU ones.
 
 ## What to record for each attribution
 

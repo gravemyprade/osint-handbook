@@ -60,8 +60,9 @@ starts.
 A working method, not a finished standard. It is rewritten as my own practice
 rewrites it: a rule that failed in a case is rewritten from that case, a
 registry entry is replaced when the registry changes, and anything I have not
-actually done stays marked as not done. Every registry entry carries the date
-it was checked, and the state of each rule is in [STATUS.md](STATUS.md). The text will differ from one month to the next,
+actually done stays marked as not done. Every registry entry marked checked
+carries the date; the rest are marked not checked. The state of the main rules
+is in [STATUS.md](STATUS.md). The text will differ from one month to the next,
 and in places it will contradict an earlier version of itself — the later
 version is the one that survived contact with work.
 
