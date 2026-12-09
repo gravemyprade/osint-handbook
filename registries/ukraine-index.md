@@ -106,8 +106,7 @@ register of Держлікслужба. Державний реєстр фіна
 and has no public search by owner.
 
 **Not state registers, listed because the work uses them.** Єдиний реєстр
-адвокатів України, kept by the national bar association. The War and Sanctions
-portal above.
+адвокатів України, kept by the national bar association.
 
 ---
 

@@ -4,8 +4,9 @@ Every source here is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** seven sources checked by hand, each with a control
-query. One source, the medicines regulator, is reachable only intermittently
+**State of this file:** seven sources checked by hand, six of them with a
+control query; the company register's search could not be run without a
+qualified electronic signature. One source, the medicines regulator, is reachable only intermittently
 and stays below, with the observations recorded as observations.
 
 What exists beyond these is indexed in
@@ -112,9 +113,9 @@ been withheld rather than never filed.
 **The trap, and it is the reason this entry exists. A two-word query returns a
 nil.** With nothing else changed — same field, same button, same session —
 `Нафтогаз` returns 397,695 documents and `Нафтогаз України` returns none. The
-context field matches a single token, not a phrase. Every search for a
-person's full name, or for a company name of more than one word, comes back
-empty and looks like an absence of records.
+context field matches a single token, not a phrase. On this control pair, a
+search for a name of more than one word comes back empty and looks like an
+absence of records; every multi-word search here is treated as suspect.
 
 Consequence for the method: in this register a nil is worthless unless the
 query was a single distinctive token. Narrowing is done with the structured
@@ -153,8 +154,8 @@ under sanctions.
 short legal name, the Russian taxpayer number, the registration number, the
 country and the registered address, with a reasoned basis for inclusion.
 Control query: `Ростех` returns the state corporation, taxpayer number
-7704274402, registration number 1077799030847. This is a source that meets the
-attribution threshold by itself rather than producing a name to be matched
+7704274402, registration number 1077799030847. These can be confirmed in the
+instrument the card links to, rather than leaving only a name to be matched
 elsewhere ([method/attribution.md](../method/attribution.md)).
 
 **Sanctions are recorded per jurisdiction, with the document.** The card shows
@@ -190,9 +191,11 @@ results. The other nine are near-names — ROSTSHIPSERVICE, RICHTEK HONGKONG,
 RASTKHAN, «РУСТАКТ», «РУСТЕХДРОН» — so the matching is fuzzy rather than
 literal.
 
-Two consequences, pulling in opposite directions. The manual transliteration
-variants that the legal entity checklist requires for sanctions screening are
-redundant here: the engine generates them. And a hit means nothing on its own,
+Two consequences, pulling in opposite directions. On this one control query
+the engine crossed scripts by itself, which suggests the manual transliteration
+variants add little here — but one query does not establish it, and until more
+control queries show the same, the variants are still run. And a hit means
+nothing on its own,
 because a fuzzy result set is mostly lookalikes — every hit is opened and
 checked against its identifier before it counts.
 
@@ -223,15 +226,16 @@ sanctions, term of application expired, sanctions cancelled — counted
 separately, with filters for current and non-current actions and for
 application, amendment and cancellation. A subject absent from the current list
 may still be in the register with an expired or cancelled listing. "Not
-sanctioned now" and "never sanctioned" are different answers, and only this
-register separates them.
+sanctioned now" and "never sanctioned" are different answers, and this register
+separates them in its own records.
 
 **Identifiers are carried in the record.** For a natural person: date of birth,
 citizenship, identity document number, tax number where known. For a legal
 entity: country of registration, registration number, tax number. Both carry
 the subject's name in several spellings and scripts at once, Latin, Cyrillic
-and others, as a field of the record. The manual transliteration variants
-required elsewhere are supplied here by the source.
+and others, as a field of the record. Once a hit is found, the spellings that
+manual variants would otherwise supply are in the record; a nil is still tested
+with variants.
 
 **Subject types include assets.** Legal entities, natural persons, vessels and
 aircraft.

@@ -39,8 +39,8 @@ against the primary source. Nothing unverified enters the report, in any form,
 not even flagged.
 
 **No identifiers in the prompt.** Tax numbers, company registration numbers,
-addresses, phone numbers and account identifiers do not go to an external
-service, ever. The task is reformulated impersonally: the structure, not the
+addresses, phone numbers and account identifiers of a case's subjects do not go
+to an external service, ever. The task is reformulated impersonally: the structure, not the
 data.
 
 **Names are the hard case, and the rule above used to contradict itself.** A

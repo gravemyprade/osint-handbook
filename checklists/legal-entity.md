@@ -44,9 +44,9 @@ report with both values and both dates.
 - [ ] Control without ownership: veto rights, management, de facto influence
 
 A 25 percent threshold is the common disclosure trigger in EU and Ukrainian
-law — **the Ukrainian provision is on the working list and has not been checked
-against the statute, so the figure is carried here as working knowledge, not as
-a verified norm.** Whatever the figure, it defines who must be disclosed and is
+law — **neither the EU nor the Ukrainian provision has been checked against
+the statute, so the figure is carried here as working knowledge, not as a
+verified norm.** Whatever the figure, it defines who must be disclosed and is
 not the point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
@@ -65,7 +65,7 @@ due diligence.
 - [ ] All founders
 - [ ] Ultimate beneficial owners
 - [ ] A control query in each database before treating a nil as a nil
-- [ ] Transliteration variants, where the database matches literally
+- [ ] Transliteration variants for every nil; a hit whose record carries the subject's spellings needs none
 - [ ] Every hit opened and checked against an identifier, not a name
 - [ ] Three states recorded, not two: listed, listing expired, listing cancelled
 
@@ -73,7 +73,7 @@ Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
 threshold, with aggregation, since July 2024, as a presumption that can be
-rebutted case by case. The UK test under the Russia regulations is more than
+rebutted case by case (paragraph 66). The UK test under the Russia regulations is more than
 50 percent and does not add different designated owners together unless, for
 example, they hold under a joint arrangement, so an exact half and an
 aggregated stake are where the UK finding can differ — the finding
@@ -81,9 +81,14 @@ is recorded per regime, never as one verdict. See
 [method/attribution.md](../method/attribution.md).
 
 **Transliteration is not always the analyst's job.** Some sanctions sources
-match fuzzily across scripts and carry the subject's name in several spellings
-as a field of the record; there, generating variants by hand adds nothing. What
-fuzzy matching does add is noise: a result set is mostly lookalikes, and the
+carry the subject's name in several spellings as a field of the record; there,
+once a hit is found, generating variants by hand to confirm it adds little. A
+nil is still tested with variants: without a record there are no spellings to
+rely on. Fuzzy matching on its own does not remove the need for variants: a
+search that scores names against a threshold, as OFAC's does, can still
+miss a spelling, and there the variants are the test
+([method/verification.md](../method/verification.md)). What fuzzy matching does
+add is noise: a result set is mostly lookalikes, and the
 only thing that separates the subject from them is a registration or tax
 number. The check is identifier-first in either case.
 

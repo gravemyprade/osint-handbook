@@ -30,7 +30,7 @@ Intelligence. Шкала ймовірності й розділення ймов
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Рада ЄС, документ 11623/24, 3 липня 2024 року.
 Пункт 63 задає критерій власності, яким користується
-[`method/attribution.md`](method/attribution.md); пункти 66 і 68 роблять його
+[`method/attribution.md`](method/attribution.md); пункт 66 робить його
 спростовною презумпцією. Обов'язкової сили не має.
 `data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf`
 

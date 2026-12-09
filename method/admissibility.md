@@ -46,7 +46,9 @@ are widely used in hobbyist open-source research. They are closed for compliance
 and due diligence work: the data is unlawfully obtained, its use is restricted
 under data-protection law, and most clients prohibit it outright. A finding
 sourced there cannot be cited in a commissioned report, so collecting it serves
-no purpose in this work.
+no purpose in this work. That includes checking only whether an address appears
+in a breach: in commissioned work it is not done, and in volunteer
+identification the fact of a breach may be used, never its contents.
 
 **Misrepresentation to obtain access.** Registering under false particulars to
 reach a restricted dataset, or circumventing a platform's identity verification,
@@ -92,9 +94,15 @@ original was public when it was taken, and whether the holder has since acted to
 withdraw it. Where that is unclear, the item is reported with its archive date
 and the uncertainty stated.
 
-**Interaction with the subject.** Contacting a subject under a pretext, joining
-a closed group, or any other active step is a different discipline with
-different rules. Open-source work is observation of what is already published.
+**Interaction with the subject.** Contacting a subject, under a pretext or
+otherwise, is a different discipline with different rules. Open-source work is
+observation of what is already published. Following an account, joining a
+group or reacting are not interaction in this sense and are permitted: their
+cost is that they are visible ([flow.md](flow.md)), not that they are
+inadmissible. Joining a closed group under true particulars, where an
+administrator accepts the request, is the holder's decision, not a way around a
+privacy setting. Joining under a false identity, or answering a group's
+admission questions falsely, is misrepresentation to obtain access, above.
 
 ## This standard is stricter than the practice around it
 
@@ -109,7 +117,7 @@ environment this handbook is written in, not a strawman of it.
 
 I hold the stricter standard for two reasons, and neither of them is caution.
 
-The first is that it is the only version that survives the move into paid
+The first is that it is the version that survives the move into paid
 work. In volunteer research the absence of a basis costs the researcher
 nothing. In commissioned work it costs the client, and a method that collapses
 the moment money is involved was never a method.
