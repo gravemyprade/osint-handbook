@@ -121,16 +121,19 @@ exercised by other means — through management, veto rights, or de facto
 influence. That is recorded as a risk, not as a fact of blocking.
 
 **The threshold is not the same across regimes, and they must not be merged.**
-OFAC's rule is 50 percent or more. The UK ownership limb is worded as *more
-than* 50 percent, which excludes an exact half. The EU wording and its treatment
-of control need checking against the Commission's own guidance before any figure
-from this file is relied on for an EU determination; I have not done that check,
-and a secondary source is not sufficient for a legal threshold.
+OFAC's rule is 50 percent or more, in the aggregate. The EU's is now the same:
+the Council's best-practices guidance, updated on 3 July 2024 (document
+11623/24, paragraph 63), names "the possession of 50% or more of the
+proprietary rights of an entity or having majority interest in it" and says
+that aggregated ownership "should also be taken into account". The guidance is
+not binding, and before July 2024 it read "more than 50%" — a screening record
+older than that may reflect the old test. The UK ownership limb is worded as
+*more than* 50 percent, which excludes an exact half.
 
 Practical consequence: a screening result is stated per regime, never as a
 single verdict. "Blocked under OFAC" and "not blocked under OFAC" are different
-findings from "blocked in the EU", and an exact 50 percent holding is precisely
-where they diverge.
+findings from "blocked in the EU" or "blocked in the UK", and an exact 50
+percent holding is where the UK result can diverge from the US and EU ones.
 
 ## What to record for each attribution
 

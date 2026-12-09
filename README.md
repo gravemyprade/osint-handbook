@@ -60,8 +60,8 @@ starts.
 A working method, not a finished standard. It is rewritten as my own practice
 rewrites it: a rule that failed in a case is rewritten from that case, a
 registry entry is replaced when the registry changes, and anything I have not
-actually done stays marked as not done. Every file carries the state it is in
-and the date it was checked. The text will differ from one month to the next,
+actually done stays marked as not done. Every registry entry carries the date
+it was checked, and the state of each rule is in [STATUS.md](STATUS.md). The text will differ from one month to the next,
 and in places it will contradict an earlier version of itself — the later
 version is the one that survived contact with work.
 
@@ -79,8 +79,10 @@ silently is a hole in the report.
 This repository was written with AI assistance, and the commit history shows
 it. What is mine is the method: which questions get asked, where the
 thresholds sit, what may be collected and under what basis, and the practice
-all of that came out of. The registry checks are mine, done by hand, with
-control queries and dates. The AI contributed structure, editing, the English
+all of that came out of. The registry checks are mine: the control queries
+are run by hand and dated. The AI also re-reads each source's own pages and
+documentation against my notes; where it met something I did not, such as a
+bot check, the entry says so. The AI contributed structure, editing, the English
 version, and the search for contradictions between files. The split is stated
 because [method/ai-workflow.md](method/ai-workflow.md) requires marking which
 stages used AI — a rule I write for reports, applied to this text.

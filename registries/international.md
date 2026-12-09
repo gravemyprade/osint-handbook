@@ -65,10 +65,11 @@ consolidated version.
 
 ### EU Consolidated Financial Sanctions List
 The list itself, published by the Commission as a data file, is the source;
-the EU Sanctions Map explains regimes and is not the list. The ownership and
-control wording differs from OFAC and the difference matters at exactly 50
-percent; the Commission's own guidance governs, and it has not been read
-against this file. **Not checked.**
+the EU Sanctions Map explains regimes and is not the list. The ownership
+criterion in the Council's guidance has read "50% or more" since 3 July 2024
+(document 11623/24, paragraph 63), the same test as OFAC's; before that it read
+"more than 50%" ([method/attribution.md](../method/attribution.md)). **Not
+checked.**
 
 ### OFAC — SDN and Consolidated lists
 
