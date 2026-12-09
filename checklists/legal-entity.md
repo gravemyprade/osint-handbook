@@ -69,11 +69,15 @@ due diligence.
 - [ ] Every hit opened and checked against an identifier, not a name
 - [ ] Three states recorded, not two: listed, listing expired, listing cancelled
 
-Apply the ownership rule for each regime separately. Under OFAC, an entity owned
-50 percent or more in the aggregate by blocked persons is itself treated as
-blocked, even if absent from every list. The UK and EU thresholds are worded
-differently and an exact half is where they diverge — the finding is recorded
-per regime, never as one verdict. See
+Apply the ownership rule for each regime separately. Under OFAC, an entity
+owned 50 percent or more in the aggregate by blocked persons is itself treated
+as blocked, even if absent from every list. EU guidance has used the same
+threshold, with aggregation, since July 2024, as a presumption that can be
+rebutted case by case. The UK test under the Russia regulations is more than
+50 percent and does not add different designated owners together unless, for
+example, they hold under a joint arrangement, so an exact half and an
+aggregated stake are where the UK finding can differ — the finding
+is recorded per regime, never as one verdict. See
 [method/attribution.md](../method/attribution.md).
 
 **Transliteration is not always the analyst's job.** Some sanctions sources

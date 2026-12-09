@@ -121,16 +121,30 @@ exercised by other means — through management, veto rights, or de facto
 influence. That is recorded as a risk, not as a fact of blocking.
 
 **The threshold is not the same across regimes, and they must not be merged.**
-OFAC's rule is 50 percent or more. The UK ownership limb is worded as *more
-than* 50 percent, which excludes an exact half. The EU wording and its treatment
-of control need checking against the Commission's own guidance before any figure
-from this file is relied on for an EU determination; I have not done that check,
-and a secondary source is not sufficient for a legal threshold.
+OFAC's rule is 50 percent or more, in the aggregate. The EU's is now the same:
+the Council's best-practices guidance, updated on 3 July 2024 (document
+11623/24, paragraph 63), names "the possession of 50% or more of the
+proprietary rights of an entity or having majority interest in it", and the
+aggregated ownership of the entity should "also be taken into account". In the
+EU this is a presumption that can be rebutted case by case (paragraphs 66 and
+68). The guidance is not binding, and before July 2024 it read "more than 50%"
+— a screening record older than that may reflect the old test.
+
+The UK differs in two places. Its ownership limb is worded as *more than* 50
+percent, which excludes an exact half. And under the UK's Russia regulations
+OFSI "would not aggregate different designated persons' shareholdings in a
+company, unless, for example," the persons hold them under a joint arrangement
+or one controls the other's rights (UK financial sanctions FAQ 4, page updated
+24 November 2026). Two designated owners with 30 and 25 percent make a company
+owned under OFAC and EU guidance, and not owned under the UK test — on
+ownership; evidence of control can still bring it under UK sanctions, as the
+same FAQ says.
 
 Practical consequence: a screening result is stated per regime, never as a
 single verdict. "Blocked under OFAC" and "not blocked under OFAC" are different
-findings from "blocked in the EU", and an exact 50 percent holding is precisely
-where they diverge.
+findings from "blocked in the EU" or "blocked in the UK". An exact half, and
+any stake reached only by adding different owners together, are where the UK
+result can diverge from the US and EU ones.
 
 ## What to record for each attribution
 

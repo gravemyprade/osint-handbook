@@ -25,6 +25,19 @@ Intelligence. Шкала ймовірності й розділення ймов
 практичний довідник. На рівні прийомів; межі допустимості в
 [`method/admissibility.md`](method/admissibility.md) — мої, а не його.
 
+## Санкційні правила власності
+
+**Update of the EU Best Practices for the effective implementation of
+restrictive measures** — Рада ЄС, документ 11623/24, 3 липня 2024 року.
+Пункт 63 задає критерій власності, яким користується
+[`method/attribution.md`](method/attribution.md); пункти 66 і 68 роблять його
+спростовною презумпцією. Обов'язкової сили не має.
+`data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf`
+
+**UK financial sanctions FAQs** — OFSI, Казначейство Великої Британії. FAQ 4
+про сумування часток різних санкційних осіб.
+`gov.uk/government/publications/uk-financial-sanctions-faqs`
+
 ## Документування й збереження
 
 **Berkeley Protocol on Digital Open Source Investigations** — УВКПЛ ООН і
