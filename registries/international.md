@@ -237,7 +237,7 @@ research done as a business or for clients". The commercial FAQ adds that
 the website "is free to use in your browser, but we do not offer it as a
 commercial service". The conclusion is mine: a browser search on this site
 is not a route the publisher offers for commissioned work. The only other
-source in this file with a comparable restriction is Interpol, above.
+source checked in this file with a comparable restriction is Interpol, above.
 
 **The search reads the whole record, not the name.** The control query
 `Putin` returned 1,134 results. Among the first twenty-five are people with
