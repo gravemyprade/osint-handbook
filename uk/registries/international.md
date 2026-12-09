@@ -221,20 +221,24 @@ Evaders, список за Іранським санкційним актом, �
 **Перевірено: 2026-12-09** · `opensanctions.org`
 
 **Що дає без автентифікації.** Пошук і картки записів у браузері, без
-акаунта. Сайт указує, що дані актуальні на день пошуку. Вирішальна умова —
-ліцензія: Creative Commons Attribution-NonCommercial 4.0. Сайт пише, що він
-«free for non-commercial users», а «OSINT research done as a business or for
-clients» під безкоштовний доступ не підпадає; «compliance screening is a
-commercial use even though it generates no revenue». Тож для замовленої
-роботи браузерний пошук — не той шлях доступу, який пропонує видавець. Жодне
-інше джерело, перевірене в цих файлах, не ставить такої умови на
-використання.
+акаунта. Сторінка пошуку вказує дату, на яку актуальні дані. Вирішальна
+умова — ліцензія: Creative Commons BY-NC 4.0, і сторінка пошуку пише «free
+for non-commercial users. Businesses must acquire a data license to use the
+dataset.» Сторінка про безкоштовне використання прямолінійніша: «Any use
+inside a for-profit business requires a data license», «Compliance screening
+is a commercial use even though it generates no revenue», а програма
+безкоштовних ключів не покриває «OSINT research done as a business or for
+clients». Комерційний FAQ додає, що сайт «is free to use in your browser, but
+we do not offer it as a commercial service». Висновок мій: браузерний пошук
+на цьому сайті — не той шлях, який видавець пропонує для замовленої роботи.
+Єдине інше джерело в цьому файлі з порівнянним обмеженням — Interpol, вище.
 
 **Пошук читає весь запис, а не ім'я.** Контрольний запит `Putin` повернув
 1 134 результати. Серед перших двадцяти п'яти — люди з іншими прізвищами й
 організація, названа на честь суб'єкта: збіг може бути будь-де в записі,
 зокрема в його зв'язках. Збіг означає, що слово десь трапляється, а не що
-збіглося ім'я. Сайт сам радить для скринінгу окрему функцію зіставлення. Це
+збіглося ім'я. Сторінка пошуку каже це сама: «We recommend using the /match API function
+when implementing a screening system.» Це
 механізм надлишкової видачі з порталу ГУР, у сильнішій формі.
 
 **Звідки кожен факт.** Картка показує кожен санкційний лістинг рядком:
@@ -248,7 +252,7 @@ commercial use even though it generates no revenue». Тож для замовл
 **Кількість джерел — не кількість рішень.** На контрольному записі двадцять
 п'ять джерел. Одне рішення ЄС стоїть кількома рядками — Рада, директорат
 Комісії і дві держави-члени, які передруковують список ЄС, — і національні
-рядки без дат.
+рядки без дати початку.
 
 **Градує псевдоніми.** Ім'я, псевдонім і слабкий псевдонім розведені, біля
 кожного — кількість джерел. Третє джерело в цих файлах, яке так робить, після
@@ -261,13 +265,14 @@ commercial use even though it generates no revenue». Тож для замовл
 change, last processed. Документація: «last_change marks when OpenSanctions
 discovered the change, not when the source published it». На контрольному
 записі рядок ЄС: дата початку 2022-02-25, first seen 2026-09-15 — датасет
-перезавантажували. Перенести first seen у звіт як дату внесення означало б
-помилитися на чотири роки.
+перезавантажували (це припущення). Перенести first seen у звіт як дату внесення означало б
+помилитися більш ніж на чотири роки.
 
 **Позначка, яка читається навпаки.** `Counter-sanctioned` означає внесення
 до «sanctions lists from non-democratic countries which issue their own
-sanctions designations». На контрольному записі вона стоїть біля двох
-західних політиків у таблиці зв'язків, на тому самому місці й тим самим
+sanctions designations, often including pro-democracy activists, journalists,
+and human rights proponents». На контрольному записі вона стоїть біля двох
+публічних осіб США у таблиці зв'язків, на тому самому місці й тим самим
 стилем, що й `Sanctioned`.
 
 **Держатель.** OpenSanctions Datenbanken GmbH, Берлін, за Impressum сайту.

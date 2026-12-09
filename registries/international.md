@@ -226,21 +226,26 @@ is followed to the register or document that holds it.
 **Checked: 2026-12-09** · `opensanctions.org`
 
 **What it gives without authentication.** Search and entity pages in the
-browser, with no account. The site states the data is current as of the day
-of the search. The licence is the condition that matters: Creative Commons
-Attribution-NonCommercial 4.0. The site says it is "free for non-commercial
-users" and that "OSINT research done as a business or for clients" is not
-covered by its free access; "compliance screening is a commercial use even
-though it generates no revenue". For commissioned work the browser search is
-therefore not the access route the publisher offers. No other source checked
-in these files puts a condition of this kind on use.
+browser, with no account. The search page states the date the data is
+current as of. The licence is the condition that matters: Creative Commons
+BY-NC 4.0, and the search page says "free for non-commercial users.
+Businesses must acquire a data license to use the dataset." The page on
+free use is more direct: "Any use inside a for-profit business requires a
+data license", "Compliance screening is a commercial use even though it
+generates no revenue", and the free key programme does not cover "OSINT
+research done as a business or for clients". The commercial FAQ adds that
+the website "is free to use in your browser, but we do not offer it as a
+commercial service". The conclusion is mine: a browser search on this site
+is not a route the publisher offers for commissioned work. The only other
+source in this file with a comparable restriction is Interpol, above.
 
 **The search reads the whole record, not the name.** The control query
 `Putin` returned 1,134 results. Among the first twenty-five are people with
 other surnames and an organisation named after the subject: the match can
 sit anywhere in a record, including its relationships. A hit says the word
-occurs somewhere, not that the name matched. The site itself recommends its
-separate matching function for screening. This is the redundant-results
+occurs somewhere, not that the name matched. The search page says so itself:
+"We recommend using the /match API function when implementing a screening
+system." This is the redundant-results
 mechanism from the Defence Intelligence portal, in a stronger form.
 
 **Where each fact comes from.** An entity card lists every sanctions listing
@@ -255,7 +260,7 @@ analyst's work.
 **A count of sources is not a count of decisions.** The control record shows
 twenty-five sources. One EU designation appears as several rows — the
 Council, a Commission directorate, and two member states that republish the
-EU list — and the national rows carry no dates.
+EU list — and the national rows carry no start date.
 
 **It grades aliases.** Name, alias and weak alias are kept apart, each with
 the number of sources behind it. The third source in these files to do so,
@@ -268,13 +273,15 @@ dataset carry the tag `non-official source` on the card.
 last change, last processed. The documentation: "last_change marks when
 OpenSanctions discovered the change, not when the source published it". On
 the control record the EU row reads start date 2022-02-25 and first seen
-2026-09-15 — the dataset was re-imported. Copying first seen into a report as
-the date of designation would be wrong by four years.
+2026-09-15; the likeliest reading is that the dataset was re-imported, which
+is an assumption. Copying first seen into a report as the date of
+designation would be wrong by more than four years.
 
 **A tag that reads as its opposite.** `Counter-sanctioned` marks designation
 by "sanctions lists from non-democratic countries which issue their own
-sanctions designations". On the control record it sits beside two Western
-politicians in the associations table, in the same place and style as
+sanctions designations, often including pro-democracy activists, journalists,
+and human rights proponents". On the control record it sits beside two US
+public figures in the associations table, in the same place and style as
 `Sanctioned`.
 
 **Custodian.** OpenSanctions Datenbanken GmbH, Berlin, per the site's Impressum. An aggregator: every hit is
