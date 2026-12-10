@@ -5,7 +5,9 @@ Stated because a method document that does not separate the two is a wish list.
 
 **Of twenty-five rules: sixteen in practice, five accepted, four planned.**
 
-- **In practice** — applied in real work.
+- **In practice** — applied in real work. For the commissioned track, the
+  practice so far is one test task in a hiring process (November 2026), not paid
+  work; the rules where that is the whole basis say so.
 - **Accepted** — the rule holds; the occasion to use it has not come up.
 - **Planned** — not yet in use.
 
@@ -51,14 +53,14 @@ moves here on the day it is first used, not when it is written down.
 
 | Rule | |
 |---|---|
-| Three questions before collecting: basis, sufficiency, exclusions | In practice |
+| Three questions before collecting: basis, sufficiency, exclusions | In practice — commissioned track: test task, Nov 2026 |
 | The exclusion list for commissioned work | Accepted |
 
 ## method/flow.md
 
 | Rule | |
 |---|---|
-| Two tracks and the five points where they diverge | In practice |
+| Two tracks and the five points where they diverge | In practice — identification: volunteer work; commissioned: test task, Nov 2026 |
 | Tiers ordered by how loudly a technique announces itself | In practice |
 | 2a — the subject may be looking back | In practice |
 | Changing the axis at a dead end | Planned |
@@ -71,5 +73,5 @@ moves here on the day it is first used, not when it is written down.
 |---|---|
 | The identification checklist | In practice |
 | The person checklist | In practice |
-| The legal entity checklist | In practice |
+| The legal entity checklist | In practice — commissioned track: test task, Nov 2026 |
 | The case template, with its limits and dead ends sections | Planned |

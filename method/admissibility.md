@@ -126,11 +126,14 @@ The second is that a rule which holds only while it is convenient is not a
 rule. The point of writing the boundary down is to be bound by it on the day
 it is inconvenient.
 
-**And I stand on both sides of this gap.** My own volunteer practice has used
-techniques that this list excludes. I am not describing myself as compliant
-with the standard I am writing; I am describing where the work is going, which
-is not the same as where it has been. [STATUS.md](../STATUS.md) exists so that
-the difference between the two is visible rather than implied, rule by rule.
+**Where this list applies, and where it does not.** The list binds
+commissioned work. My volunteer identification work runs on a different basis,
+has used techniques this list excludes, and this document does not set its
+boundary. I am not describing my past practice as meeting the standard written
+here; the standard is where the commissioned work goes. For the commissioned
+track, the practice behind these rules so far is one test task in a hiring
+process (November 2026), and [STATUS.md](../STATUS.md) marks the rules where
+that is the whole basis.
 
 ## What follows from this
 
