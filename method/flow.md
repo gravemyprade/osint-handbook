@@ -2,7 +2,7 @@
 
 The entry point to the method. The other files in `method/` set out individual
 rules; this one shows the order they are applied in, where the decisions are,
-and where the two kinds of work I do diverge.
+and where the two kinds of work this method covers diverge.
 
 Working lists for each track are in `checklists/`:
 [identification](../checklists/identification.md),
