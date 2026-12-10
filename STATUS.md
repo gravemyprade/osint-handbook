@@ -3,7 +3,7 @@
 Which rules in this repository have practice behind them, and which do not.
 Stated because a method document that does not separate the two is a wish list.
 
-**Of twenty-five rules: sixteen in practice, five accepted, four planned.**
+**Of twenty-five rules: sixteen in practice (two of them on a test task only), five accepted, four planned.**
 
 - **In practice** — applied in real work. For the commissioned track, the
   practice so far is one test task in a hiring process (November 2026), not paid
@@ -72,6 +72,6 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | The identification checklist | In practice |
-| The person checklist | In practice |
+| The person checklist | In practice — identification: volunteer work; commissioned: test task, Nov 2026 |
 | The legal entity checklist | In practice — commissioned track: test task, Nov 2026 |
 | The case template, with its limits and dead ends sections | Planned |

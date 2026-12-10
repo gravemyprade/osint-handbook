@@ -37,8 +37,9 @@ This list governs commissioned work: compliance, due diligence, counterparty and
 personnel screening — any task whose report may be read by a regulator, a court
 or a client's compliance function. The boundary moves with the lawful basis, and
 the three questions above settle that basis before collection starts.
-Documentation carried out on another basis is not governed by this list, and
-this repository does not set the boundary for it. Where material is intended to
+Documentation carried out on another basis is not governed by this list; for
+volunteer identification the limits are set in [flow.md](flow.md#b--identification)
+and the [identification checklist](../checklists/identification.md). Where material is intended to
 be cited in a report, the list applies.
 
 **Breach and leak data.** Aggregators of stolen credentials and personal data
@@ -127,10 +128,12 @@ rule. The point of writing the boundary down is to be bound by it on the day
 it is inconvenient.
 
 **Where this list applies, and where it does not.** The list binds
-commissioned work. My volunteer identification work runs on a different basis,
-has used techniques this list excludes, and this document does not set its
-boundary. I am not describing my past practice as meeting the standard written
-here; the standard is where the commissioned work goes. For the commissioned
+commissioned work. My volunteer identification work runs on a different basis
+and has used techniques this list excludes; its limits are set in
+[flow.md](flow.md#b--identification) and the
+[identification checklist](../checklists/identification.md), not by this list.
+I am not describing my past practice as meeting the standard written here; it
+is the standard commissioned work is held to. For the commissioned
 track, the practice behind these rules so far is one test task in a hiring
 process (November 2026), and [STATUS.md](../STATUS.md) marks the rules where
 that is the whole basis.
