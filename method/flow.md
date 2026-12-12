@@ -408,7 +408,8 @@ are stated, and stated specifically enough that the reader knows which sources
 were not reached.
 
 **Compressed first.** The number of sources swept, the depth of the digital
-trace, the breadth of the candidate set, the formality of the record.
+trace, the formality of the record. The candidate set is not narrowed to fit
+the deadline: a candidate not yet checked stays in it, marked as not checked.
 
 **What a short deadline changes in the output** is its scope, never its
 confidence. Two hours produce a narrower answer, not a less careful one. A
