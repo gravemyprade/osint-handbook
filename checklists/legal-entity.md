@@ -3,8 +3,8 @@
 A procedure. The reasoning behind it is in [method/](../method/).
 
 The order of steps is not arbitrary: each one rests on data confirmed by the
-one before. In particular, sanctions screening only makes sense after ownership
-has been unwound — otherwise what gets screened is a name, not the people
+one before. In particular, sanctions screening is complete only after ownership
+has been unwound — screening the name alone checks the company, not the people
 behind it.
 
 ---
