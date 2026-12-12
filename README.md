@@ -5,7 +5,7 @@
 A working method for open-source research and due diligence: how sources are
 verified, what each registry does and does not give, where attribution stops.
 
-Maintained by Yaroslav Hlushko — [github.com/gravemyprade](https://github.com/gravemyprade)
+Yaroslav Hlushko, cybersecurity student. I write and maintain this method: [github.com/gravemyprade](https://github.com/gravemyprade)
 
 The Ukrainian tree in [`uk/`](uk/) is a translation of this one. Where the two
 differ, the English text is the current one.
