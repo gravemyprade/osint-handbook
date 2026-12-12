@@ -54,6 +54,3 @@ something can be found. The constraint here is whether it may be collected and
 whether the result survives scrutiny — see
 [method/admissibility.md](method/admissibility.md). Technique transfers from
 such collections; permissions do not.
-
-One starting point used while compiling the tool lists in this repository:
-`ohshint.gitbook.io`.
