@@ -203,8 +203,7 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
 - search operators against indexed content
 - archives, caches and search snapshots
 - reverse image search, on a fragment of a frame rather than the whole image
-- username and pseudonym reuse across platforms; tools and their limits in
-  [registries/international.md](../registries/international.md)
+- username and pseudonym reuse across platforms
 - **username permutation.** A person rarely keeps one exact handle. The same
   name recurs with a digit added, a separator changed, one character
   substituted, a transliteration variant, or a keyboard-adjacent typo that was
