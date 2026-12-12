@@ -297,8 +297,10 @@ data; procurement and corporate records where a subject's role connects to one;
 the subject's own side's open publications, treated as a party's assertion
 rather than as fact.
 
-In both tracks this step runs early. It costs minutes, it comes from a register
-of record, and it can collapse an entire construction at once.
+In a commissioned check this step runs early. It costs minutes, it comes from a
+register of record, and it can collapse an entire construction at once. In
+identification it comes once the material has yielded a name or a code to
+search by: the input there is material, not a name or a code.
 
 **How a register's search behaves is part of the register.** Checked against
 the Ukrainian sources in [registries/ukraine.md](../registries/ukraine.md), a
