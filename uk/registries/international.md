@@ -269,8 +269,8 @@ when implementing a screening system.» Це
 **Три дати на запис, і жодна з них не дата внесення.** First seen, last
 change, last processed. FAQ: «This marks when the system discovered the
 change, not when published at source» (opensanctions.org/faq/81). На контрольному
-записі рядок ЄС: дата початку 2022-02-25, first seen 2026-09-15 — датасет
-перезавантажували (це припущення). Перенести first seen у звіт як дату внесення означало б
+записі рядок ЄС: дата початку 2022-02-25, first seen 2026-09-15 — найімовірніше,
+датасет перезавантажували; це припущення. Перенести first seen у звіт як дату внесення означало б
 помилитися більш ніж на чотири роки.
 
 **Позначка, яка читається навпаки.** `Counter-sanctioned` означає внесення
