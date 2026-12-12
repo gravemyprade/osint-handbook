@@ -8,9 +8,10 @@ sources.
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
-**State of this file:** 6 of 18 checked — fourteen sources and four aggregators. Everything below is on the working
-list. The descriptions come from working notes and general knowledge, not from
-use — they are statements of what each source is said to do, until checked.
+**State of this file:** 6 of 18 entries checked (thirteen sources and five
+aggregators in all). A checked entry carries its date and what was seen on the
+site. The others are on the working list: their descriptions come from working
+notes and general knowledge, not from use, until checked.
 
 Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
@@ -210,13 +211,6 @@ countries, never who shipped it. **Not checked.**
 Applicant names and addresses link corporate identities that share nothing
 else visible. **Not checked.**
 
-### OpenOwnership
-`openownership.org` — beneficial ownership declared under national disclosure
-regimes. Coverage follows which countries publish, so an absence says more
-about the jurisdiction than about the company. Listed as a source rather than
-an aggregator because it publishes the declarations themselves.
-**Not checked.**
-
 ---
 
 ## Aggregators
@@ -397,6 +391,16 @@ work. Which side of the line this database falls on is decided before
 collecting, per task, and this file does not decide it.
 
 **Custodian.** International Consortium of Investigative Journalists.
+
+### OpenOwnership
+`openownership.org` — beneficial ownership data compiled from national
+disclosure regimes. The Open Ownership Register, which searched it in one
+place, closed on 29 November 2024; Open Ownership says the existing data stays
+available as bulk datasets, but the notice does not say whether that data is
+still updated. Coverage follows which countries publish, so an
+absence says more about the jurisdiction than about the company. A declaration
+found here is confirmed in the national register that holds it. **Not
+checked.**
 
 ---
 
