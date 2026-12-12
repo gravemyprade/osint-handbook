@@ -58,6 +58,8 @@ carries the date as unestablished.
 - [ ] Username permutation: added digit, changed separator, substituted
       character, transliteration variant, uncorrected typo
 - [ ] Address permutation on the same principle, each form tested for existence
+      without touching the account (a platform's registration or recovery
+      form is Tier 3)
 - [ ] Whether an address is real and in use — the fact of a breach, never its
       contents
 

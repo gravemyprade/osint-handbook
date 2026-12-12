@@ -35,8 +35,13 @@ get it back.
 ## Rules
 
 **A human in the loop on every statement.** The model proposes, I verify
-against the primary source. Nothing unverified enters the report, in any form,
-not even flagged.
+against the primary source. Nothing the model produced enters the report on
+the model's word. A statement it proposed enters as an established fact only
+once I have found it in the named primary source; otherwise it stays out, or
+enters only in one of the other two states in [verification.md](verification.md),
+marked as such: as a party's assertion only once I have found who made it,
+where and when — the model is not a party; as an assumption only as my own
+reasoning, flagged.
 
 **No identifiers in the prompt.** Tax numbers, company registration numbers,
 addresses, phone numbers and account identifiers of a case's subjects do not go

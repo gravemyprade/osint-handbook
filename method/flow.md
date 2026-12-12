@@ -203,15 +203,16 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
 - search operators against indexed content
 - archives, caches and search snapshots
 - reverse image search, on a fragment of a frame rather than the whole image
-- username and pseudonym reuse across platforms; tools and their limits in
-  [registries/international.md](../registries/international.md)
+- username and pseudonym reuse across platforms
 - **username permutation.** A person rarely keeps one exact handle. The same
   name recurs with a digit added, a separator changed, one character
   substituted, a transliteration variant, or a keyboard-adjacent typo that was
   never corrected. Variants are generated and checked in turn; a hit on a
   variant is a hypothesis, not a link
 - address permutation on the same principle: the likely forms of an address
-  built from a name, each tested for existence rather than guessed at
+  built from a name, each tested for existence rather than guessed at, and
+  only by a means that does not touch the account; testing through a
+  platform's registration or recovery form is a Tier 3 step
 - whether an address is real and in use; in volunteer identification only,
   the fact of a breach, never its contents
   ([admissibility.md](admissibility.md))
@@ -298,8 +299,10 @@ data; procurement and corporate records where a subject's role connects to one;
 the subject's own side's open publications, treated as a party's assertion
 rather than as fact.
 
-In both tracks this step runs early. It costs minutes, it comes from a register
-of record, and it can collapse an entire construction at once.
+In a commissioned check this step runs early. It costs minutes, it comes from a
+register of record, and it can collapse an entire construction at once. In
+identification it comes once the material has yielded a name or a code to
+search by: the input there is material, not a name or a code.
 
 **How a register's search behaves is part of the register.** Checked against
 the Ukrainian sources in [registries/ukraine.md](../registries/ukraine.md), a
@@ -409,7 +412,8 @@ are stated, and stated specifically enough that the reader knows which sources
 were not reached.
 
 **Compressed first.** The number of sources swept, the depth of the digital
-trace, the breadth of the candidate set, the formality of the record.
+trace, the formality of the record. The candidate set is not narrowed to fit
+the deadline: a candidate not yet checked stays in it, marked as not checked.
 
 **What a short deadline changes in the output** is its scope, never its
 confidence. Two hours produce a narrower answer, not a less careful one. A

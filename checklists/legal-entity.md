@@ -3,8 +3,8 @@
 A procedure. The reasoning behind it is in [method/](../method/).
 
 The order of steps is not arbitrary: each one rests on data confirmed by the
-one before. In particular, sanctions screening only makes sense after ownership
-has been unwound — otherwise what gets screened is a name, not the people
+one before. In particular, sanctions screening is complete only after ownership
+has been unwound — screening the name alone checks the company, not the people
 behind it.
 
 ---
@@ -92,12 +92,12 @@ add is noise: a result set is mostly lookalikes, and the
 only thing that separates the subject from them is a registration or tax
 number. The check is identifier-first in either case.
 
-**"Not sanctioned" has three possible meanings.** A register of record
-distinguishes a current listing, a listing whose term has expired, and a
-listing that was cancelled. A search of the current list alone answers only
-the first, and a counterparty who was listed and is no longer is a different
-risk from one who never was. Which of the three was established is written
-down.
+**"Not sanctioned" has three possible meanings:** never listed, listed with a
+term that has since expired, and listed with the listing later cancelled. A
+register of record keeps the three apart. A search of the current list alone
+shows only that there is no current listing and cannot tell them apart, and a
+counterparty who was listed and is no longer is a different risk from one who
+never was. Which of the three was established is written down.
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 
