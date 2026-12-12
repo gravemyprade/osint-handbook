@@ -1,4 +1,6 @@
-# Status of the rules
+# Status
+
+## Methodology
 
 Which rules in this repository have practice behind them, and which do not.
 Stated because a method document that does not separate the two is a wish list.
@@ -16,7 +18,7 @@ moves here on the day it is first used, not when it is written down.
 
 ---
 
-## method/verification.md
+### method/verification.md
 
 | Rule | |
 |---|---|
@@ -26,7 +28,7 @@ moves here on the day it is first used, not when it is written down.
 | Probability and confidence stated separately | In practice |
 | Key assumptions checked before the conclusion | In practice |
 
-## method/sources.md
+### method/sources.md
 
 | Rule | |
 |---|---|
@@ -34,7 +36,7 @@ moves here on the day it is first used, not when it is written down.
 | Source assessed before the work, not to fit the conclusion | In practice |
 | A date of checking on every source reference | Planned |
 
-## method/attribution.md
+### method/attribution.md
 
 | Rule | |
 |---|---|
@@ -42,21 +44,21 @@ moves here on the day it is first used, not when it is written down.
 | The three-match rule, with its caveats | Accepted |
 | A candidate set with its size stated | In practice |
 
-## method/hypotheses.md
+### method/hypotheses.md
 
 | Rule | |
 |---|---|
 | Eliminating versions rather than confirming one | In practice |
 | The null hypothesis: coincidence, error, artefact | Accepted |
 
-## method/admissibility.md
+### method/admissibility.md
 
 | Rule | |
 |---|---|
 | Three questions before collecting: basis, sufficiency, exclusions | In practice — commissioned track: test task, Nov 2026 |
 | The exclusion list for commissioned work | Accepted |
 
-## method/flow.md
+### method/flow.md
 
 | Rule | |
 |---|---|
@@ -67,7 +69,7 @@ moves here on the day it is first used, not when it is written down.
 | The search log | Planned |
 | Recording the state, not just the fact | In practice |
 
-## checklists and template
+### checklists and template
 
 | Rule | |
 |---|---|
