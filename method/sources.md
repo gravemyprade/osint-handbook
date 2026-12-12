@@ -25,8 +25,11 @@ on the name. For a Ukrainian dataset this produces systematic false links:
 identical full names are common, and the aggregator does not warn about it — it
 shows one card.
 
-An aggregator also does not say when it last pulled the data. A record may be
-current, or it may reflect the state of two years ago.
+An aggregator does not always say when it last pulled the data, and where it
+does, the date is its own, not the register's: OpenSanctions records when its
+system saw a change, not when the source published it
+([registries/international.md](../registries/international.md)). A record may
+be current, or it may reflect the state of two years ago.
 
 ## Discrepancies
 
