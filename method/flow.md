@@ -210,7 +210,9 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   never corrected. Variants are generated and checked in turn; a hit on a
   variant is a hypothesis, not a link
 - address permutation on the same principle: the likely forms of an address
-  built from a name, each tested for existence rather than guessed at
+  built from a name, each tested for existence rather than guessed at, and
+  only by a means that does not touch the account; testing through a
+  platform's registration or recovery form is a Tier 3 step
 - whether an address is real and in use; in volunteer identification only,
   the fact of a breach, never its contents
   ([admissibility.md](admissibility.md))
