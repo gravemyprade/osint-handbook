@@ -13,7 +13,9 @@ differ, the English text is the current one.
 ## What this repository is
 
 Method, not findings. It documents the rules I work by and the procedures I
-follow, with case write-ups as they are completed.
+follow. Alongside the registries there will be a matching collection of the
+tools I use: what each gives and where its limits are; it fills in gradually.
+Case write-ups are added as they are finished.
 
 The work runs on two tracks and the method is the same for both. **Identification**
 starts from material or an account and establishes who, which unit, where or
