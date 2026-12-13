@@ -16,8 +16,10 @@ fewest contradictions against it.
 ## Procedure
 
 **1. List every hypothesis.** Including the weak-looking ones, and always the
-null one — coincidence, error, technical artefact. A hypothesis missed at this
-step will not appear later.
+null one — coincidence, error, technical artefact. Where the subject may be
+aware of the search, also that the material was placed to be found
+([flow.md](flow.md#2a--the-subject-may-be-looking-back)). A hypothesis missed
+at this step will not appear later.
 
 **2. List every piece of evidence.** Not only findings, but significant
 absences: what is not there where it should be.

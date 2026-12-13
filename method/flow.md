@@ -62,7 +62,7 @@ a profile is true at the moment it was read. Every finding carries the time it
 was captured and, where the source can disappear, an archived copy. Without
 this the report describes a world that has since moved.
 
-**Keep a running record.** Source, query, time, result — a line per request.
+**Keep a search log.** Source, query, time, result — a line per request.
 This is what turns "nothing was found" into a statement that can be checked
 rather than an assurance that has to be believed. *Not yet kept in full: my
 case notes record what was checked, along which axis, in which source, with
@@ -155,8 +155,8 @@ starts.
   information operation, or a person without rank or office whose activity
   directly supports the aggression: financing, supply, recruitment,
   organisation, propaganda with real reach. Citizenship, views or statements
-  without such activity are not a subject. Not a private individual and not
-  their life
+  without such activity are not a subject, and neither is a private individual
+  or their life
 - what specifically is to be established: who, which unit, where, when
 - what is not collected: private life, anything concerning minors; relatives,
   friends and colleagues are only a route to the subject and are not described
@@ -175,8 +175,8 @@ that supports the aggression and the connections it runs through. Private life
 and family stay out of it unless they are a channel of that activity — a
 company registered to a relative, for example. Nothing concerning minors is
 collected. The dossier goes to the project or the authorities. Such a person
-stops being a private individual through that activity, which is why the
-refusal above still holds.
+stops being a private individual through that activity, so this dossier does
+not break the refusal above.
 
 A member of the military, an official, or a person whose activity directly
 supports the aggression is named publicly only once attributed through a shared
@@ -236,7 +236,7 @@ undated is carried forward with the date stated as unestablished.
 
 *Both tracks, unevenly. A commissioned check uses Tier 1 and the reading in
 Tier 2, within the [admissibility.md](admissibility.md) list. The order by
-exposure and Tier 3 are identification only.*
+exposure, Tier 3 and the active methods after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
@@ -280,7 +280,7 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
 - posting times across a long period, as an indication of time zone and routine
 - metadata of published files, where the platform leaves it intact
 
-**Tier 3 — borderline. Identification track only, and last.**
+**Tier 3 — borderline. Identification track only.**
 
 - **what a recovery form discloses.** Account recovery screens display masked
   fragments of a linked phone number or address: the last digits, the first
@@ -301,6 +301,10 @@ In the identification track, mapping the circle around a subject is a route to
 the subject: it produces hypotheses about connections and affiliation, and the
 people in it are not described in the output or published. In a commissioned
 check it is excluded unless those people are themselves the subject.
+
+Active methods come after Tier 3, never before it, and only within a project
+with its coordinator's knowledge
+([admissibility.md](admissibility.md#two-tracks-kept-apart)).
 
 No conclusions are drawn at this step.
 
@@ -394,7 +398,7 @@ Where no identifier is published, the output is a candidate set with its size
 stated. That is an acceptable deliverable. A false attribution is not.
 
 In identification a candidate may go to the project as a lead, with its
-probability and marked unattributed
+probability, its confidence and marked unattributed
 ([attribution.md](attribution.md#in-volunteer-identification)).
 
 ## 5 · Dead ends
@@ -427,8 +431,9 @@ several.
 ## 7 · Assessment
 
 Probability on the ICD 203 scale, with reasons. Confidence stated separately,
-set by the authority of the source for that specific fact rather than by the
-number of sources. Every line marked as an established fact, a party's
+set by the authority of the source for that specific fact; where no register
+of record exists, by independent sources that agree, not by how many copies
+of a record there are. Every line marked as an established fact, a party's
 assertion, or an assumption.
 
 ---

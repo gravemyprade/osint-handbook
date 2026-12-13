@@ -5,13 +5,13 @@
 Which rules in this repository have practice behind them, and which do not.
 Stated because a method document that does not separate the two is a wish list.
 
-**Of twenty-eight rules: seventeen in practice, six accepted, five planned.**
+**Of twenty-eight rules: five in practice, eighteen accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
   direct link. Rules for identifying people are confirmed by cases in the
-  private repository: the status changes by those too, and the case itself is
-  shown on request.
+  private repository, written up as they are documented: the status changes
+  by those too.
 - **Accepted** — the rule holds; the occasion to use it has not come up.
 - **Planned** — not yet in use.
 
@@ -25,17 +25,17 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | A control query before reading a nil | In practice |
-| Two thresholds: research and attribution | In practice |
+| Two thresholds: research and attribution | Accepted |
 | The ICD 203 probability scale | Accepted |
-| Probability and confidence stated separately | In practice |
-| Key assumptions checked before the conclusion | In practice |
+| Probability and confidence stated separately | Accepted |
+| Key assumptions checked before the conclusion | Accepted |
 
 ### method/sources.md
 
 | Rule | |
 |---|---|
 | A primary source outranks an aggregator | In practice |
-| Source assessed before the work, not to fit the conclusion | In practice |
+| Source assessed before the work, not to fit the conclusion | Accepted |
 | A date of checking on every source reference | Planned |
 | Confirmations counted by origin, not by repetition | Accepted |
 | Source categories handled per track | Accepted |
@@ -47,29 +47,29 @@ moves here on the day it is first used, not when it is written down.
 |---|---|
 | No attribution without a shared identifier | Accepted |
 | The three-match rule, with its caveats | Accepted |
-| A candidate set with its size stated | In practice |
+| A candidate set with its size stated | Accepted |
 
 ### method/hypotheses.md
 
 | Rule | |
 |---|---|
-| Eliminating versions rather than confirming one | In practice |
-| The null hypothesis: coincidence, error, artefact | In practice |
+| Eliminating versions rather than confirming one | Accepted |
+| The null hypothesis: coincidence, error, artefact | Accepted |
 
 ### method/admissibility.md
 
 | Rule | |
 |---|---|
-| Three questions before collecting: basis, sufficiency, exclusions | In practice |
+| Three questions before collecting: basis, sufficiency, exclusions | Accepted |
 | The exclusion list for commissioned work | Accepted |
 
 ### method/flow.md
 
 | Rule | |
 |---|---|
-| Two tracks and the five points where they diverge | In practice |
-| Tiers ordered by how loudly a technique announces itself | In practice |
-| 2a — the subject may be looking back | In practice |
+| Two tracks and the five points where they diverge | Accepted |
+| Tiers ordered by how loudly a technique announces itself | Accepted |
+| 2a — the subject may be looking back | Accepted |
 | Changing the axis at a dead end | Planned |
 | The search log | Planned |
 | Recording the state, not just the fact | In practice |
@@ -78,7 +78,7 @@ moves here on the day it is first used, not when it is written down.
 
 | Rule | |
 |---|---|
-| The identification checklist | In practice |
+| The identification checklist | Accepted |
 | The person checklist | In practice |
 | The legal entity checklist | In practice |
 | The case template, with its limits and dead ends sections | Planned |

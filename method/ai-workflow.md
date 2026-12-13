@@ -48,7 +48,7 @@ addresses, phone numbers and account identifiers of a case's subjects do not go
 to an external service, ever. The task is reformulated impersonally: the structure, not the
 data.
 
-**Names are the hard case, and the rule above used to contradict itself.** A
+**Names are the hard case.** A
 transliteration variant of a subject's name cannot be generated without the
 name; neither can a draft report about a named entity. So the boundary is drawn
 differently for names than for identifiers:

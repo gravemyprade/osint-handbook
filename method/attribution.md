@@ -26,7 +26,10 @@ however convincing they look.
 
 An identifier is something unique by design: a tax number, a company
 registration number, a registry entry number, a case number, a confirmed email
-address, a phone number confirmed by two independent sources.
+address, a phone number confirmed by two independent sources. An identifier taken only
+from breach contents does not attribute, and two different breaches are not
+counted as independent sources
+([sources.md](sources.md#independent-confirmations)).
 
 ## The three-match rule — and why it is incomplete
 
@@ -172,7 +175,8 @@ result can diverge from the US and EU ones.
 - which identifier holds it
 - in which primary source that identifier is confirmed
 - which alternative explanations were considered, and what ruled them out
-- the confidence level, on the scale in [verification.md](verification.md)
+- the probability on the scale in [verification.md](verification.md), and the
+  confidence level
 
 An attribution without those four lines is a guess wearing a confident face.
 
@@ -181,4 +185,5 @@ An attribution without those four lines is a guess wearing a confident face.
 I do not attribute records to private individuals outside a professional
 context with a lawful purpose — compliance, due diligence, journalism,
 security. Publishing established data about a private individual falls under
-none of those.
+none of those. Volunteer identification is not an exception to this: its
+subject is not a private individual ([flow.md](flow.md#b--identification)).
