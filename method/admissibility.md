@@ -21,7 +21,9 @@ So admissibility is checked before collection, not after.
 
 **On what basis.** What makes this check lawful: a contract, a client mandate,
 a compliance obligation, a published journalistic purpose. A task without a
-stated basis is not started.
+stated basis is not started. A check of my own, with no client, has one basis:
+a training check of a legal entity in open registries. A person is checked only
+under a client mandate or within a volunteer project.
 
 **What is sufficient.** Which specific fact has to be established, and what is
 the minimum data that establishes it. Everything beyond that minimum is not

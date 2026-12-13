@@ -4,30 +4,56 @@ Write-ups following [templates/case.md](../templates/case.md).
 
 ## What may be published here
 
-**Training exercises** with a published solution.
+Training cases of five types. Each write-up states its type at the top, and a
+target made up for the exercise is marked as made up.
 
-**Anonymised structures**, where the reasoning matters and the subject does
-not.
+**Geolocation of my own photograph.** The photograph is mine and the right
+answer is known. No private individuals in the frame, no military or
+infrastructure sites.
 
-**Real work against an operation rather than a person** — a fraud scheme, a
-fake recruiter, a coordinated network — where the subject of the check is the
-operation itself. Published only when no living person can be identified from
-the write-up: no names, no photographs, no profile links, no account handles,
-no detail that narrows the set to one individual. Where an operation cannot be
-described without identifying the people behind it, it is not published here.
+**The ownership structure of a large public company.** Official registries and
+filings only.
 
-The distinction is the one the repository opens with. Documenting how a scheme
-works is not the same as compiling a dossier on a person, and the test is
-whether a reader could use the text to reach an individual.
+**A sanctioned legal entity.** From official sanctions lists and registries. A
+link found beyond them is given with its confidence level.
+
+**An audit of my own digital footprint.** The target is me. What I keep private
+is redacted, and each redaction is marked with the type of data only, for
+example "[redacted: home address]".
+
+**Ready-made training challenges.** The target was built for the exercise. The
+write-up names the platform and says whether a published solution exists.
+
+Where an ownership chain in a training case ends at a natural person, the
+write-up says so and does not name them. In the private repository everything
+is named directly.
 
 ## What is never published here
 
-Real people or companies checked under a client mandate — the output belongs to
-the client. Identification work from volunteer projects: the subjects are
-individuals, the output went to the project it was made for, and neither the
-cases nor the people are described.
+Private individuals, other than me in an audit of my own footprint. People in
+Ukraine. Missing persons. Military sites. Leaked data.
+
+Real investigations, commissioned checks and volunteer identification alike.
+
+## Real investigations
+
+Real work is written up too: anonymised structures, where the reasoning
+matters and the subject does not, and work against an operation rather than a
+person — a fraud scheme, a fake recruiter, a coordinated network. For my own
+safety these write-ups are kept in a separate private repository and shown on
+request; that is where their depth is. The method they follow is the one in
+this repository, and it is corrected here.
+
+The private repository holds my own work and volunteer work. My own checks,
+with no client, cover legal entities only. A commissioned check is there only with the client's consent: its output belongs to the
+client.
 
 ## Rules for every write-up
+
+No living person, other than me in an audit of my own footprint, can be
+identified from the text: no names, photographs, profile links or account
+handles, and no detail that narrows the set to one individual. The test is
+whether a reader could use the text to reach a particular person.
 
 The "dead ends" section is not removed. A path with no wrong turns means an
 edited text, not mastery.

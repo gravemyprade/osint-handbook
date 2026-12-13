@@ -90,8 +90,8 @@ Not collected and not recorded, regardless of technical availability:
 - home address and current location
 - anything concerning minors
 
-The result is not published, and is passed only to the client, within the
-basis.
+The result is not published. It is passed to the client within the basis, and
+shown to anyone else only with the client's consent.
 
 ## Writing it up
 
