@@ -135,10 +135,7 @@ and has used techniques this list excludes; its limits are set in
 [flow.md](flow.md#b--identification) and the
 [identification checklist](../checklists/identification.md), not by this list.
 I am not describing my past practice as meeting the standard written here; it
-is the standard commissioned work is held to. For the commissioned
-track, the practice behind these rules so far is one test task in a hiring
-process (November 2026), and [STATUS.md](../STATUS.md) marks the rules where
-that is the whole basis.
+is the standard commissioned work is held to.
 
 ## What follows from this
 
