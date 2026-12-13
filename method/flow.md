@@ -65,56 +65,9 @@ relied on needs the full record all the same; a quick lookup does not.*
 
 ## The sequence
 
-```mermaid
-flowchart TD
-    T{Which track?}
-
-    subgraph CC [Commissioned check · client's basis]
-        A1[Commissioned check] --> B1{Basis and scope<br/>settled?}
-        B1 -- no --> X1[Not taken]
-        B1 -- yes --> P1[Prepare]
-        P1 --> C1[1 · Intake:<br/>what was given]
-        C1 --> E1[3 · Records,<br/>early]
-        E1 --> D1[2 · Discovery, within<br/>the admissibility list]
-        D1 --> H1{4 · Does it attach<br/>to the subject?}
-        H1 -- identifier, or improbable<br/>convergence --> I1[Attribution]
-        H1 -- name only --> J1[Candidate set,<br/>size stated]
-        J1 --> F1{5 · Another axis<br/>available?}
-        F1 -- yes --> G1[Change the axis,<br/>record the line tried]
-        G1 -- back to steps 1–3 --> C1
-        F1 -- no --> K1
-        I1 --> K1{More than one<br/>explanation?}
-        K1 -- yes --> L1[6 · Eliminate versions,<br/>don't confirm one]
-        K1 -- no --> M1[7 · Probability and<br/>confidence, separately]
-        L1 --> M1
-        M1 --> O1[Report to the client,<br/>within the basis]
-    end
-
-    subgraph ID [Identification · volunteer project]
-        A2[Identification] --> B2{Subject and restraint<br/>settled?}
-        B2 -- no --> X2[Not taken]
-        B2 -- yes --> P2[Prepare]
-        P2 --> C2[1 · Intake:<br/>verify the material itself]
-        C2 --> D2[2 · Discovery,<br/>quiet techniques first]
-        R2[[2a · The subject may be<br/>looking back:<br/>order by exposure]] -.-> D2
-        D2 --> E2[3 · Records, once the material<br/>yields a name or a code]
-        E2 --> H2{4 · Does it attach<br/>to the subject?}
-        H2 -- identifier, or improbable<br/>convergence --> I2[Attribution]
-        H2 -- name or likeness only --> J2[Candidate set,<br/>size stated]
-        J2 --> F2{5 · Another axis<br/>available?}
-        F2 -- yes --> G2[Change the axis,<br/>record the line tried]
-        G2 -- back to steps 1–3 --> C2
-        F2 -- no --> K2
-        I2 --> K2{More than one<br/>explanation?}
-        K2 -- yes --> L2[6 · Eliminate versions,<br/>don't confirm one]
-        K2 -- no --> M2[7 · Probability and<br/>confidence, separately]
-        L2 --> M2
-        M2 --> O2[Identification dossier,<br/>to the project]
-    end
-
-    T -- name or code --> A1
-    T -- material or account --> A2
-```
+Each track has its own diagram, at the start of its section:
+[A · Commissioned check](#a--commissioned-check) and
+[B · Identification](#b--identification).
 
 Stopping is not failure, and it is not silence. Every stop produces an output
 whose extent is stated.
@@ -135,6 +88,27 @@ flowchart LR
 
 ## A · Commissioned check
 
+```mermaid
+flowchart TD
+    A1([A · Commissioned check]) --> B1{Basis and scope<br/>settled?}
+    B1 -- no --> X1[Not taken]
+    B1 -- yes --> P1[Prepare]
+    P1 --> C1[1 · Intake: what was given]
+    C1 --> E1[3 · Records and registries, early]
+    E1 --> D1[2 · Discovery within<br/>the admissibility list]
+    D1 --> H1{4 · Does it attach<br/>to the subject?}
+    H1 -- identifier, or<br/>improbable convergence --> I1[Attribution]
+    H1 -- name only --> J1[Candidate set]
+    J1 --> F1{5 · Another axis?}
+    F1 -- yes, change the axis --> C1
+    F1 -- no --> K1
+    I1 --> K1{More than one<br/>explanation?}
+    K1 -- yes --> L1[6 · Eliminate versions]
+    K1 -- no --> M1[7 · Probability and<br/>confidence]
+    L1 --> M1
+    M1 --> O1([Report to the client])
+```
+
 Establishes whether the task is taken at all.
 
 - on what basis this work is lawful
@@ -150,6 +124,27 @@ The boundary is set by the basis, not by the client's wishes. A client may state
 wider limits than they are entitled to.
 
 ## B · Identification
+
+```mermaid
+flowchart TD
+    A2([B · Identification]) --> B2{Subject and restraint<br/>settled?}
+    B2 -- no --> X2[Not taken]
+    B2 -- yes --> P2[Prepare]
+    P2 --> C2[1 · Intake:<br/>verify the material itself]
+    C2 --> D2[2 · Discovery, quiet techniques first<br/>2a · order by exposure]
+    D2 --> E2[3 · Records and registries, once<br/>the material yields a name or a code]
+    E2 --> H2{4 · Does it attach<br/>to the subject?}
+    H2 -- identifier --> I2[Attribution]
+    H2 -- name or likeness only --> J2[Candidate or set]
+    J2 --> F2{5 · Another axis?}
+    F2 -- yes, change the axis --> C2
+    F2 -- no --> K2
+    I2 --> K2{More than one<br/>explanation?}
+    K2 -- yes --> L2[6 · Eliminate versions]
+    K2 -- no --> M2[7 · Probability and<br/>confidence]
+    L2 --> M2
+    M2 --> O2([Dossier for the project])
+```
 
 There is no client and no mandate. What makes the work legitimate is its
 subject and its restraint, and both have to be settled before collection
