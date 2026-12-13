@@ -144,9 +144,8 @@ list above binds it without exception, and nothing obtained outside that list
 is cited in a commissioned report.
 
 Volunteer identification is a separate track with an approach of its own, which
-follows how the investigation develops. It has used techniques this list
-excludes. Within a volunteer project, and with the knowledge of the project's
-coordinator, it may use active methods — only against the adversary's military
+follows how the investigation develops. Within a volunteer project, and with
+the knowledge of the project's coordinator, it may use active methods — only against the adversary's military
 personnel, officials or participants in its operations, never against
 civilians or anyone in Ukraine. Its limits are set in
 [flow.md](flow.md#b--identification), in the
