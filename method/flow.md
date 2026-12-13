@@ -21,9 +21,9 @@ track only.
 
 |  | Identification | Commissioned check |
 |---|---|---|
-| **Where the task comes from** | Own initiative, documentation of aggression | Client mandate, compliance obligation, contract |
+| **Where the task comes from** | Own initiative or a volunteer project, documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
-| **Admissible sources** | Open sources and public archives, including archived content of accounts later closed, with the provenance limitation stated | The [admissibility.md](admissibility.md) list applies: no breach data, no withdrawn archives, no misrepresentation, no interaction with the subject |
+| **Admissible sources** | Open sources and public archives, including archived content of accounts later closed, with the provenance limitation stated; leak contents only to cross-check; active methods only within a project ([admissibility.md](admissibility.md#two-tracks-kept-apart)) | The [admissibility.md](admissibility.md) list applies: no breach data, no withdrawn archives, no misrepresentation, no interaction with the subject |
 | **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for | The client, within the basis |
 
@@ -135,13 +135,21 @@ starts.
 - the subject is a person's conduct in an armed aggression, or an actor in an
   information operation — not a private individual and not their life
 - what specifically is to be established: who, which unit, where, when
-- what is not collected: family, private life, anyone around the subject who is
-  not themselves the subject, anything concerning minors
+- what is not collected: private life, anything concerning minors; relatives,
+  friends and colleagues are only a route to the subject and are not described
+  in the output or published
 - where the output goes, and what happens to it afterwards
+- whether active methods may be needed, and if so which project, with its
+  coordinator's knowledge, and the limits set for it
 
 **Refused:** a request that is personal dislike wearing a public purpose. A
 subject who is a private individual. Any task whose output would be published
-as a dossier on a person.
+as a dossier on a private individual.
+
+A member of the military or an official is named publicly only with the
+attribution threshold met, at high confidence and with two independent
+confirmations, and preferably after the material has gone to the project or
+the authorities.
 
 ## Preparation
 
@@ -214,8 +222,8 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   only by a means that does not touch the account; testing through a
   platform's registration or recovery form is a Tier 3 step
 - whether an address is real and in use; in volunteer identification only,
-  the fact of a breach, never its contents
-  ([admissibility.md](admissibility.md))
+  the fact of a breach, and its contents only to cross-check a lead found
+  elsewhere ([admissibility.md](admissibility.md))
 
 **Tier 2 — reading the subject's own surface, leaving a minimal trace.**
 
@@ -248,10 +256,10 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   requested — and I do not currently establish that per service before using
   the technique. Listed under [Not yet in this method](#not-yet-in-this-method).
 
-In the identification track, mapping the circle around a subject is part of the
-work and produces hypotheses about connections and affiliation. In a
-commissioned check it is excluded unless those people are themselves the
-subject.
+In the identification track, mapping the circle around a subject is a route to
+the subject: it produces hypotheses about connections and affiliation, and the
+people in it are not described in the output or published. In a commissioned
+check it is excluded unless those people are themselves the subject.
 
 No conclusions are drawn at this step.
 
@@ -271,7 +279,8 @@ a person who is now performing.
 following, joining, reacting; a recovery form that notifies; repeated access
 from one address or one browser fingerprint; a question asked in a group the
 subject watches. None of these is an interaction in the sense
-[admissibility.md](admissibility.md) excludes, and all of them are visible.
+[admissibility.md](admissibility.md) excludes, and all of them are visible. A
+question in a group never says who is being looked for.
 
 **A fixed procedure is itself a signature.** A sequence run the same way every
 time is recognisable to anyone who has seen it once, and this method is
@@ -394,7 +403,9 @@ reasoning, not only the conclusion. Each step from the material to the person is
 reproducible from the record, because the reader of such a dossier has to be
 able to take it apart.
 
-Nothing is published. The output goes to the project it was made for.
+The output goes to the project it was made for. Nothing about a private
+individual is published; a member of the military or an official is named
+publicly only under the rule in [B · Identification](#b--identification).
 
 An absence of findings is a result in both tracks, when the extent of the search
 is stated.

@@ -20,9 +20,11 @@ is looked for.
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the output goes, and what happens to it afterwards
+- [ ] If active methods may be needed: which project, whether its coordinator
+      knows, the limits set for it
 
 A task that is personal dislike wearing a public purpose is not taken. Neither
-is one whose output would be published as a dossier on a person.
+is one whose output would be published as a dossier on a private individual.
 
 ## Preparation
 
@@ -60,8 +62,9 @@ carries the date as unestablished.
 - [ ] Address permutation on the same principle, each form tested for existence
       without touching the account (a platform's registration or recovery
       form is Tier 3)
-- [ ] Whether an address is real and in use — the fact of a breach, never its
-      contents
+- [ ] Whether an address is real and in use — the fact of a breach; its
+      contents only to cross-check a lead found elsewhere, with a confidence
+      label of their own
 
 Every hit here is a hypothesis. None of it is a link yet.
 
@@ -118,5 +121,11 @@ collected afterwards describes the reaction.
 - [ ] Dead ends recorded: which line, which sources, what would reopen it
 - [ ] Limitations as a section of its own
 - [ ] Which stages used AI
+- [ ] Anyone to be named publicly is a member of the military or an official:
+      attribution threshold met, high confidence, two independent
+      confirmations, handed to the project or the authorities first where
+      possible
 
-Nothing is published. The output goes to the project it was made for.
+The output goes to the project it was made for. Nothing about a private
+individual is published; public naming follows the rule in
+[method/flow.md](../method/flow.md#b--identification).

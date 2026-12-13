@@ -17,13 +17,16 @@ follow. Alongside the registries there will be a matching collection of the
 tools I use: what each gives and where its limits are; it fills in gradually.
 Case write-ups are added as they are finished.
 
-The work runs on two tracks and the method is the same for both. **Identification**
-starts from material or an account and establishes who, which unit, where or
-when; it is volunteer work, on my own initiative. **A commissioned check** starts
-from a name or a registration code and answers a client's question under a
-stated basis. What differs between them is operational — where the task comes
-from, what may be collected, what the output is — and
-[method/flow.md](method/flow.md) sets out exactly where they diverge.
+The work runs on two tracks, and I keep them apart: the analytical method is
+the same for both, the rules of collection are not. **Identification** starts
+from material or an account and establishes who, which unit, where or when; it
+is volunteer work, on my own initiative, and its approach follows how the
+investigation develops. **A commissioned check** — compliance, due diligence,
+reporting for a client — starts from a name or a registration code and answers
+a client's question under a stated basis, by lawful means only and only about
+the subject of the task. [method/flow.md](method/flow.md) sets out where the
+two diverge, and [method/admissibility.md](method/admissibility.md#two-tracks-kept-apart)
+where the line between them runs.
 
 ## What is not here
 
@@ -54,9 +57,10 @@ to a person is a worse failure than finding nothing.
 Every report carries its own limits: which registries were closed, which data was
 paid, which sources were not worked.
 
-**The boundary moves with the lawful basis.** What may be collected is decided
-by what makes the task lawful, not by what is technically reachable or by what
-the person asking would like. The same technique can be admissible in one
+**The boundary moves with the basis.** What may be collected is decided by the
+basis of the task — the lawful basis in commissioned work, the project and its
+recorded limits in volunteer identification — not by what is technically
+reachable or by what the person asking would like. The same technique can be admissible in one
 context and excluded in another, and the context is settled before collection
 starts.
 

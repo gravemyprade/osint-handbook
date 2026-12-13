@@ -20,8 +20,12 @@ So admissibility is checked before collection, not after.
 ## Three questions before collecting
 
 **On what basis.** What makes this check lawful: a contract, a client mandate,
-a compliance obligation, a published journalistic purpose. A task without a
-stated basis is not started. A check of my own, with no client, has one basis:
+a compliance obligation, a published journalistic purpose. Volunteer
+identification has a basis of another kind: the volunteer project the work is
+done for. It does not make the work a commissioned check, and the list below
+does not govern it; that track's limits are set
+[separately](#two-tracks-kept-apart). A task without a stated basis is not
+started. A check of my own, with no client, has one basis:
 a training check of a legal entity in open registries. A person is checked only
 under a client mandate or within a volunteer project.
 
@@ -50,8 +54,10 @@ and due diligence work: the data is unlawfully obtained, its use is restricted
 under data-protection law, and most clients prohibit it outright. A finding
 sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
-in a breach: in commissioned work it is not done, and in volunteer
-identification the fact of a breach may be used, never its contents.
+in a breach: in commissioned work it is not done. In volunteer identification
+the fact of a breach may be used, and its contents only to cross-check a lead
+found elsewhere, with a confidence label of their own; nothing is broken into
+or bought.
 
 **Misrepresentation to obtain access.** Registering under false particulars to
 reach a restricted dataset, or circumventing a platform's identity verification,
@@ -118,22 +124,35 @@ can be reached, it is taken, and it goes into the dossier. Questions of basis,
 proportionality and admissible origin are asked rarely. That is the
 environment this handbook is written in, not a strawman of it.
 
-I hold the stricter standard for two reasons, and neither of them is caution.
+I hold commissioned work to the stricter standard for two reasons, and neither
+of them is caution.
 
 The first is that it is the version that survives the move into paid
-work. In volunteer research the absence of a basis costs the researcher
-nothing. In commissioned work it costs the client, and a method that collapses
+work. In volunteer research the absence of a client's basis costs the
+researcher nothing. In commissioned work it costs the client, and a method that collapses
 the moment money is involved was never a method.
 
 The second is that a rule which holds only while it is convenient is not a
 rule. The point of writing the boundary down is to be bound by it on the day
 it is inconvenient.
 
-**Where this list applies, and where it does not.** The list binds
-commissioned work. My volunteer identification work runs on a different basis
-and has used techniques this list excludes; its limits are set in
-[flow.md](flow.md#b--identification) and the
-[identification checklist](../checklists/identification.md), not by this list.
+## Two tracks, kept apart
+
+Commissioned work — compliance, due diligence, reporting for a client — uses
+lawful means only and collects only what concerns the subject of the task. The
+list above binds it without exception, and nothing obtained outside that list
+is cited in a commissioned report.
+
+Volunteer identification is a separate track with an approach of its own, which
+follows how the investigation develops. It has used techniques this list
+excludes. Within a volunteer project, and with the knowledge of the project's
+coordinator, it may use active methods — only against the adversary's military
+personnel, officials or participants in its operations, never against
+civilians or anyone in Ukraine. Its limits are set in
+[flow.md](flow.md#b--identification), in the
+[identification checklist](../checklists/identification.md) and for each
+project, not by this list.
+
 I am not describing my past practice as meeting the standard written here; it
 is the standard commissioned work is held to.
 
