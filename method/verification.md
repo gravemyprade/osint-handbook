@@ -1,5 +1,9 @@
 # Verification
 
+These rules apply in both tracks. Where the text says *report*, it means the
+[commissioned report](flow.md#commissioned-report) and the
+[identification dossier](flow.md#identification-dossier) alike.
+
 ## The control query
 
 A nil result means nothing until the query itself is shown to work.
@@ -15,7 +19,10 @@ date filter cuts off the period; the service is down and answers with an empty
 result set instead of an error.
 
 The control query goes into the report together with its result. Without it, the
-line "does not appear on sanctions lists" carries no weight.
+line "does not appear on sanctions lists" carries no weight. In the case notes it
+is recorded even where individual queries are not
+([flow.md](flow.md#rules-that-run-throughout)), and a nil whose control query was
+not recorded counts as untested.
 
 **What the control query does not establish.** It tests the service, not the
 query string. A database with fuzzy name matching — OFAC's search is the obvious
@@ -59,7 +66,7 @@ Confidence follows the authority of the source for *that specific fact*, not
 the number of sources.
 
 **High** — the fact comes from the register of record for it, or from several
-independent sources that agree. A single extract from the state company
+[independent](sources.md#independent-confirmations) sources that agree. A single extract from the state company
 register is high confidence for the fact of registration: that register is
 where the fact lives, and a second source could only copy it.
 
@@ -73,6 +80,12 @@ conclusion resting mostly on reasoning rather than data.
 Independence matters where no register of record exists. Where one does,
 counting sources measures how widely a record has been copied, not how true it
 is.
+
+**Breach contents.** In volunteer identification the contents of a breach are
+used only to cross-check a lead found elsewhere
+([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
+A claim resting on them carries low confidence at most and is marked with that
+origin. A breach does not confirm anything on its own.
 
 "Very likely, low confidence" is a valid position: the logic points one way but
 there is little underneath it. Being able to write that sentence matters.
@@ -92,13 +105,17 @@ Blurring these three is the most common failure in analytic writing. A text
 where the line between what is established and what someone said is invisible
 cannot be checked, and therefore has no value.
 
-## Two confidence thresholds
+## Two thresholds
 
 The threshold follows the cost of being wrong, not convenience.
 
 **Research threshold.** When the goal is to understand the picture, a weight of
-indicators works. Several weak matches together give a working version to move
-forward with.
+indicators works. Three independent and non-generic matches give a working
+version to move forward with. What it produces is a candidate or a candidate
+set, not an attribution: each candidate carries a probability on the scale
+above with its reasons, a confidence level of its own, and the mark
+*unattributed*. Further matches raise the probability of a candidate and do not
+attribute it ([attribution.md](attribution.md#when-the-identifier-is-not-published)).
 
 **Attribution threshold.** When the output is a link between a specific record
 and a specific person, a weight of indicators is not enough. A shared identifier

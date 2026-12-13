@@ -31,7 +31,8 @@ address, a phone number confirmed by two independent sources.
 ## The three-match rule — and why it is incomplete
 
 A common working rule: three independent matching attributes give a workable
-attribution. It holds, with two caveats.
+attribution. Here they give a working version, not an attribution, and only
+with two caveats.
 
 The attributes must be **independent**. City, region and postcode are one
 attribute written three times.

@@ -35,7 +35,7 @@ track only.
 | **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for | The client, within the basis |
 
-Shared across both: the source hierarchy, the two confidence thresholds,
+Shared across both: the source hierarchy, the two thresholds,
 competing hypotheses, the three states of a statement, the limitations section,
 and the three rules below.
 
