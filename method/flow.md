@@ -56,9 +56,10 @@ this the report describes a world that has since moved.
 
 **Keep a running record.** Source, query, time, result — a line per request.
 This is what turns "nothing was found" into a statement that can be checked
-rather than an assurance that has to be believed. *Being introduced case by
-case rather than applied throughout: a quick lookup does not need the same
-apparatus as a check whose conclusions will be relied on.*
+rather than an assurance that has to be believed. *Not yet kept in full: my
+case notes record what was checked, along which axis, in which source, with
+what result and date, but not each query separately. A check whose conclusions will be
+relied on needs the full record all the same; a quick lookup does not.*
 
 ---
 
@@ -66,31 +67,53 @@ apparatus as a check whose conclusions will be relied on.*
 
 ```mermaid
 flowchart TD
-    A1[Identification:<br/>material or account] --> B1{Subject and restraint<br/>settled?}
-    A2[Commissioned check:<br/>name or code] --> B2{Basis and scope<br/>settled?}
-    B1 -- no --> X[Not taken]
-    B2 -- no --> X
-    B1 -- yes --> P[Prepare]
-    B2 -- yes --> P
-    P --> C[1 · Intake:<br/>what was given,<br/>verify the material itself]
-    C --> D[2 · Discovery,<br/>quiet techniques first]
-    R[[2a · The subject may be<br/>looking back:<br/>order by exposure]] -.-> D
-    D --> E[3 · Records<br/>and registries]
-    E --> H{4 · Does it attach<br/>to the subject?}
-    H -- identifier, or improbable<br/>convergence --> I[Attribution]
-    H -- name or likeness only --> J[Candidate set,<br/>size stated]
-    J --> F{5 · Another axis<br/>available?}
-    F -- yes --> G[Change the axis,<br/>record the line tried]
-    G --> C
-    G --> D
-    G --> E
-    F -- no --> K
-    I --> K{More than one<br/>explanation?}
-    K -- yes --> L[6 · Eliminate versions,<br/>don't confirm one]
-    K -- no --> M[7 · Probability and<br/>confidence, separately]
-    L --> M
-    M --> O1[Commissioned report]
-    M --> O2[Identification dossier]
+    T{Which track?}
+
+    subgraph CC [Commissioned check · client's basis]
+        A1[Commissioned check] --> B1{Basis and scope<br/>settled?}
+        B1 -- no --> X1[Not taken]
+        B1 -- yes --> P1[Prepare]
+        P1 --> C1[1 · Intake:<br/>what was given]
+        C1 --> E1[3 · Records,<br/>early]
+        E1 --> D1[2 · Discovery, within<br/>the admissibility list]
+        D1 --> H1{4 · Does it attach<br/>to the subject?}
+        H1 -- identifier, or improbable<br/>convergence --> I1[Attribution]
+        H1 -- name only --> J1[Candidate set,<br/>size stated]
+        J1 --> F1{5 · Another axis<br/>available?}
+        F1 -- yes --> G1[Change the axis,<br/>record the line tried]
+        G1 -- back to steps 1–3 --> C1
+        F1 -- no --> K1
+        I1 --> K1{More than one<br/>explanation?}
+        K1 -- yes --> L1[6 · Eliminate versions,<br/>don't confirm one]
+        K1 -- no --> M1[7 · Probability and<br/>confidence, separately]
+        L1 --> M1
+        M1 --> O1[Report to the client,<br/>within the basis]
+    end
+
+    subgraph ID [Identification · volunteer project]
+        A2[Identification] --> B2{Subject and restraint<br/>settled?}
+        B2 -- no --> X2[Not taken]
+        B2 -- yes --> P2[Prepare]
+        P2 --> C2[1 · Intake:<br/>verify the material itself]
+        C2 --> D2[2 · Discovery,<br/>quiet techniques first]
+        R2[[2a · The subject may be<br/>looking back:<br/>order by exposure]] -.-> D2
+        D2 --> E2[3 · Records, once the material<br/>yields a name or a code]
+        E2 --> H2{4 · Does it attach<br/>to the subject?}
+        H2 -- identifier, or improbable<br/>convergence --> I2[Attribution]
+        H2 -- name or likeness only --> J2[Candidate set,<br/>size stated]
+        J2 --> F2{5 · Another axis<br/>available?}
+        F2 -- yes --> G2[Change the axis,<br/>record the line tried]
+        G2 -- back to steps 1–3 --> C2
+        F2 -- no --> K2
+        I2 --> K2{More than one<br/>explanation?}
+        K2 -- yes --> L2[6 · Eliminate versions,<br/>don't confirm one]
+        K2 -- no --> M2[7 · Probability and<br/>confidence, separately]
+        L2 --> M2
+        M2 --> O2[Identification dossier,<br/>to the project]
+    end
+
+    T -- name or code --> A1
+    T -- material or account --> A2
 ```
 
 Stopping is not failure, and it is not silence. Every stop produces an output
@@ -132,12 +155,17 @@ There is no client and no mandate. What makes the work legitimate is its
 subject and its restraint, and both have to be settled before collection
 starts.
 
-- the subject is a person's conduct in an armed aggression, or an actor in an
-  information operation — not a private individual and not their life
+- the subject is a person's conduct in an armed aggression, an actor in an
+  information operation, or a person without rank or office whose activity
+  directly supports the aggression: financing, supply, recruitment,
+  organisation, propaganda with real reach. Citizenship, views or statements
+  without such activity are not a subject. Not a private individual and not
+  their life
 - what specifically is to be established: who, which unit, where, when
 - what is not collected: private life, anything concerning minors; relatives,
   friends and colleagues are only a route to the subject and are not described
-  in the output or published
+  in the output or published, unless one of them is the channel of the
+  activity itself, as below
 - where the output goes, and what happens to it afterwards
 - whether active methods may be needed, and if so which project, with its
   coordinator's knowledge, and the limits set for it
@@ -146,8 +174,17 @@ starts.
 subject who is a private individual. Any task whose output would be published
 as a dossier on a private individual.
 
-A member of the military or an official is named publicly only with the
-attribution threshold met, at high confidence and with two independent
+**For a person without rank or office,** the dossier describes the activity
+that supports the aggression and the connections it runs through. Private life
+and family stay out of it unless they are a channel of that activity — a
+company registered to a relative, for example. Nothing concerning minors is
+collected. The dossier goes to the project or the authorities. Such a person
+stops being a private individual through that activity, which is why the
+refusal above still holds.
+
+A member of the military, an official, or a person whose activity directly
+supports the aggression is named publicly only once attributed through a shared
+identifier, at high confidence and with two independent
 confirmations, and preferably after the material has gone to the project or
 the authorities.
 
@@ -352,6 +389,10 @@ facial likeness is not an identifier either.
 Where no identifier is published, the output is a candidate set with its size
 stated. That is an acceptable deliverable. A false attribution is not.
 
+In identification a candidate may go to the project as a lead, with its
+probability and marked unattributed
+([attribution.md](attribution.md#in-volunteer-identification)).
+
 ## 5 · Dead ends
 
 Reached from the step above, and that is where most dead ends appear: the
@@ -400,12 +441,13 @@ of the research as a section of its own. AI involvement disclosed.
 
 The same evidentiary discipline, and one addition: what is handed over is the
 reasoning, not only the conclusion. Each step from the material to the person is
-reproducible from the record, because the reader of such a dossier has to be
+reproducible from the case notes, because the reader of such a dossier has to be
 able to take it apart.
 
 The output goes to the project it was made for. Nothing about a private
-individual is published; a member of the military or an official is named
-publicly only under the rule in [B · Identification](#b--identification).
+individual is published; a member of the military, an official or a person
+whose activity directly supports the aggression is named publicly only under
+the rule in [B · Identification](#b--identification).
 
 An absence of findings is a result in both tracks, when the extent of the search
 is stated.

@@ -71,6 +71,25 @@ Where none of this is available, the output is a candidate set and a stated
 limit, not a name. That is an acceptable deliverable. A false attribution is
 not.
 
+## In volunteer identification
+
+The rule holds in both tracks. What the volunteer track changes is what may be
+done with a candidate before it is attributed.
+
+A match on name, city and year of birth makes a candidate, not an attribution.
+The candidate carries a probability from the scale in
+[verification.md](verification.md), with its reasons, and a confidence level of
+its own. The probability follows how common the name is where it was found:
+the same three matches mean less in a large city than in a small one.
+
+That is enough to keep working the line, or to hand the candidate to the
+project as a lead. Either way it stays marked unattributed.
+
+A member of the military, an official or a person whose activity directly
+supports the aggression is named publicly only after attribution through a
+shared identifier. Convergence of attributes, described
+above, is not enough for that.
+
 ## Sole proprietors: the multiplicity check
 
 A worked example of a formal match being broken by a structural check.

@@ -145,9 +145,12 @@ is cited in a commissioned report.
 
 Volunteer identification is a separate track with an approach of its own, which
 follows how the investigation develops. Within a volunteer project, and with
-the knowledge of the project's coordinator, it may use active methods — only against the adversary's military
-personnel, officials or participants in its operations, never against
-civilians or anyone in Ukraine. Its limits are set in
+the knowledge of the project's coordinator, it may use active methods — only
+against the adversary's military personnel, officials, participants in its
+operations, or a person without rank or office whose activity directly
+supports the aggression: financing, supply, recruitment, organisation,
+propaganda with real reach. Never on the strength of citizenship or views
+alone, never against other civilians or anyone in Ukraine. Its limits are set in
 [flow.md](flow.md#b--identification), in the
 [identification checklist](../checklists/identification.md) and for each
 project, not by this list.

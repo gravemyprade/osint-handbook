@@ -15,8 +15,10 @@ is looked for.
 
 ## Before starting: subject and restraint
 
-- [ ] The subject is conduct in an armed aggression, or an actor in an
-      information operation — not a private individual
+- [ ] The subject is conduct in an armed aggression, an actor in an
+      information operation, or a person without rank or office whose activity
+      directly supports the aggression — not a private individual, and not
+      citizenship or views alone
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the output goes, and what happens to it afterwards
@@ -32,7 +34,8 @@ is one whose output would be published as a dossier on a private individual.
       proxy, no reuse from another case, no connection to personal accounts
 - [ ] The question broken into sub-questions, each with the sources where its
       answer could be
-- [ ] A record started: source, query, time, result
+- [ ] Case notes started: what was checked, along which axis, in which source,
+      with what result and date
 
 ## 1. The material itself
 
@@ -104,6 +107,8 @@ collected afterwards describes the reaction.
       year of birth, nor all three together
 - [ ] Where no identifier exists, the output is a candidate set with its size
       stated
+- [ ] A candidate goes to the project only as a lead: probability with its
+      reasons, confidence, marked unattributed
 
 ## 7. Versions
 
@@ -117,12 +122,13 @@ collected afterwards describes the reaction.
 
 - [ ] Each statement marked as fact, a party's assertion, or assumption
 - [ ] Probability and confidence separately, per claim
-- [ ] The route from material to person reproducible from the record
+- [ ] The route from material to person reproducible from the case notes
 - [ ] Dead ends recorded: which line, which sources, what would reopen it
 - [ ] Limitations as a section of its own
 - [ ] Which stages used AI
-- [ ] Anyone to be named publicly is a member of the military or an official:
-      attribution threshold met, high confidence, two independent
+- [ ] Anyone to be named publicly is a member of the military, an official or
+      a person whose activity directly supports the aggression:
+      attributed through a shared identifier, high confidence, two independent
       confirmations, handed to the project or the authorities first where
       possible
 
