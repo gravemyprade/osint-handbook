@@ -10,6 +10,14 @@ Working lists for each track are in `checklists/`:
 [legal entity](../checklists/legal-entity.md). This page is the reasoning
 behind their order; they are what gets ticked off during a case.
 
+**How to read this page.** The rules that run throughout and steps 4–7 apply to
+both tracks. For commissioned work — compliance, due diligence — read
+[A](#a--commissioned-check), steps 1–3 without the parts marked
+*identification only*, and the [commissioned report](#commissioned-report).
+For volunteer identification, read [B](#b--identification), every step
+including [2a](#2a--the-subject-may-be-looking-back), and the
+[identification dossier](#identification-dossier).
+
 ---
 
 ## One method, two contexts
@@ -65,22 +73,15 @@ relied on needs the full record all the same; a quick lookup does not.*
 
 ## The sequence
 
-Each track has its own diagram, at the start of its section:
-[A · Commissioned check](#a--commissioned-check) and
-[B · Identification](#b--identification).
-
-Stopping is not failure, and it is not silence. Every stop produces an output
-whose extent is stated.
-
-```mermaid
-flowchart LR
-    S1[The question is answered] --> Z
-    S2[What is needed next is an identifier<br/>open sources do not publish] --> Z
-    S3[Every axis has been tried<br/>and recorded] --> Z
-    S4[The next step would fall outside<br/>admissible collection] --> Z
-    S5[The agreed time is spent] --> Z
-    Z{{Stop}} --> V[Output, with the extent<br/>of the search stated]
-```
+The work runs in seven steps. Intake (1), discovery from the trace (2) and
+records and registries (3) come first; the track decides whether registries
+come early or wait for the material to yield a name. At the decision point (4)
+the material either attaches to the subject or stays a candidate. A dead end
+(5) changes the axis and goes back to steps 1–3. Competing hypotheses (6) and
+the assessment (7) close the work. Each track has its own diagram, at the start
+of its section: [A · Commissioned check](#a--commissioned-check) and
+[B · Identification](#b--identification). When the work stops, and what it
+produces then, is set out under [What stops the work](#what-stops-the-work).
 
 ---
 
@@ -97,7 +98,7 @@ flowchart TD
     C1 --> E1[3 · Records and registries, early]
     E1 --> D1[2 · Discovery within<br/>the admissibility list]
     D1 --> H1{4 · Does it attach<br/>to the subject?}
-    H1 -- identifier, or<br/>improbable convergence --> I1[Attribution]
+    H1 -- identifier --> I1[Attribution]
     H1 -- name only --> J1[Candidate set]
     J1 --> F1{5 · Another axis?}
     F1 -- yes, change the axis --> C1
@@ -205,6 +206,10 @@ leaving a general impression of having looked.
 
 ## 1 · Intake and verification of the material
 
+*Both tracks. Verifying the material is routine in identification; in a
+commissioned check, only where a claim rests on a photograph, a video or a
+publication.*
+
 What was given, who gave it, how reliable that source is, and whether a unique
 identifier is among it. If there is no identifier, that is recorded now rather
 than discovered at the end: a search by name is discovery, and its output is a
@@ -228,6 +233,10 @@ A claim that fails this step does not proceed. Material that is genuine but
 undated is carried forward with the date stated as unestablished.
 
 ## 2 · Discovery from the trace
+
+*Both tracks, unevenly. A commissioned check uses Tier 1 and the reading in
+Tier 2, within the [admissibility.md](admissibility.md) list. The order by
+exposure and Tier 3 are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
@@ -297,7 +306,7 @@ No conclusions are drawn at this step.
 
 ## 2a · The subject may be looking back
 
-*Identification track. Assume the subject knows how this is done.*
+*Identification only. Assume the subject knows how this is done.*
 
 A person whose conduct makes them worth identifying is often the kind of person
 who has been told how identification works. That changes three things.
@@ -327,7 +336,7 @@ list at [hypotheses.md](hypotheses.md) alongside the others.
 
 ## 3 · Records and registries
 
-*Which registers depends on the track. The logic does not.*
+*Both tracks. Which registers depends on the track; the logic does not.*
 
 **Commissioned check.** How common the name is and how many records exist under
 it; sole-proprietor records and their status — several active records under one
@@ -428,11 +437,15 @@ assertion, or an assumption.
 
 ## Commissioned report
 
+*Commissioned check only.*
+
 Conclusions in the client's format. Discrepancies between sources recorded with
 both values and both dates. A date of checking against every source. The limits
 of the research as a section of its own. AI involvement disclosed.
 
 ## Identification dossier
+
+*Identification only.*
 
 The same evidentiary discipline, and one addition: what is handed over is the
 reasoning, not only the conclusion. Each step from the material to the person is
@@ -471,11 +484,20 @@ skipping the step that would have broken it.
 
 ## What stops the work
 
-- the question is answered — there is no basis to keep collecting
-- what is needed next is an identifier that open sources do not publish
-- every available axis has been tried and recorded
-- the next step would fall outside admissible collection
-- the agreed time is spent, and what was done is reported with its extent stated
+Stopping is not failure, and it is not silence. Every stop produces an output
+whose extent is stated.
+
+```mermaid
+flowchart LR
+    S1[The question is answered] --> Z
+    S2[What is needed next is an identifier<br/>open sources do not publish] --> Z
+    S3[Every axis has been tried<br/>and recorded] --> Z
+    S4[The next step would fall outside<br/>admissible collection] --> Z
+    S5[The agreed time is spent] --> Z
+    Z{{Stop}} --> V[Output, with the extent<br/>of the search stated]
+```
+
+Once the question is answered, there is no basis to keep collecting.
 
 ## Where this breaks
 
@@ -506,9 +528,9 @@ Named here because a method that does not state its own gaps is not a method.
 - **Escalation.** What is done when the work surfaces an imminent risk to life,
   material involving minors, or evidence of a crime. This has to be written
   before it is needed.
-- **Graphic material.** Limits on exposure, rotation, and what is done
+- **Graphic material** *(identification).* Limits on exposure, rotation, and what is done
   afterwards. Standard in organisations that document atrocities. Absent here.
-- **Per-platform notification behaviour.** Before a recovery form is used, the
+- **Per-platform notification behaviour** *(identification).* Before a recovery form is used, the
   service's behaviour should be established on an account of my own: whether a
   hint being displayed is logged, and at what point the holder is told. The rule
   in step 2 depends on knowing this, and at present I do not.
