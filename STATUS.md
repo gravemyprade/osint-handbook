@@ -5,11 +5,13 @@
 Which rules in this repository have practice behind them, and which do not.
 Stated because a method document that does not separate the two is a wish list.
 
-**Of twenty-five rules: sixteen in practice (two of them on a test task only), five accepted, four planned.**
+**Of twenty-five rules: seventeen in practice, four accepted, four planned.**
 
-- **In practice** — applied in real work. For the commissioned track, the
-  practice so far is one test task in a hiring process (November 2026), not paid
-  work; the rules where that is the whole basis say so.
+- **In practice** — applied in my work. As cases are written up, a rule's
+  status changes by what a case confirmed or refuted. A public case gets a
+  direct link. Rules for identifying people are confirmed by cases in the
+  private repository: the status changes by those too, and the case itself is
+  shown on request.
 - **Accepted** — the rule holds; the occasion to use it has not come up.
 - **Planned** — not yet in use.
 
@@ -49,20 +51,20 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | Eliminating versions rather than confirming one | In practice |
-| The null hypothesis: coincidence, error, artefact | Accepted |
+| The null hypothesis: coincidence, error, artefact | In practice |
 
 ### method/admissibility.md
 
 | Rule | |
 |---|---|
-| Three questions before collecting: basis, sufficiency, exclusions | In practice — commissioned track: test task, Nov 2026 |
+| Three questions before collecting: basis, sufficiency, exclusions | In practice |
 | The exclusion list for commissioned work | Accepted |
 
 ### method/flow.md
 
 | Rule | |
 |---|---|
-| Two tracks and the five points where they diverge | In practice — identification: volunteer work; commissioned: test task, Nov 2026 |
+| Two tracks and the five points where they diverge | In practice |
 | Tiers ordered by how loudly a technique announces itself | In practice |
 | 2a — the subject may be looking back | In practice |
 | Changing the axis at a dead end | Planned |
@@ -74,6 +76,6 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | The identification checklist | In practice |
-| The person checklist | In practice — identification: volunteer work; commissioned: test task, Nov 2026 |
-| The legal entity checklist | In practice — commissioned track: test task, Nov 2026 |
+| The person checklist | In practice |
+| The legal entity checklist | In practice |
 | The case template, with its limits and dead ends sections | Planned |

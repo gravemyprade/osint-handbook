@@ -35,10 +35,10 @@ subject of my work. Open-source does not mean publishable:
 compiling public fragments into a dossier about a living person and putting it
 on the internet is doxxing, whatever the sources were.
 
-Case write-ups are training exercises with published solutions, anonymised
-structures where the reasoning matters and the subject does not, or work
-against an operation — a fraud scheme, a fake recruiter — published only where
-no living person can be identified from the text. The rule in full is in
+Case write-ups here are training cases of five types, each marked with its
+type. Write-ups of real work, anonymised structures and work against an
+operation, are kept for safety in a separate private repository and shown on
+request; the method they follow is the one here. The rule in full is in
 [cases/README.md](cases/README.md).
 
 ## Four principles
