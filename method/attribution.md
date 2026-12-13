@@ -63,9 +63,11 @@ What converts a candidate into an attribution without a published tax number:
 - a court document that carries identifying particulars the public summary omits
 - ownership or corporate filings where the subject is named with a role and a
   date that match an independently established fact
-- convergence of several non-generic attributes that are independent of each
-  other — registered address, activity, dates of registration actions — when
-  that convergence is itself improbable, stated as a probability with reasons
+
+A convergence of non-generic attributes that are independent of each other —
+registered address, activity, dates of registration actions — is not on this
+list, however improbable it is. It raises the probability of a candidate and is
+reported as such, with reasons; the candidate stays unattributed.
 
 Where none of this is available, the output is a candidate set and a stated
 limit, not a name. That is an acceptable deliverable. A false attribution is
@@ -87,8 +89,7 @@ project as a lead. Either way it stays marked unattributed.
 
 A member of the military, an official or a person whose activity directly
 supports the aggression is named publicly only after attribution through a
-shared identifier. Convergence of attributes, described
-above, is not enough for that.
+shared identifier.
 
 ## Sole proprietors: the multiplicity check
 
@@ -123,8 +124,7 @@ the change has not propagated. Run against stale data, the check manufactures
 the multiplicity it claims to detect.
 
 And it proves that several people exist, not which record belongs to the person
-in question. That still requires an identifier, or the convergence described
-above.
+in question. That still requires an identifier.
 
 ## The 50 percent rule in sanctions screening
 
