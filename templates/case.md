@@ -1,6 +1,7 @@
 # Case NNN — <title>
 
-**Exercise source:** <platform, link, whether a published solution exists>
+**Type:** <one of the five types in [cases/README.md](../cases/README.md)>
+**Exercise source:** <challenges only: platform, link, whether a published solution exists>
 **Date of work:** <YYYY-MM-DD>
 **Time spent:** <hours>
 
@@ -12,8 +13,9 @@ What was given. Verbatim, and nothing beyond it.
 
 ## Source assessment
 
-Whether the input can be trusted, and why. An estimate on the probability scale
-with reasons — not "reliable".
+Whether the input can be trusted, and why. An assessment in words, with its
+reasons; not a point on the probability scale
+([method/sources.md](../method/sources.md)), and not "reliable".
 
 ## Hypotheses
 
@@ -28,14 +30,15 @@ Each source carries the time it was read and, where it can disappear, an
 archived copy. A nil carries the control query that validated it, or a note
 that none was available.
 
-## Search record
+## Search log
 
 | Time | Source | Query | Result |
 |---|---|---|---|
 |  |  |  |  |
 
 Kept for any case whose conclusions will be relied on. A quick lookup does not
-need it — [method/flow.md](../method/flow.md).
+need it — [method/flow.md](../method/flow.md). In volunteer identification,
+case notes take its place.
 
 ## Dead ends
 

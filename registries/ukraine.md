@@ -1,6 +1,6 @@
 # Registries and databases: Ukraine
 
-Every source here is checked by hand. An entry without a date of checking is
+Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
 not treated as confirmed — that rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 

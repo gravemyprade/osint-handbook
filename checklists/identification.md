@@ -65,9 +65,9 @@ carries the date as unestablished.
 - [ ] Address permutation on the same principle, each form tested for existence
       without touching the account (a platform's registration or recovery
       form is Tier 3)
-- [ ] Whether an address is real and in use — the fact of a breach; its
-      contents only to cross-check a lead found elsewhere, with a confidence
-      label of their own
+- [ ] Whether an address is real and in use, without touching the account
+- [ ] The fact of a breach for that address; its contents only to
+      cross-check a lead found elsewhere, with a confidence label of their own
 
 Every hit here is a hypothesis. None of it is a link yet.
 
@@ -80,6 +80,15 @@ Every hit here is a hypothesis. None of it is a link yet.
 - [ ] Writing style, dialect markers, keyboard-layout artefacts
 - [ ] Posting times across a long period: time zone, routine
 - [ ] Metadata of published files where the platform leaves it
+- [ ] Tier 3 only after all of the above and within its bounds in
+      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
+      form is read, never submitted; not taken where the service notifies
+      the account holder
+- [ ] The circle around the subject only as a route to them; its people are
+      not described in the output
+- [ ] Active methods only after Tier 3, within a project and with its
+      coordinator's knowledge
+      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
 
 ## 4. Counter-detection
 

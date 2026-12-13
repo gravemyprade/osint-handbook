@@ -37,11 +37,11 @@ Real investigations, commissioned checks and volunteer identification alike.
 
 ## Real investigations
 
-Real work is written up too: anonymised structures, where the reasoning
-matters and the subject does not, and work against an operation rather than a
-person — a fraud scheme, a fake recruiter, a coordinated network. For my own
-safety these write-ups are kept in a separate private repository and shown on
-request; that is where their depth is. The method they follow is the one in
+Real work has write-ups too: structures, where the reasoning matters, and work
+against an operation rather than a person — a fraud scheme, a fake recruiter, a
+coordinated network. For my own safety these are kept in a separate private
+repository and written up as they are documented; that is where their depth
+is. The method they follow is the one in
 this repository, and it is corrected here.
 
 The private repository holds my own work and volunteer work. My own checks,

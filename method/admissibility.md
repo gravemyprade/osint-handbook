@@ -27,7 +27,10 @@ does not govern it; that track's limits are set
 [separately](#two-tracks-kept-apart). A task without a stated basis is not
 started. A check of my own, with no client, has one basis:
 a training check of a legal entity in open registries. A person is checked only
-under a client mandate or within a volunteer project.
+under a client mandate or within a volunteer project. A training case of the
+types in [cases/README.md](../cases/README.md) is not a check of a person:
+where its target is a person, that person is me or was made up for the
+exercise.
 
 **What is sufficient.** Which specific fact has to be established, and what is
 the minimum data that establishes it. Everything beyond that minimum is not
@@ -46,7 +49,7 @@ the three questions above settle that basis before collection starts.
 Documentation carried out on another basis is not governed by this list; for
 volunteer identification the limits are set in [flow.md](flow.md#b--identification)
 and the [identification checklist](../checklists/identification.md). Where material is intended to
-be cited in a report, the list applies.
+be cited in a commissioned report, the list applies.
 
 **Breach and leak data.** Aggregators of stolen credentials and personal data
 are widely used in hobbyist open-source research. They are closed for compliance
@@ -77,7 +80,7 @@ Three boundaries inside this one need drawing, because they are genuinely
 close.
 
 *What a recovery form displays is not an access attempt — but it is not
-collection from a commissioned check either.* An account recovery screen shows
+admissible in a commissioned check either.* An account recovery screen shows
 masked fragments of a linked phone or address to anyone who reaches it; reading
 what the service chooses to display is not circumvention, and no access is
 attempted. It is still excluded here, for a different reason: the step touches
@@ -154,9 +157,6 @@ alone, never against other civilians or anyone in Ukraine. Its limits are set in
 [flow.md](flow.md#b--identification), in the
 [identification checklist](../checklists/identification.md) and for each
 project, not by this list.
-
-I am not describing my past practice as meeting the standard written here; it
-is the standard commissioned work is held to.
 
 ## What follows from this
 

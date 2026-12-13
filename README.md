@@ -40,9 +40,9 @@ compiling public fragments into a dossier about a living person and putting it
 on the internet is doxxing, whatever the sources were.
 
 Case write-ups here are training cases of five types, each marked with its
-type. Write-ups of real work, anonymised structures and work against an
-operation, are kept for safety in a separate private repository and shown on
-request; the method they follow is the one here. The rule in full is in
+type. Write-ups of real work, structures and work against an operation, are
+kept for safety in a separate private repository and written up as they are
+documented; the method they follow is the one here. The rule in full is in
 [cases/README.md](cases/README.md).
 
 ## Four principles
