@@ -19,9 +19,10 @@ Case write-ups are added as they are finished.
 
 The work runs on two tracks, and I keep them apart: the analytical method is
 the same for both, the rules of collection are not. **Identification** starts
-from material or an account and establishes who, which unit, where or when; it
-is volunteer work, on my own initiative, and its approach follows how the
-investigation develops. **A commissioned check** — compliance, due diligence,
+from material or an account and establishes who, which unit, where or when.
+The material may be my own find, but the identification itself is done within
+a volunteer project, and its approach follows how the investigation develops.
+**A commissioned check** — compliance, due diligence,
 reporting for a client — starts from a name or a registration code and answers
 a client's question under a stated basis, by lawful means only and only about
 the subject of the task. [method/flow.md](method/flow.md) sets out where the

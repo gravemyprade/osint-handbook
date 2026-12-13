@@ -29,7 +29,7 @@ track only.
 
 |  | Identification | Commissioned check |
 |---|---|---|
-| **Where the task comes from** | Own initiative or a volunteer project, documentation of aggression | Client mandate, compliance obligation, contract |
+| **Where the task comes from** | A volunteer project, also with material I find myself and bring to it; documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
 | **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
