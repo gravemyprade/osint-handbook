@@ -128,9 +128,9 @@ collected afterwards describes the reaction.
 - [ ] Which stages used AI
 - [ ] Anyone to be named publicly is a member of the military, an official or
       a person whose activity directly supports the aggression:
-      attributed through a shared identifier, high confidence, two independent
-      confirmations, handed to the project or the authorities first where
-      possible
+      attributed through a shared identifier, high confidence, two
+      [independent confirmations](../method/sources.md#independent-confirmations),
+      handed to the project or the authorities first where possible
 
 The output goes to the project it was made for. Nothing about a private
 individual is published; public naming follows the rule in

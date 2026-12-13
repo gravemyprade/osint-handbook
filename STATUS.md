@@ -5,7 +5,7 @@
 Which rules in this repository have practice behind them, and which do not.
 Stated because a method document that does not separate the two is a wish list.
 
-**Of twenty-five rules: seventeen in practice, four accepted, four planned.**
+**Of twenty-eight rules: seventeen in practice, six accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
@@ -37,6 +37,9 @@ moves here on the day it is first used, not when it is written down.
 | A primary source outranks an aggregator | In practice |
 | Source assessed before the work, not to fit the conclusion | In practice |
 | A date of checking on every source reference | Planned |
+| Confirmations counted by origin, not by repetition | Accepted |
+| Source categories handled per track | Accepted |
+| Source reliability and item credibility graded separately | Planned |
 
 ### method/attribution.md
 

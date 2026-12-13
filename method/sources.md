@@ -1,22 +1,39 @@
 # Sources
 
+What makes a source worth citing, how far it carries a conclusion, and how it
+is recorded. Which sources may be used at all is a separate question, settled
+per track: [admissibility.md](admissibility.md) for commissioned work,
+[flow.md](flow.md#b--identification) and the
+[identification checklist](../checklists/identification.md) for volunteer
+identification.
+
+Sections apply to both tracks unless marked *commissioned check only* or
+*identification only*, as in [flow.md](flow.md).
+
 ## Hierarchy
 
-**1. Primary source.** The registry that holds the record. The court decision
-itself. The document issued by the authority. The thing that *is* the fact,
-rather than an account of it.
+**1. Primary source.** Where the fact is held, or where the material first
+appeared. In a commissioned check: the registry that holds the record, the
+court decision itself, the document as issued by the authority. In
+identification: the original file of a photograph or a video, its first
+publication, an account as it stood at the moment it was read. The thing that
+*is* the fact, rather than an account of it.
 
-**2. Official derivative.** An extract, a certificate, an official publication
-built on the primary record. May lag behind the original.
+**2. Derivative.** Built on the primary source and not the same as it. An
+extract, a certificate or an official publication built on a record may lag
+behind the original. A repost, a re-upload, a screenshot or a re-encoded copy
+carries the content and loses its origin, its date and usually its metadata.
 
-**3. Aggregator.** A service that has collected data from many registries.
-Convenient for searching, unsuitable for concluding.
+**3. Aggregator.** A service that has compiled data from many sources:
+registers, in commissioned work; scraped profiles or leaked databases, in
+identification. Convenient for searching, unsuitable for concluding.
 
-**4. Secondary source.** An article, a publication, a post. A source of a
-version, not of a fact.
+**4. Secondary source.** An article, a post, a crowdsourced list, another
+researcher's identification. A source of a version, not of a fact.
 
-The rule: an aggregator generates a hypothesis, a primary source closes it. The
-citation in the report points at the primary one.
+The rule: an aggregator or a secondary source generates a hypothesis, a primary
+source closes it. The citation in the report or the dossier points at the
+primary one.
 
 ## Why an aggregator is not evidence
 
@@ -31,6 +48,105 @@ system saw a change, not when the source published it
 ([registries/international.md](../registries/international.md)). A record may
 be current, or it may reflect the state of two years ago.
 
+*Identification only.* A search service that answers a name or a phone number
+from leaked databases is an aggregator built on an unlawfully obtained source,
+and it inherits both weaknesses: it merges records on whatever key it has, and
+nothing in it traces to a holder who could confirm it. Where its output is used
+at all, it is used as breach contents are: only to cross-check a lead found
+elsewhere, with a confidence label of its own
+([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
+Nothing is broken into or bought.
+
+## Source categories by track
+
+|  | Commissioned check | Identification |
+|---|---|---|
+| **Registers of record:** corporate, court, sanctions, procurement, wanted | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
+| **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
+| **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
+| **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
+| **Public archives** | A copy captured while the page was public; not material the holder has withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
+| **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
+| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, with a confidence label of their own |
+| **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
+| **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
+| **Material obtained by active methods** | Not used | Only within a project; marked separately, below |
+
+## In a commissioned check
+
+*Commissioned check only.*
+
+The register is the primary source and the starting point. It is consulted
+early because it costs minutes and can collapse a construction at once
+([flow.md](flow.md#3--records-and-registries)). An extract is an official
+derivative and carries the date it was issued.
+
+Aggregators of registers and their licence terms are described in
+[registries/international.md](../registries/international.md). What may not be
+collected at all is set out in [admissibility.md](admissibility.md) and is not
+repeated here. Everything cited in the report traces to a source that list
+allows.
+
+## In identification
+
+*Identification only.*
+
+The input is material, not a name, so the first primary source is the material
+itself, and a register comes in only once the material has yielded something
+to search by.
+
+**The material.** The first publication and the original file outrank every
+copy. A repost dates only the repost. Where only copies survive, the origin is
+recorded as unestablished, not inferred from the earliest copy found.
+
+**Accounts.** A profile is primary for what it showed when it was read, and
+only for that. Who holds it is a question for
+[attribution.md](attribution.md), not a property of the page. It is captured at
+once: a subject who notices attention deletes.
+
+**Withdrawn archives.** Content that was public and was later removed may be
+used, with the archive date and the fact of withdrawal stated. Content that was
+never public and reached an archive through someone else's breach is breach
+data.
+
+**The adversary's side.** Official statements, unit pages, military bloggers,
+obituaries, award notices, local press: each is a party's assertion. It is
+primary evidence that the claim was made, and when, not that it is true. It may
+also have been placed to be found
+([flow.md](flow.md#2a--the-subject-may-be-looking-back)).
+
+**Crowdsourced lists and other researchers' identifications.** Secondary,
+however often repeated. They point to a line of work. They are not a
+confirmation, and a conclusion is not built on another person's unverified one.
+
+**Imagery.** Satellite and other dated imagery is primary for the state of a
+place on the date of capture. The date of capture is not the date of
+publication, and the two are recorded separately.
+
+**Material obtained by active methods.** Used only within a project and with
+its coordinator's knowledge
+([admissibility.md](admissibility.md#two-tracks-kept-apart)). It is marked as
+obtained by contact or deception and kept apart from what was collected by
+observation, and its evidential weight for a court or a newsroom may be lower.
+The methods themselves are not described here.
+
+## Independent confirmations
+
+Two confirmations are independent when they trace to different primary
+sources. They are counted by origin, not by the number of places a claim
+appears:
+
+- two reposts of one frame are one confirmation
+- two articles citing the same register are one confirmation, and the register
+  is that confirmation
+- a breach record and a search service built on the same breach are one, and
+  neither confirms anything on its own
+- a crowdsourced list and the identification it was copied from are one
+
+A confirmation whose origin cannot be traced is not counted as independent.
+This is the count behind the rule of two independent confirmations before a
+person is named publicly ([flow.md](flow.md#b--identification)).
+
 ## Discrepancies
 
 When sources contradict each other, the discrepancy goes into the report with
@@ -43,9 +159,10 @@ it into the report as its own item.
 
 A discrepancy can itself be the finding. Data that diverged at the moment of a
 change of ownership, or shortly before a sanctions decision, deserves attention
-on its own.
+on its own. In identification the same holds for a date claimed in a
+publication that disagrees with the date the material itself supports.
 
-## Assessing source reliability — before the analysis, not after
+## Assessing a source — before the analysis, not after
 
 Before working with material, I assess the material itself:
 
@@ -55,9 +172,17 @@ Before working with material, I assess the material itself:
 - what interest the author has in it looking this way
 - whether any single element can be checked independently
 
-The output is an estimate on the scale in [verification.md](verification.md),
-with reasons. It is written down at the start of the work, not fitted to the
-conclusion afterwards.
+The output is an assessment of the source with its reasons, written down at the
+start of the work, not fitted to the conclusion afterwards. It is not a point
+on the probability scale in [verification.md](verification.md): that scale
+grades a statement, and the reliability of a source is a different quantity.
+
+**Two axes — planned.** The reliability of a source and the credibility of a
+specific item are to be graded separately, as in the Admiralty scale: a
+reliable source can pass on a false item, and an unknown one a true item. Not
+yet applied: the assessment is written out in words, and confidence in
+[verification.md](verification.md) stays single-axis. Listed under
+[Not yet in this method](flow.md#not-yet-in-this-method).
 
 ## Date of checking
 
@@ -69,6 +194,10 @@ yesterday they did not. A source reference without dates contradicts itself.
 
 A page I cite can disappear. Before it goes into a report: save a local copy,
 check for an archived version, and where appropriate record the file hash.
+
+In identification the copy is taken when the item is found, not when the
+dossier is written: an account or a post can be gone by then, and a subject who
+notices attention removes material first.
 
 For material that may have a legal future this is not enough — there the
 chain-of-custody requirements set out in the Berkeley Protocol apply: who
