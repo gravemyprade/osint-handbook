@@ -31,7 +31,7 @@ track only.
 |---|---|---|
 | **Where the task comes from** | Own initiative or a volunteer project, documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
-| **Admissible sources** | Open sources and public archives, including archived content of accounts later closed, with the provenance limitation stated; leak contents only to cross-check; active methods only within a project ([admissibility.md](admissibility.md#two-tracks-kept-apart)) | The [admissibility.md](admissibility.md) list applies: no breach data, no withdrawn archives, no misrepresentation, no interaction with the subject |
+| **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for | The client, within the basis |
 
@@ -180,9 +180,9 @@ refusal above still holds.
 
 A member of the military, an official, or a person whose activity directly
 supports the aggression is named publicly only once attributed through a shared
-identifier, at high confidence and with two independent
-confirmations, and preferably after the material has gone to the project or
-the authorities.
+identifier, at high confidence and with two
+[independent confirmations](sources.md#independent-confirmations), and
+preferably after the material has gone to the project or the authorities.
 
 ## Preparation
 
@@ -518,7 +518,9 @@ Named here because a method that does not state its own gaps is not a method.
   the moment of capture, with a reference copy and a log of every transfer. The
   Berkeley Protocol standard; cited in [sources.md](sources.md), not practised.
 - **Two-axis source grading.** Source reliability and information credibility
-  graded separately, as in the Admiralty scale. Confidence here is single-axis.
+  graded separately, as in the Admiralty scale. Confidence here is single-axis;
+  the target is set in
+  [sources.md](sources.md#assessing-a-source--before-the-analysis-not-after).
 - **Review by a second person.** No report leaves a serious team until someone
   else has walked the attribution chain. Not available to me; stated rather than
   pretended.
