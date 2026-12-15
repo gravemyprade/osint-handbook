@@ -12,21 +12,21 @@ differ, the English text is the current one.
 
 ## What this repository is
 
-Method, not findings. It documents the rules I work by and the procedures I
-follow. Alongside the registries there will be a matching collection of the
-tools I use: what each gives and where its limits are; it fills in gradually.
-Case write-ups are added as they are finished.
+This repository describes how I work: the rules I follow and the procedures I
+use. It does not hold findings. A matching collection of the tools I use will
+sit alongside the registries, with what each gives and where its limits are.
+It fills in gradually. Case write-ups are added as they are finished.
 
-The work runs on two tracks, and I keep them apart: the analytical method is
-the same for both, the rules of collection are not. **Identification** starts
+The work runs on two tracks, and I keep them apart. Both use the same
+analytical method; the rules of collection differ. **Identification** starts
 from material or an account and establishes who, which unit, where or when.
 The material may be my own find, but the identification itself is done within
 a volunteer project, and its approach follows how the investigation develops.
-**A commissioned check** — compliance, due diligence,
-reporting for a client — starts from a name or a registration code and answers
-a client's question under a stated basis, by lawful means only and only about
-the subject of the task. [method/flow.md](method/flow.md) sets out where the
-two diverge, and [method/admissibility.md](method/admissibility.md#two-tracks-kept-apart)
+**A commissioned check** (compliance, due diligence or reporting for a client)
+starts from a name or a registration code. It answers a client's question
+under a stated basis, by lawful means only and only about the subject of the
+task. [method/flow.md](method/flow.md) sets out where the two diverge, and
+[method/admissibility.md](method/admissibility.md#two-tracks-kept-apart)
 where the line between them runs.
 
 ## What is not here
@@ -35,55 +35,54 @@ No real subjects. No names, photographs, profile links or identifying details of
 any person or company I have researched.
 Control queries in the registry entries use listed, state or widely known
 companies, public figures, or generic names and words; none of them is a
-subject of my work. Open-source does not mean publishable:
-compiling public fragments into a dossier about a living person and putting it
-on the internet is doxxing, whatever the sources were.
+subject of my work. Material from open sources is not automatically
+publishable. Compiling public fragments into a dossier about a living person
+and putting it on the internet is doxxing, even if every source was public.
 
 Case write-ups here are training cases of five types, each marked with its
-type. Write-ups of real work, structures and work against an operation, are
-kept for safety in a separate private repository and written up as they are
-documented; the method they follow is the one here. The rule in full is in
+type. Write-ups of real work (structures and work against an operation) are
+kept in a separate private repository for safety and written up as they are
+documented. They follow the same method as this one. The rule in full is in
 [cases/README.md](cases/README.md).
 
 ## Four principles
 
-**A primary source outranks an aggregator.** An aggregator is a lead, not a
-finding. Where sources disagree, the disagreement is recorded, not smoothed over.
+**A primary source outranks an aggregator.** An aggregator gives a lead; the
+finding comes from the primary source. Where sources disagree, I record the
+disagreement as it is and do not pick one version to remove it.
 
-**No attribution without a shared identifier.** A name match is a coincidence
-until something else ties the records together. Attributing someone else's record
-to a person is a worse failure than finding nothing.
+**No attribution without a shared identifier.** A name match stays a
+coincidence until something else ties the records together. Attributing
+someone else's record to a person does more harm than finding nothing.
 
 **The absence of a finding is a finding, if the scope of the search is stated.**
-Every report carries its own limits: which registries were closed, which data was
+Every report states its own limits: which registries were closed, which data was
 paid, which sources were not worked.
 
-**The boundary moves with the basis.** What may be collected is decided by the
-basis of the task — the lawful basis in commissioned work, the project and its
-recorded limits in volunteer identification — not by what is technically
-reachable or by what the person asking would like. The same technique can be admissible in one
-context and excluded in another, and the context is settled before collection
-starts.
+**The boundary moves with the basis.** The basis of the task decides what may
+be collected. In commissioned work that is the lawful basis. In volunteer
+identification it is the project and the limits recorded for it. What is
+technically reachable, or what the person asking would like, does not decide
+it. The same technique can be admissible in one context and excluded in
+another, so the context is settled before collection starts.
 
 ## This document changes
 
-A working method, not a finished standard. It is rewritten as my own practice
-rewrites it: a rule that failed in a case is rewritten from that case, a
-registry entry is replaced when the registry changes, and anything I have not
-actually done stays marked as not done. Every registry entry marked checked
-carries the date; the rest are marked not checked. The state of the main rules
-is in [STATUS.md](STATUS.md). The text will differ from one month to the next,
-and in places it will contradict an earlier version of itself — the later
-version is the one that survived contact with work.
+The method changes as I use it. A rule that failed in a case is rewritten from
+that case, a registry entry is replaced when the registry changes, and anything
+I have not actually done stays marked as not done. Every registry entry marked
+checked carries the date; the rest are marked not checked. The state of the
+main rules is in [STATUS.md](STATUS.md). Where the current text contradicts an
+earlier version, the current text applies.
 
-A method is not a script. A sequence applied the same way regardless of the
-subject is a procedure, and a procedure fails in two directions: it misses what
-the particular case needed and does not notice, and repeated unchanged it
+The method does not set one fixed sequence of steps. A sequence applied the
+same way to every subject has two problems. It misses what a particular case
+needed and gives no sign that anything was missed. Repeated unchanged, it also
 becomes recognisable, because a fixed order of steps is itself a signature.
-What the method fixes is which questions are asked and which thresholds hold.
-Which steps apply, in what order, and which are skipped is decided case by case.
-A step skipped with the reason recorded is part of the method. A step skipped
-silently is a hole in the report.
+The method fixes which questions are asked and which thresholds hold. Which
+steps apply, in what order, and which are skipped is decided case by case. A
+skipped step is recorded with the reason. A step skipped without a recorded
+reason leaves a gap in the report.
 
 ## How this was written
 
@@ -94,9 +93,9 @@ all of that came out of. The registry checks are mine: the control queries
 are run by hand and dated. The AI also re-reads each source's own pages and
 documentation against my notes; where it met something I did not, such as a
 bot check, the entry says so. The AI contributed structure, editing, the English
-version, and the search for contradictions between files. The split is stated
+version, and the search for contradictions between files. I state the split
 because [method/ai-workflow.md](method/ai-workflow.md) requires marking which
-stages used AI — a rule I write for reports, applied to this text.
+stages used AI. I wrote that rule for reports and apply it to this text too.
 
 ## Contents
 
@@ -104,7 +103,7 @@ stages used AI — a rule I write for reports, applied to this text.
 |---|---|
 | [**`method/flow.md`**](method/flow.md) | **Start here.** How a case runs: the order the rules are applied in, where the decisions are, and where identification and a commissioned check diverge |
 | [`method/`](method/) | The rules themselves: verification, source hierarchy, attribution, competing hypotheses, admissibility, working with AI |
-| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked — plus an index of what exists but is not checked |
+| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked. Also an index of what exists but is not checked |
 | [`checklists/`](checklists/) | Procedures: identification, a legal entity check, a person check |
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | The case write-up template |
