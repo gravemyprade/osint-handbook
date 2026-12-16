@@ -1,7 +1,7 @@
 # References
 
 The sources the method in this repository draws on. Listed so that a reader can
-check where a rule comes from rather than take it on my word.
+check for themselves where a rule comes from.
 
 ## Analytic standards
 
@@ -23,8 +23,9 @@ Doctrinal treatment of open-source collection: planning, source assessment,
 reporting.
 
 **Michael Bazzell, *Open Source Intelligence Techniques*** — the standard
-practitioner reference. Technique-level; the admissibility boundaries in
-[method/admissibility.md](method/admissibility.md) are mine, not his.
+practitioner reference. It works at the level of technique. The admissibility
+boundaries in [method/admissibility.md](method/admissibility.md) are my own and
+do not come from this book.
 
 ## Sanctions ownership rules
 
@@ -51,6 +52,7 @@ Referenced in [method/sources.md](method/sources.md).
 Public collections of open-source tools and tips are useful for discovering
 what exists. They are written for a context where the constraint is whether
 something can be found. The constraint here is whether it may be collected and
-whether the result survives scrutiny — see
-[method/admissibility.md](method/admissibility.md). Technique transfers from
-such collections; permissions do not.
+whether the result survives scrutiny (see
+[method/admissibility.md](method/admissibility.md)). Techniques from such
+collections can be reused here. That a collection lists a technique does not
+mean it is permitted in a given task.

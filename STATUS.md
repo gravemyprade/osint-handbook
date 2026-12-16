@@ -3,7 +3,8 @@
 ## Methodology
 
 Which rules in this repository have practice behind them, and which do not.
-Stated because a method document that does not separate the two is a wish list.
+Stated because without this separation a method document only lists
+intentions.
 
 **Of twenty-eight rules: seventeen in practice, six accepted, five planned.**
 
