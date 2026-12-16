@@ -73,7 +73,8 @@ Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
 threshold, with aggregation, since July 2024, as a presumption that can be
-rebutted case by case (paragraph 66). The UK test under the Russia regulations is more than
+rebutted case by case (paragraph 66). **The paragraph number and the July 2024
+date have not been checked against the text of the guidance.** The UK test under the Russia regulations is more than
 50 percent and does not add different designated owners together unless, for
 example, they hold under a joint arrangement, so an exact half and an
 aggregated stake are where the UK finding can differ. The finding is recorded
