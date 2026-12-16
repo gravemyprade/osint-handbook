@@ -1,7 +1,7 @@
 # Registries and databases: Ukraine
 
 Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
-not treated as confirmed — that rule comes from
+not treated as confirmed. That rule comes from
 [method/sources.md](../method/sources.md), and it applies to this file too.
 
 **State of this file:** seven sources checked by hand, six of them with a
@@ -10,9 +10,9 @@ qualified electronic signature. One source, the medicines regulator, is reachabl
 and stays below, with the observations recorded as observations.
 
 What exists beyond these is indexed in
-[ukraine-index.md](ukraine-index.md). Being listed there is not the same as
-being checked here, and the difference is the whole point of keeping two
-files.
+[ukraine-index.md](ukraine-index.md). Being listed there does not mean being
+checked here, and that difference is the reason the two files are kept
+separate.
 
 ---
 
@@ -21,16 +21,16 @@ files.
 **Checked: 2026-12-06** · `usr.minjust.gov.ua/content/free-search`
 
 **What it gives without authentication.** The search form, and nothing else.
-Four record types can be chosen — sole proprietor, legal entity, separate
-subdivision, separate subdivision of a foreign-law entity — and the form states
-which fields it accepts. Submitting the search returns the qualified electronic
-signature screen, not results.
+Four record types can be chosen (sole proprietor, legal entity, separate
+subdivision, separate subdivision of a foreign-law entity), and the form states
+which fields it accepts. Submitting the search opens the qualified electronic
+signature screen; no results are returned.
 
-**Free means free of charge, not free of identification.** This correction is
-the whole point of the entry. An earlier version of this file said the search
-itself was open; it is not, and the error survived here for a week because the
-page had been read rather than used. A register entry written from a landing
-page is not a checked entry.
+**The free search costs nothing, but it still requires identification.** This
+entry exists mainly to record that correction. An earlier version of this file
+said the search itself was open. It is not. The error stayed in the file for a
+week because the page had only been read and the search had not been run. An
+entry written from a register's landing page does not count as checked.
 
 **Legal basis.** Article 11 of the Law of Ukraine "On State Registration of
 Legal Entities, Sole Proprietors and Public Formations", cited on the search
@@ -42,9 +42,9 @@ that has to be installed locally; without it the page fails before any
 identification happens.
 
 **What this means for the researcher.** Every query is bound to a certificate
-that names a real person. Queries here are attributable, and the attribution is
-to me. This is a register where the cost of a lookup is not money but a record
-of who looked ([method/flow.md](../method/flow.md), section 2a).
+that names a real person. Queries here are attributable, and they are
+attributed to me. A lookup in this register costs no money, but it leaves a
+record of who looked ([method/flow.md](../method/flow.md), section 2a).
 
 **Custodian.** Ministry of Justice of Ukraine. Technical operator: the state
 enterprise National Information Systems.
@@ -63,8 +63,8 @@ check ([method/attribution.md](../method/attribution.md)).
 payment, no signature, no identification of the reader.
 
 **Three search surfaces, different scopes.** The portal search that opens by
-default searches news items — press releases about decisions, not the decisions
-themselves. A second surface searches normative documents. The third, under
+default searches news items, that is, press releases about decisions. The
+decisions themselves are not in it. A second surface searches normative documents. The third, under
 Законодавство → Рішення АМКУ, is the official document search and the only one
 worth using: 8,288 decisions and 101 orders, the most recent dated 19.11.2026.
 
@@ -74,11 +74,11 @@ two control queries. `штраф`, a word that appears in decision titles, retur
 almost no title, returns zero against a collection of 8,288. The field works;
 the bodies are not indexed.
 
-**What follows, and it is the point of this entry.** Decision titles describe
-the subject matter — "Про розстрочення сплати штрафу" — and never name the
-party. So a counterparty cannot be found here by name. A nil on a company name
-means nothing at all: it is not evidence that no decision concerns that
-company. This was confirmed from the other direction — the news search returns
+**What follows: the main finding of this entry.** Decision titles describe
+the subject matter (for example, "Про розстрочення сплати штрафу") and never
+name the party. So a counterparty cannot be found here by name. A nil on a
+company name is not evidence that no decision concerns that company. This was
+confirmed from the other direction: the news search returns
 two 2014 items about complaint decisions concerning a named company, while the
 decision search returns zero for that same name.
 
@@ -107,12 +107,12 @@ adds was not established.
 **Its own warning, carried on every page.** The register runs in a test
 (limited) mode, and access to the register or to individual decisions may be
 restricted to prevent threats to the life and health of judges and
-participants, or on signs of a cyber threat. A document missing here may have
-been withheld rather than never filed.
+participants, or on signs of a cyber threat. If a document is missing here, it
+may have been withheld; its absence does not show that it was never filed.
 
-**The trap, and it is the reason this entry exists. A two-word query returns a
-nil.** With nothing else changed — same field, same button, same session —
-`Нафтогаз` returns 397,695 documents and `Нафтогаз України` returns none. The
+**The main trap in this register: a two-word query returns a nil.** With
+nothing else changed (same field, same button, same session), `Нафтогаз`
+returns 397,695 documents and `Нафтогаз України` returns none. The
 context field matches a single token, not a phrase. On this control pair, a
 search for a name of more than one word comes back empty and looks like an
 absence of records; every multi-word search here is treated as suspect.
@@ -150,28 +150,28 @@ no signature, no identification of the reader. Sections: components in
 weapons, logistics of the war, sanctions lists of partners, legal entities
 under sanctions.
 
-**It carries identifiers, not just names.** An entity card gives the full and
+**It carries identifiers as well as names.** An entity card gives the full and
 short legal name, the Russian taxpayer number, the registration number, the
 country and the registered address, with a reasoned basis for inclusion.
 Control query: `Ростех` returns the state corporation, taxpayer number
 7704274402, registration number 1077799030847. These can be confirmed in the
-instrument the card links to, rather than leaving only a name to be matched
+instrument the card links to, so the check does not rest on matching a name
 elsewhere ([method/attribution.md](../method/attribution.md)).
 
 **Sanctions are recorded per jurisdiction, with the document.** The card shows
-each jurisdiction separately — a marker with the date of listing and a link to
+each jurisdiction separately: a marker with the date of listing and a link to
 the instrument where sanctions exist, an empty marker where they do not yet.
 The link goes to the issuing authority's own publication. The portal points at
-the primary source rather than standing in for it, which is what the legal
-entity checklist requires ([checklists/legal-entity.md](../checklists/legal-entity.md)).
+the primary source and does not replace it; the legal entity checklist
+requires exactly that ([checklists/legal-entity.md](../checklists/legal-entity.md)).
 
 **It is also a working example of entity disambiguation.** `Молния` returns
-three distinct legal entities sharing the name — a research and production
+three distinct legal entities sharing the name: a research and production
 association, a Ufa research and production enterprise, and a Chelyabinsk watch
 factory. Separately, ТОВ «РУСТЕХ ТД», taxpayer number 7811631539, is a
 different entity from the state corporation «Ростех» despite the near-identical
-name. Names collide here exactly as the method says they do, and the
-identifiers are what separate them.
+name. Names collide here in the way the method describes, and the identifiers
+separate them.
 
 **Custodian.** Main Directorate of Intelligence, Ministry of Defence of
 Ukraine.
@@ -181,23 +181,22 @@ Ukraine.
 query is split into tokens and matched loosely, so the output fills with
 unrelated entities whose names carry one of the words. This is the opposite
 failure to the court register, where two words return nothing, and it is the
-more deceptive of the two: a nil is obviously a nil, while 23 results look
-like an answer. A multi-word name is searched here one distinctive token at a
+harder of the two to notice: an empty result is plainly empty, while 23
+results look like an answer. A multi-word name is searched here one distinctive token at a
 time, and every hit is opened before it is counted.
 
 **The search crosses scripts, and it matches loosely.** `Rostec` in Latin
 returns the Cyrillic card of the state corporation as the first of ten
-results. The other nine are near-names — ROSTSHIPSERVICE, RICHTEK HONGKONG,
-RASTKHAN, «РУСТАКТ», «РУСТЕХДРОН» — so the matching is fuzzy rather than
-literal.
+results. The other nine are near-names (ROSTSHIPSERVICE, RICHTEK HONGKONG,
+RASTKHAN, «РУСТАКТ», «РУСТЕХДРОН»), so the matching is fuzzy.
 
-Two consequences, pulling in opposite directions. On this one control query
-the engine crossed scripts by itself, which suggests the manual transliteration
-variants add little here — but one query does not establish it, and until more
-control queries show the same, the variants are still run. And a hit means
-nothing on its own,
-because a fuzzy result set is mostly lookalikes — every hit is opened and
-checked against its identifier before it counts.
+Two consequences follow, and they pull in opposite directions. First, on this
+one control query the engine crossed scripts by itself, which suggests the
+manual transliteration variants add little here. One query does not establish
+it, so the variants are still run until more control queries show the same.
+Second, a hit means nothing on its own, because a fuzzy result set is mostly
+lookalikes. Every hit is opened and checked against its identifier before it
+counts.
 
 **It indexes individuals as well as legal entities.** Natural persons appear
 in the same result set.
@@ -221,9 +220,8 @@ it, the term of application with an end date, and, where the listing was
 amended, a link to the earlier decree it replaced. That is the primary
 citation, from the register itself.
 
-**Status is three-valued, and the distinction is the whole point.** Under
-sanctions, term of application expired, sanctions cancelled — counted
-separately, with filters for current and non-current actions and for
+**Status is three-valued.** The three values (under sanctions, term of
+application expired, sanctions cancelled) are counted separately, with filters for current and non-current actions and for
 application, amendment and cancellation. A subject absent from the current list
 may still be in the register with an expired or cancelled listing. "Not
 sanctioned now" and "never sanctioned" are different answers, and this register
@@ -255,7 +253,7 @@ is opened and checked against its identifiers.
 **What it gives without authentication.** Everything. Registration exists but
 is not needed to search or to read a record.
 
-**Six datasets, not one.** Tenders, contracts, plans, selections, goods, and EU
+**Six separate datasets.** Tenders, contracts, plans, selections, goods, and EU
 procurement, each a separate tab with its own filters. A query in one says
 nothing about the others.
 
@@ -264,13 +262,13 @@ nothing about the others.
 filters or the open data, never from the result header.
 
 **Free text searches item titles as well as party names.** A query for a buyer
-returns procurements whose *product* names contain the words — a search for the
+returns procurements whose *product* names contain the words: a search for the
 Ministry of Defence returns stationery branded with its name, bought by a
 military unit. Party-based search goes through the Замовник, Учасник and
 Постачальник filters, not the text box. This is the third distinct behaviour of
 a multi-word query across the sources checked here: the court register returns
-nothing, the Defence Intelligence portal returns lookalikes, this one returns
-the right words in the wrong field.
+nothing, the Defence Intelligence portal returns lookalikes, and this one
+matches the words in item titles instead of party names.
 
 **What a record carries.** Buyer with registration code, location and category;
 contact person with name, telephone numbers and email, published openly;
@@ -283,9 +281,9 @@ with `-a1` for its contract, `UA-P-` for a plan.
 **Defence procurement is published, with the supplier removed.** A defence
 procurement carries the markers "закупівля без використання електронної
 системи" and "оборонна закупівля", names the buyer, the sum, the subject, and
-the ground for not competing — in the case examined, a numbered subparagraph of
+the ground for not competing (in the case examined, a numbered subparagraph of
 Cabinet Resolution No. 1275 of 11 November 2022 on defence procurement under
-martial law — together with the written justification, the protocols and the
+martial law), together with the written justification, the protocols and the
 contract. What is withheld is the counterparty: the winner appears as
 "Оборонний постачальник" under the placeholder code 88888888.
 
@@ -298,13 +296,13 @@ and more specific limit.
 against a list of buyers and returns each with its registration code, so the
 selection is an entity rather than a string. Typing the name of the Ministry of
 Defence offers the ministry itself, its Defence Procurement Agency and a
-sports base belonging to it — three separate legal entities whose names all
-contain the same words, separated by their codes. This is the route for any
-party-based question, and the only one that survives the text box's behaviour
-described above.
+sports base belonging to it. These are three separate legal entities whose
+names all contain the same words, and their codes separate them. This is the
+route for any party-based question. It is also the only route that is not
+affected by the text box behaviour described above.
 
 **Still open.** Whether the Скарги filter carries the decisions of the
-complaints collegium — the question left open under AMCU — and whether the text
+complaints collegium (the question left open under AMCU), and whether the text
 box accepts a registration code as it claims.
 
 ---
@@ -324,24 +322,24 @@ fields are the registration code of the payer and of the recipient, over a date
 range that defaults to a single day. The full search page carries the rest:
 code and name separately for each party, payment purpose, amount from and to,
 state or local budget, results per page, and **the Prozorro procurement
-identifier**. That last field is the bridge between the two sources — a
-procurement announced in one, against the money actually paid in the other.
+identifier**. That last field links the two sources: a procurement announced
+in one, against the money actually paid in the other.
 
 **What a row carries.** Date of payment, payer with registration code,
 recipient with registration code, amount and currency, and the full text of the
 payment purpose, which usually names the contract and its date. Identifiers on
 both sides of every transaction.
 
-**The purpose text is partly redacted.** Some dates inside it appear as `xxxx`
-— "договору РКО від 12.04.xxxx", "за листопад xxxxр." The field is published
-but not published whole.
+**The purpose text is partly redacted.** Some dates inside it appear as
+`xxxx`: "договору РКО від 12.04.xxxx", "за листопад xxxxр." The field is
+published, but not in full.
 
 **Control queries, and what they establish.** With no filters and the default
 single day, the search returns transactions, so the engine works. A search
 filtered to one payer's registration code returned nothing over eleven months.
-Which of the two — a wrong code, or an entity that does not appear in this
-dataset — was not isolated. The lesson is the shape of the trap here: a nil
-under a code filter says nothing until the code itself has been controlled,
+It was not established whether the cause was a wrong code or an entity that
+does not appear in this dataset. The trap here is this: a nil under a code
+filter says nothing until the code itself has been controlled,
 and the single-day default window will produce a nil for almost any subject
 before the code is even reached.
 
@@ -367,15 +365,15 @@ publication.
 **2026-12-07, 00:15.** The site did not load at all, from one network.
 
 The working notes compressed the first of these into "unavailable under martial
-law". That is an inference about a cause, and it swallowed the observation that
-was worth keeping — a register that answers but stops in 2022 is a different
+law". That is an inference about a cause, and it replaced the observation that
+was worth keeping. A register that answers but stops in 2022 is a different
 finding from a register that is down, and only the first can be used in a
 report. The inference is recorded as an inference, not as the state of the
 source.
 
-That the earlier observation cannot be dated is itself the finding: there was
-no search log at the time, so the strongest thing known about this source is
-undated.
+The fact that the earlier observation cannot be dated is recorded as a finding
+in itself. No search log was kept at the time, so the strongest observation
+about this source has no date.
 
 The state register of medicines is also published by the Ministry of Health,
 separately from this site. **Not checked.**

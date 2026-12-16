@@ -88,7 +88,7 @@ were opened by hand with control queries and now live in
 [ukraine.md](ukraine.md) with their access conditions and traps recorded.
 
 **Courts and law enforcement.** Єдиний реєстр досудових розслідувань (Office
-of the Prosecutor General) — closed, no public search.
+of the Prosecutor General): closed, no public search.
 
 **Anti-corruption.** Реєстр декларацій and Єдиний державний реєстр осіб, які
 вчинили корупційні правопорушення (НАЗК). POLITDATA, party finance reporting.
@@ -114,6 +114,6 @@ and has no public search by owner.
 
 A finding. The entry for a register here means only that the register has a
 name and a holder. Whether it answers a question, what it costs, whether it
-works during martial law, and what its search does with transliterated names —
+works during martial law, and what its search does with transliterated names:
 none of that is established until the entry moves to
 [ukraine.md](ukraine.md) with a date on it.
