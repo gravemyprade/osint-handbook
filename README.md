@@ -52,7 +52,7 @@ finding comes from the primary source. Where sources disagree, I record the
 disagreement as it is and do not pick one version to remove it.
 
 **No attribution without a shared identifier.** A name match stays a
-coincidence until something else ties the records together. Attributing
+coincidence until a shared identifier ties the records together. Attributing
 someone else's record to a person does more harm than finding nothing.
 
 **The absence of a finding is a finding, if the scope of the search is stated.**

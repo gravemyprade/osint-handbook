@@ -32,9 +32,14 @@ is not "what supports hypothesis A" but "which piece of evidence discriminates
 between the hypotheses". Evidence consistent with every hypothesis has no
 diagnostic value, however much of it there is.
 
-**5. Eliminate.** A hypothesis with inconsistent evidence drops out. If all but
-one drop out, that is the result. If several survive, they survive as several,
-and the report says so.
+**5. Eliminate.** A hypothesis drops out when it is contradicted by evidence
+that is reliable and discriminates between the hypotheses. Weaker
+contradictions, from a doubtful source or from evidence that discriminates
+little, are weighed and counted: they count against a hypothesis but do not
+remove it on their own. Of the hypotheses left, the one with the fewest
+contradictions against it is the most likely. If all but one drop out, that is
+the result. If several survive, they survive as several, and the report says
+so.
 
 **6. Name what would break the conclusion.** Which finding would overturn the
 result. That is the point to test next.
@@ -51,7 +56,8 @@ Evidence 3 (absence of X) |  n  |  +  |  +
 
 `+` consistent · `-` inconsistent · `n` neutral
 
-A column carrying minuses drops out. A row of nothing but pluses is struck
+A column with a minus in a reliable, discriminating row drops out. Other minuses
+are weighed against their column. A row of nothing but pluses is struck
 through, because it discriminates nothing.
 
 ## How it shows in the work
