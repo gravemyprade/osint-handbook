@@ -38,10 +38,10 @@ Real investigations, commissioned checks and volunteer identification alike.
 ## Real investigations
 
 Real work has write-ups too: structures, where the reasoning matters, and work
-against an operation rather than a person — a fraud scheme, a fake recruiter, a
-coordinated network. For my own safety these are kept in a separate private
-repository and written up as they are documented; that is where their depth
-is. The method they follow is the one in
+against an operation rather than a person (a fraud scheme, a fake recruiter, a
+coordinated network). For my own safety these are kept in a separate private
+repository and written up as they are documented; the full detail is
+there. The method they follow is the one in
 this repository, and it is corrected here.
 
 The private repository holds my own work and volunteer work. My own checks,
@@ -55,8 +55,8 @@ identified from the text: no names, photographs, profile links or account
 handles, and no detail that narrows the set to one individual. The test is
 whether a reader could use the text to reach a particular person.
 
-The "dead ends" section is not removed. A path with no wrong turns means an
-edited text, not mastery.
+The "dead ends" section is not removed. If a write-up shows no wrong turns, the
+text has been edited, and that is not a sign of skill.
 
 A conclusion without a limitations section is incomplete.
 
