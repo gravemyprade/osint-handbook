@@ -491,8 +491,8 @@ sooner.
 
 ## What stops the work
 
-A stop is a legitimate result of the work. Every stop produces an output
-whose extent is stated.
+A stop does not mean the work failed, and it is never left unreported: every
+stop produces an output whose extent is stated.
 
 ```mermaid
 flowchart LR
