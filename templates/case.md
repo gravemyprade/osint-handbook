@@ -37,15 +37,15 @@ that none was available.
 |  |  |  |  |
 
 Kept for any case whose conclusions will be relied on. A quick lookup does not
-need it — [method/flow.md](../method/flow.md). In volunteer identification,
+need it ([method/flow.md](../method/flow.md)). In volunteer identification,
 case notes take its place.
 
 ## Dead ends
 
 What did not work and why. Which versions were eliminated and on what grounds.
 
-This section is not removed. It shows the process rather than a polished
-result.
+This section is not removed. It shows how the result was reached, with the
+failed attempts left in.
 
 ## Conclusion
 

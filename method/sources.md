@@ -16,8 +16,8 @@ Sections apply to both tracks unless marked *commissioned check only* or
 appeared. In a commissioned check: the registry that holds the record, the
 court decision itself, the document as issued by the authority. In
 identification: the original file of a photograph or a video, its first
-publication, an account as it stood at the moment it was read. The thing that
-*is* the fact, rather than an account of it.
+publication, an account as it stood at the moment it was read. Such a source
+*is* the fact; the kinds below report it.
 
 **2. Derivative.** Built on the primary source and not the same as it. An
 extract, a certificate or an official publication built on a record may lag
@@ -26,10 +26,12 @@ carries the content and loses its origin, its date and usually its metadata.
 
 **3. Aggregator.** A service that has compiled data from many sources:
 registers, in commissioned work; scraped profiles or leaked databases, in
-identification. Convenient for searching, unsuitable for concluding.
+identification. It helps to find records, but a conclusion does not rest on
+it.
 
 **4. Secondary source.** An article, a post, a crowdsourced list, another
-researcher's identification. A source of a version, not of a fact.
+researcher's identification. It gives a version of events, which is not yet a
+fact.
 
 The rule: an aggregator or a secondary source generates a hypothesis, a primary
 source closes it. The citation in the report or the dossier points at the
@@ -39,8 +41,8 @@ primary one.
 
 An aggregator merges records by an algorithm, and the algorithm usually merges
 on the name. For a Ukrainian dataset this produces systematic false links:
-identical full names are common, and the aggregator does not warn about it — it
-shows one card.
+identical full names are common, and the aggregator does not warn about it:
+it shows one card.
 
 An aggregator does not always say when it last pulled the data, and where it
 does, the date is its own, not the register's: OpenSanctions records when its
@@ -100,9 +102,9 @@ copy. A repost dates only the repost. Where only copies survive, the origin is
 recorded as unestablished, not inferred from the earliest copy found.
 
 **Accounts.** A profile is primary for what it showed when it was read, and
-only for that. Who holds it is a question for
-[attribution.md](attribution.md), not a property of the page. It is captured at
-once: a subject who notices attention deletes.
+only for that. Who holds it is decided under
+[attribution.md](attribution.md); the page itself does not establish it. It is
+captured at once: a subject who notices attention deletes.
 
 **Withdrawn archives.** Content that was public and was later removed may be
 used, with the archive date and the fact of withdrawal stated. Content that was
@@ -116,8 +118,9 @@ also have been placed to be found
 ([flow.md](flow.md#2a--the-subject-may-be-looking-back)).
 
 **Crowdsourced lists and other researchers' identifications.** Secondary,
-however often repeated. They point to a line of work. They are not a
-confirmation, and a conclusion is not built on another person's unverified one.
+however often repeated. They point to a line of work but do not count as a
+confirmation, and a conclusion is not built on another person's unverified
+conclusion.
 
 **Imagery.** Satellite and other dated imagery is primary for the state of a
 place on the date of capture. The date of capture is not the date of
@@ -172,12 +175,13 @@ Before working with material, I assess the material itself:
 - what interest the author has in it looking this way
 - whether any single element can be checked independently
 
-The output is an assessment of the source with its reasons, written down at the
-start of the work, not fitted to the conclusion afterwards. It is not a point
+The output is an assessment of the source with its reasons. It is written down
+at the start of the work, so that it is not adjusted to the conclusion later. It
+is not a point
 on the probability scale in [verification.md](verification.md): that scale
 grades a statement, and the reliability of a source is a different quantity.
 
-**Two axes — planned.** The reliability of a source and the credibility of a
+**Two axes (planned).** The reliability of a source and the credibility of a
 specific item are to be graded separately, as in the Admiralty scale: a
 reliable source can pass on a false item, and an unknown one a true item. Not
 yet applied: the assessment is written out in words, and confidence in
@@ -188,7 +192,8 @@ yet applied: the assessment is written out in words, and confidence in
 
 Every reference to a source carries the date it was checked. Registries close,
 change their access conditions, and start demanding authentication where
-yesterday they did not. A source reference without dates contradicts itself.
+yesterday they did not. A reference without that date does not show which
+state of the source it describes.
 
 ## Preservation
 
@@ -199,12 +204,12 @@ In identification the copy is taken when the item is found, not when the
 dossier is written: an account or a post can be gone by then, and a subject who
 notices attention removes material first.
 
-For material that may have a legal future this is not enough — there the
+For material that may have a legal future this is not enough. There the
 chain-of-custody requirements set out in the Berkeley Protocol apply: who
 captured the item, when, with what tool, what hash it carries, where the
 reference copy is held, and an unbroken record of every hand it passed through.
 
 I have not worked a case under those requirements, and this repository holds no
 chain-of-custody procedure. The Protocol is cited here as the standard that
-governs such work, not as something I have practised. A case intended for legal
-use needs that procedure written and followed first.
+governs such work. A case intended for legal use needs that procedure written
+and followed first.

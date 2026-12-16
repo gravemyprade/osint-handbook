@@ -2,16 +2,16 @@
 
 Sources whose coverage is global or continental. A national register, however
 useful, is out of scope here: it is opened when a chain of ownership leads to
-that jurisdiction, and it does not belong in a reference of international
-sources.
+that jurisdiction.
 
 The rule from the Ukrainian file applies: an entry without a date of checking
 is not confirmed.
 
 **State of this file:** 6 of 18 entries checked (thirteen sources and five
 aggregators in all). A checked entry carries its date and what was seen on the
-site. The others are on the working list: their descriptions come from working
-notes and general knowledge, not from use, until checked.
+site. The others are on the working list. Until an entry is checked, its
+description comes from working notes and general knowledge and is not based
+on use of the source.
 
 Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
@@ -29,7 +29,7 @@ search at `search.sanctions.un.org`
 **What it gives without authentication.** Everything. No account, no payment,
 no identification of the reader. The published page redirects to
 `main.un.org`; the data itself sits on `scsanctions.un.org` as HTML, XML and
-PDF, in two orderings — by name and by permanent reference number. The XML
+PDF, in two orderings: by name and by permanent reference number. The XML
 endpoints are the machine-readable version, so bulk work needs no scraping.
 
 **Size and currency.** 733 individuals and 274 entities, last updated
@@ -43,24 +43,24 @@ number does not change when a name is transliterated differently.
 **The record grades its own aliases.** Besides four separate name fields, the
 original script, date and place of birth, nationality, passport and national
 identification numbers, address and date of listing, each entry separates
-*good quality a.k.a.* — aliases sufficient for a positive identification —
-from *low quality a.k.a.*, which are not. Missing information is marked `na`,
-meaning the committee has not obtained it, rather than left blank.
+*good quality a.k.a.* (aliases sufficient for a positive identification) from
+*low quality a.k.a.*, which are not sufficient. Missing information is not
+left blank: it is marked `na`, which means the committee has not obtained it.
 
 **The search is scored, and shows the score.** A control query on `Taliban`
 returned 90 records banded high, medium and low, each with its numeric score,
-record type, reference number and regime. Unlike a hidden match threshold, the
-figure the analyst relied on can be quoted.
+record type, reference number and regime. Because the score is shown, the
+analyst can quote the figure they relied on; with a hidden match threshold
+that is not possible.
 
-**The limit that matters most here, and it is not a small one: there is no
-Russia or Belarus regime.** The fourteen committees cover Al-Qaida and ISIL,
+**The most important limit here: there is no Russia or Belarus regime.** The fourteen committees cover Al-Qaida and ISIL,
 the Taliban, Iraq, the DRC, Sudan and South Sudan, the DPRK, Iran, Libya,
 Guinea-Bissau, Yemen, Haiti, Somalia and the Central African Republic. A
 subject connected to the war against Ukraine will not appear on this list for
 that conduct, and an absence here says nothing whatever about them. The reason
-is structural — a Russia regime would need a Council resolution, which Russia
-can veto, and the committees list by consensus. For that work this list is a formality to be completed, never a
-finding.
+is structural: a Russia regime would need a Council resolution, which Russia
+can veto, and the committees list by consensus. For that work this list is a
+formality that is completed, and its result is never a finding.
 
 **Custodian.** The Security Council committees; the Secretariat maintains the
 consolidated version.
@@ -69,9 +69,9 @@ consolidated version.
 The list itself, published by the Commission as a data file, is the source;
 the EU Sanctions Map explains regimes and is not the list. The ownership
 criterion in the Council's guidance has read "50% or more" since 3 July 2024
-(document 11623/24, paragraph 63) — the same threshold as OFAC's, but in the EU
-a presumption that can be rebutted case by case; before that it read "more than
-50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
+(document 11623/24, paragraph 63). This is the same threshold as OFAC's, but in
+the EU it is a presumption that can be rebutted case by case. Before that it
+read "more than 50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
 
 ### OFAC — SDN and Consolidated lists
 
@@ -88,7 +88,7 @@ and the Non-SDN Palestinian Legislative Council list.
 list was last updated, separately for SDN and Non-SDN. No other source checked
 here is that precise about its own freshness.
 
-**The slider is the finding. The same query, three thresholds:**
+**The result depends on the slider. One query at three thresholds:**
 
 | Minimum name score | Results |
 |---|---|
@@ -97,9 +97,9 @@ here is that precise about its own freshness.
 | 50 | 359 |
 
 One query, `Vladimir`, nothing else changed. Dropping the threshold from 100
-to 50 more than doubles the result set. A nil in this source is a function of
-where the slider was left, and a report that does not state the threshold has
-not stated its search. OFAC says as much itself: the tool uses approximate
+to 50 more than doubles the result set. A nil in this source depends on
+where the slider was left, so a report that does not state the threshold does
+not fully describe its search. OFAC says as much itself: the tool uses approximate
 string matching, it **gives no recommendation on what threshold is
 appropriate**, and it is not a substitute for due diligence. The choice, and
 the responsibility for it, are the analyst's.
@@ -110,9 +110,10 @@ search field of its own here.
 
 **What a record carries.** Date and place of birth, nationality, national
 identification number, passport number with its expiry date, gender, and
-addresses. Identifiers of attribution strength, in the record itself.
+addresses. These are identifiers of attribution strength, and they are in the
+record itself.
 
-**It grades its own aliases.** Each a.k.a. carries a category — `strong` or
+**It grades its own aliases.** Each a.k.a. carries a category: `strong` or
 weak. This is the second source in this file to separate aliases sufficient
 for identification from those that are not; the UN list does the same under
 different words ([method/attribution.md](../method/attribution.md)).
@@ -143,8 +144,9 @@ nationality, gender, current age range, wanted by, and a keyword field. A
 result row carries the name, age and nationality; the notice itself adds more.
 
 **Size, stated by the site.** 6,370 public Red Notices in circulation. The
-search displays at most 160 per result set, so a broad filter cannot be
-enumerated — the number is a count, not a listing.
+search displays at most 160 per result set, so the results of a broad filter
+cannot be listed in full: the site gives the number, but not every record
+behind it.
 
 **What is published, and what that means for a nil.** Interpol states that the
 majority of Red Notices are restricted to law enforcement, and that extracts
@@ -155,15 +157,15 @@ evidence that a person is not wanted, and the report says so in those words.
 
 **A usage restriction.** The site's own
 disclaimer states that the information may only be used for its designated
-purpose — alerting the public and seeking information from the public — and
-not for any other purpose or any commercial purpose. Whether a Red Notice extract can go into a paid
-counterparty report is therefore a question to settle before collecting, not
-after ([method/admissibility.md](../method/admissibility.md)), and this file
-does not settle it.
+purpose (alerting the public and seeking information from the public) and
+not for any other purpose or any commercial purpose. Whether a Red Notice
+extract can go into a paid counterparty report therefore has to be settled
+before collecting ([method/admissibility.md](../method/admissibility.md)).
+This file does not settle it.
 
-**Other notice types** — yellow for missing persons, and the UN Security
-Council Special Notices, which correspond to entries on the consolidated list
-— have their own pages. **Not checked.**
+**Other notice types** have their own pages: yellow notices for missing
+persons, and the UN Security Council Special Notices, which correspond to
+entries on the consolidated list. **Not checked.**
 
 **Custodian.** INTERPOL General Secretariat, on information supplied by the
 requesting member countries.
@@ -183,7 +185,8 @@ reflagging or renaming, which is what makes it an identifier.
 ### Equasis
 `equasis.org` — vessel particulars, ownership and management, inspection
 history, free with registration. Overlaps GISIS and sometimes disagrees with
-it; the disagreement is recorded, not resolved by preference.
+it; the disagreement is recorded, and neither source is preferred to settle
+it.
 **Not checked.**
 
 ### TED — Tenders Electronic Daily
@@ -192,8 +195,9 @@ coverage of who sells to European public bodies. **Not checked.**
 
 ### EU Transparency Register
 Organisations seeking to influence EU policy, with declared clients and
-budgets. Self-declared data in a register of record: the declaration is a
-party's assertion, its presence in the register is the fact.
+budgets. Self-declared data in a register of record: what a declaration says is
+the party's own assertion, and the fact the register records is that the
+declaration is there.
 **Not checked.**
 
 ### CURIA and HUDOC
@@ -203,8 +207,8 @@ of the EU and of the European Court of Human Rights. Continental, full text.
 
 ### UN Comtrade
 `comtrade.un.org` — official trade statistics by country, commodity and
-partner. Aggregated flows, not shipments: it answers what moved between
-countries, never who shipped it. **Not checked.**
+partner. It holds aggregated flows and no individual shipments: it shows what
+moved between countries and never shows who shipped it. **Not checked.**
 
 ### WIPO Global Brand Database
 `branddb.wipo.int` — trademarks across national and international offices.
@@ -240,8 +244,8 @@ OpenCorporates, below.
 **The search reads the whole record, not the name.** The control query
 `Putin` returned 1,134 results. Among the first twenty-five are people with
 other surnames and an organisation named after the subject: the match can
-sit anywhere in a record, including its relationships. A hit says the word
-occurs somewhere, not that the name matched. The search page says so itself:
+sit anywhere in a record, including its relationships, so a hit does not
+mean that the name matched. The search page says so itself:
 "We recommend using the /match API function when implementing a screening
 system." This is the redundant-results
 mechanism from the Defence Intelligence portal, in a stronger form.
@@ -255,13 +259,13 @@ the name: the EU row on the control record points to the base regulation.
 The aggregator says which list to open; finding the listing act is still the
 analyst's work.
 
-**A count of sources is not a count of decisions.** The control record shows
-twenty-five sources. One EU designation appears as several rows — the
+**Several source rows can come from one decision.** The control record shows
+twenty-five sources. One EU designation appears as several rows (the
 Council, a Commission directorate, and two member states that republish the
-EU list — and the national rows carry no start date.
+EU list), and the national rows carry no start date.
 
 **It grades aliases.** Name, alias and weak alias are kept apart, each with
-the number of sources behind it. The third source in these files to do so,
+the number of sources behind it. It is the third source in these files to do so,
 after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
 
 **Non-official sources are labelled.** Wikidata and a research institute's
@@ -275,7 +279,7 @@ the control record the EU row reads start date 2022-02-25 and first seen
 is an assumption. Copying first seen into a report as the date of
 designation would be wrong by more than four years.
 
-**A tag that reads as its opposite.** `Counter-sanctioned` marks designation
+**A tag that is easy to read the wrong way.** `Counter-sanctioned` marks designation
 by "sanctions lists from non-democratic countries which issue their own
 sanctions designations, often including pro-democracy activists, journalists,
 and human rights proponents". On the control record it sits beside two US
@@ -293,8 +297,8 @@ followed to the list that holds it.
 home page calls 140+ jurisdictions, and a company card: number, status, type,
 jurisdiction, registered address, alternative names. Two things on the card
 need an account: the officers ("1 officer available, please log in to see
-this data") and the whole "Data source and freshness" block — last update
-from source, last change recorded, next update, source. Without an account
+this data") and the whole "Data source and freshness" block (last update
+from source, last change recorded, next update, source). Without an account
 there is no way to see how old the record is. Search is behind a browser
 verification: on 2026-12-09 a search opened from an automated browser met a
 verification page (HTTP 403) instead of results.
@@ -306,23 +310,23 @@ and not for the benefit of a corporation or company"; anyone else "must enter
 into a separate contract". The terms also say: "we cannot make any promises
 as to the accuracy or quality of company data." The API is paid only; free
 access for journalists, NGOs and universities is by request. For
-commissioned work, then, free use of the website is not covered: a contract
-is.
+commissioned work, then, free use of the website is not covered, and a
+contract is needed.
 
 **Coverage is uneven, and the site shows it.** Its register table lists 307
-registers; 144 carry a company count, 163 are blank. Russia is listed — the
-Unified State Register of Legal Entities — with no companies. Ukraine: the
+registers; 144 carry a company count, 163 are blank. Russia is listed (the
+Unified State Register of Legal Entities) with no companies. Ukraine: the
 Ministry of Justice register, 1,824,146 companies, 1,657,956 officers, an
 openness score of 75.
 
 **Demonstrated on the control queries.** By number, a Ukrainian company returned exactly one result, and the card
 matched the Ukrainian state register (USR) on the fields it shows. By name, `Ростех` returned three
-companies — in Bulgaria, Belarus and Ukraine, two inactive — and `Rostec`
+companies (in Bulgaria, Belarus and Ukraine, two of them inactive), and `Rostec`
 returned 32 across at least fourteen jurisdictions, some matched on a former
 name. Neither returned the Russian state corporation, and the jurisdiction
-filter had no Russia. A nil would be read as no record; this result reads as an answer, and it is
-a list of namesakes from other jurisdictions standing in for one that has no
-companies in the site's table. Inactive companies are shown by default.
+filter had no Russia. A nil would be read as no record. This result looks like an answer, but it
+is a list of namesakes from other jurisdictions in place of the one that has
+no companies in the site's table. Inactive companies are shown by default.
 
 **Custodian.** OpenCorporates Ltd, registered in England, per the terms of
 use. An aggregator: confirmation returns to the national register.
@@ -339,7 +343,7 @@ before use, and some of it cannot lawfully enter a commissioned report
 
 **What it gives without authentication.** Everything. No account, no payment,
 no identification of the reader. More than 810,000 offshore companies,
-foundations and trusts drawn from the consortium's investigations — Offshore
+foundations and trusts drawn from the consortium's investigations: Offshore
 Leaks, Bahamas Leaks, Panama Papers, Paradise Papers and Pandora Papers, with
 the Paradise material split further by the firm or corporate registry it came
 from.
@@ -349,8 +353,8 @@ and addresses. A query returns a count for each, so the shape of a hit is
 visible before any of it is opened: an address match is not an officer match.
 
 **A result row.** Entity, jurisdiction, what it is linked to, and which
-investigation the data came from. The linkage column is a country, not a
-person — it says where the connection runs, not who owns what. Unknown values
+investigation the data came from. The linkage column holds a country and no
+person: it shows where the connection runs and does not show who owns what. Unknown values
 appear as "Not identified" rather than blank.
 
 **The disclaimer states three of this method's own rules, in the source's
@@ -358,8 +362,8 @@ words.** That inclusion is not intended to suggest illegal or improper
 conduct; that many people and entities share the same or similar names, and
 identities should be confirmed through addresses or other identifiable
 information; and that each dataset covers a defined period and some
-information has changed since. A hit here is a lead whose age is known and
-whose meaning is not wrongdoing.
+information has changed since. So a hit here is a lead: its age is known, and
+it does not by itself mean wrongdoing.
 
 **Demonstrated on the control query.** A common surname returned 37 entities
 across the British Virgin Islands, Panama and Saint Kitts, linked variously
@@ -369,18 +373,19 @@ an identifier ([method/attribution.md](../method/attribution.md)).
 
 **What an entity card carries, and the trap inside it.** Jurisdiction of
 registration, linked countries, the agent that incorporated it, the date of
-incorporation, and a status. A relationship graph shows typed edges —
-*shareholder of*, *intermediary of* — with an officer table giving role, from
+incorporation, and a status. A relationship graph shows typed edges
+(*shareholder of*, *intermediary of*), with an officer table giving role, from
 and to dates, and the investigation each relationship came from.
 
 The trap is the status. A card reading **Active** sits next to a line saying
 the dataset it comes from is current through a year now long past. The status
-is true as at the leak, not as at today, and an empty "to" date on a
-shareholding means unknown at that moment rather than continuing. Copying
+was true at the time of the leak and may not be true today. An empty "to"
+date on a shareholding means the end date was unknown at that moment; it does
+not mean the holding continues. Copying
 either into a present-tense report states something the source never said.
 This is the clearest example in these files of why a finding carries the date
 of the state it describes ([method/flow.md](../method/flow.md), the rules
-that run throughout). The database knows it too: each card offers a link out
+that run throughout). The database accounts for this as well: each card offers a link out
 to a live corporate aggregator for the current position.
 
 **An open question, not settled here.** The material originates in leaks.

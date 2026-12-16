@@ -7,9 +7,9 @@ The reasoning behind each step is in [method/](../method/), and the order and
 its decision points are in [method/flow.md](../method/flow.md). This file is
 the working list.
 
-Steps run in this order for a reason: the quiet work is spent before anything
-that can announce a researcher, and the material is established before a person
-is looked for.
+The order is deliberate: quiet steps are done before any step that can reveal
+the researcher, and the material is established before anyone looks for a
+person.
 
 ---
 
@@ -17,16 +17,17 @@ is looked for.
 
 - [ ] The subject is conduct in an armed aggression, an actor in an
       information operation, or a person without rank or office whose activity
-      directly supports the aggression — not a private individual, and not
-      citizenship or views alone
+      directly supports the aggression. A private individual is not a subject,
+      and citizenship or views alone do not make one
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the output goes, and what happens to it afterwards
 - [ ] If active methods may be needed: which project, whether its coordinator
       knows, the limits set for it
 
-A task that is personal dislike wearing a public purpose is not taken. Neither
-is one whose output would be published as a dossier on a private individual.
+A task driven by personal dislike and presented as serving a public purpose is
+not taken. The same applies to a task whose output would be published as a
+dossier on a private individual.
 
 ## Preparation
 
@@ -39,7 +40,7 @@ is one whose output would be published as a dossier on a private individual.
 
 ## 1. The material itself
 
-Before who — what.
+First establish what the material is, then who is behind it.
 
 - [ ] Origin: where it was first published and by whom; whether anything
       earlier exists
@@ -69,7 +70,7 @@ carries the date as unestablished.
 - [ ] The fact of a breach for that address; its contents only to
       cross-check a lead found elsewhere, with a confidence label of their own
 
-Every hit here is a hypothesis. None of it is a link yet.
+Every hit in this step is a hypothesis and does not yet establish a link.
 
 ## 3. The subject's own surface — minimal trace
 
@@ -96,17 +97,19 @@ Every hit here is a hypothesis. None of it is a link yet.
 - [ ] Does any remaining step produce a notification
 - [ ] Is the sequence being run in its default order where the subject is
       likely to be aware of it
-- [ ] Does any finding look placed — too convenient, too neat, too easily found
+- [ ] Does any finding look placed: too convenient, too neat or too easily
+      found
 
-A subject who learns of the check stops being observable, and everything
-collected afterwards describes the reaction.
+If the subject learns of the check, they can no longer be observed as before,
+and everything collected afterwards shows their reaction to the check.
 
 ## 5. Records
 
 - [ ] Sanctions and wanted registers
 - [ ] Published personnel and unit data
 - [ ] Procurement or corporate records where a role connects to one
-- [ ] The subject's own side's publications — a party's assertion, not a fact
+- [ ] The subject's own side's publications, marked as a party's assertion and
+      not used as fact
 - [ ] A control query in each source before a nil is read as a nil
 
 ## 6. Attribution

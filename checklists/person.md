@@ -9,12 +9,12 @@ apply there.
 
 - [ ] What the lawful basis for this check is
 - [ ] Which specific fact has to be established
-- [ ] What data is sufficient for that — and collect nothing beyond it
+- [ ] What data is sufficient for that; collect nothing beyond it
 - [ ] Which categories are not collected at all in this task
 
-Minimisation is not a slogan. Screening a job candidate and screening a
-counterparty for sanctions risk have different lawful scopes, and what belongs
-in one does not become acceptable in the other.
+Minimisation is applied to each task separately. Screening a job candidate and
+screening a counterparty for sanctions risk have different lawful scopes, and
+what belongs in one does not become acceptable in the other.
 
 A task with no stated basis is not taken on.
 
@@ -25,10 +25,11 @@ A task with no stated basis is not taken on.
 - [ ] Whether a unique identifier is among it
 
 Without an identifier the check stays at the research level and yields no
-attribution. That is recorded at the outset, not discovered at the end.
+attribution. This is recorded at the start of the check, so that it does not
+come up only at the end.
 
 This does not stop the search. In Ukrainian sources the tax number is generally
-not published, so steps 2–5 below are run by name regardless — they produce a
+not published, so steps 2–5 below are run by name regardless. They produce a
 **candidate set**, and the report presents it as one, with its size. What turns
 a candidate into an attribution without a published identifier is set out in
 [method/attribution.md](../method/attribution.md). Where nothing does, the
@@ -51,7 +52,7 @@ The check is cheap and removes whole chains of false links:
 - [ ] Directorships
 - [ ] For each record, what confirms it belongs to this person
 
-The last point is the one that matters. A record tied only by a name match is
+The last point is the most important one. A record tied only by a name match is
 marked unattributed and stays that way until an identifier appears.
 
 ## 4. Sanctions screening
@@ -84,7 +85,7 @@ get transferred, and get invented independently.
 Not collected and not recorded, regardless of technical availability:
 
 - health data, religious and political views, ethnic origin, sexual
-  orientation — outside the narrow cases where this falls directly within the
+  orientation, except in the narrow cases where this falls directly within the
   lawful basis of the check
 - information about relatives, unless they are the subject of the task
 - home address and current location

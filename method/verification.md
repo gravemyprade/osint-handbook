@@ -10,8 +10,8 @@ A nil result means nothing until the query itself is shown to work.
 
 Before recording "nothing found", I run the same search against a subject known
 to be in that database. If the control query returns a result, the search works
-and the nil on my subject is a finding. If it does not, what I have is a broken
-search, not a clean history.
+and the nil on my subject is a finding. If it does not, the search is broken,
+and the nil says nothing about the subject's history.
 
 What actually breaks in practice: the transliteration does not match the one the
 database uses; the search demands an exact match and I gave a partial one; a
@@ -25,13 +25,13 @@ is recorded even where individual queries are not
 not recorded counts as untested.
 
 **What the control query does not establish.** It tests the service, not the
-query string. A database with fuzzy name matching — OFAC's search is the obvious
-case — will return the control subject because that name is spelled the way the
+query string. A database with fuzzy name matching (OFAC's search is the obvious
+case) will return the control subject because that name is spelled the way the
 database holds it, while the subject in hand returns nothing because the
 transliteration does not reach the matching threshold. A working control query
 and a nil result on a non-Latin name are compatible, and the nil still means
 nothing. Where the search scores names against a threshold, the
-transliteration variants are the test, not the control query.
+transliteration variants serve as the test in place of the control query.
 
 It is also unavailable where the database holds no subject known in advance to
 be present, or where the search accepts only an exact unique identifier that I
@@ -78,8 +78,7 @@ one.
 conclusion resting mostly on reasoning rather than data.
 
 Independence matters where no register of record exists. Where one does,
-counting sources measures how widely a record has been copied, not how true it
-is.
+counting sources shows only how widely a record has been copied.
 
 **Breach contents.** In volunteer identification the contents of a breach are
 used only to cross-check a lead found elsewhere
@@ -88,7 +87,8 @@ A claim resting on them carries low confidence at most and is marked with that
 origin. A breach does not confirm anything on its own.
 
 "Very likely, low confidence" is a valid position: the logic points one way but
-there is little underneath it. Being able to write that sentence matters.
+there is little underneath it. Keeping the two scales separate is what makes it
+possible to write that sentence.
 
 ## Three states of a statement
 
@@ -107,7 +107,7 @@ cannot be checked, and therefore has no value.
 
 ## Two thresholds
 
-The threshold follows the cost of being wrong, not convenience.
+The threshold is set by the cost of being wrong.
 
 **Research threshold.** When the goal is to understand the picture, a weight of
 indicators works. Three independent and non-generic matches give a working
@@ -121,9 +121,9 @@ attribute it ([attribution.md](attribution.md#when-the-identifier-is-not-publish
 and a specific person, a weight of indicators is not enough. A shared identifier
 is required. See [attribution.md](attribution.md).
 
-The gap between the thresholds rests on asymmetry: failing to find what is yours
-costs time; attributing what is someone else's damages a person's life and
-destroys the work.
+The thresholds differ because the two errors cost differently. Missing a true
+match costs time. Attributing a record to the wrong person damages that person's
+life and destroys the work.
 
 ## Key assumptions check
 
@@ -148,5 +148,5 @@ A standalone section in every report:
 - periods for which no data exists
 - assumptions that could not be verified
 
-A report without this section reads as exhaustive when it is not. This is not
-modesty, it is precision.
+A report without this section reads as exhaustive when it is not. The section
+is there for precision.

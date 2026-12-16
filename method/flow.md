@@ -11,7 +11,7 @@ Working lists for each track are in `checklists/`:
 behind their order; they are what gets ticked off during a case.
 
 **How to read this page.** The rules that run throughout and steps 4–7 apply to
-both tracks. For commissioned work — compliance, due diligence — read
+both tracks. For commissioned work (compliance, due diligence), read
 [A](#a--commissioned-check), steps 1–3 without the parts marked
 *identification only*, and the [commissioned report](#commissioned-report).
 For volunteer identification, read [B](#b--identification), every step
@@ -32,7 +32,7 @@ track only.
 | **Where the task comes from** | A volunteer project, also with material I find myself and bring to it; documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
 | **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
-| **What counts as a result** | A person, a unit, a place or a time — or a candidate set with its size | An answer to the client's question, with its limits |
+| **What counts as a result** | A person, a unit, a place or a time, or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for | The client, within the basis |
 
 Shared across both: the source hierarchy, the two thresholds,
@@ -48,8 +48,8 @@ These are not steps. They apply inside every step that touches a source.
 **Validate the search before reading a nil.** A nil result means nothing until
 the query is shown to work: the same search is run against a subject known to
 be present in that source, at the moment the nil appears, not at the end of the
-case. A working control query makes the nil a finding; a failing one means a
-broken search. Where a source scores names against a match threshold, the
+case. If the control query works, the nil is a finding; if it fails, the
+search itself is broken. Where a source scores names against a match threshold, the
 test is the transliteration variants instead.
 
 The rule has a limit: it needs a subject known in advance to be present in that
@@ -57,14 +57,14 @@ source. A reverse image search, and most of Tier 1 below, cannot be controlled
 this way. There the nil is recorded as untested, and the report says so. Set
 out in [verification.md](verification.md).
 
-**Record the state, not just the fact.** A register extract is true on a date;
+**Record the state along with the fact.** A register extract is true on a date;
 a profile is true at the moment it was read. Every finding carries the time it
 was captured and, where the source can disappear, an archived copy. Without
-this the report describes a world that has since moved.
+this the report may describe a situation that has since changed.
 
-**Keep a search log.** Source, query, time, result — a line per request.
-This is what turns "nothing was found" into a statement that can be checked
-rather than an assurance that has to be believed. *Not yet kept in full: my
+**Keep a search log.** One line per request: source, query, time, result.
+With such a log, "nothing was found" becomes a statement that can be checked.
+Without it, the reader has to take that statement on trust. *Not yet kept in full: my
 case notes record what was checked, along which axis, in which source, with
 what result and date, but not each query separately. A check whose conclusions will be
 relied on needs the full record all the same; a quick lookup does not.*
@@ -114,15 +114,15 @@ Establishes whether the task is taken at all.
 
 - on what basis this work is lawful
 - which specific fact has to be established
-- what data is sufficient for that — nothing beyond it is collected
+- what data is sufficient for that; nothing beyond it is collected
 - which categories are excluded regardless of availability
 - a deadline matched to the complexity
 
 **Refused:** private curiosity in place of a professional context. A client who
 wants attribution and will accept a guess in its place.
 
-The boundary is set by the basis, not by the client's wishes. A client may state
-wider limits than they are entitled to.
+The boundary is set by the basis. A client may state wider limits than they
+are entitled to, and those wishes do not move it.
 
 ## B · Identification
 
@@ -172,8 +172,8 @@ as a dossier on a private individual.
 
 **For a person without rank or office,** the dossier describes the activity
 that supports the aggression and the connections it runs through. Private life
-and family stay out of it unless they are a channel of that activity — a
-company registered to a relative, for example. Nothing concerning minors is
+and family stay out of it unless they are a channel of that activity, for
+example a company registered to a relative. Nothing concerning minors is
 collected. The dossier goes to the project or the authorities. Such a person
 stops being a private individual through that activity, so this dossier does
 not break the refusal above.
@@ -186,19 +186,19 @@ preferably after the material has gone to the project or the authorities.
 
 ## Preparation
 
-The target protocol, with its current state of implementation stated rather
-than implied.
+The target protocol, with its current state of implementation stated
+explicitly.
 
 **Isolated environment** — *in use, informally.* A clean environment for the
 case: separate browser profile, virtual machine, VPN or proxy, no reuse between
 cases and no connection to personal accounts. Set up before the first request
-reaches the subject's infrastructure. What is missing is a written per-case
-setup rather than the practice itself.
+reaches the subject's infrastructure. The practice is in place; what is
+missing is a written setup for each case.
 
 **Collection plan** — *not yet standard.* The question broken into
 sub-questions, each assigned the sources where its answer could be, before any
-searching. At the end it shows which sub-question went unanswered instead of
-leaving a general impression of having looked.
+searching. At the end it shows which sub-question went unanswered. Without a
+plan, all that is left is a general impression of having looked.
 
 ---
 
@@ -206,22 +206,20 @@ leaving a general impression of having looked.
 
 ## 1 · Intake and verification of the material
 
-*Both tracks. Verifying the material is routine in identification; in a
+*Both tracks. In identification the material is always verified; in a
 commissioned check, only where a claim rests on a photograph, a video or a
 publication.*
 
 What was given, who gave it, how reliable that source is, and whether a unique
-identifier is among it. If there is no identifier, that is recorded now rather
-than discovered at the end: a search by name is discovery, and its output is a
-candidate set.
+identifier is among it. If there is no identifier, that is recorded at this
+step; otherwise it only comes out at the end. A search by name is discovery,
+and its output is a candidate set.
 
-**Where the input is a photograph, a video or a publication** — always in
-identification, and in a commissioned check wherever a claim rests on one — the
-material is verified before any person is looked for. Before "who is this"
-comes "what is this".
+**Where the input is a photograph, a video or a publication,** in the cases
+named above, the material is verified before any person is looked for.
 
 - origin: where it was first published, by whom, and whether anything earlier
-  exists — a reposted frame is not a source
+  exists; a reposted frame is not a source
 - place: landmarks, terrain, road layout, signage, vegetation; comparison with
   satellite imagery and with imagery from other periods
 - time: shadows and sun position, weather, state of construction or damage
@@ -240,7 +238,7 @@ exposure, Tier 3 and the active methods after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
-The entry point is whatever was given — an account, an address, a number. It
+The entry point is whatever was given: an account, an address, a number. It
 may be disposable; it is still connected to the subject by something, and the
 work runs from it towards data that is not disposable.
 
@@ -257,9 +255,9 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   name recurs with a digit added, a separator changed, one character
   substituted, a transliteration variant, or a keyboard-adjacent typo that was
   never corrected. Variants are generated and checked in turn; a hit on a
-  variant is a hypothesis, not a link
+  variant is treated as a hypothesis and does not by itself establish a link
 - address permutation on the same principle: the likely forms of an address
-  built from a name, each tested for existence rather than guessed at, and
+  built from a name, each one tested to see whether it exists, and
   only by a means that does not touch the account; testing through a
   platform's registration or recovery form is a Tier 3 step
 - whether an address is real and in use; in volunteer identification only,
@@ -293,8 +291,8 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   commissioned check: see [admissibility.md](admissibility.md).
 
   The weak point is the condition itself: platforms differ in when they log or
-  notify — some at the moment a hint is displayed, others only when a code is
-  requested — and I do not currently establish that per service before using
+  notify (some at the moment a hint is displayed, others only when a code is
+  requested), and I do not currently establish that per service before using
   the technique. Listed under [Not yet in this method](#not-yet-in-this-method).
 
 In the identification track, mapping the circle around a subject is a route to
@@ -317,7 +315,7 @@ who has been told how identification works. That changes three things.
 
 **Order follows exposure.** Quiet techniques are spent first, and anything that
 can produce a notification is last or not at all. The reason is practical
-before it is ethical — once the subject knows, everything after that describes
+before it is ethical: once the subject knows, everything after that describes
 a person who is now performing.
 
 **What announces a researcher:** a platform that shows who viewed a profile;
@@ -329,22 +327,22 @@ question in a group never says who is being looked for.
 
 **A fixed procedure is itself a signature.** A sequence run the same way every
 time is recognisable to anyone who has seen it once, and this method is
-published. That is a known cost of publishing it: the order here is a default,
-not a script, and where the subject is likely to be aware, the order changes.
+published. That is a known cost of publishing it: the order here is a default
+that can be changed, and where the subject is likely to be aware, it is changed.
 
 **And the material may be placed.** An aware subject can leave a trail intended
 to be found: a plausible account, a convenient coincidence, a document that
 answers the question too neatly. Evidence that arrives too easily is graded
-down rather than up, and the hypothesis "this was left for me" belongs in the
+down, and the hypothesis "this was left for me" belongs in the
 list at [hypotheses.md](hypotheses.md) alongside the others.
 
 ## 3 · Records and registries
 
-*Both tracks. Which registers depends on the track; the logic does not.*
+*Both tracks. Which registers depends on the track; the logic is the same.*
 
 **Commissioned check.** How common the name is and how many records exist under
-it; sole-proprietor records and their status — several active records under one
-name mean several different people ([attribution.md](attribution.md));
+it; sole-proprietor records and their status, where several active records under
+one name mean several different people ([attribution.md](attribution.md));
 shareholdings, directorships, dates of registration actions; litigation, as a
 party or merely mentioned.
 
@@ -356,7 +354,7 @@ rather than as fact.
 In a commissioned check this step runs early. It costs minutes, it comes from a
 register of record, and it can collapse an entire construction at once. In
 identification it comes once the material has yielded a name or a code to
-search by: the input there is material, not a name or a code.
+search by, because the input in that track is the material itself.
 
 **How a register's search behaves is part of the register.** Checked against
 the Ukrainian sources in [registries/ukraine.md](../registries/ukraine.md), a
@@ -371,15 +369,15 @@ confirmation.
 So: search a multi-word name one distinctive token at a time, use the
 structured filters to narrow rather than adding words, and open every hit
 before counting it. Where a register offers a party filter that resolves to a
-registered entity with its code, that filter is the search and the text box is
-not.
+registered entity with its code, the search is run through that filter
+instead of the text box.
 
 **Some registers answer, and name the asker.** Access to a register may be
 free of charge and still require a qualified electronic signature, which binds
 every query to a named person and logs it. In a commissioned check that is
 ordinary. In identification it makes the register one of the loudest steps
-available, not one of the quietest, and it belongs with the techniques in
-[2a](#2a--the-subject-may-be-looking-back) rather than with the routine ones
+available. It belongs with the techniques in
+[2a](#2a--the-subject-may-be-looking-back) and is not used as a routine step
 here.
 
 
@@ -395,7 +393,8 @@ city and year of birth is not an identifier, not even all three together. A
 facial likeness is not an identifier either.
 
 Where no identifier is published, the output is a candidate set with its size
-stated. That is an acceptable deliverable. A false attribution is not.
+stated. That is an acceptable deliverable, and it is delivered as a set
+instead of being forced into a false attribution.
 
 In identification a candidate may go to the project as a lead, with its
 probability, its confidence and marked unattributed
@@ -405,16 +404,18 @@ probability, its confidence and marked unattributed
 
 Reached from the step above, and that is where most dead ends appear: the
 candidates exist and nothing available separates them. The line runs out more
-often than it closes, and what happens then is a decision, not a pause.
+often than it closes, and when it does, the next step is decided explicitly;
+the work does not just wait.
 
-The axis of the search changes rather than the pressure on the data. From a
+What changes is the axis of the search; the same data is not pushed harder.
+From a
 person to an object, an event, a place, a document, or the network around a
-confirmed node — whichever of these the existing findings actually support. The
-question being answered stays the same; the route to it does not.
+confirmed node, whichever of these the existing findings actually support. The
+question being answered stays the same; only the route to it changes.
 
 A dead end is recorded as a dead end: which line was tried, against which
-sources, and what would reopen it. A line abandoned without that record
-reappears later as an assumption that nobody remembers making.
+sources, and what would reopen it. Without that record, an abandoned line
+reappears later as an assumption whose origin nobody remembers.
 
 What does not happen here: lowering the attribution threshold because nothing
 else worked.
@@ -453,7 +454,7 @@ of the research as a section of its own. AI involvement disclosed.
 *Identification only.*
 
 The same evidentiary discipline, and one addition: what is handed over is the
-reasoning, not only the conclusion. Each step from the material to the person is
+reasoning as well as the conclusion. Each step from the material to the person is
 reproducible from the case notes, because the reader of such a dossier has to be
 able to take it apart.
 
@@ -481,16 +482,17 @@ were not reached.
 trace, the formality of the record. The candidate set is not narrowed to fit
 the deadline: a candidate not yet checked stays in it, marked as not checked.
 
-**What a short deadline changes in the output** is its scope, never its
-confidence. Two hours produce a narrower answer, not a less careful one. A
-conclusion that would need another day is delivered as a candidate set with the
-work remaining named — which is a usable result, unlike a conclusion reached by
-skipping the step that would have broken it.
+**What a short deadline changes in the output** is its scope. Its confidence
+is never lowered to meet a deadline: two hours produce a narrower answer,
+checked with the same care. A conclusion that would need another day is
+delivered as a candidate set with the work remaining named. That is a usable
+result; the step that could break the conclusion is not skipped to reach it
+sooner.
 
 ## What stops the work
 
-Stopping is not failure, and it is not silence. Every stop produces an output
-whose extent is stated.
+A stop does not mean the work failed, and it is never left unreported: every
+stop produces an output whose extent is stated.
 
 ```mermaid
 flowchart LR
@@ -513,22 +515,22 @@ Once the question is answered, there is no basis to keep collecting.
   multiplicity that no longer exists
 - the researcher's own trace: where anonymity fails, the subject can learn of
   the check, change behaviour, and from that point the data describes the
-  reaction rather than the subject
+  subject's reaction to the check
 
 ## Not yet in this method
 
-Named here because a method that does not state its own gaps is not a method.
+Named here because a method has to state its own gaps.
 
 - **Capture discipline.** Hash, URL, timestamp, tool and operator recorded at
   the moment of capture, with a reference copy and a log of every transfer. The
-  Berkeley Protocol standard; cited in [sources.md](sources.md), not practised.
+  Berkeley Protocol standard; cited in [sources.md](sources.md) but not practised.
 - **Two-axis source grading.** Source reliability and information credibility
   graded separately, as in the Admiralty scale. Confidence here is single-axis;
   the target is set in
   [sources.md](sources.md#assessing-a-source--before-the-analysis-not-after).
 - **Review by a second person.** No report leaves a serious team until someone
-  else has walked the attribution chain. Not available to me; stated rather than
-  pretended.
+  else has walked the attribution chain. Not available to me, and I say so
+  openly.
 - **Retention and disposal.** How long collected data is kept, where, and when
   it is destroyed. The admissibility rules govern collection and say nothing
   about what follows.

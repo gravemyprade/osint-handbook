@@ -19,18 +19,18 @@ checked by me.
 ## Why: the mechanics of the error
 
 A language model generates the most probable continuation of a text, not the
-true one. When data is missing it does not report the gap — it completes the
-plausible shape. An invented statutory provision; a non-existent court decision
+true one. When data is missing, it does not report the gap and instead
+completes the plausible shape. An invented statutory provision; a non-existent court decision
 with a correctly formatted case number; a registry link with a valid URL
 structure and a dead identifier.
 
-The danger lies in the plausibility. Obvious nonsense is visible; a fabricated
-case number looks exactly like a real one.
+The danger lies in the plausibility: obvious nonsense is easy to spot, while a
+fabricated case number looks exactly like a real one.
 
 A second property: the model adapts to how the question is framed. "Confirm
 that X is linked to Y" and "is there a link between X and Y" produce different
-answers from the same data. A query that already contains the conclusion will
-get it back.
+answers from the same data. If the query already contains the conclusion, the
+model returns it.
 
 ## Rules
 
@@ -40,25 +40,25 @@ the model's word. A statement it proposed enters as an established fact only
 once I have found it in the named primary source; otherwise it stays out, or
 enters only in one of the other two states in [verification.md](verification.md),
 marked as such: as a party's assertion only once I have found who made it,
-where and when — the model is not a party; as an assumption only as my own
+where and when (the model is not a party); as an assumption only as my own
 reasoning, flagged.
 
 **No identifiers in the prompt.** Tax numbers, company registration numbers,
 addresses, phone numbers and account identifiers of a case's subjects do not go
-to an external service, ever. The task is reformulated impersonally: the structure, not the
-data.
+to an external service, ever. The task is reformulated impersonally: only its
+structure is described, and the data stays out.
 
-**Names are the hard case.** A
-transliteration variant of a subject's name cannot be generated without the
-name; neither can a draft report about a named entity. So the boundary is drawn
+**Names are the hard case.** A transliteration variant of a subject's name
+cannot be generated without the name; neither can a draft report about a named
+entity. So the boundary is drawn
 differently for names than for identifiers:
 
 - transliteration is done by rule rather than by model wherever the rule is
-  known — the standard systems are published, and a table is more reliable than
+  known: the standard systems are published, and a table is more reliable than
   a generation anyway
 - where a model is used on a name, it is the name alone, never a name together
-  with an identifier, a role, an address or an allegation; a bare string carries
-  no case
+  with an identifier, a role, an address or an allegation; the name alone does
+  not reveal the case
 - a draft report is written from anonymised placeholders, with real names
   substituted locally afterwards
 - a subject's name goes to an external service only where none of the above
@@ -74,11 +74,11 @@ what the service does with it.
 **Disclosure.** The report states at which stages AI was used and what it
 produced. The reader is entitled to know where the text comes from.
 
-**A nil is not an answer.** "The model found nothing" is not a search result. A
-search result is a query against a source, with a control query.
+**A nil is not an answer.** "The model found nothing" does not count as a search
+result. A search result is a query against a source, run with a control query.
 
 ## What is not here
 
 This is not a guide to automating OSINT and not a prompt collection. Automated
 collection without verifying every statement produces a fast report that cannot
-be defended — and a report that cannot be defended is not worth writing.
+be defended, and such a report is not worth writing.

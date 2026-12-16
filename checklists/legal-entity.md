@@ -4,8 +4,8 @@ A procedure. The reasoning behind it is in [method/](../method/).
 
 The order of steps is not arbitrary: each one rests on data confirmed by the
 one before. In particular, sanctions screening is complete only after ownership
-has been unwound — screening the name alone checks the company, not the people
-behind it.
+has been unwound. Screening the name alone checks only the company and leaves
+out the people behind it.
 
 ---
 
@@ -20,8 +20,8 @@ behind it.
 - [ ] Current status: registered, in termination, terminated
 
 Source: the state registry. Data supplied by the company itself is recorded
-separately from registry data: it is there to be checked against, not to serve
-as confirmation.
+separately from registry data: it is used for comparison with the registry and
+does not count as confirmation.
 
 ## 2. Verification against the primary registry
 
@@ -31,8 +31,8 @@ as confirmation.
 - [ ] Director matches
 - [ ] Date of the last registration action
 
-Discrepancies are not resolved in favour of the plausible — they go into the
-report with both values and both dates.
+A discrepancy is not resolved in favour of the more plausible value. It goes
+into the report with both values and both dates.
 
 ## 3. Ownership structure and ultimate beneficial owner
 
@@ -44,7 +44,7 @@ report with both values and both dates.
 - [ ] Control without ownership: veto rights, management, de facto influence
 
 A 25 percent threshold is the common disclosure trigger in EU and Ukrainian
-law — **neither the EU nor the Ukrainian provision has been checked against
+law. **Neither the EU nor the Ukrainian provision has been checked against
 the statute, so the figure is carried here as working knowledge, not as a
 verified norm.** Whatever the figure, it defines who must be disclosed and is
 not the point at which the check stops.
@@ -55,8 +55,8 @@ entities; circular or multi-layered structures with no commercial rationale; a
 founder appearing across many unrelated companies; a change of ownership
 shortly before a sanctions decision.
 
-No single indicator proves anything. Several together are grounds for enhanced
-due diligence.
+A single indicator does not prove anything on its own; several together are
+grounds for enhanced due diligence.
 
 ## 4. Sanctions screening
 
@@ -67,17 +67,18 @@ due diligence.
 - [ ] A control query in each database before treating a nil as a nil
 - [ ] Transliteration variants for every nil; a hit whose record carries the subject's spellings needs none
 - [ ] Every hit opened and checked against an identifier, not a name
-- [ ] Three states recorded, not two: listed, listing expired, listing cancelled
+- [ ] Three states recorded separately: listed, listing expired, listing cancelled
 
 Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
 threshold, with aggregation, since July 2024, as a presumption that can be
-rebutted case by case (paragraph 66). The UK test under the Russia regulations is more than
+rebutted case by case (paragraph 66). **The paragraph number and the July 2024
+date have not been checked against the text of the guidance.** The UK test under the Russia regulations is more than
 50 percent and does not add different designated owners together unless, for
 example, they hold under a joint arrangement, so an exact half and an
-aggregated stake are where the UK finding can differ — the finding
-is recorded per regime, never as one verdict. See
+aggregated stake are where the UK finding can differ. The finding is recorded
+per regime and never as one verdict. See
 [method/attribution.md](../method/attribution.md).
 
 **Transliteration is not always the analyst's job.** Some sanctions sources

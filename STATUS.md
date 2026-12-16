@@ -3,15 +3,16 @@
 ## Methodology
 
 Which rules in this repository have practice behind them, and which do not.
-Stated because a method document that does not separate the two is a wish list.
+Stated because without this separation a method document only lists
+intentions.
 
 **Of twenty-eight rules: seventeen in practice, six accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
-  direct link. Rules for identifying people are confirmed by cases in the
-  private repository: the status changes by those too, and the case itself is
-  shown on request.
+  direct link. Rules for identifying people are confirmed by specific, serious
+  cases. Those cases and their write-ups are kept in a private repository, and
+  the status changes by them too.
 - **Accepted** — the rule holds; the occasion to use it has not come up.
 - **Planned** — not yet in use.
 
