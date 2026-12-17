@@ -53,9 +53,9 @@ search itself is broken. Where a source scores names against a match threshold, 
 test is the transliteration variants instead.
 
 The rule has a limit: it needs a subject known in advance to be present in that
-source. A reverse image search, and most of Tier 1 below, cannot be controlled
-this way. There the nil is recorded as untested, and the report says so. Set
-out in [verification.md](verification.md).
+source. A reverse image search, and some of the Tier 1 techniques below, cannot
+be tested with a control query. There the nil is recorded as untested, and the
+report says so. Set out in [verification.md](verification.md).
 
 **Record the state along with the fact.** A register extract is true on a date;
 a profile is true at the moment it was read. Every finding carries the time it
