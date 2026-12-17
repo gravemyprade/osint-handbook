@@ -146,6 +146,6 @@ and everything collected afterwards shows their reaction to the check.
       [independent confirmations](../method/sources.md#independent-confirmations),
       and only after the material has gone to the project or the authorities
 
-The output goes to the project it was made for. Nothing about a private
+The output goes to the project it was made for, or to the authorities. Nothing about a private
 individual is published; public naming follows the rule in
 [method/flow.md](../method/flow.md#b--identification).

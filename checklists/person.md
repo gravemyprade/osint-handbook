@@ -48,8 +48,8 @@ The check is cheap and removes whole chains of false links:
 ## 3. Registry roles
 
 - [ ] Sole-proprietor records: status, dates, activity codes; the registered
-      address in the record is not carried into the case or the report (see
-      Boundaries)
+      address is used only to tell records apart, and the case and the report
+      state only whether it matches, not the address itself (see Boundaries)
 - [ ] Shareholdings in legal entities
 - [ ] Directorships
 - [ ] For each record, what confirms it belongs to this person

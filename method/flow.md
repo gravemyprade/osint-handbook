@@ -462,7 +462,7 @@ reasoning as well as the conclusion. Each step from the material to the person i
 reproducible from the case notes, because the reader of such a dossier has to be
 able to take it apart.
 
-The output goes to the project it was made for. Nothing about a private
+The output goes to the project it was made for, or to the authorities. Nothing about a private
 individual is published; a member of the military, an official or a person
 whose activity directly supports the aggression is named publicly only under
 the rule in [B · Identification](#b--identification).
