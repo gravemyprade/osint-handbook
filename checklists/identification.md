@@ -72,27 +72,7 @@ carries the date as unestablished.
 
 Every hit in this step is a hypothesis and does not yet establish a link.
 
-## 3. The subject's own surface — minimal trace
-
-- [ ] What a disposable account subscribes to, and who subscribes to it
-- [ ] Overlap between two accounts' audiences
-- [ ] Comment and reply history rather than posts
-- [ ] Content reuse: the same image, phrase or file under two identities
-- [ ] Writing style, dialect markers, keyboard-layout artefacts
-- [ ] Posting times across a long period: time zone, routine
-- [ ] Metadata of published files where the platform leaves it
-- [ ] Tier 3 only after all of the above and the questions in step 4, and
-      within its bounds in
-      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
-      form is read, never submitted; not taken where the service is known to
-      notify the account holder
-- [ ] The circle around the subject only as a route to them; its people are
-      not described in the output
-- [ ] Active methods only after Tier 3 and the questions in step 4, within a
-      project and with its coordinator's knowledge
-      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
-
-## 4. Counter-detection
+## 3. Counter-detection
 
 - [ ] Has anything done so far been visible to the subject
 - [ ] Does any remaining step produce a notification
@@ -103,6 +83,26 @@ Every hit in this step is a hypothesis and does not yet establish a link.
 
 If the subject learns of the check, they can no longer be observed as before,
 and everything collected afterwards shows their reaction to the check.
+
+## 4. The subject's own surface — minimal trace
+
+- [ ] What a disposable account subscribes to, and who subscribes to it
+- [ ] Overlap between two accounts' audiences
+- [ ] Comment and reply history rather than posts
+- [ ] Content reuse: the same image, phrase or file under two identities
+- [ ] Writing style, dialect markers, keyboard-layout artefacts
+- [ ] Posting times across a long period: time zone, routine
+- [ ] Metadata of published files where the platform leaves it
+- [ ] Tier 3 only after all of the above, step 3 included, and within its
+      bounds in
+      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
+      form is read, never submitted; not taken where the service is known to
+      notify the account holder
+- [ ] The circle around the subject only as a route to them; its people are
+      not described in the output
+- [ ] Active methods only after Tier 3, within a project and with its
+      coordinator's knowledge
+      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
 
 ## 5. Records
 
