@@ -60,8 +60,7 @@ sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
 in a breach: in commissioned work it is not done. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, with a confidence label of their own; nothing is broken into
-or bought.
+found elsewhere, at low confidence at most; nothing is broken into or bought.
 
 **Misrepresentation to obtain access.** Registering under false particulars to
 reach a restricted dataset, or circumventing a platform's identity verification,
@@ -121,11 +120,10 @@ admission questions falsely, is misrepresentation to obtain access, above.
 I say this plainly, because a method document that presents its own standard
 as the common practice describes the field wrongly.
 
-In Ukrainian open-source work, and most of all in volunteer work against the
-aggressor, the working norm is simpler than anything written here: if a thing
-can be reached, it is taken, and it goes into the dossier. Questions of basis,
-proportionality and admissible origin are asked rarely. This is an accurate
-description of the environment this handbook is written in.
+In the volunteer work against the aggressor that I have seen, the working norm
+was often simpler than anything written here: if a thing could be reached, it
+was taken, and it went into the dossier. Questions of basis, proportionality
+and admissible origin came up rarely.
 
 I hold commissioned work to the stricter standard for two reasons, and neither
 of them is caution.
@@ -152,7 +150,7 @@ against the adversary's military personnel, officials, participants in its
 operations, or a person without rank or office whose activity directly
 supports the aggression: financing, supply, recruitment, organisation,
 propaganda with real reach. Never on the strength of citizenship or views
-alone, never against other civilians or anyone in Ukraine. Its limits are set in
+alone, never against civilians or anyone in Ukraine. Its limits are set in
 [flow.md](flow.md#b--identification), in the
 [identification checklist](../checklists/identification.md) and for each
 project, not by this list.

@@ -10,8 +10,8 @@ confirmation is found. The trouble is that confirmation is found almost always,
 for any version. Data that contradicts it is neither sought nor noticed.
 
 ACH inverts the logic: hypotheses are **eliminated** instead of confirmed.
-The hypothesis that wins is the one with the fewest contradictions against it;
-the amount of evidence for it does not decide.
+The hypothesis that wins is the one with the least weight of contradiction
+against it; the amount of evidence for it does not decide.
 
 ## Procedure
 
@@ -33,11 +33,12 @@ between the hypotheses". Evidence consistent with every hypothesis has no
 diagnostic value, however much of it there is.
 
 **5. Eliminate.** A hypothesis drops out when it is contradicted by evidence
-that is reliable and discriminates between the hypotheses. Weaker
-contradictions, from a doubtful source or from evidence that discriminates
-little, are weighed and counted: they count against a hypothesis but do not
-remove it on their own. Of the hypotheses left, the one with the fewest
-contradictions against it is the most likely. If all but one drop out, that is
+that is reliable, by the assessment in
+[sources.md](sources.md#assessing-a-source--before-the-analysis-not-after), and
+discriminates between the hypotheses. Weaker contradictions, from a doubtful
+source or from evidence that discriminates little, are weighed: they count
+against a hypothesis but do not remove it on their own. Of the hypotheses left,
+the one with the least weight of contradiction against it is the most likely. If all but one drop out, that is
 the result. If several survive, they survive as several, and the report says
 so.
 

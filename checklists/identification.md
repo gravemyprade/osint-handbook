@@ -22,8 +22,8 @@ person.
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the output goes, and what happens to it afterwards
-- [ ] If active methods may be needed: which project, whether its coordinator
-      knows, the limits set for it
+- [ ] If active methods may be needed: whether the project's coordinator
+      knows, the limits set for them
 
 A task driven by personal dislike and presented as serving a public purpose is
 not taken. The same applies to a task whose output would be published as a
@@ -68,30 +68,11 @@ carries the date as unestablished.
       form is Tier 3)
 - [ ] Whether an address is real and in use, without touching the account
 - [ ] The fact of a breach for that address; its contents only to
-      cross-check a lead found elsewhere, with a confidence label of their own
+      cross-check a lead found elsewhere, at low confidence at most
 
 Every hit in this step is a hypothesis and does not yet establish a link.
 
-## 3. The subject's own surface — minimal trace
-
-- [ ] What a disposable account subscribes to, and who subscribes to it
-- [ ] Overlap between two accounts' audiences
-- [ ] Comment and reply history rather than posts
-- [ ] Content reuse: the same image, phrase or file under two identities
-- [ ] Writing style, dialect markers, keyboard-layout artefacts
-- [ ] Posting times across a long period: time zone, routine
-- [ ] Metadata of published files where the platform leaves it
-- [ ] Tier 3 only after all of the above and within its bounds in
-      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
-      form is read, never submitted; not taken where the service notifies
-      the account holder
-- [ ] The circle around the subject only as a route to them; its people are
-      not described in the output
-- [ ] Active methods only after Tier 3, within a project and with its
-      coordinator's knowledge
-      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
-
-## 4. Counter-detection
+## 3. Counter-detection
 
 - [ ] Has anything done so far been visible to the subject
 - [ ] Does any remaining step produce a notification
@@ -102,6 +83,26 @@ Every hit in this step is a hypothesis and does not yet establish a link.
 
 If the subject learns of the check, they can no longer be observed as before,
 and everything collected afterwards shows their reaction to the check.
+
+## 4. The subject's own surface — minimal trace
+
+- [ ] What a disposable account subscribes to, and who subscribes to it
+- [ ] Overlap between two accounts' audiences
+- [ ] Comment and reply history rather than posts
+- [ ] Content reuse: the same image, phrase or file under two identities
+- [ ] Writing style, dialect markers, keyboard-layout artefacts
+- [ ] Posting times across a long period: time zone, routine
+- [ ] Metadata of published files where the platform leaves it
+- [ ] Tier 3 only after all of the above, step 3 included, and within its
+      bounds in
+      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
+      form is read, never submitted; not taken where the service is known to
+      notify the account holder
+- [ ] The circle around the subject only as a route to them; its people are
+      not described in the output
+- [ ] Active methods only after Tier 3, within a project and with its
+      coordinator's knowledge
+      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
 
 ## 5. Records
 
@@ -117,6 +118,7 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] For each record: what ties it to this subject
 - [ ] A facial likeness is not an identifier; neither is a name, a city or a
       year of birth, nor all three together
+- [ ] An identifier taken only from breach contents does not attribute
 - [ ] Where no identifier exists, the output is a candidate set with its size
       stated
 - [ ] A candidate goes to the project only as a lead: probability with its
@@ -142,8 +144,8 @@ and everything collected afterwards shows their reaction to the check.
       a person whose activity directly supports the aggression:
       attributed through a shared identifier, high confidence, two
       [independent confirmations](../method/sources.md#independent-confirmations),
-      handed to the project or the authorities first where possible
+      and only after the material has gone to the project or the authorities
 
-The output goes to the project it was made for. Nothing about a private
+The output goes to the project it was made for, or to the authorities. Nothing about a private
 individual is published; public naming follows the rule in
 [method/flow.md](../method/flow.md#b--identification).

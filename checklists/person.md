@@ -47,7 +47,9 @@ The check is cheap and removes whole chains of false links:
 
 ## 3. Registry roles
 
-- [ ] Sole-proprietor records: status, dates, activity codes
+- [ ] Sole-proprietor records: status, dates, activity codes; the registered
+      address is used only to tell records apart, and the case and the report
+      state only whether it matches, not the address itself (see Boundaries)
 - [ ] Shareholdings in legal entities
 - [ ] Directorships
 - [ ] For each record, what confirms it belongs to this person
@@ -73,8 +75,10 @@ marked unattributed and stays that way until an identifier appears.
 Only within the scope defined at the start.
 
 - [ ] Accounts whose ownership is confirmed, not assumed
-- [ ] Confirmation through a shared identifier: email, phone, a link from a
-      confirmed resource
+- [ ] Confirmation through a shared identifier as defined in
+      [method/attribution.md](../method/attribution.md#the-rule): a confirmed
+      email address, a phone number confirmed by two independent sources; a
+      link from another resource is a lead, not an identifier
 - [ ] What the person publishes about themselves
 
 Correlating accounts by a matching username is a hypothesis. Usernames repeat,

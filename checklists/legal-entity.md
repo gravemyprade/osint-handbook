@@ -67,7 +67,9 @@ grounds for enhanced due diligence.
 - [ ] A control query in each database before treating a nil as a nil
 - [ ] Transliteration variants for every nil; a hit whose record carries the subject's spellings needs none
 - [ ] Every hit opened and checked against an identifier, not a name
-- [ ] Three states recorded separately: listed, listing expired, listing cancelled
+- [ ] The state recorded as one of five: currently listed, never listed,
+      listing expired, listing cancelled, or no current listing with the
+      history not established
 
 Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated

@@ -6,7 +6,7 @@ Which rules in this repository have practice behind them, and which do not.
 Stated because without this separation a method document only lists
 intentions.
 
-**Of twenty-eight rules: seventeen in practice, six accepted, five planned.**
+**Of twenty-eight rules: nineteen in practice, four accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
@@ -47,7 +47,7 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | No attribution without a shared identifier | Accepted |
-| The three-match rule, with its caveats | Accepted |
+| The three-match rule, with its caveats | In practice |
 | A candidate set with its size stated | In practice |
 
 ### method/hypotheses.md
@@ -62,7 +62,7 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | Three questions before collecting: basis, sufficiency, exclusions | In practice |
-| The exclusion list for commissioned work | Accepted |
+| The exclusion list for commissioned work | In practice |
 
 ### method/flow.md
 
