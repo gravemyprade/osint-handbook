@@ -65,16 +65,15 @@ What converts a candidate into an attribution without a published tax number:
 - a registry entry number or company registration number that ties the record to
   a document naming the subject
 - a court document that carries identifying particulars the public summary omits
-- ownership or corporate filings where the subject is named with a role and a
-  date that match an independently established fact
 
 A convergence of non-generic attributes that are independent of each other
-(registered address, activity, dates of registration actions) is not on this
-list, however improbable it is. It raises the probability of a candidate and is
+(registered address, activity, dates of registration actions, a role and a date
+in ownership or corporate filings that match an independently established fact)
+is not on this list, however improbable it is. It raises the probability of a candidate and is
 reported as such, with reasons; the candidate stays unattributed.
 
 Where none of this is available, the output is a candidate set and a stated
-limit, with no name given. That output is an acceptable deliverable, and a false
+limit, with no person named. That output is an acceptable deliverable, and a false
 attribution is unacceptable.
 
 ## In volunteer identification
@@ -92,8 +91,9 @@ That is enough to keep working the line, or to hand the candidate to the
 project as a lead. Either way it stays marked unattributed.
 
 A member of the military, an official or a person whose activity directly
-supports the aggression is named publicly only after attribution through a
-shared identifier.
+supports the aggression is named publicly only under the rule in
+[flow.md](flow.md#b--identification): a shared identifier is necessary there,
+not sufficient.
 
 ## Sole proprietors: the multiplicity check
 

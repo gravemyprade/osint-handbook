@@ -55,7 +55,7 @@ from leaked databases is an aggregator built on an unlawfully obtained source,
 and it inherits both weaknesses: it merges records on whatever key it has, and
 nothing in it traces to a holder who could confirm it. Where its output is used
 at all, it is used as breach contents are: only to cross-check a lead found
-elsewhere, with a confidence label of its own
+elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
 Nothing is broken into or bought.
 
@@ -69,7 +69,7 @@ Nothing is broken into or bought.
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
-| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, with a confidence label of their own |
+| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
 | **Material obtained by active methods** | Not used | Only within a project; marked separately, below |
@@ -144,6 +144,8 @@ appears:
   is that confirmation
 - a breach record and a search service built on the same breach are one, and
   neither confirms anything on its own
+- two different breaches are not two confirmations, and neither confirms
+  anything on its own
 - a crowdsourced list and the identification it was copied from are one
 
 A confirmation whose origin cannot be traced is not counted as independent.

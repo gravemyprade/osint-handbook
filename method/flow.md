@@ -33,7 +33,7 @@ track only.
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
 | **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time, or a candidate set with its size | An answer to the client's question, with its limits |
-| **Who receives it** | The project the work was done for | The client, within the basis |
+| **Who receives it** | The project the work was done for, or the authorities | The client, within the basis |
 
 Shared across both: the source hierarchy, the two thresholds,
 competing hypotheses, the three states of a statement, the limitations section,
@@ -67,7 +67,9 @@ With such a log, "nothing was found" becomes a statement that can be checked.
 Without it, the reader has to take that statement on trust. *Not yet kept in full: my
 case notes record what was checked, along which axis, in which source, with
 what result and date, but not each query separately. A check whose conclusions will be
-relied on needs the full record all the same; a quick lookup does not.*
+relied on needs the full record all the same; a quick lookup does not. In
+volunteer identification, case notes take its place for now
+([templates/case.md](../templates/case.md)), and the same gap applies there.*
 
 ---
 
@@ -163,8 +165,8 @@ starts.
   in the output or published, unless one of them is the channel of the
   activity itself, as below
 - where the output goes, and what happens to it afterwards
-- whether active methods may be needed, and if so which project, with its
-  coordinator's knowledge, and the limits set for it
+- whether active methods may be needed, and if so whether the project's
+  coordinator knows, and the limits set for them
 
 **Refused:** a request that is personal dislike wearing a public purpose. A
 subject who is a private individual. Any task whose output would be published
@@ -182,7 +184,7 @@ A member of the military, an official, or a person whose activity directly
 supports the aggression is named publicly only once attributed through a shared
 identifier, at high confidence and with two
 [independent confirmations](sources.md#independent-confirmations), and
-preferably after the material has gone to the project or the authorities.
+only after the material has gone to the project or the authorities.
 
 ## Preparation
 
@@ -286,14 +288,16 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   intersect and narrow a candidate set.
 
   Bounded as follows. The form is read, never submitted past the point of
-  disclosure; nothing is reset and no access is attempted. Where the service
-  notifies the account holder, the step is not taken. Excluded from a
+  disclosure; nothing is reset and no access is attempted. Where the service is
+  known to notify the account holder, the step is not taken. Excluded from a
   commissioned check: see [admissibility.md](admissibility.md).
 
   The weak point is the condition itself: platforms differ in when they log or
   notify (some at the moment a hint is displayed, others only when a code is
   requested), and I do not currently establish that per service before using
-  the technique. Listed under [Not yet in this method](#not-yet-in-this-method).
+  the technique. Where the behaviour is not known, the step is taken and the
+  risk that the subject is alerted is accepted. Listed under
+  [Not yet in this method](#not-yet-in-this-method).
 
 In the identification track, mapping the circle around a subject is a route to
 the subject: it produces hypotheses about connections and affiliation, and the
@@ -482,8 +486,8 @@ were not reached.
 trace, the formality of the record. The candidate set is not narrowed to fit
 the deadline: a candidate not yet checked stays in it, marked as not checked.
 
-**What a short deadline changes in the output** is its scope. Its confidence
-is never lowered to meet a deadline: two hours produce a narrower answer,
+**What a short deadline changes in the output** is its scope. The bar for its
+conclusions is never lowered to meet a deadline: two hours produce a narrower answer,
 checked with the same care. A conclusion that would need another day is
 delivered as a candidate set with the work remaining named. That is a usable
 result; the step that could break the conclusion is not skipped to reach it
@@ -541,5 +545,5 @@ Named here because a method has to state its own gaps.
   afterwards. Standard in organisations that document atrocities. Absent here.
 - **Per-platform notification behaviour** *(identification).* Before a recovery form is used, the
   service's behaviour should be established on an account of my own: whether a
-  hint being displayed is logged, and at what point the holder is told. The rule
-  in step 2 depends on knowing this, and at present I do not.
+  hint being displayed is logged, and at what point the holder is told. Until
+  then the rule in step 2 covers only services whose behaviour is already known.
