@@ -45,9 +45,13 @@ into the report with both values and both dates.
 
 In the EU, a shareholding of 25 % plus one share or an ownership interest of
 more than 25 % is an indication of ownership (Directive (EU) 2015/849, Article
-3(6)(a)(i)). **The Ukrainian figure has not been checked against the
-statute.** Whatever the figure, it defines who must be disclosed and is
-not the point at which the check stops.
+3(6)(a)(i)). In Ukraine, the UBO is defined through decisive influence.
+Direct ownership of at least 25 % of the share capital or voting rights is an
+indicator of direct decisive influence, and the same share held through
+related persons, trusts or similar arrangements is an indicator of indirect
+influence. A nominee, agent or mere intermediary holding 25 % or more is not
+the UBO (Law of Ukraine No. 361-IX, Article 1(1)(30)). Either figure defines
+who must be disclosed and is not the point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
 of whom they act for; a registered address shared with dozens of unrelated
