@@ -70,6 +70,12 @@ marked unattributed and stays that way until an identifier appears.
 - [ ] Mentions without participation, recorded separately
 - [ ] Primary texts of decisions for significant cases
 
+Criminal convictions are a special category under Article 7(1) of Law of
+Ukraine No. 2297-VI; pending criminal cases are treated the same way here.
+Both are recorded only where they fall directly within the lawful basis of the
+check (see [Boundaries](#boundaries)). Otherwise the report states that
+criminal proceedings were not examined.
+
 ## 6. Public digital footprint
 
 Only within the scope defined at the start.
@@ -88,8 +94,10 @@ get transferred, and get invented independently.
 
 Not collected and not recorded, regardless of technical availability:
 
-- health data, religious and political views, ethnic origin, sexual
-  orientation, except in the narrow cases where this falls directly within the
+- health data, genetic and biometric data, racial or ethnic origin,
+  political, religious or philosophical beliefs, membership in political
+  parties and trade unions, sex life and sexual orientation, criminal
+  convictions, except in the narrow cases where this falls directly within the
   lawful basis of the check
 - information about relatives, unless they are the subject of the task
 - home address and current location

@@ -47,6 +47,12 @@ the rules are not a form of access authorization; used in
 [method/admissibility.md](method/admissibility.md).
 `rfc-editor.org/rfc/rfc9309`
 
+**Law of Ukraine No. 2297-VI «On Protection of Personal Data»** — current
+edition, checked 18 December 2026. Article 7(1): special categories of
+personal data, including criminal convictions; used in
+[checklists/person.md](checklists/person.md).
+`zakon.rada.gov.ua/laws/show/2297-17`
+
 ## Documentation and preservation
 
 **Berkeley Protocol on Digital Open Source Investigations** — UN OHCHR and the

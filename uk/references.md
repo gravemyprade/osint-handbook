@@ -46,6 +46,12 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 [`method/admissibility.md`](method/admissibility.md).
 `rfc-editor.org/rfc/rfc9309`
 
+**Закон України № 2297-VI «Про захист персональних даних»** — чинна редакція,
+звірено 18 грудня 2026 року. Частина 1 статті 7: особливі категорії
+персональних даних, зокрема засудження до кримінального покарання; використано
+в [`checklists/person.md`](checklists/person.md).
+`zakon.rada.gov.ua/laws/show/2297-17`
+
 ## Документування й збереження
 
 **Berkeley Protocol on Digital Open Source Investigations** — УВКПЛ ООН і
