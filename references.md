@@ -40,6 +40,13 @@ rebuttable presumption. Not legally binding.
 holdings of different designated persons.
 `gov.uk/government/publications/uk-financial-sanctions-faqs`
 
+## Access and collection
+
+**RFC 9309, Robots Exclusion Protocol** — IETF, September 2022. Section 1:
+the rules are not a form of access authorization; used in
+[method/admissibility.md](method/admissibility.md).
+`rfc-editor.org/rfc/rfc9309`
+
 ## Documentation and preservation
 
 **Berkeley Protocol on Digital Open Source Investigations** — UN OHCHR and the

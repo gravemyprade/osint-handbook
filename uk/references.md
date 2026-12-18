@@ -39,6 +39,13 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 про сумування часток різних санкційних осіб.
 `gov.uk/government/publications/uk-financial-sanctions-faqs`
 
+## Доступ і збір
+
+**RFC 9309, Robots Exclusion Protocol** — IETF, вересень 2022 року. Розділ 1:
+правила не є механізмом авторизації доступу; використано в
+[`method/admissibility.md`](method/admissibility.md).
+`rfc-editor.org/rfc/rfc9309`
+
 ## Документування й збереження
 
 **Berkeley Protocol on Digital Open Source Investigations** — УВКПЛ ООН і

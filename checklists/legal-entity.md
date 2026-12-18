@@ -43,10 +43,10 @@ into the report with both values and both dates.
 - [ ] Reconcile the declared UBO against the one computed from the stakes
 - [ ] Control without ownership: veto rights, management, de facto influence
 
-A 25 percent threshold is the common disclosure trigger in EU and Ukrainian
-law. **Neither the EU nor the Ukrainian provision has been checked against
-the statute, so the figure is carried here as working knowledge, not as a
-verified norm.** Whatever the figure, it defines who must be disclosed and is
+In the EU, a shareholding of 25 % plus one share or an ownership interest of
+more than 25 % is an indication of ownership (Directive (EU) 2015/849, Article
+3(6)(a)(i)). **The Ukrainian figure has not been checked against the
+statute.** Whatever the figure, it defines who must be disclosed and is
 not the point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
@@ -74,9 +74,8 @@ grounds for enhanced due diligence.
 Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
-threshold, with aggregation, since July 2024, as a presumption that can be
-rebutted case by case (paragraph 66). **The paragraph number and the July 2024
-date have not been checked against the text of the guidance.** The UK test under the Russia regulations is more than
+threshold, with aggregation, since July 2024 (document 11623/24, paragraph 63),
+as a presumption that can be rebutted case by case (paragraph 66). The UK test under the Russia regulations is more than
 50 percent and does not add different designated owners together unless, for
 example, they hold under a joint arrangement, so an exact half and an
 aggregated stake are where the UK finding can differ. The finding is recorded

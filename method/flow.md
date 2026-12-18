@@ -50,7 +50,7 @@ the query is shown to work: the same search is run against a subject known to
 be present in that source, at the moment the nil appears, not at the end of the
 case. If the control query works, the nil is a finding; if it fails, the
 search itself is broken. Where a source scores names against a match threshold, the
-test is the transliteration variants instead.
+control query is still run and the transliteration variants are added to it.
 
 The rule has a limit: it needs a subject known in advance to be present in that
 source. A reverse image search, and some of the Tier 1 techniques below, cannot

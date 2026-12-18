@@ -30,8 +30,10 @@ case) will return the control subject because that name is spelled the way the
 database holds it, while the subject in hand returns nothing because the
 transliteration does not reach the matching threshold. A working control query
 and a nil result on a non-Latin name are compatible, and the nil still means
-nothing. Where the search scores names against a threshold, the
-transliteration variants serve as the test in place of the control query.
+nothing. Where the search scores names against a threshold, the control query
+is still run and the transliteration variants are added to it: the control
+query shows the service works, the variants check that the nil does not rest
+on one spelling of the name.
 
 It is also unavailable where the database holds no subject known in advance to
 be present, or where the search accepts only an exact unique identifier that I
@@ -41,8 +43,7 @@ that is what the report says.
 ## Probability scale
 
 Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
-from ICD 203 because it is unambiguous and familiar to anyone who has worked
-with analytic products.
+from ICD 203 because it is unambiguous and widely used in analytic products.
 
 | Term | Range |
 |---|---|
@@ -52,7 +53,7 @@ with analytic products.
 | roughly even chance | 45–55% |
 | unlikely | 20–45% |
 | very unlikely | 5–20% |
-| almost certainly not | 1–5% |
+| almost no chance | 1–5% |
 
 An estimate always carries its reasons. "Likely (55–80%)" with nothing behind it
 is no better than "probably".
@@ -86,9 +87,11 @@ used only to cross-check a lead found elsewhere
 A claim resting on them carries low confidence at most and is marked with that
 origin. A breach does not confirm anything on its own.
 
-"Very likely, low confidence" is a valid position: the logic points one way but
-there is little underneath it. Keeping the two scales separate is what makes it
-possible to write that sentence.
+A very likely claim held with low confidence is a valid position: the logic
+points one way but there is little underneath it. Keeping the two scales
+separate is what makes that position possible to state. In the report the
+two go into separate sentences, as ICD 203 requires (D.6.e.(2)(b)): "Very
+likely (80–95%)." and then "Confidence: low, because …".
 
 ## Three states of a statement
 
