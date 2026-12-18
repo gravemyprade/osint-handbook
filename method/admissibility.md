@@ -72,9 +72,11 @@ collected unless they are themselves the subject of the task. A subject's
 network is often the easiest route to information about them, and that is why
 the boundary has to be set in advance.
 
-**Circumventing access controls.** A login wall, a paywall, a privacy setting
-and a robots directive are the holder's decision about who sees the material.
-Working around them moves the activity outside open-source collection.
+**Circumventing access controls.** A login wall, a paywall and a privacy
+setting are the holder's decision about who sees the material. Working around
+them moves the activity outside open-source collection. A robots directive is
+not one of these: under RFC 9309 its rules are a request to crawlers, not a
+form of access authorization (section 1).
 
 Three boundaries inside this one need drawing, because they are genuinely
 close.

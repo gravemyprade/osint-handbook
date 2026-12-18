@@ -40,6 +40,28 @@ rebuttable presumption. Not legally binding.
 holdings of different designated persons.
 `gov.uk/government/publications/uk-financial-sanctions-faqs`
 
+## Beneficial ownership
+
+**Law of Ukraine No. 361-IX «On Prevention and Counteraction to Legalization
+(Laundering) of the Proceeds of Crime, Terrorist Financing and Financing of
+Proliferation of Weapons of Mass Destruction»** — current edition, checked 18
+December 2026. Article 1(1)(30): the UBO and the 25 % indicators; used in
+[checklists/legal-entity.md](checklists/legal-entity.md).
+`zakon.rada.gov.ua/laws/show/361-20`
+
+## Access and collection
+
+**RFC 9309, Robots Exclusion Protocol** — IETF, September 2022. Section 1:
+the rules are not a form of access authorization; used in
+[method/admissibility.md](method/admissibility.md).
+`rfc-editor.org/rfc/rfc9309`
+
+**Law of Ukraine No. 2297-VI «On Protection of Personal Data»** — current
+edition, checked 18 December 2026. Article 7(1): special categories of
+personal data, including criminal convictions; used in
+[checklists/person.md](checklists/person.md).
+`zakon.rada.gov.ua/laws/show/2297-17`
+
 ## Documentation and preservation
 
 **Berkeley Protocol on Digital Open Source Investigations** — UN OHCHR and the
