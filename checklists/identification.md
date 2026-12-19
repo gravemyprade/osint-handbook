@@ -70,6 +70,9 @@ carries the date as unestablished.
 - [ ] The fact of a breach for that address; its contents only to
       cross-check a lead found elsewhere, at low confidence at most
 
+- [ ] Face search only on the subject; a match marked "unconfirmed", other
+      people's faces not kept
+
 Every hit in this step is a hypothesis and does not yet establish a link.
 
 ## 3. Counter-detection
@@ -93,6 +96,8 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] Writing style, dialect markers, keyboard-layout artefacts
 - [ ] Posting times across a long period: time zone, routine
 - [ ] Metadata of published files where the platform leaves it
+- [ ] Apps with profiles: public view or a sock-puppet account only; in dating
+      apps a like is contact, no romantic pretext, a sign of a minor means stop
 - [ ] Tier 3 only after all of the above, step 3 included, and within its
       bounds in
       [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery

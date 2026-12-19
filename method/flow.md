@@ -224,7 +224,8 @@ named above, the material is verified before any person is looked for.
 - origin: where it was first published, by whom, and whether anything earlier
   exists; a reposted frame is not a source
 - place: landmarks, terrain, road layout, signage, vegetation; comparison with
-  satellite imagery and with imagery from other periods
+  satellite imagery, with imagery from other periods and with street-level
+  panoramas
 - time: shadows and sun position, weather, state of construction or damage
   visible in other dated material
 - integrity: metadata where it survives, signs of editing, whether the frame is
@@ -267,11 +268,46 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   the fact of a breach, and its contents only to cross-check a lead found
   elsewhere ([admissibility.md](admissibility.md))
 
+- public Telegram chats and channels *(identification only)*, searched by
+  handle, number or phrase; username history from third-party services is
+  secondary, and from a service that runs on leaked data it is leak content,
+  with its bounds; a third-party service is weighed as [sources.md](sources.md)
+  sets out
+- classifieds and marketplaces *(identification only; into a commissioned check
+  only by a separate decision,
+  [admissibility.md](admissibility.md#two-tracks-kept-apart))*: a handle,
+  number, photo or address from a listing as a lead; writing to the seller is
+  already contact (Tier 3 and beyond, below)
+- open transport tracking *(identification only)* (ADS-B for aircraft, AIS for
+  vessels) and number plates in a frame; a plate on its own does not name the
+  owner ([registries/ukraine-index.md](../registries/ukraine-index.md))
+- **face search** *(identification only).* Face search services show where a
+  similar face appears. Used only on the subject of the track, never on people
+  in their circle, civilians or minors, and only to find where else the person
+  in the material appears. A match is a hypothesis: facial similarity is not an
+  identifier ([step 4](#4--decision-point-does-it-attach-to-the-subject)). The
+  case notes record the service, the date and the pages found, marked "face
+  match, unconfirmed"; other people's faces from the results are not kept.
+  The service itself is weighed as [sources.md](sources.md) sets out
+
 **Tier 2 — reading the subject's own surface, leaving a minimal trace.**
 
 - what a disposable account is subscribed to, and who subscribes to it. A main
   account belonging to the same person is a common find, and an overlap between
   two accounts' audiences is a correlation signal in its own right
+- likes, reactions and shared groups: a sign of circle and interests, not of a
+  connection between two people
+- **apps with public profiles** *(identification only)*: fitness trackers,
+  dating services. What the profile shows to anyone is read. Where viewing
+  requires a profile of one's own, it is already observation under a
+  sock-puppet account (Tier 3 and beyond, below). In a dating app a like is
+  addressed to a person and opens a conversation, so there it is already
+  contact under a cover story; a follow or a reaction on a social network is
+  not. No romantic or sexual pretext; any sign of a minor means stop. Routes
+  and places from trackers are a sign of routine and location; a home address
+  and routes are not described in the dossier unless they are a channel of the
+  activity. Kept apart, marked "from a public
+  app profile", with the date and a screenshot
 - comment and reply history rather than posts. Comments are less curated than a
   profile, and they survive in other people's threads after the original is gone
 - content reuse: the same photograph, phrase or file appearing under two
@@ -566,7 +602,8 @@ Named here because a method has to state its own gaps.
   openly.
 - **Retention and disposal.** How long collected data is kept, where, and when
   it is destroyed. The admissibility rules govern collection and say nothing
-  about what follows.
+  about what follows, except for breach data and testimony
+  ([sources.md](sources.md)).
 - **Escalation.** What is done when the work surfaces an imminent risk to life,
   material involving minors, or evidence of a crime. This has to be written
   before it is needed.
