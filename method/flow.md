@@ -29,11 +29,11 @@ track only.
 
 |  | Identification | Commissioned check |
 |---|---|---|
-| **Where the task comes from** | A volunteer project, also with material I find myself and bring to it; documentation of aggression | Client mandate, compliance obligation, contract |
+| **Where the task comes from** | A volunteer project, or a find of my own where the track's basis exists; documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
 | **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time, or a candidate set with its size | An answer to the client's question, with its limits |
-| **Who receives it** | The project the work was done for, or the authorities | The client, within the basis |
+| **Who receives it** | The project the work was done for, or the authorities; solo work without a project goes to the authorities | The client, within the basis |
 
 Shared across both: the source hierarchy, the two thresholds,
 competing hypotheses, the three states of a statement, the limitations section,
@@ -165,8 +165,9 @@ starts.
   in the output or published, unless one of them is the channel of the
   activity itself, as below
 - where the output goes, and what happens to it afterwards
-- whether active methods may be needed, and if so whether the project's
-  coordinator knows, and the limits set for them
+- whether active methods may be needed, and if so who approves them before
+  the start (the project's coordinator or lead, or, working solo, an entry in
+  the decision log) and the limits set for them
 
 **Refused:** a request that is personal dislike wearing a public purpose. A
 subject who is a private individual. Any task whose output would be published
@@ -236,7 +237,7 @@ undated is carried forward with the date stated as unestablished.
 
 *Both tracks, unevenly. A commissioned check uses Tier 1 and the reading in
 Tier 2, within the [admissibility.md](admissibility.md) list. The order by
-exposure, Tier 3 and the active methods after it are identification only.*
+exposure, Tier 3 and everything after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
@@ -299,14 +300,41 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   risk that the subject is alerted is accepted. Listed under
   [Not yet in this method](#not-yet-in-this-method).
 
+- **lookup by number or handle through services.** A contact lookup by number
+  in a messenger, or a bot that searches by number or handle, returns the
+  profile or accounts tied to it. The subject may see the query itself. Where
+  the service is known to show the subject who looked them up or added them,
+  the step is not taken. The exception is a service that notifies only when
+  the subject has that service's own bot active: this is rare, and the risk is
+  accepted knowingly. A bot that runs on leaked data returns leak content: it
+  is used only to cross-check a lead found elsewhere, at low confidence at
+  most. What to weigh before using any third-party service is in
+  [sources.md](sources.md).
+
 In the identification track, mapping the circle around a subject is a route to
 the subject: it produces hypotheses about connections and affiliation, and the
 people in it are not described in the output or published. In a commissioned
 check it is excluded unless those people are themselves the subject.
 
-Active methods come after Tier 3, never before it, and only within a project
-with its coordinator's knowledge
-([admissibility.md](admissibility.md#two-tracks-kept-apart)).
+**Tier 3 and beyond: three levels.** What goes beyond reading open material
+differs in the kind of action: a query to a service, access under another
+identity, approaching a person. Each level has its own exposure to the subject.
+The levels are:
+
+- **queries to services**: what a recovery form discloses, lookup by number or
+  handle. This is Tier 3, with its bounds
+- **observation under a sock-puppet account**: reading a closed chat or group
+  joined under an identity other than my own, or a profile in an app that is
+  visible only with a profile of one's own. Nothing is posted and nothing is
+  asked
+- **contact under a cover story**: a conversation, a lure, a long-term presence
+  in the subject's environment. In this method, only this counts as active
+  methods
+
+Active methods come last, once open sources and Tiers 1–3 are exhausted and
+that is recorded in the case notes. The basis, approval before the start, and
+what is done when a cover is blown are in
+[admissibility.md](admissibility.md#active-methods).
 
 No conclusions are drawn at this step.
 
@@ -462,7 +490,8 @@ reasoning as well as the conclusion. Each step from the material to the person i
 reproducible from the case notes, because the reader of such a dossier has to be
 able to take it apart.
 
-The output goes to the project it was made for, or to the authorities. Nothing about a private
+The output goes to the project it was made for, or to the authorities; solo
+work without a project goes to the authorities. Nothing about a private
 individual is published; a member of the military, an official or a person
 whose activity directly supports the aggression is named publicly only under
 the rule in [B · Identification](#b--identification).
@@ -547,3 +576,9 @@ Named here because a method has to state its own gaps.
   service's behaviour should be established on an account of my own: whether a
   hint being displayed is logged, and at what point the holder is told. Until
   then the rule in step 2 covers only services whose behaviour is already known.
+- **Decision log and approval of active methods** *(identification).* My
+  earlier practice had neither a decision log nor approval of active methods
+  before the start: I made those decisions myself. Reviewing my own work showed
+  this to be a weakness of the earlier method, so the rule in
+  [admissibility.md](admissibility.md#active-methods) is new, and no work has
+  been done under it yet.

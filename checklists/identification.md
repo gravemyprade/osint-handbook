@@ -22,8 +22,8 @@ person.
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the output goes, and what happens to it afterwards
-- [ ] If active methods may be needed: whether the project's coordinator
-      knows, the limits set for them
+- [ ] If active methods may be needed: who approves them before the start
+      (coordinator or lead; solo, an entry in the decision log), the limits set
 
 A task driven by personal dislike and presented as serving a public purpose is
 not taken. The same applies to a task whose output would be published as a
@@ -100,9 +100,11 @@ and everything collected afterwards shows their reaction to the check.
       notify the account holder
 - [ ] The circle around the subject only as a route to them; its people are
       not described in the output
-- [ ] Active methods only after Tier 3, within a project and with its
-      coordinator's knowledge
-      ([admissibility.md](../method/admissibility.md#two-tracks-kept-apart))
+- [ ] Active methods only after Tier 3 and exhausted open sources (recorded),
+      with approval or a decision-log entry before the start
+      ([admissibility.md](../method/admissibility.md#active-methods))
+- [ ] Material from contact or from a sock-puppet account is marked and kept
+      apart, including in the link graph
 
 ## 5. Records
 
@@ -146,6 +148,7 @@ and everything collected afterwards shows their reaction to the check.
       [independent confirmations](../method/sources.md#independent-confirmations),
       and only after the material has gone to the project or the authorities
 
-The output goes to the project it was made for, or to the authorities. Nothing about a private
+The output goes to the project it was made for, or to the authorities; solo
+work without a project goes to the authorities. Nothing about a private
 individual is published; public naming follows the rule in
 [method/flow.md](../method/flow.md#b--identification).
