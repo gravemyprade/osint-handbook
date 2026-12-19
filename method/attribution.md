@@ -25,7 +25,8 @@ are not an identifier either, however convincing the combination looks.
 
 An identifier is something unique by design: a tax number, a company
 registration number, a registry entry number, a case number, an email
-address or a phone number confirmed by two independent sources. An identifier
+address or a phone number, either one confirmed by two independent sources. An
+identifier
 taken only from breach contents does not attribute, and two different breaches
 are not counted as independent sources
 ([sources.md](sources.md#independent-confirmations)).
@@ -120,7 +121,8 @@ The check is cheap, takes minutes, and removes entire false constructions.
 It is one-directional. Several active records prove several people. A *single*
 active record proves nothing about whose it is: the subject may never have
 registered as a sole proprietor at all, and the one record found may belong to a
-namesake. The inverse reading ("one record, therefore it is the subject") is the error
+namesake. The inverse reading ("one record, therefore it is the subject") is the
+error
 this check is supposed to prevent, and the check would then lend that error its
 own weight.
 

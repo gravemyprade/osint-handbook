@@ -186,8 +186,11 @@ a person without rank or office whose activity directly supports the
 aggression: financing, supply, recruitment, organisation, propaganda from a
 public role with confirmed reach. Never on the strength of citizenship,
 nationality or views alone. Only where that participation or activity is
-documented: a uniform, a unit, an office, or a public role whose reach is
-confirmed. Without that, only passive techniques. Never against anyone on
+documented: a uniform, a unit, an office, a public role whose reach is
+confirmed, or a documented role in financing, supply or recruitment (a
+sanctions entry, a court decision, an official investigation). Without that,
+there is no contact under a cover story; Tier 3 and a sock-puppet account
+follow their usual rules. Never against anyone on
 territory controlled by Ukraine. Unless the material establishes that the
 person is outside that territory, there is no contact. Before contact, the
 place shown in the material and its date, the subject's recent published
@@ -207,7 +210,7 @@ decision log before the start: the subject and the basis, why open sources
 gave no result, the method, its limits, the exit condition, and where the
 result will go. A summary is added when the work ends. Working solo, this is
 self-control, not full approval: the entry is made before acting, with its
-date and time, and a project lead can check it afterwards. An entry
+date and time, and whoever later reviews the case can check it. An entry
 made afterwards does not count. A long-term
 presence in the subject's environment is only run in a team; it is not run
 solo.

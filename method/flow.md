@@ -144,7 +144,7 @@ flowchart TD
     F2 -- yes, change the axis --> C2
     F2 -- no --> R2{Exhaustion recorded,<br/>a basis, and approval or<br/>a decision-log entry?}
     R2 -- yes --> AM2[Active methods]
-    AM2 --> H2
+    AM2 --> E2
     R2 -- no --> K2
     I2 --> K2{More than one<br/>explanation?}
     K2 -- yes --> L2[6 · Eliminate versions]
@@ -160,7 +160,8 @@ starts.
 - the subject is a person's conduct in an armed aggression, an actor in an
   information operation, or a person without rank or office whose activity
   directly supports the aggression: financing, supply, recruitment,
-  organisation, propaganda from a public role with confirmed reach. Citizenship, views or statements
+  organisation, propaganda from a public role with confirmed reach. Citizenship,
+  views or statements
   without such activity are not a subject, and neither is a private individual
   or their life
 - what specifically is to be established: who, which unit, where, when
@@ -297,7 +298,8 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   ([registries/ukraine-index.md](../registries/ukraine-index.md))
 - **face search** *(identification only).* Face search services show where a
   similar face appears. Used only on the subject of the track, never on people
-  in their circle, other people in the material or minors, and only to find where else the person
+  in their circle, other people in the material or minors, and only to find
+  where else the person
   in the material appears. A match is a hypothesis: facial similarity is not an
   identifier ([step 4](#4--decision-point-does-it-attach-to-the-subject)). The
   case notes record the service, the date and the pages found, marked "face
@@ -383,7 +385,8 @@ The levels are:
 
 Active methods come last, once open sources, the records in
 [step 3](#3--records-and-registries) included, Tier 3 queries and any
-sock-puppet observation are exhausted and that is recorded in the case notes. The basis, approval before the start, and
+sock-puppet observation are exhausted and that is recorded in the case notes.
+The basis, approval before the start, and
 what is done when a cover is blown are in
 [admissibility.md](admissibility.md#active-methods).
 
@@ -492,7 +495,8 @@ often than it closes, and when it does, the next step is decided explicitly;
 the work does not just wait.
 
 What changes is the axis of the search; the same data is not pushed harder.
-From a person to an object, an event, a place, a document, or the network around a
+From a person to an object, an event, a place, a document, or the network around
+a
 confirmed node, whichever of these the existing findings actually support. The
 question being answered stays the same; only the route to it changes.
 
