@@ -134,8 +134,12 @@ flowchart TD
     B2 -- no --> X2[Not taken]
     B2 -- yes --> P2[Prepare]
     P2 --> C2[1 · Intake:<br/>verify the material itself]
-    C2 --> D2[2 · Discovery, quiet techniques first<br/>2a · order by exposure]
-    D2 --> E2[3 · Records and registries, once<br/>the material yields a name or a code]
+    C2 --> D2[2 · Passive techniques: Tiers 1–2<br/>2a · order by exposure]
+    D2 --> G2[Tier 3 and sock-puppet account:<br/>queries, observation]
+    G2 --> R2{Exhausted, with a basis<br/>and approval or a<br/>decision-log entry?}
+    R2 -- no --> E2[3 · Records and registries, once<br/>the material yields a name or a code]
+    R2 -- yes --> AM2[Active methods]
+    AM2 --> E2
     E2 --> H2{4 · Does it attach<br/>to the subject?}
     H2 -- identifier --> I2[Attribution]
     H2 -- name or likeness only --> J2[Candidate or set]
@@ -241,6 +245,11 @@ Tier 2, within the [admissibility.md](admissibility.md) list. The order by
 exposure, Tier 3 and everything after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
+
+Passive techniques here are Tiers 1–2: reading open material without queries
+the subject can see and without another identity. Active methods come only
+after approval or a decision-log entry
+([admissibility.md](admissibility.md#active-methods)).
 
 The entry point is whatever was given: an account, an address, a number. It
 may be disposable; it is still connected to the subject by something, and the
