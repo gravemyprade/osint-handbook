@@ -69,7 +69,6 @@ carries the date as unestablished.
 - [ ] Whether an address is real and in use, without touching the account
 - [ ] The fact of a breach for that address; its contents only to
       cross-check a lead found elsewhere, at low confidence at most
-
 - [ ] Face search only on the subject; a match marked "unconfirmed", other
       people's faces not kept
 

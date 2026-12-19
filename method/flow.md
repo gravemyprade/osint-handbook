@@ -267,7 +267,6 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
 - whether an address is real and in use; in volunteer identification only,
   the fact of a breach, and its contents only to cross-check a lead found
   elsewhere ([admissibility.md](admissibility.md))
-
 - public Telegram chats and channels *(identification only)*, searched by
   handle, number or phrase; username history from third-party services is
   secondary, and from a service that runs on leaked data it is leak content,
@@ -306,8 +305,8 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   not. No romantic or sexual pretext; any sign of a minor means stop. Routes
   and places from trackers are a sign of routine and location; a home address
   and routes are not described in the dossier unless they are a channel of the
-  activity. Kept apart, marked "from a public
-  app profile", with the date and a screenshot
+  activity. Kept apart, marked "from a public app profile", with the date and
+  a screenshot
 - comment and reply history rather than posts. Comments are less curated than a
   profile, and they survive in other people's threads after the original is gone
 - content reuse: the same photograph, phrase or file appearing under two
