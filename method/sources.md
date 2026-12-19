@@ -57,7 +57,17 @@ nothing in it traces to a holder who could confirm it. Where its output is used
 at all, it is used as breach contents are: only to cross-check a lead found
 elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
-Nothing is broken into or bought.
+Nothing is broken into, and leak datasets themselves are not bought.
+
+**Third-party services and bots.** Before any third-party lookup service, the
+same things are weighed. Where the operator is unknown, the query is assumed
+to be stored and possibly passed to third parties, so the service is used with
+maximum caution. Services that operate from the aggressor state or pass
+queries to it are not used, paid or free. A service that notifies the subject
+of the check is a noticeable Tier 3 query
+([flow.md](flow.md#2--discovery-from-the-trace)), not a passive method. Such
+services and bots are never tied to the researcher: only a separate working
+environment, separate accounts and devices.
 
 ## Source categories by track
 
@@ -72,7 +82,7 @@ Nothing is broken into or bought.
 | **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
-| **Material obtained by active methods** | Not used | Only within a project; marked separately, below |
+| **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, below |
 
 ## In a commissioned check
 
@@ -126,12 +136,16 @@ conclusion.
 place on the date of capture. The date of capture is not the date of
 publication, and the two are recorded separately.
 
-**Material obtained by active methods.** Used only within a project and with
-its coordinator's knowledge
-([admissibility.md](admissibility.md#two-tracks-kept-apart)). It is marked as
-obtained by contact or deception and kept apart from what was collected by
-observation, and its evidential weight for a court or a newsroom may be lower.
-The methods themselves are not described here.
+**Material obtained by active methods.** Used only on the track's basis and
+after approval, or an entry in the decision log, before the start
+([admissibility.md](admissibility.md#active-methods)). Every entity obtained
+through contact is marked explicitly as "obtained by contact / deception" and
+kept apart from what was collected by observation, including in the case notes
+and in the link graph (Maltego). Material from observation under a sock-puppet
+account is marked the same way, as "obtained under a sock-puppet account".
+Anything the subject provided after the cover raised suspicion is marked as
+less reliable. The evidential weight of such material for a court or a
+newsroom may be lower. The methods themselves are not described here.
 
 ## Independent confirmations
 

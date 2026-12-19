@@ -19,18 +19,20 @@ So admissibility is checked before collection begins.
 
 ## Three questions before collecting
 
-**On what basis.** What makes this check lawful: a contract, a client mandate,
-a compliance obligation, a published journalistic purpose. Volunteer
-identification has a basis of another kind: the volunteer project the work is
-done for. It does not make the work a commissioned check, and the list below
-does not govern it; that track's limits are set
+**On what basis.** What makes this check lawful: a contract, a client mandate, a
+compliance obligation, a published journalistic purpose. Volunteer
+identification has a basis of another kind: its subject, as defined in
+[flow.md](flow.md#b--identification), with the work done for a volunteer project
+or solo, with a decision log. It does not make the work a commissioned check,
+and the list below does not govern it; that track's limits are set
 [separately](#two-tracks-kept-apart). A task without a stated basis is not
-started. A check of my own, with no client, has one basis:
-a training check of a legal entity in open registries. A person is checked only
-under a client mandate or within a volunteer project. A training case of the
-types in [cases/README.md](../cases/README.md) is not a check of a person:
-where its target is a person, that person is me or was made up for the
-exercise.
+started. A check of my own, with no client, has one basis: a training check of a
+legal entity in open registries. A person is checked only under a client mandate
+or on the volunteer track's basis. A review of open sources to find out whether
+that basis exists is not a check of a person: no dossier comes out of it. A
+training case of the types in [cases/README.md](../cases/README.md) is not a
+check of a person: where its target is a person, that person is me or was made
+up for the exercise.
 
 **What is sufficient.** Which specific fact has to be established, and what is
 the minimum data that establishes it. Everything beyond that minimum is not
@@ -60,7 +62,8 @@ sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
 in a breach: in commissioned work it is not done. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, at low confidence at most; nothing is broken into or bought.
+found elsewhere, at low confidence at most. Nothing is broken into, and leak
+datasets themselves are not bought.
 
 **Misrepresentation to obtain access.** Registering under false particulars to
 reach a restricted dataset, or circumventing a platform's identity verification,
@@ -145,17 +148,79 @@ lawful means only and collects only what concerns the subject of the task. The
 list above binds it without exception, and nothing obtained outside that list
 is cited in a commissioned report.
 
+The two tracks differ in their basis, not only in their material. Most of what
+is permitted in volunteer identification does not carry over into commissioned
+work: active methods, sock-puppet accounts, breach contents, face search,
+third-party bots and services with an unknown operator. A commissioned report
+has to stand up before a regulator, a court and the client's compliance, and
+what these techniques produce cannot be cited in it: a private client's mandate
+gives no basis for them, they affect the rights of the person being checked,
+and they undermine the report's legitimacy. Public Telegram chats and transport
+tracking are not used in commissioned work either. Classifieds and marketplaces
+can be taken into a commissioned check only by a separate decision during the
+case, within the mandate and recorded in the case notes.
+
 Volunteer identification is a separate track with an approach of its own, which
-follows how the investigation develops. Within a volunteer project, and with
-the knowledge of the project's coordinator, it may use active methods, but only
-against the adversary's military personnel, officials, participants in its
-operations, or a person without rank or office whose activity directly
-supports the aggression: financing, supply, recruitment, organisation,
-propaganda with real reach. Never on the strength of citizenship or views
-alone, never against civilians or anyone in Ukraine. Its limits are set in
+follows how the investigation develops. Its limits are set in
 [flow.md](flow.md#b--identification), in the
 [identification checklist](../checklists/identification.md) and for each
 project, not by this list.
+
+### Active methods
+
+Active methods here mean only contact with the subject under a cover story; the
+two levels before it are set out in
+[flow.md](flow.md#2--discovery-from-the-trace). They are permitted only in
+volunteer identification, on that track's basis, and only against the
+adversary's military personnel, officials, participants in its operations, or
+a person without rank or office whose activity directly supports the
+aggression: financing, supply, recruitment, organisation, propaganda with real
+reach. Never on the strength of citizenship, nationality or views alone, never
+against civilians or anyone on territory controlled by Ukraine. In the occupied
+territories, Ukrainian citizenship or nationality is neither a basis nor a
+protection: the basis is only an activity from the list above. Forced work
+under occupation, obtaining the occupation authorities' documents or everyday
+dealings with them are not such an activity. For a person in the occupied
+territories, everything collected before contact goes to the authorities before
+any active method. Active methods are a last resort: open sources have been
+exhausted, and that is recorded in the case notes.
+
+**Approval before the start.** In a team, the project's coordinator or lead
+approves the method before it is used. Working solo, an entry goes into the
+decision log before the start: the subject and the basis, why open sources
+gave no result, the method, its limits, the exit condition, and where the
+result will go. A summary is added when the work ends. An entry made before
+acting stands in for approval. An entry made afterwards does not. A long-term
+presence in the subject's environment is only run in a team; it is not run
+solo.
+
+**Conditions and caution.** Neither a sock-puppet account nor a cover story
+poses as a real person or as a representative of the authorities: the persona is
+only ever invented. Under a cover story there are no threats, no blackmail and
+no provoking the subject into acting. The cover is not kept up with information
+or material that benefits the aggressor, with money or with forged documents; if
+it cannot be kept up otherwise, the contact is closed. Data of third parties who
+responded to a lure are not kept. Tier 3 and everything after it are done with
+maximum caution: one's own trace and data are protected with separate accounts
+and devices. Before an active method is used, its risk is weighed against the
+result it can give.
+
+**Solo, and before the basis is established.** Where the track's basis exists,
+identification can be done alone, with a decision log. At the start, the log
+records the subject and the track's basis; before an active method, the full
+entry above. Before any public naming, the result is handed to a project or
+the authorities ([flow.md](flow.md#b--identification)). Until the track's
+basis is established, only a review of open sources (Tiers 1–2) is done, to
+find out whether it exists: no dossier, nothing kept, nothing passed on. If
+there is no basis, the review ends there.
+
+**If the cover is blown.** Everything collected is archived before the first
+contact. A subject's suspicion gets one attempt at an explanation, prepared in
+advance as part of the cover story. If it fails, the contact is closed.
+Anything the subject provided after the suspicion arose is marked as less
+reliable, and the log records that the subject has been alerted.
+
+The methods themselves are not described here.
 
 ## What follows from this
 

@@ -20,14 +20,17 @@ It fills in gradually. Case write-ups are added as they are finished.
 The work runs on two tracks, and I keep them apart. Both use the same
 analytical method; the rules of collection differ. **Identification** starts
 from material or an account and establishes who, which unit, where or when.
-The material may be my own find, but the identification itself is done within
-a volunteer project, and its approach follows how the investigation develops.
+I do it for a volunteer project, or alone where the track's basis exists;
+before any public naming, the result goes to a project or the authorities. Its
+approach follows how the investigation develops.
 **A commissioned check** (compliance, due diligence or reporting for a client)
 starts from a name or a registration code. It answers a client's question
 under a stated basis, by lawful means only and only about the subject of the
 task. [method/flow.md](method/flow.md) sets out where the two diverge, and
 [method/admissibility.md](method/admissibility.md#two-tracks-kept-apart)
-where the line between them runs.
+where the line between them runs. Most volunteer methods do not carry over
+into a commissioned check: the report has to stand up before a regulator, a
+court and the client's compliance, and what they produce cannot be cited in it.
 
 ## What is not here
 
@@ -59,12 +62,13 @@ someone else's record to a person does more harm than finding nothing.
 Every report states its own limits: which registries were closed, which data was
 paid, which sources were not worked.
 
-**The boundary moves with the basis.** The basis of the task decides what may
-be collected. In commissioned work that is the lawful basis. In volunteer
-identification it is the project and the limits recorded for it. What is
-technically reachable, or what the person asking would like, does not decide
-it. The same technique can be admissible in one context and excluded in
-another, so the context is settled before collection starts.
+**The boundary moves with the basis.** The basis of the task decides what may be
+collected. In commissioned work that is the lawful basis. In volunteer
+identification it is the track's subject and the limits recorded for the project
+or in the decision log. What is technically reachable, or what the person asking
+would like, does not decide it. The same technique can be admissible in one
+context and excluded in another, so the context is settled before collection
+starts.
 
 ## This document changes
 
