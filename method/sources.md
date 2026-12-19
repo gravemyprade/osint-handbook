@@ -79,10 +79,11 @@ environment, separate accounts and devices.
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
-| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most |
+| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
 | **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, below |
+| **Testimony from a source on our side:** the author of the material, an eyewitness, a victim who came forward | Not yet practised | An open conversation without a cover story, with the source's consent; marked as testimony, below |
 
 ## In a commissioned check
 
@@ -146,6 +147,24 @@ account is marked the same way, as "obtained under a sock-puppet account".
 Anything the subject provided after the cover raised suspicion is marked as
 less reliable. The evidential weight of such material for a court or a
 newsroom may be lower. The methods themselves are not described here.
+
+**Testimony from a source on our side.** The author of the material, an
+eyewitness or a victim who came forward is spoken to openly, without a cover
+story. The person knows that what they say is recorded, and why. The result
+often goes back to the victim, so that they understand how it happened. A
+separate secure channel is usually not needed; the person gets advice on what to
+do next straight away. Follow-up questions about the details of the event are
+acceptable where they give leads, but without pressure. Only what the task needs
+is collected about the victim. A minor is spoken to only with a parent or
+guardian present. Older people are especially vulnerable to manipulation and
+blackmail, so a conversation with them needs particular care. The source is not
+disclosed without need: in the report it is anonymised, and its data are kept
+apart and encrypted and deleted once the case is closed; if the case has gone to
+the authorities, one's own copy is deleted after the handover. There is no open
+conversation with the subject: open contact with the aggressor is impossible and
+dangerous for the researcher. What is said is marked as "testimony" and is
+confirmed by other data before any conclusion: testimony on its own does not
+carry a conclusion.
 
 ## Independent confirmations
 
