@@ -13,9 +13,7 @@ differ, the English text is the current one.
 ## What this repository is
 
 This repository describes how I work: the rules I follow and the procedures I
-use. It does not hold findings. A matching collection of the tools I use will
-sit alongside the registries, with what each gives and where its limits are.
-It fills in gradually. Case write-ups are added as they are finished.
+use. It does not hold findings. Case write-ups are added as they are finished.
 
 The work runs on two tracks, and I keep them apart. Both use the same
 analytical method; the rules of collection differ. **Identification** starts

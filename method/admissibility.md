@@ -65,10 +65,12 @@ the fact of a breach may be used, and its contents only to cross-check a lead
 found elsewhere, at low confidence at most. Nothing is broken into, and leak
 datasets themselves are not bought.
 
-**Misrepresentation to obtain access.** Registering under false particulars to
-reach a restricted dataset, or circumventing a platform's identity verification,
-converts a research step into a fraudulent one. The data obtained is unusable and
-the method is indefensible.
+**Misrepresentation to obtain access.** In commissioned work, registering under
+false particulars to reach a restricted dataset, or circumventing a platform's
+identity verification, converts a research step into a fraudulent one: the data
+obtained cannot be cited in the report, and the method is indefensible. A
+sock-puppet account in volunteer identification has its own bounds, set out in
+[flow.md](flow.md#2--discovery-from-the-trace).
 
 **People around the subject.** Relatives, friends and colleagues are not
 collected unless they are themselves the subject of the task. A subject's
@@ -117,8 +119,12 @@ observation of what is already published. Following an account, joining a
 group or reacting are not interaction in this sense and are permitted. Their
 cost is that they are visible ([flow.md](flow.md)). Joining a closed group under
 true particulars, where an administrator accepts the request, is the holder's
-decision and does not get around a privacy setting. Joining under a false identity, or answering a group's
-admission questions falsely, is misrepresentation to obtain access, above.
+decision and does not get around a privacy setting. In commissioned work,
+joining under a false identity, or answering a group's admission questions
+falsely, is misrepresentation to obtain access, above. In volunteer
+identification, joining under another identity is observation under a
+sock-puppet account, within the bounds in
+[flow.md](flow.md#2--discovery-from-the-trace).
 
 ## This standard is stricter than the practice around it
 
@@ -155,8 +161,11 @@ third-party bots and services with an unknown operator. A commissioned report
 has to stand up before a regulator, a court and the client's compliance, and
 what these techniques produce cannot be cited in it: a private client's mandate
 gives no basis for them, they affect the rights of the person being checked,
-and they undermine the report's legitimacy. Public Telegram chats and transport
-tracking are not used in commissioned work either. Classifieds and marketplaces
+and they undermine the report's legitimacy. Public Telegram chats are not used
+in commissioned work either, and neither is tracking a specific person's
+transport. In a sanctions check, a vessel's movement history from its AIS
+transmissions may be used: the subject there is the vessel and its owners, not
+a person's movements. Classifieds and marketplaces
 can be taken into a commissioned check only by a separate decision during the
 case, within the mandate and recorded in the case notes.
 
@@ -174,9 +183,16 @@ two levels before it are set out in
 volunteer identification, on that track's basis, and only against the
 adversary's military personnel, officials, participants in its operations, or
 a person without rank or office whose activity directly supports the
-aggression: financing, supply, recruitment, organisation, propaganda with real
-reach. Never on the strength of citizenship, nationality or views alone, never
-against civilians or anyone on territory controlled by Ukraine. In the occupied
+aggression: financing, supply, recruitment, organisation, propaganda from a
+public role with confirmed reach. Never on the strength of citizenship,
+nationality or views alone. Only where that participation or activity is
+documented: a uniform, a unit, an office, or a public role whose reach is
+confirmed. Without that, only passive techniques. Never against anyone on
+territory controlled by Ukraine. Unless the material establishes that the
+person is outside that territory, there is no contact. Before contact, the
+place shown in the material and its date, the subject's recent published
+content and, where public, the location of their unit or office are checked;
+one old sign is not enough. In the occupied
 territories, Ukrainian citizenship or nationality is neither a basis nor a
 protection: the basis is only an activity from the list above. Forced work
 under occupation, obtaining the occupation authorities' documents or everyday
@@ -189,8 +205,10 @@ exhausted, and that is recorded in the case notes.
 approves the method before it is used. Working solo, an entry goes into the
 decision log before the start: the subject and the basis, why open sources
 gave no result, the method, its limits, the exit condition, and where the
-result will go. A summary is added when the work ends. An entry made before
-acting stands in for approval. An entry made afterwards does not. A long-term
+result will go. A summary is added when the work ends. Working solo, this is
+self-control, not full approval: the entry is made before acting, with its
+date and time, and a project lead can check it afterwards. An entry
+made afterwards does not count. A long-term
 presence in the subject's environment is only run in a team; it is not run
 solo.
 

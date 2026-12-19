@@ -11,7 +11,7 @@ Intelligence. Шкала ймовірності й розділення ймов
 `dni.gov/files/documents/ICD/ICD-203.pdf`
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — походження
-аналізу конкуруючих гіпотез, застосованого в
+аналізу конкурентних гіпотез, застосованого в
 [`method/hypotheses.md`](method/hypotheses.md). Також класичний розбір когнітивних збоїв, проти
 яких метод і існує.
 
@@ -28,6 +28,13 @@ Intelligence. Шкала ймовірності й розділення ймов
 
 ## Санкційні правила власності
 
+**Revised Guidance on Entities Owned by Persons Whose Property and Interests in
+Property Are Blocked** — OFAC, Міністерство фінансів США, Federal Register,
+14 серпня 2014 року. Правило 50 відсотків у сукупності, яким користуються
+[`method/attribution.md`](method/attribution.md) і
+[`checklists/legal-entity.md`](checklists/legal-entity.md).
+`govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf`
+
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Рада ЄС, документ 11623/24, 3 липня 2024 року.
 Пункт 63 задає критерій власності, яким користується
@@ -40,6 +47,13 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 `gov.uk/government/publications/uk-financial-sanctions-faqs`
 
 ## Бенефіціарна власність
+
+**Директива (ЄС) 2015/849** про запобігання використанню фінансової системи
+для цілей відмивання грошей або фінансування тероризму — Європейський
+парламент і Рада, 20 травня 2015 року. Стаття 3(6)(a)(i): частка 25 % плюс
+одна акція або частка участі понад 25 % як ознака прямої власності;
+використано в [`checklists/legal-entity.md`](checklists/legal-entity.md).
+`eur-lex.europa.eu/eli/dir/2015/849/oj`
 
 **Закон України № 361-IX «Про запобігання та протидію легалізації (відмиванню)
 доходів, одержаних злочинним шляхом, фінансуванню тероризму та фінансуванню

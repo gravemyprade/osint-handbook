@@ -82,8 +82,8 @@ Only within the scope defined at the start.
 
 - [ ] Accounts whose ownership is confirmed, not assumed
 - [ ] Confirmation through a shared identifier as defined in
-      [method/attribution.md](../method/attribution.md#the-rule): a confirmed
-      email address, a phone number confirmed by two independent sources; a
+      [method/attribution.md](../method/attribution.md#the-rule): an
+      email address or a phone number confirmed by two independent sources; a
       link from another resource is a lead, not an identifier
 - [ ] What the person publishes about themselves
 

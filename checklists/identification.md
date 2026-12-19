@@ -71,6 +71,13 @@ carries the date as unestablished.
       cross-check a lead found elsewhere, at low confidence at most
 - [ ] Face search only on the subject; a match marked "unconfirmed", other
       people's faces not kept
+- [ ] Public Telegram chats and channels, by handle, number or phrase; username
+      history from a third-party service is secondary, from a service that runs
+      on leaked data it is leak content
+- [ ] Classifieds and marketplaces: a handle, number, photo or address from a
+      listing as a lead; writing to the seller is already contact
+- [ ] Open transport tracking (ADS-B, AIS) and number plates in a frame; a
+      plate on its own does not name the owner
 
 Every hit in this step is a hypothesis and does not yet establish a link.
 
@@ -102,11 +109,14 @@ and everything collected afterwards shows their reaction to the check.
       [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
       form is read, never submitted; not taken where the service is known to
       notify the account holder
+- [ ] Lookup by number or handle through a service or bot is also Tier 3: not
+      taken where the service is known to show the subject who looked them up;
+      a bot that runs on leaked data only to cross-check a lead found
+      elsewhere, at low confidence at most
+- [ ] Observation under a sock-puppet account: reading only, nothing posted and
+      nothing asked; the persona is invented, never a real person
 - [ ] The circle around the subject only as a route to them; its people are
       not described in the output
-- [ ] Active methods only after Tier 3 and exhausted open sources (recorded),
-      with approval or a decision-log entry before the start
-      ([admissibility.md](../method/admissibility.md#active-methods))
 - [ ] Material from contact or from a sock-puppet account is marked and kept
       apart, including in the link graph
 
@@ -118,6 +128,13 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] The subject's own side's publications, marked as a party's assertion and
       not used as fact
 - [ ] A control query in each source before a nil is read as a nil
+
+## 5a. Active methods — last
+
+- [ ] Only after Tier 3, the records above and exhausted open sources
+      (recorded), when no other axis is left
+- [ ] Approval or a decision-log entry before the start
+      ([admissibility.md](../method/admissibility.md#active-methods))
 
 ## 6. Attribution
 

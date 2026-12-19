@@ -63,7 +63,10 @@ Nothing is broken into, and leak datasets themselves are not bought.
 same things are weighed. Where the operator is unknown, the query is assumed
 to be stored and possibly passed to third parties, so the service is used with
 maximum caution. Services that operate from the aggressor state or pass
-queries to it are not used, paid or free. A service that notifies the subject
+queries to it are not used, paid or free: no accounts, no payments and no
+commercial aggregators from that state. The exception is that state's official
+registers, read without an account or payment, with an entry in the decision
+log. A service that notifies the subject
 of the check is a noticeable Tier 3 query
 ([flow.md](flow.md#2--discovery-from-the-trace)), not a passive method. Such
 services and bots are never tied to the researcher: only a separate working
