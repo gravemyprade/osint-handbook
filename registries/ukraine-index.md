@@ -28,7 +28,7 @@ Administered by the state enterprise "Національні інформаці�
 
 | Register | Relevance to this work |
 |---|---|
-| Єдиний державний реєстр юридичних осіб, фізичних осіб – підприємців та громадських формувань | Core. Checked — see [ukraine.md](ukraine.md) |
+| Єдиний державний реєстр юридичних осіб, фізичних осіб – підприємців та громадських формувань | Core. Access conditions checked; search not run (qualified electronic signature required) — see [ukraine.md](ukraine.md) |
 | Державний реєстр речових прав на нерухоме майно | Property held by a subject; paid, identity-bound access |
 | Державний реєстр обтяжень рухомого майна | Pledges and encumbrances; an indicator of liabilities |
 | Єдиний реєстр боржників | Debtors under enforcement proceedings |

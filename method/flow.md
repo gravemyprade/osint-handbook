@@ -136,16 +136,16 @@ flowchart TD
     P2 --> C2[1 · Intake:<br/>verify the material itself]
     C2 --> D2[2 · Passive techniques: Tiers 1–2<br/>2a · order by exposure]
     D2 --> G2[Tier 3 and sock-puppet account:<br/>queries, observation]
-    G2 --> R2{Exhausted, with a basis<br/>and approval or a<br/>decision-log entry?}
-    R2 -- no --> E2[3 · Records and registries, once<br/>the material yields a name or a code]
-    R2 -- yes --> AM2[Active methods]
-    AM2 --> E2
+    G2 --> E2[3 · Records and registries, once<br/>the material yields a name or a code]
     E2 --> H2{4 · Does it attach<br/>to the subject?}
     H2 -- identifier --> I2[Attribution]
     H2 -- name or likeness only --> J2[Candidate or set]
     J2 --> F2{5 · Another axis?}
     F2 -- yes, change the axis --> C2
-    F2 -- no --> K2
+    F2 -- no --> R2{Exhaustion recorded,<br/>a basis, and approval or<br/>a decision-log entry?}
+    R2 -- yes --> AM2[Active methods]
+    AM2 --> E2
+    R2 -- no --> K2
     I2 --> K2{More than one<br/>explanation?}
     K2 -- yes --> L2[6 · Eliminate versions]
     K2 -- no --> M2[7 · Probability and<br/>confidence]
@@ -160,11 +160,14 @@ starts.
 - the subject is a person's conduct in an armed aggression, an actor in an
   information operation, or a person without rank or office whose activity
   directly supports the aggression: financing, supply, recruitment,
-  organisation, propaganda with real reach. Citizenship, views or statements
+  organisation, propaganda from a public role with confirmed reach. Citizenship,
+  views or statements
   without such activity are not a subject, and neither is a private individual
   or their life
 - what specifically is to be established: who, which unit, where, when
-- what is not collected: private life, anything concerning minors; relatives,
+- what is not collected: private life, anything concerning minors (a minor who
+  came forward as a witness is spoken to only with a parent or guardian
+  present, as [sources.md](sources.md) sets out); relatives,
   friends and colleagues are only a route to the subject and are not described
   in the output or published, unless one of them is the channel of the
   activity itself, as below
@@ -180,8 +183,8 @@ as a dossier on a private individual.
 **For a person without rank or office,** the dossier describes the activity
 that supports the aggression and the connections it runs through. Private life
 and family stay out of it unless they are a channel of that activity, for
-example a company registered to a relative. Nothing concerning minors is
-collected. The dossier goes to the project or the authorities. Such a person
+example a company registered to a relative. The dossier contains nothing
+concerning minors and goes to the project or the authorities. Such a person
 stops being a private individual through that activity, so this dossier does
 not break the refusal above.
 
@@ -246,8 +249,9 @@ exposure, Tier 3 and everything after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
-Passive techniques here are Tiers 1–2: reading open material without queries
-the subject can see and without another identity. Active methods come only
+Passive techniques here are Tiers 1–2: no contact with the subject and no
+other identity. Tier 2 can still leave a trace the subject sees
+([2a](#2a--the-subject-may-be-looking-back)). Active methods come only
 after approval or a decision-log entry
 ([admissibility.md](admissibility.md#active-methods)).
 
@@ -286,12 +290,16 @@ reason is in [2a](#2a--the-subject-may-be-looking-back).
   [admissibility.md](admissibility.md#two-tracks-kept-apart))*: a handle,
   number, photo or address from a listing as a lead; writing to the seller is
   already contact (Tier 3 and beyond, below)
-- open transport tracking *(identification only)* (ADS-B for aircraft, AIS for
-  vessels) and number plates in a frame; a plate on its own does not name the
-  owner ([registries/ukraine-index.md](../registries/ukraine-index.md))
+- open transport tracking *(identification only; in a commissioned check only a
+  vessel's AIS history in a sanctions check,
+  [admissibility.md](admissibility.md#two-tracks-kept-apart))* (ADS-B for
+  aircraft, AIS for vessels) and number plates in a frame; a plate on its own
+  does not name the owner
+  ([registries/ukraine-index.md](../registries/ukraine-index.md))
 - **face search** *(identification only).* Face search services show where a
   similar face appears. Used only on the subject of the track, never on people
-  in their circle, civilians or minors, and only to find where else the person
+  in their circle, other people in the material or minors, and only to find
+  where else the person
   in the material appears. A match is a hypothesis: facial similarity is not an
   identifier ([step 4](#4--decision-point-does-it-attach-to-the-subject)). The
   case notes record the service, the date and the pages found, marked "face
@@ -375,8 +383,10 @@ The levels are:
   in the subject's environment. In this method, only this counts as active
   methods
 
-Active methods come last, once open sources and Tiers 1–3 are exhausted and
-that is recorded in the case notes. The basis, approval before the start, and
+Active methods come last, once open sources, the records in
+[step 3](#3--records-and-registries) included, Tier 3 queries and any
+sock-puppet observation are exhausted and that is recorded in the case notes.
+The basis, approval before the start, and
 what is done when a cover is blown are in
 [admissibility.md](admissibility.md#active-methods).
 
@@ -397,7 +407,8 @@ a person who is now performing.
 **What announces a researcher:** a platform that shows who viewed a profile;
 following, joining, reacting; a recovery form that notifies; repeated access
 from one address or one browser fingerprint; a question asked in a group the
-subject watches. None of these is an interaction in the sense
+subject watches, without another identity (under a sock-puppet account nothing
+is asked). None of these is an interaction in the sense
 [admissibility.md](admissibility.md) excludes, and all of them are visible. A
 question in a group never says who is being looked for.
 
@@ -484,8 +495,8 @@ often than it closes, and when it does, the next step is decided explicitly;
 the work does not just wait.
 
 What changes is the axis of the search; the same data is not pushed harder.
-From a
-person to an object, an event, a place, a document, or the network around a
+From a person to an object, an event, a place, a document, or the network around
+a
 confirmed node, whichever of these the existing findings actually support. The
 question being answered stays the same; only the route to it changes.
 

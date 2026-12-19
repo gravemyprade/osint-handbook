@@ -6,7 +6,7 @@ Which rules in this repository have practice behind them, and which do not.
 Stated because without this separation a method document only lists
 intentions.
 
-**Of twenty-nine rules: nineteen in practice, five accepted, five planned.**
+**Of thirty-four rules: twenty-two in practice, seven accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
@@ -41,12 +41,14 @@ moves here on the day it is first used, not when it is written down.
 | Confirmations counted by origin, not by repetition | Accepted |
 | Source categories handled per track | Accepted |
 | Source reliability and item credibility graded separately | Planned |
+| Material from contact or a sock-puppet account marked and kept apart | Accepted |
+| Testimony from a source on our side, marked as testimony | In practice |
 
 ### method/attribution.md
 
 | Rule | |
 |---|---|
-| No attribution without a shared identifier | Accepted |
+| No attribution without a shared identifier | In practice |
 | The three-match rule, with its caveats | In practice |
 | A candidate set with its size stated | In practice |
 
@@ -64,6 +66,7 @@ moves here on the day it is first used, not when it is written down.
 | Three questions before collecting: basis, sufficiency, exclusions | In practice |
 | The exclusion list for commissioned work | In practice |
 | Decision log and approval before active methods | Accepted |
+| What is done when a cover is blown | Accepted |
 
 ### method/flow.md
 
@@ -72,6 +75,8 @@ moves here on the day it is first used, not when it is written down.
 | Two tracks and the five points where they diverge | In practice |
 | Tiers ordered by how loudly a technique announces itself | In practice |
 | 2a — the subject may be looking back | In practice |
+| Tier 3 and beyond: three levels by the kind of action | Accepted |
+| Face search only on the subject; a match is not an identifier | In practice |
 | Changing the axis at a dead end | Planned |
 | The search log | Planned |
 | Recording the state, not just the fact | In practice |

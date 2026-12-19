@@ -24,8 +24,9 @@ A matching name, city or year of birth is not an identifier. The three together
 are not an identifier either, however convincing the combination looks.
 
 An identifier is something unique by design: a tax number, a company
-registration number, a registry entry number, a case number, a confirmed email
-address, a phone number confirmed by two independent sources. An identifier
+registration number, a registry entry number, a case number, an email
+address or a phone number, either one confirmed by two independent sources. An
+identifier
 taken only from breach contents does not attribute, and two different breaches
 are not counted as independent sources
 ([sources.md](sources.md#independent-confirmations)).
@@ -63,7 +64,8 @@ unattributed, and the report presents it as a candidate set, with its size.
 What converts a candidate into an attribution without a published tax number:
 
 - a registry entry number or company registration number that ties the record to
-  a document naming the subject
+  a document which itself carries an identifier of the subject as defined in
+  [the rule](#the-rule)
 - a court document that carries identifying particulars the public summary omits
 
 A convergence of non-generic attributes that are independent of each other
@@ -99,9 +101,9 @@ not sufficient.
 
 A worked example of a formal match being broken by a structural check.
 
-The registration rule in Ukraine: one natural person holds one active sole
-proprietor record, tied to their tax number. Re-registration is possible only
-after the previous record is terminated.
+In practice, the Ukrainian state register shows one active sole-proprietor
+record per natural person, tied to their tax number; a new record appears only
+after the previous one is terminated.
 
 Hence the check: if several **active** sole-proprietor records exist under one
 full name, they belong to different people who share that name, and not to one
@@ -119,7 +121,8 @@ The check is cheap, takes minutes, and removes entire false constructions.
 It is one-directional. Several active records prove several people. A *single*
 active record proves nothing about whose it is: the subject may never have
 registered as a sole proprietor at all, and the one record found may belong to a
-namesake. The inverse reading ("one record, therefore it is him") is the error
+namesake. The inverse reading ("one record, therefore it is the subject") is the
+error
 this check is supposed to prevent, and the check would then lend that error its
 own weight.
 

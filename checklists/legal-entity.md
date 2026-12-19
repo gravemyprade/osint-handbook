@@ -69,7 +69,8 @@ grounds for enhanced due diligence.
 - [ ] All founders
 - [ ] Ultimate beneficial owners
 - [ ] A control query in each database before treating a nil as a nil
-- [ ] Transliteration variants for every nil; a hit whose record carries the subject's spellings needs none
+- [ ] Transliteration variants for every nil; a hit whose record carries the
+      subject's spellings needs none
 - [ ] Every hit opened and checked against an identifier, not a name
 - [ ] The state recorded as one of five: currently listed, never listed,
       listing expired, listing cancelled, or no current listing with the
@@ -79,7 +80,8 @@ Apply the ownership rule for each regime separately. Under OFAC, an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
 threshold, with aggregation, since July 2024 (document 11623/24, paragraph 63),
-as a presumption that can be rebutted case by case (paragraph 66). The UK test under the Russia regulations is more than
+as a presumption that can be rebutted case by case (paragraph 66). The UK test
+under the Russia regulations is more than
 50 percent and does not add different designated owners together unless, for
 example, they hold under a joint arrangement, so an exact half and an
 aggregated stake are where the UK finding can differ. The finding is recorded

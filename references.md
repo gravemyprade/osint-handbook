@@ -29,6 +29,13 @@ do not come from this book.
 
 ## Sanctions ownership rules
 
+**Revised Guidance on Entities Owned by Persons Whose Property and Interests in
+Property Are Blocked** — OFAC, US Department of the Treasury, Federal Register,
+14 August 2014. The 50 percent rule in the aggregate used in
+[method/attribution.md](method/attribution.md) and
+[checklists/legal-entity.md](checklists/legal-entity.md).
+`govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf`
+
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Council of the EU, document 11623/24, 3 July 2024.
 Paragraph 63 sets the ownership criterion used in
@@ -41,6 +48,14 @@ holdings of different designated persons.
 `gov.uk/government/publications/uk-financial-sanctions-faqs`
 
 ## Beneficial ownership
+
+**Directive (EU) 2015/849** on the prevention of the use of the financial
+system for the purposes of money laundering or terrorist financing — European
+Parliament and Council, 20 May 2015. Article 3(6)(a)(i): a shareholding of
+25 % plus one share or an ownership interest of more than 25 % as an
+indication of direct ownership; used in
+[checklists/legal-entity.md](checklists/legal-entity.md).
+`eur-lex.europa.eu/eli/dir/2015/849/oj`
 
 **Law of Ukraine No. 361-IX «On Prevention and Counteraction to Legalization
 (Laundering) of the Proceeds of Crime, Terrorist Financing and Financing of
