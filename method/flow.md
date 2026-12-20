@@ -518,7 +518,7 @@ several.
 
 ## 7 · Assessment
 
-Probability on the ICD 203 scale, with reasons. Confidence stated separately,
+Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale, with reasons. Confidence stated separately,
 set by the authority of the source for that specific fact; where no register
 of record exists, by independent sources that agree, not by how many copies
 of a record there are. Every line marked as an established fact, a party's
@@ -611,7 +611,7 @@ Named here because a method has to state its own gaps.
 
 - **Capture discipline.** Hash, URL, timestamp, tool and operator recorded at
   the moment of capture, with a reference copy and a log of every transfer. The
-  Berkeley Protocol standard; cited in [sources.md](sources.md) but not practised.
+  [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) standard; cited in [sources.md](sources.md) but not practised.
 - **Two-axis source grading.** Source reliability and information credibility
   graded separately, as in the Admiralty scale. Confidence here is single-axis;
   the target is set in

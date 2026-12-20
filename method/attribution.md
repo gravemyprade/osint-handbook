@@ -138,7 +138,7 @@ belongs to the person in question; that still requires an identifier.
 
 A special case where attribution carries legal consequences.
 
-Under OFAC's rule, an entity owned 50 percent or more, in the aggregate, by
+Under [OFAC's rule](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf), an entity owned 50 percent or more, in the aggregate, by
 blocked persons is itself blocked, even if it appears on no list. In the
 aggregate means the stakes of several blocked owners are added together.
 
@@ -150,9 +150,9 @@ exercised by other means: through management, veto rights, or de facto
 influence. That is recorded as a risk, not as a fact of blocking.
 
 **The threshold is not the same across regimes, and they must not be merged.**
-OFAC's rule is 50 percent or more, in the aggregate. The EU's is now the same:
-the Council's best-practices guidance, updated on 3 July 2024 (document
-11623/24, paragraph 63), names "the possession of 50% or more of the
+[OFAC's rule](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf) is 50 percent or more, in the aggregate. The EU's is now the same:
+the Council's best-practices guidance, updated on 3 July 2024 ([document
+11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63), names "the possession of 50% or more of the
 proprietary rights of an entity or having majority interest in it", and the
 aggregated ownership of the entity should "also be taken into account". In the
 EU this is a presumption that can be rebutted case by case (paragraph 66). The
@@ -160,10 +160,10 @@ guidance is not binding, and before July 2024 it read "more than 50%"; a
 screening record older than that may reflect the old test.
 
 The UK differs in two places. Its ownership limb is worded as *more than* 50
-percent, which excludes an exact half. And under the UK's Russia regulations
+percent, which excludes an exact half. And under the UK's [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7)
 OFSI "would not aggregate different designated persons' shareholdings in a
 company, unless, for example," the persons hold them under a joint arrangement
-or one controls the other's rights (UK financial sanctions FAQ 4, page updated
+or one controls the other's rights ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs), page updated
 24 November 2026). Two designated owners with 30 and 25 percent make a company
 owned under OFAC and EU guidance, and not owned under the UK ownership test.
 Evidence of control can still bring it under UK sanctions, as the same FAQ

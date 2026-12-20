@@ -44,13 +44,13 @@ into the report with both values and both dates.
 - [ ] Control without ownership: veto rights, management, de facto influence
 
 In the EU, a shareholding of 25 % plus one share or an ownership interest of
-more than 25 % is an indication of ownership (Directive (EU) 2015/849, Article
-3(6)(a)(i)). In Ukraine, the UBO is defined through decisive influence.
+more than 25 % is an indication of direct ownership ([Directive (EU) 2015/849, Article
+3(6)(a)(i)](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng)). In Ukraine, the UBO is defined through decisive influence.
 Direct ownership of at least 25 % of the share capital or voting rights is an
 indicator of direct decisive influence, and the same share held through
 related persons, trusts or similar arrangements is an indicator of indirect
 influence. A nominee, agent or mere intermediary holding 25 % or more is not
-the UBO (Law of Ukraine No. 361-IX, Article 1(1)(30)). Either figure defines
+the UBO ([Law of Ukraine No. 361-IX, Article 1(1)(30)](https://zakon.rada.gov.ua/laws/show/361-20)). Either figure defines
 who must be disclosed and is not the point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
@@ -76,14 +76,14 @@ grounds for enhanced due diligence.
       listing expired, listing cancelled, or no current listing with the
       history not established
 
-Apply the ownership rule for each regime separately. Under OFAC, an entity
+Apply the ownership rule for each regime separately. Under [OFAC](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf), an entity
 owned 50 percent or more in the aggregate by blocked persons is itself treated
 as blocked, even if absent from every list. EU guidance has used the same
-threshold, with aggregation, since July 2024 (document 11623/24, paragraph 63),
+threshold, with aggregation, since July 2024 ([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63),
 as a presumption that can be rebutted case by case (paragraph 66). The UK test
-under the Russia regulations is more than
+under the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7) is more than
 50 percent and does not add different designated owners together unless, for
-example, they hold under a joint arrangement, so an exact half and an
+example, they hold under a joint arrangement ([OFSI FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)), so an exact half and an
 aggregated stake are where the UK finding can differ. The finding is recorded
 per regime and never as one verdict. See
 [method/attribution.md](../method/attribution.md).
