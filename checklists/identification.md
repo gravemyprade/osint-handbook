@@ -172,4 +172,4 @@ and everything collected afterwards shows their reaction to the check.
 The output goes to the project it was made for, or to the authorities; solo
 work without a project goes to the authorities. Nothing about a private
 individual is published; public naming follows the rule in
-[method/flow.md](../method/flow.md#b--identification).
+[method/flow-identification.md](../method/flow-identification.md#b--identification).

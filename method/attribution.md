@@ -94,7 +94,7 @@ project as a lead. Either way it stays marked unattributed.
 
 A member of the military, an official or a person whose activity directly
 supports the aggression is named publicly only under the rule in
-[flow.md](flow.md#b--identification): a shared identifier is necessary there,
+[flow-identification.md](flow-identification.md#b--identification): a shared identifier is necessary there,
 not sufficient.
 
 ## Sole proprietors: the multiplicity check
@@ -192,4 +192,4 @@ I do not attribute records to private individuals outside a professional
 context with a lawful purpose: compliance, due diligence, journalism,
 security. Publishing established data about a private individual falls under
 none of those. Volunteer identification is not an exception to this: its
-subject is not a private individual ([flow.md](flow.md#b--identification)).
+subject is not a private individual ([flow-identification.md](flow-identification.md#b--identification)).

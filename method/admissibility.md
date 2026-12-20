@@ -22,7 +22,7 @@ So admissibility is checked before collection begins.
 **On what basis.** What makes this check lawful: a contract, a client mandate, a
 compliance obligation, a published journalistic purpose. Volunteer
 identification has a basis of another kind: its subject, as defined in
-[flow.md](flow.md#b--identification), with the work done for a volunteer project
+[flow-identification.md](flow-identification.md#b--identification), with the work done for a volunteer project
 or solo, with a decision log. It does not make the work a commissioned check,
 and the list below does not govern it; that track's limits are set
 [separately](#two-tracks-kept-apart). A task without a stated basis is not
@@ -50,7 +50,7 @@ personnel screening, and any other task whose report may be read by a regulator,
 a court or a client's compliance function. The boundary moves with the lawful basis, and
 the three questions above settle that basis before collection starts.
 Documentation carried out on another basis is not governed by this list; for
-volunteer identification the limits are set in [flow.md](flow.md#b--identification)
+volunteer identification the limits are set in [flow-identification.md](flow-identification.md#b--identification)
 and the [identification checklist](../checklists/identification.md). Where material is intended to
 be cited in a commissioned report, the list applies.
 
@@ -171,7 +171,7 @@ case, within the mandate and recorded in the case notes.
 
 Volunteer identification is a separate track with an approach of its own, which
 follows how the investigation develops. Its limits are set in
-[flow.md](flow.md#b--identification), in the
+[flow-identification.md](flow-identification.md#b--identification), in the
 [identification checklist](../checklists/identification.md) and for each
 project, not by this list.
 
@@ -230,7 +230,7 @@ result it can give.
 identification can be done alone, with a decision log. At the start, the log
 records the subject and the track's basis; before an active method, the full
 entry above. Before any public naming, the result is handed to a project or
-the authorities ([flow.md](flow.md#b--identification)). Until the track's
+the authorities ([flow-identification.md](flow-identification.md#b--identification)). Until the track's
 basis is established, only a review of open sources (Tiers 1–2) is done, to
 find out whether it exists: no dossier, nothing kept, nothing passed on. If
 there is no basis, the review ends there.

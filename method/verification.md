@@ -1,8 +1,8 @@
 # Verification
 
 These rules apply in both tracks. Where the text says *report*, it means the
-[commissioned report](flow.md#commissioned-report) and the
-[identification dossier](flow.md#identification-dossier) alike.
+[commissioned report](flow-commissioned.md#commissioned-report) and the
+[identification dossier](flow-identification.md#identification-dossier) alike.
 
 ## The control query
 

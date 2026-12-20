@@ -3,7 +3,7 @@
 What makes a source worth citing, how far it carries a conclusion, and how it
 is recorded. Which sources may be used at all is a separate question, settled
 per track: [admissibility.md](admissibility.md) for commissioned work,
-[flow.md](flow.md#b--identification) and the
+[flow-identification.md](flow-identification.md#b--identification) and the
 [identification checklist](../checklists/identification.md) for volunteer
 identification.
 
@@ -129,7 +129,7 @@ data.
 obituaries, award notices, local press: each is a party's assertion. It is
 primary evidence that the claim was made, and when, not that it is true. It may
 also have been placed to be found
-([flow.md](flow.md#2a--the-subject-may-be-looking-back)).
+([flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back)).
 
 **Crowdsourced lists and other researchers' identifications.** Secondary,
 however often repeated. They point to a line of work but do not count as a
@@ -186,7 +186,7 @@ appears:
 
 A confirmation whose origin cannot be traced is not counted as independent.
 This is the count behind the rule of two independent confirmations before a
-person is named publicly ([flow.md](flow.md#b--identification)).
+person is named publicly ([flow-identification.md](flow-identification.md#b--identification)).
 
 ## Discrepancies
 

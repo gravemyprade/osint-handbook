@@ -68,7 +68,7 @@ moves here on the day it is first used, not when it is written down.
 | Decision log and approval before active methods | Accepted |
 | What is done when a cover is blown | Accepted |
 
-### method/flow.md
+### method/flow.md, flow-commissioned.md, flow-identification.md
 
 | Rule | |
 |---|---|
