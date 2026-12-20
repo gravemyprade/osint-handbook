@@ -138,7 +138,7 @@ belongs to the person in question; that still requires an identifier.
 
 A special case where attribution carries legal consequences.
 
-Under OFAC's rule, an entity owned 50 percent or more, in the aggregate, by
+Under [OFAC's rule](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf), an entity owned 50 percent or more, in the aggregate, by
 blocked persons is itself blocked, even if it appears on no list. In the
 aggregate means the stakes of several blocked owners are added together.
 

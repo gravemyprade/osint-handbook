@@ -32,8 +32,8 @@ said the search itself was open. It is not. The error stayed in the file for a
 week because the page had only been read and the search had not been run. An
 entry written from a register's landing page does not count as checked.
 
-**Legal basis.** Article 11 of the Law of Ukraine "On State Registration of
-Legal Entities, Sole Proprietors and Public Formations", cited on the search
+**Legal basis.** [Article 11 of the Law of Ukraine "On State Registration of
+Legal Entities, Sole Proprietors and Public Formations"](https://zakon.rada.gov.ua/laws/show/755-15), cited on the search
 page itself.
 
 **What requires a qualified electronic signature.** The search, and the full
@@ -282,7 +282,7 @@ with `-a1` for its contract, `UA-P-` for a plan.
 procurement carries the markers "закупівля без використання електронної
 системи" and "оборонна закупівля", names the buyer, the sum, the subject, and
 the ground for not competing (in the case examined, a numbered subparagraph of
-Cabinet Resolution No. 1275 of 11 November 2022 on defence procurement under
+[Cabinet Resolution No. 1275 of 11 November 2022](https://www.kmu.gov.ua/npas/pro-zatverdzhennya-osoblivostej-zdijsnennya-oboro-a1275) on defence procurement under
 martial law), together with the written justification, the protocols and the
 contract. What is withheld is the counterparty: the winner appears as
 "Оборонний постачальник" under the placeholder code 88888888.

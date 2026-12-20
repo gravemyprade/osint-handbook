@@ -243,7 +243,7 @@ dossier is written: an account or a post can be gone by then, and a subject who
 notices attention removes material first.
 
 For material that may have a legal future this is not enough. There the
-chain-of-custody requirements set out in the Berkeley Protocol apply: who
+chain-of-custody requirements set out in the [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) apply: who
 captured the item, when, with what tool, what hash it carries, where the
 reference copy is held, and an unbroken record of every hand it passed through.
 

@@ -9,12 +9,13 @@ check for themselves where a rule comes from.
 Intelligence. The probability scale and the separation of probability from
 confidence in [method/verification.md](method/verification.md) follow this
 document.
-`dni.gov/files/documents/ICD/ICD-203.pdf`
+[dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — the origin of
 Analysis of Competing Hypotheses, used in
 [method/hypotheses.md](method/hypotheses.md). Also the standard treatment of
 the cognitive failures the method exists to counter.
+[cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2)
 
 ## Open-source doctrine and technique
 
@@ -34,18 +35,18 @@ Property Are Blocked** — OFAC, US Department of the Treasury, Federal Register
 14 August 2014. The 50 percent rule in the aggregate used in
 [method/attribution.md](method/attribution.md) and
 [checklists/legal-entity.md](checklists/legal-entity.md).
-`govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf`
+[govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf)
 
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Council of the EU, document 11623/24, 3 July 2024.
 Paragraph 63 sets the ownership criterion used in
 [method/attribution.md](method/attribution.md); paragraph 66 makes it a
 rebuttable presumption. Not legally binding.
-`data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf`
+[data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf)
 
 **UK financial sanctions FAQs** — OFSI, HM Treasury. FAQ 4 on aggregating the
 holdings of different designated persons.
-`gov.uk/government/publications/uk-financial-sanctions-faqs`
+[gov.uk/government/publications/uk-financial-sanctions-faqs](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs)
 
 ## Beneficial ownership
 
@@ -55,27 +56,27 @@ Parliament and Council, 20 May 2015. Article 3(6)(a)(i): a shareholding of
 25 % plus one share or an ownership interest of more than 25 % as an
 indication of direct ownership; used in
 [checklists/legal-entity.md](checklists/legal-entity.md).
-`eur-lex.europa.eu/eli/dir/2015/849/oj`
+[eur-lex.europa.eu/eli/dir/2015/849/oj](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng)
 
 **Law of Ukraine No. 361-IX «On Prevention and Counteraction to Legalization
 (Laundering) of the Proceeds of Crime, Terrorist Financing and Financing of
 Proliferation of Weapons of Mass Destruction»** — current edition, checked 18
 December 2026. Article 1(1)(30): the UBO and the 25 % indicators; used in
 [checklists/legal-entity.md](checklists/legal-entity.md).
-`zakon.rada.gov.ua/laws/show/361-20`
+[zakon.rada.gov.ua/laws/show/361-20](https://zakon.rada.gov.ua/laws/show/361-20)
 
 ## Access and collection
 
 **RFC 9309, Robots Exclusion Protocol** — IETF, September 2022. Section 1:
 the rules are not a form of access authorization; used in
 [method/admissibility.md](method/admissibility.md).
-`rfc-editor.org/rfc/rfc9309`
+[rfc-editor.org/rfc/rfc9309](https://rfc-editor.org/rfc/rfc9309)
 
 **Law of Ukraine No. 2297-VI «On Protection of Personal Data»** — current
 edition, checked 18 December 2026. Article 7(1): special categories of
 personal data, including criminal convictions; used in
 [checklists/person.md](checklists/person.md).
-`zakon.rada.gov.ua/laws/show/2297-17`
+[zakon.rada.gov.ua/laws/show/2297-17](https://zakon.rada.gov.ua/laws/show/2297-17)
 
 ## Documentation and preservation
 
@@ -83,6 +84,7 @@ personal data, including criminal convictions; used in
 Human Rights Center, UC Berkeley. Standard for open-source material intended to
 support legal proceedings: chain of custody, preservation, documentation.
 Referenced in [method/sources.md](method/sources.md).
+[digitallibrary.un.org/record/3973652](https://digitallibrary.un.org/record/3973652)
 
 ## Note on general collections
 

@@ -69,7 +69,7 @@ consolidated version.
 The list itself, published by the Commission as a data file, is the source;
 the EU Sanctions Map explains regimes and is not the list. The ownership
 criterion in the Council's guidance has read "50% or more" since 3 July 2024
-(document 11623/24, paragraph 63). This is the same threshold as OFAC's, but in
+([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63). This is the same threshold as OFAC's, but in
 the EU it is a presumption that can be rebutted case by case. Before that it
 read "more than 50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
 
@@ -129,9 +129,9 @@ Treasury.
 ### OFSI Consolidated List
 UK Treasury. Issued by one state, global in coverage. The UK ownership
 threshold is worded "more than 50 percent", which is not the same test as
-OFAC's "50 percent or more", and under the Russia regulations OFSI does not
+OFAC's "50 percent or more", and under the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7) OFSI does not
 add different designated owners' stakes together unless, for example, they hold
-under a joint arrangement (UK financial sanctions FAQ 4). **Not checked.**
+under a joint arrangement ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)). **Not checked.**
 
 ### Interpol notices
 

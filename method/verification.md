@@ -43,7 +43,7 @@ that is what the report says.
 ## Probability scale
 
 Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
-from ICD 203 because it is unambiguous and widely used in analytic products.
+from [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) because it is unambiguous and widely used in analytic products.
 
 | Term | Range |
 |---|---|
@@ -90,7 +90,7 @@ origin. A breach does not confirm anything on its own.
 A very likely claim held with low confidence is a valid position: the logic
 points one way but there is little underneath it. Keeping the two scales
 separate is what makes that position possible to state. In the report the
-two go into separate sentences, as ICD 203 requires (D.6.e.(2)(b)): "Very
+two go into separate sentences, as [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) requires (D.6.e.(2)(b)): "Very
 likely (80–95%)." and then "Confidence: low, because …".
 
 ## Three states of a statement
