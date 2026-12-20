@@ -70,8 +70,8 @@ marked unattributed and stays that way until an identifier appears.
 - [ ] Mentions without participation, recorded separately
 - [ ] Primary texts of decisions for significant cases
 
-Criminal convictions are a special category under Article 7(1) of Law of
-Ukraine No. 2297-VI; pending criminal cases are treated the same way here.
+Criminal convictions are a special category under [Article 7(1) of Law of
+Ukraine No. 2297-VI](https://zakon.rada.gov.ua/laws/show/2297-17); pending criminal cases are treated the same way here.
 Both are recorded only where they fall directly within the lawful basis of the
 check (see [Boundaries](#boundaries)). Otherwise the report states that
 criminal proceedings were not examined.
