@@ -1,8 +1,13 @@
 # Commissioned check
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow-commissioned.md)
+
 Track A of [How a case runs](flow.md): the opening of a commissioned check
 and its report. The rules that run throughout, preparation and steps 1–7 are
-shared with identification and stay in [flow.md](flow.md).
+shared with identification and stay in [flow.md](flow.md). The route in
+reading order is in the [README](../README.md#two-routes-through-the-method);
+the working lists are the [person](../checklists/person.md) and
+[legal entity](../checklists/legal-entity.md) checklists.
 
 ## A · Commissioned check
 
@@ -29,10 +34,10 @@ flowchart TD
 
 Establishes whether the task is taken at all.
 
-- on what basis this work is lawful
+- on what [basis](admissibility.md#three-questions-before-collecting) this work is lawful
 - which specific fact has to be established
 - what data is sufficient for that; nothing beyond it is collected
-- which categories are excluded regardless of availability
+- which [categories are excluded](admissibility.md#what-stays-out-of-a-commissioned-check) regardless of availability
 - a deadline matched to the complexity
 
 **Refused:** private curiosity in place of a professional context. A client who
@@ -47,6 +52,6 @@ are entitled to, and those wishes do not move it.
 
 *Commissioned check only.*
 
-Conclusions in the client's format. Discrepancies between sources recorded with
-both values and both dates. A date of checking against every source. The limits
-of the research as a section of its own. AI involvement disclosed.
+Conclusions in the client's format. [Discrepancies between sources](sources.md#discrepancies) recorded with
+both values and both dates. A [date of checking](sources.md#date-of-checking) against every source. The [limits
+of the research](verification.md#limitations-of-the-research) as a section of its own. [AI involvement](ai-workflow.md) disclosed.

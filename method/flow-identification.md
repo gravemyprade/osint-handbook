@@ -1,8 +1,13 @@
 # Identification
 
-Track B of [How a case runs](flow.md): the opening of identification, Tier 3
-and the three levels of step 2, step 2a and the dossier. The rules that run throughout, preparation and steps 1–7 are
-shared with the commissioned check and stay in [flow.md](flow.md).
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow-identification.md)
+
+Track B of [How a case runs](flow.md): the opening of identification, step 2a,
+Tier 3 and the three levels of step 2, and the dossier. The rules that run
+throughout, preparation and steps 1–7 are shared with the commissioned check
+and stay in [flow.md](flow.md). The route in reading order is in the
+[README](../README.md#two-routes-through-the-method); the working list is the
+[identification checklist](../checklists/identification.md).
 
 ## B · Identification
 
@@ -52,7 +57,7 @@ starts.
 - where the output goes, and what happens to it afterwards
 - whether active methods may be needed, and if so who approves them before
   the start (the project's coordinator or lead, or, working solo, an entry in
-  the decision log) and the limits set for them
+  the [decision log](admissibility.md#active-methods)) and the limits set for them
 
 **Refused:** a request that is personal dislike wearing a public purpose. A
 subject who is a private individual. Any task whose output would be published
@@ -71,6 +76,41 @@ supports the aggression is named publicly only once attributed through a shared
 identifier, at high confidence and with two
 [independent confirmations](sources.md#independent-confirmations), and
 only after the material has gone to the project or the authorities.
+
+---
+
+## 2a · The subject may be looking back
+
+*Identification only. Assume the subject knows how this is done.*
+
+Techniques are spent in order of how loudly they announce themselves.
+
+A person whose conduct makes them worth identifying is often the kind of person
+who has been told how identification works. That changes three things.
+
+**Order follows exposure.** Quiet techniques are spent first, and anything that
+can produce a notification is last or not at all. The reason is practical
+before it is ethical: once the subject knows, everything after that describes
+a person who is now performing.
+
+**What announces a researcher:** a platform that shows who viewed a profile;
+following, joining, reacting; a recovery form that notifies; repeated access
+from one address or one browser fingerprint; a question asked in a group the
+subject watches, without another identity (under a sock-puppet account nothing
+is asked). None of these is an interaction in the sense
+[admissibility.md](admissibility.md) excludes, and all of them are visible. A
+question in a group never says who is being looked for.
+
+**A fixed procedure is itself a signature.** A sequence run the same way every
+time is recognisable to anyone who has seen it once, and this method is
+published. That is a known cost of publishing it: the order here is a default
+that can be changed, and where the subject is likely to be aware, it is changed.
+
+**And the material may be placed.** An aware subject can leave a trail intended
+to be found: a plausible account, a convenient coincidence, a document that
+answers the question too neatly. Evidence that arrives too easily is graded
+down, and the hypothesis "this was left for me" belongs in the
+list at [hypotheses.md](hypotheses.md) alongside the others.
 
 ---
 
@@ -123,45 +163,14 @@ The levels are:
   in the subject's environment. In this method, only this counts as active
   methods
 
-Active methods come last, once open sources, the records in
+Active methods come only after approval or a decision-log entry
+([admissibility.md](admissibility.md#active-methods)). Active methods come
+last, once open sources, the records in
 [step 3](flow.md#3--records-and-registries) included, Tier 3 queries and any
 sock-puppet observation are exhausted and that is recorded in the case notes.
 The basis, approval before the start, and
 what is done when a cover is blown are in
 [admissibility.md](admissibility.md#active-methods).
-
----
-
-## 2a · The subject may be looking back
-
-*Identification only. Assume the subject knows how this is done.*
-
-A person whose conduct makes them worth identifying is often the kind of person
-who has been told how identification works. That changes three things.
-
-**Order follows exposure.** Quiet techniques are spent first, and anything that
-can produce a notification is last or not at all. The reason is practical
-before it is ethical: once the subject knows, everything after that describes
-a person who is now performing.
-
-**What announces a researcher:** a platform that shows who viewed a profile;
-following, joining, reacting; a recovery form that notifies; repeated access
-from one address or one browser fingerprint; a question asked in a group the
-subject watches, without another identity (under a sock-puppet account nothing
-is asked). None of these is an interaction in the sense
-[admissibility.md](admissibility.md) excludes, and all of them are visible. A
-question in a group never says who is being looked for.
-
-**A fixed procedure is itself a signature.** A sequence run the same way every
-time is recognisable to anyone who has seen it once, and this method is
-published. That is a known cost of publishing it: the order here is a default
-that can be changed, and where the subject is likely to be aware, it is changed.
-
-**And the material may be placed.** An aware subject can leave a trail intended
-to be found: a plausible account, a convenient coincidence, a document that
-answers the question too neatly. Evidence that arrives too easily is graded
-down, and the hypothesis "this was left for me" belongs in the
-list at [hypotheses.md](hypotheses.md) alongside the others.
 
 ---
 
@@ -171,7 +180,7 @@ list at [hypotheses.md](hypotheses.md) alongside the others.
 
 The same evidentiary discipline, and one addition: what is handed over is the
 reasoning as well as the conclusion. Each step from the material to the person is
-reproducible from the case notes, because the reader of such a dossier has to be
+reproducible from the [case notes](../templates/case.md), because the reader of such a dossier has to be
 able to take it apart.
 
 The output goes to the project it was made for, or to the authorities; solo

@@ -1,11 +1,15 @@
 # Admissibility
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/admissibility.md)
+
 Most open-source material written for practitioners answers one question: can I
 find this. The work I do answers a second one first: may I collect it, and will
 the result survive scrutiny.
 
 The techniques overlap almost entirely. What differs is what is allowed into the
 report, and that difference decides whether the work is usable.
+
+**Contents:** [Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](#active-methods) · [What follows from this](#what-follows-from-this)
 
 ## Why the distinction exists
 
@@ -70,7 +74,7 @@ false particulars to reach a restricted dataset, or circumventing a platform's
 identity verification, converts a research step into a fraudulent one: the data
 obtained cannot be cited in the report, and the method is indefensible. A
 sock-puppet account in volunteer identification has its own bounds, set out in
-[flow.md](flow.md#2--discovery-from-the-trace).
+[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
 
 **People around the subject.** Relatives, friends and colleagues are not
 collected unless they are themselves the subject of the task. A subject's
@@ -124,7 +128,7 @@ joining under a false identity, or answering a group's admission questions
 falsely, is misrepresentation to obtain access, above. In volunteer
 identification, joining under another identity is observation under a
 sock-puppet account, within the bounds in
-[flow.md](flow.md#2--discovery-from-the-trace).
+[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
 
 ## This standard is stricter than the practice around it
 
@@ -179,7 +183,7 @@ project, not by this list.
 
 Active methods here mean only contact with the subject under a cover story; the
 two levels before it are set out in
-[flow.md](flow.md#2--discovery-from-the-trace). They are permitted only in
+[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels). They are permitted only in
 volunteer identification, on that track's basis, and only against the
 adversary's military personnel, officials, participants in its operations, or
 a person without rank or office whose activity directly supports the

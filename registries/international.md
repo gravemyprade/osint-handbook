@@ -1,5 +1,7 @@
 # Registries and databases: international
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/registries/international.md)
+
 Sources whose coverage is global or continental. A national register, however
 useful, is out of scope here: it is opened when a chain of ownership leads to
 that jurisdiction.

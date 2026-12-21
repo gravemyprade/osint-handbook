@@ -1,11 +1,16 @@
 # Identification check
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/identification.md)
+
 A procedure for the identification track: establishing who, which unit, where
 or when, starting from material or an account rather than from a name.
 
-The reasoning behind each step is in [method/](../method/), and the order and
+The reasoning behind each step is in
+[method/flow-identification.md](../method/flow-identification.md), and the order and
 its decision points are in [method/flow.md](../method/flow.md). This file is
 the working list.
+
+Checklist steps and the method: before starting: [B · Identification](../method/flow-identification.md#b--identification); preparation: [preparation](../method/flow.md#preparation); 1: [step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2 and 4: [step 2](../method/flow.md#2--discovery-from-the-trace), Tiers 1–2; Tier 3 in 4: [Tier 3 and three levels](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels); 3: [2a](../method/flow-identification.md#2a--the-subject-may-be-looking-back); 5: [step 3](../method/flow.md#3--records-and-registries); 5a: [active methods](../method/admissibility.md#active-methods); 6: [step 4](../method/flow.md#4--decision-point-does-it-attach-to-the-subject), [attribution](../method/attribution.md#in-volunteer-identification); 7: [step 6](../method/flow.md#6--competing-hypotheses), [hypotheses](../method/hypotheses.md); 8: [identification dossier](../method/flow-identification.md#identification-dossier), [case template](../templates/case.md), [working with AI](../method/ai-workflow.md).
 
 The order is deliberate: quiet steps are done before any step that can reveal
 the researcher, and the material is established before anyone looks for a
@@ -104,9 +109,9 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] Metadata of published files where the platform leaves it
 - [ ] Apps with profiles: public view or a sock-puppet account only; in dating
       apps a like is contact, no romantic pretext, a sign of a minor means stop
-- [ ] Tier 3 only after all of the above, step 3 included, and within its
+- [ ] Tier 3 only after all of the above, [step 3](#3-counter-detection) included, and within its
       bounds in
-      [flow.md](../method/flow.md#2--discovery-from-the-trace): a recovery
+      [flow-identification.md](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels): a recovery
       form is read, never submitted; not taken where the service is known to
       notify the account holder
 - [ ] Lookup by number or handle through a service or bot is also Tier 3: not
@@ -128,6 +133,8 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] The subject's own side's publications, marked as a party's assertion and
       not used as fact
 - [ ] A control query in each source before a nil is read as a nil
+
+Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
 
 ## 5a. Active methods — last
 

@@ -1,6 +1,15 @@
 # Legal entity check
 
-A procedure. The reasoning behind it is in [method/](../method/).
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/legal-entity.md)
+
+A procedure. The reasoning behind it is in
+[method/flow-commissioned.md](../method/flow-commissioned.md),
+[method/flow.md](../method/flow.md) and
+[method/admissibility.md](../method/admissibility.md).
+
+Checklist steps and the method: steps 1–6 are
+[step 3](../method/flow.md#3--records-and-registries), records and registries;
+step 8 is the [commissioned report](../method/flow-commissioned.md#commissioned-report).
 
 The order of steps is not arbitrary: each one rests on data confirmed by the
 one before. In particular, sanctions screening is complete only after ownership
@@ -19,7 +28,7 @@ out the people behind it.
 - [ ] Activity codes, principal activity separately
 - [ ] Current status: registered, in termination, terminated
 
-Source: the state registry. Data supplied by the company itself is recorded
+Source: the [state registry](../registries/ukraine.md). Data supplied by the company itself is recorded
 separately from registry data: it is used for comparison with the registry and
 does not count as confirmation.
 
@@ -32,7 +41,9 @@ does not count as confirmation.
 - [ ] Date of the last registration action
 
 A discrepancy is not resolved in favour of the more plausible value. It goes
-into the report with both values and both dates.
+into the report with [both values and both dates](../method/sources.md#discrepancies).
+
+Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 ## 3. Ownership structure and ultimate beneficial owner
 
@@ -61,6 +72,8 @@ shortly before a sanctions decision.
 
 A single indicator does not prove anything on its own; several together are
 grounds for enhanced due diligence.
+
+Databases: [registries/ukraine.md](../registries/ukraine.md); aggregators in [registries/international.md](../registries/international.md#aggregators).
 
 ## 4. Sanctions screening
 
@@ -107,7 +120,7 @@ shows only that there is no current listing and cannot tell them apart, and a
 counterparty who was listed and is no longer is a different risk from one who
 never was. Which of the three was established is written down.
 
-Databases: [registries/ukraine.md](../registries/ukraine.md).
+Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
 
 ## 5. Litigation history
 
@@ -121,12 +134,16 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 Being mentioned in a decision does not make a company a party to the dispute.
 That distinction is drawn explicitly.
 
+Databases: [registries/ukraine.md](../registries/ukraine.md).
+
 ## 6. Public spending and procurement
 
 - [ ] Participation in public procurement
 - [ ] Status as a participant: awards, complaints, disqualifications
 - [ ] Decisions of the competition authority
 - [ ] Budget payments made to the company
+
+Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 ## 7. Risk assessment
 
@@ -142,9 +159,9 @@ factors behind it can neither be checked nor challenged.
 
 ## 8. Writing it up
 
-- [ ] Every statement marked as fact, a party's assertion, or assumption
+- [ ] Every statement [marked as fact, a party's assertion, or assumption](../method/verification.md#three-states-of-a-statement)
 - [ ] Source and date of checking for each statement
 - [ ] Probability and confidence wherever the conclusion is not direct
 - [ ] A section on discrepancies between sources
-- [ ] A section on the limitations of the research
-- [ ] A note on which stages used AI
+- [ ] A section on the [limitations of the research](../method/verification.md#limitations-of-the-research)
+- [ ] A note on [which stages used AI](../method/ai-workflow.md)

@@ -1,6 +1,8 @@
 # Competing hypotheses
 
-Analysis of Competing Hypotheses (ACH, Richards Heuer) is a way of reasoning
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/hypotheses.md)
+
+Analysis of Competing Hypotheses (ACH, [Richards Heuer](../references.md#analytic-standards)) is a way of reasoning
 that stops you fitting the data to whichever version you liked first.
 
 ## The problem it solves

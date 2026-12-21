@@ -1,5 +1,7 @@
 # Attribution
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/attribution.md)
+
 Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
 the strictest threshold.
