@@ -1,14 +1,18 @@
 # Sources
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/sources.md)
+
 What makes a source worth citing, how far it carries a conclusion, and how it
 is recorded. Which sources may be used at all is a separate question, settled
 per track: [admissibility.md](admissibility.md) for commissioned work,
-[flow.md](flow.md#b--identification) and the
+[flow-identification.md](flow-identification.md#b--identification) and the
 [identification checklist](../checklists/identification.md) for volunteer
 identification.
 
 Sections apply to both tracks unless marked *commissioned check only* or
 *identification only*, as in [flow.md](flow.md).
+
+**Contents:** [Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](#in-a-commissioned-check) · [In identification](#in-identification) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
 
 ## Hierarchy
 
@@ -68,7 +72,7 @@ commercial aggregators from that state. The exception is that state's official
 registers, read without an account or payment, with an entry in the decision
 log. A service that notifies the subject
 of the check is a noticeable Tier 3 query
-([flow.md](flow.md#2--discovery-from-the-trace)), not a passive method. Such
+([flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels)), not a passive method. Such
 services and bots are never tied to the researcher: only a separate working
 environment, separate accounts and devices.
 
@@ -76,7 +80,7 @@ environment, separate accounts and devices.
 
 |  | Commissioned check | Identification |
 |---|---|---|
-| **Registers of record:** corporate, court, sanctions, procurement, wanted | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
+| **Registers of record:** corporate, court, sanctions, procurement, wanted ([registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record)) | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
 | **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
 | **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
@@ -85,8 +89,8 @@ environment, separate accounts and devices.
 | **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
-| **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, below |
-| **Testimony from a source on our side:** the author of the material, an eyewitness, a victim who came forward | Not yet practised | An open conversation without a cover story, with the source's consent; marked as testimony, below |
+| **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [below](#in-identification) |
+| **Testimony from a source on our side:** the author of the material, an eyewitness, a victim who came forward | Not yet practised | An open conversation without a cover story, with the source's consent; marked as testimony, [below](#in-identification) |
 
 ## In a commissioned check
 
@@ -129,7 +133,7 @@ data.
 obituaries, award notices, local press: each is a party's assertion. It is
 primary evidence that the claim was made, and when, not that it is true. It may
 also have been placed to be found
-([flow.md](flow.md#2a--the-subject-may-be-looking-back)).
+([flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back)).
 
 **Crowdsourced lists and other researchers' identifications.** Secondary,
 however often repeated. They point to a line of work but do not count as a
@@ -186,7 +190,7 @@ appears:
 
 A confirmation whose origin cannot be traced is not counted as independent.
 This is the count behind the rule of two independent confirmations before a
-person is named publicly ([flow.md](flow.md#b--identification)).
+person is named publicly ([flow-identification.md](flow-identification.md#b--identification)).
 
 ## Discrepancies
 
@@ -243,7 +247,7 @@ dossier is written: an account or a post can be gone by then, and a subject who
 notices attention removes material first.
 
 For material that may have a legal future this is not enough. There the
-chain-of-custody requirements set out in the [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) apply: who
+[chain-of-custody requirements](../references.md#documentation-and-preservation) set out in the [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) apply: who
 captured the item, when, with what tool, what hash it carries, where the
 reference copy is held, and an unbroken record of every hand it passed through.
 

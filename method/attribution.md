@@ -1,5 +1,7 @@
 # Attribution
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/attribution.md)
+
 Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
 the strictest threshold.
@@ -94,7 +96,7 @@ project as a lead. Either way it stays marked unattributed.
 
 A member of the military, an official or a person whose activity directly
 supports the aggression is named publicly only under the rule in
-[flow.md](flow.md#b--identification): a shared identifier is necessary there,
+[flow-identification.md](flow-identification.md#b--identification): a shared identifier is necessary there,
 not sufficient.
 
 ## Sole proprietors: the multiplicity check
@@ -175,6 +177,8 @@ findings from "blocked in the EU" or "blocked in the UK". An exact half, and
 any stake reached only by adding different owners together, are where the UK
 result can diverge from the US and EU ones.
 
+Databases: [registries/international.md](../registries/international.md#sources-of-record).
+
 ## What to record for each attribution
 
 - which identifier holds it
@@ -192,4 +196,4 @@ I do not attribute records to private individuals outside a professional
 context with a lawful purpose: compliance, due diligence, journalism,
 security. Publishing established data about a private individual falls under
 none of those. Volunteer identification is not an exception to this: its
-subject is not a private individual ([flow.md](flow.md#b--identification)).
+subject is not a private individual ([flow-identification.md](flow-identification.md#b--identification)).

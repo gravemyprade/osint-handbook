@@ -1,6 +1,8 @@
 # Competing hypotheses
 
-Analysis of Competing Hypotheses (ACH, Richards Heuer) is a way of reasoning
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/hypotheses.md)
+
+Analysis of Competing Hypotheses (ACH, [Richards Heuer](../references.md#analytic-standards)) is a way of reasoning
 that stops you fitting the data to whichever version you liked first.
 
 ## The problem it solves
@@ -18,7 +20,7 @@ against it; the amount of evidence for it does not decide.
 **1. List every hypothesis.** Including the weak-looking ones, and always the
 null one (coincidence, error, technical artefact). Where the subject may be
 aware of the search, also that the material was placed to be found
-([flow.md](flow.md#2a--the-subject-may-be-looking-back)). A hypothesis missed
+([flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back)). A hypothesis missed
 at this step will not appear later.
 
 **2. List every piece of evidence.** Findings, and also significant

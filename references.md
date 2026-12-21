@@ -1,5 +1,7 @@
 # References
 
+[README](README.md) · [Routes](README.md#two-routes-through-the-method) · [Українська](uk/references.md)
+
 The sources the method in this repository draws on. Listed so that a reader can
 check for themselves where a rule comes from.
 

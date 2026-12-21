@@ -1,5 +1,7 @@
 # Working with AI in research
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/ai-workflow.md)
+
 A language model speeds up some stages and ruins others. Below is where the
 line runs and the rules I hold it with.
 

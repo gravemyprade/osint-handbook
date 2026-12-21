@@ -1,6 +1,6 @@
 # OSINT Handbook
 
-**English** · [Українська](uk/README.md)
+**English** · [Українська](uk/README.md) · [Routes](#two-routes-through-the-method)
 
 A working method for open-source research and due diligence: how sources are
 verified, what each registry does and does not give, where attribution stops.
@@ -99,16 +99,47 @@ version, and the search for contradictions between files. I state the split
 because [method/ai-workflow.md](method/ai-workflow.md) requires marking which
 stages used AI. I wrote that rule for reports and apply it to this text too.
 
+## Two routes through the method
+
+Both tracks use the same core in [method/flow.md](method/flow.md). Each reads
+it in its own order.
+
+**Commissioned check** (compliance, due diligence, reporting for a client):
+
+1. [One method, two contexts](method/flow.md#one-method-two-contexts) and [rules that run throughout](method/flow.md#rules-that-run-throughout)
+2. [Opening: basis and scope](method/flow-commissioned.md#a--commissioned-check)
+3. [Three questions before collecting](method/admissibility.md#three-questions-before-collecting), [what stays out of a commissioned check](method/admissibility.md#what-stays-out-of-a-commissioned-check) and [sources in a commissioned check](method/sources.md#in-a-commissioned-check)
+4. [Preparation](method/flow.md#preparation)
+5. Steps [1–3](method/flow.md#1--intake-and-verification-of-the-material), without the parts marked *identification only*; records and registries ([step 3](method/flow.md#3--records-and-registries)) come early, before step 2
+6. Steps [4–7](method/flow.md#4--decision-point-does-it-attach-to-the-subject)
+7. [Commissioned report](method/flow-commissioned.md#commissioned-report)
+8. Checklists: [person](checklists/person.md), [legal entity](checklists/legal-entity.md)
+
+**Identification** (volunteer project, or solo where the track's basis exists):
+
+1. [One method, two contexts](method/flow.md#one-method-two-contexts) and [rules that run throughout](method/flow.md#rules-that-run-throughout)
+2. [Opening: subject and restraint](method/flow-identification.md#b--identification)
+3. [Two tracks, kept apart](method/admissibility.md#two-tracks-kept-apart), [active methods](method/admissibility.md#active-methods) and [sources in identification](method/sources.md#in-identification)
+4. [Preparation](method/flow.md#preparation)
+5. Steps [1–3](method/flow.md#1--intake-and-verification-of-the-material); in step 2, [2a · the subject may be looking back](method/flow-identification.md#2a--the-subject-may-be-looking-back) sets the order, and after Tier 2 come [Tier 3 and the three levels](method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels)
+6. Steps [4–7](method/flow.md#4--decision-point-does-it-attach-to-the-subject)
+7. [Identification dossier](method/flow-identification.md#identification-dossier)
+8. Checklist: [identification](checklists/identification.md)
+
+For both: [under time pressure](method/flow.md#under-time-pressure) and [what stops the work](method/flow.md#what-stops-the-work).
+
 ## Contents
 
 | Section | What it holds |
 |---|---|
-| [**`method/flow.md`**](method/flow.md) | **Start here.** How a case runs: the order the rules are applied in, where the decisions are, and where identification and a commissioned check diverge |
-| [`method/`](method/) | The rules themselves: verification, source hierarchy, attribution, competing hypotheses, admissibility, working with AI |
-| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked. Also an index of what exists but is not checked |
-| [`checklists/`](checklists/) | Procedures: identification, a legal entity check, a person check |
+| [**`method/flow.md`**](method/flow.md) | Shared core of both routes; start from the routes above. How a case runs: the order the rules are applied in, where the decisions are, and where identification and a commissioned check diverge |
+| [`method/flow-commissioned.md`](method/flow-commissioned.md) | Track A: the opening of a commissioned check and the report to the client |
+| [`method/flow-identification.md`](method/flow-identification.md) | Track B: the opening of identification, step 2a, Tier 3 and the three levels of step 2, and the dossier |
+| [`method/`](method/) | The rules themselves: [verification](method/verification.md), [source hierarchy](method/sources.md), [attribution](method/attribution.md), [competing hypotheses](method/hypotheses.md), [admissibility](method/admissibility.md), [working with AI](method/ai-workflow.md) |
+| [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked: [Ukraine](registries/ukraine.md), [international](registries/international.md). Also [an index of what exists but is not checked](registries/ukraine-index.md) |
+| [`checklists/`](checklists/) | Procedures: [identification](checklists/identification.md), [a legal entity check](checklists/legal-entity.md), [a person check](checklists/person.md) |
 | [`cases/`](cases/) | Exercise write-ups |
-| [`templates/`](templates/) | The case write-up template |
+| [`templates/`](templates/) | [The case write-up template](templates/case.md) |
 | [`STATUS.md`](STATUS.md) | Which rules have practice behind them |
 | [`references.md`](references.md) | Where the rules come from |
 

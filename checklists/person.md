@@ -1,13 +1,25 @@
 # Person check
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/person.md)
+
 A stricter procedure than the legal entity check, with constraints that do not
-apply there.
+apply there. The reasoning behind it is in
+[method/flow-commissioned.md](../method/flow-commissioned.md) and
+[method/flow.md](../method/flow.md); the route is the commissioned check in the
+[README](../README.md#two-routes-through-the-method).
+
+Checklist steps and the method: before starting is the
+[opening A](../method/flow-commissioned.md#a--commissioned-check); 1 is
+[step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2–5 are
+[step 3](../method/flow.md#3--records-and-registries); 6 is
+[step 2](../method/flow.md#2--discovery-from-the-trace); writing it up is the
+[commissioned report](../method/flow-commissioned.md#commissioned-report).
 
 ---
 
 ## Before starting: lawful basis and scope
 
-- [ ] What the lawful basis for this check is
+- [ ] What the [lawful basis](../method/admissibility.md#three-questions-before-collecting) for this check is
 - [ ] Which specific fact has to be established
 - [ ] What data is sufficient for that; collect nothing beyond it
 - [ ] Which categories are not collected at all in this task
@@ -45,6 +57,8 @@ Several active sole-proprietor records under one name mean different people.
 The check is cheap and removes whole chains of false links:
 [method/attribution.md](../method/attribution.md).
 
+Databases: [registries/ukraine.md](../registries/ukraine.md).
+
 ## 3. Registry roles
 
 - [ ] Sole-proprietor records: status, dates, activity codes; the registered
@@ -57,12 +71,16 @@ The check is cheap and removes whole chains of false links:
 The last point is the most important one. A record tied only by a name match is
 marked unattributed and stays that way until an identifier appears.
 
+Databases: [registries/ukraine.md](../registries/ukraine.md).
+
 ## 4. Sanctions screening
 
 - [ ] National and international databases
 - [ ] Transliteration variants
-- [ ] A control query in each database
+- [ ] A [control query](../method/verification.md#the-control-query) in each database
 - [ ] Date and time of each check
+
+Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
 
 ## 5. Litigation presence
 
@@ -75,6 +93,8 @@ Ukraine No. 2297-VI](https://zakon.rada.gov.ua/laws/show/2297-17); pending crimi
 Both are recorded only where they fall directly within the lawful basis of the
 check (see [Boundaries](#boundaries)). Otherwise the report states that
 criminal proceedings were not examined.
+
+Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 ## 6. Public digital footprint
 
@@ -111,5 +131,5 @@ shown to anyone else only with the client's consent.
 
 - [ ] Each record marked as attributed or not
 - [ ] For attributed ones, which identifier holds it
-- [ ] Alternative explanations considered
-- [ ] Limitations of the research
+- [ ] [Alternative explanations](../method/hypotheses.md) considered
+- [ ] [Limitations of the research](../method/verification.md#limitations-of-the-research)

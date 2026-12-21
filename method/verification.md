@@ -1,8 +1,10 @@
 # Verification
 
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/verification.md)
+
 These rules apply in both tracks. Where the text says *report*, it means the
-[commissioned report](flow.md#commissioned-report) and the
-[identification dossier](flow.md#identification-dossier) alike.
+[commissioned report](flow-commissioned.md#commissioned-report) and the
+[identification dossier](flow-identification.md#identification-dossier) alike.
 
 ## The control query
 
@@ -43,7 +45,7 @@ that is what the report says.
 ## Probability scale
 
 Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
-from [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) because it is unambiguous and widely used in analytic products.
+from [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) because it is unambiguous and widely used in analytic products ([references](../references.md#analytic-standards)).
 
 | Term | Range |
 |---|---|
