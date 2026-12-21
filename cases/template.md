@@ -1,6 +1,6 @@
 # Case NNN — <title>
 
-**Type:** <one of the five types in [cases/README.md](../cases/README.md)>
+**Type:** <one of the five types in [cases/README.md](README.md)>
 **Exercise source:** <challenges only: platform, link, whether a published solution exists>
 **Date of work:** <YYYY-MM-DD>
 **Time spent:** <hours>
@@ -15,7 +15,7 @@ What was given. Verbatim, and nothing beyond it.
 
 Whether the input can be trusted, and why. An assessment in words, with its
 reasons; not a point on the probability scale
-([method/sources.md](../method/sources.md)), and not "reliable".
+([method/3-sources.md](../method/3-sources.md)), and not "reliable".
 
 ## Hypotheses
 
@@ -37,7 +37,7 @@ that none was available.
 |  |  |  |  |
 
 Kept for any case whose conclusions will be relied on. A quick lookup does not
-need it ([method/flow.md](../method/flow.md)). In volunteer identification,
+need it ([method/1-flow.md](../method/1-flow.md)). In volunteer identification,
 case notes take its place.
 
 ## Dead ends

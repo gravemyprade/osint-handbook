@@ -1,10 +1,10 @@
 # Verification
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/verification.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/2-verification.md)
 
 These rules apply in both tracks. Where the text says *report*, it means the
-[commissioned report](flow-commissioned.md#commissioned-report) and the
-[identification dossier](flow-identification.md#identification-dossier) alike.
+[commissioned report](../commissioned/1-track.md#commissioned-report) and the
+[identification dossier](../identification/1-track.md#identification-dossier) alike.
 
 ## The control query
 
@@ -23,7 +23,7 @@ result set instead of an error.
 The control query goes into the report together with its result. Without it, the
 line "does not appear on sanctions lists" carries no weight. In the case notes it
 is recorded even where individual queries are not
-([flow.md](flow.md#rules-that-run-throughout)), and a nil whose control query was
+([1-flow.md](1-flow.md#rules-that-run-throughout)), and a nil whose control query was
 not recorded counts as untested.
 
 **What the control query does not establish.** It tests the service, not the
@@ -69,7 +69,7 @@ Confidence follows the authority of the source for *that specific fact*, not
 the number of sources.
 
 **High** — the fact comes from the register of record for it, or from several
-[independent](sources.md#independent-confirmations) sources that agree. A single extract from the state company
+[independent](3-sources.md#independent-confirmations) sources that agree. A single extract from the state company
 register is high confidence for the fact of registration: that register is
 where the fact lives, and a second source could only copy it.
 
@@ -85,7 +85,7 @@ counting sources shows only how widely a record has been copied.
 
 **Breach contents.** In volunteer identification the contents of a breach are
 used only to cross-check a lead found elsewhere
-([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
+([commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md)).
 A claim resting on them carries low confidence at most and is marked with that
 origin. A breach does not confirm anything on its own.
 
@@ -120,11 +120,11 @@ version to move forward with. What it produces is a candidate or a candidate
 set, not an attribution: each candidate carries a probability on the scale
 above with its reasons, a confidence level of its own, and the mark
 *unattributed*. Further matches raise the probability of a candidate and do not
-attribute it ([attribution.md](attribution.md#when-the-identifier-is-not-published)).
+attribute it ([4-attribution.md](4-attribution.md#when-the-identifier-is-not-published)).
 
 **Attribution threshold.** When the output is a link between a specific record
 and a specific person, a weight of indicators is not enough. A shared identifier
-is required. See [attribution.md](attribution.md).
+is required. See [4-attribution.md](4-attribution.md).
 
 The thresholds differ because the two errors cost differently. Missing a true
 match costs time. Attributing a record to the wrong person damages that person's

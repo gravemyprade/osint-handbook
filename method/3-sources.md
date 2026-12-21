@@ -1,18 +1,18 @@
 # Sources
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/sources.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/3-sources.md)
 
 What makes a source worth citing, how far it carries a conclusion, and how it
 is recorded. Which sources may be used at all is a separate question, settled
-per track: [admissibility.md](admissibility.md) for commissioned work,
-[flow-identification.md](flow-identification.md#b--identification) and the
-[identification checklist](../checklists/identification.md) for volunteer
+per track: [commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md) for commissioned work,
+[identification/1-track.md](../identification/1-track.md#b--identification) and the
+[identification checklist](../identification/4-checklist.md) for volunteer
 identification.
 
 Sections apply to both tracks unless marked *commissioned check only* or
-*identification only*, as in [flow.md](flow.md).
+*identification only*, as in [1-flow.md](1-flow.md).
 
-**Contents:** [Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](#in-a-commissioned-check) · [In identification](#in-identification) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
+**Contents:** [Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](../commissioned/3-sources.md) · [In identification](../identification/2-sources.md) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
 
 ## Hierarchy
 
@@ -60,7 +60,7 @@ and it inherits both weaknesses: it merges records on whatever key it has, and
 nothing in it traces to a holder who could confirm it. Where its output is used
 at all, it is used as breach contents are: only to cross-check a lead found
 elsewhere, at low confidence at most
-([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
+([commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md)).
 Nothing is broken into, and leak datasets themselves are not bought.
 
 **Third-party services and bots.** Before any third-party lookup service, the
@@ -72,7 +72,7 @@ commercial aggregators from that state. The exception is that state's official
 registers, read without an account or payment, with an entry in the decision
 log. A service that notifies the subject
 of the check is a noticeable Tier 3 query
-([flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels)), not a passive method. Such
+([identification/1-track.md](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels)), not a passive method. Such
 services and bots are never tied to the researcher: only a separate working
 environment, separate accounts and devices.
 
@@ -80,98 +80,27 @@ environment, separate accounts and devices.
 
 |  | Commissioned check | Identification |
 |---|---|---|
-| **Registers of record:** corporate, court, sanctions, procurement, wanted ([registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record)) | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
+| **Registers of record:** corporate, court, sanctions, procurement, wanted ([registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record)) | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([1-flow.md](1-flow.md#3--records-and-registries)) |
 | **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
-| **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
-| **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
+| **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([1-flow.md](1-flow.md#1--intake-and-verification-of-the-material)) |
+| **Accounts and profiles** | Within the [commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
 | **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
-| **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [below](#in-identification) |
-| **Testimony from a source on our side:** the author of the material, an eyewitness, a victim who came forward | Not yet practised | An open conversation without a cover story, with the source's consent; marked as testimony, [below](#in-identification) |
+| **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [sources in identification](../identification/2-sources.md) |
+| **Testimony from a source on our side:** the author of the material, an eyewitness, a victim who came forward | Not yet practised | An open conversation without a cover story, with the source's consent; marked as testimony, [sources in identification](../identification/2-sources.md) |
 
 ## In a commissioned check
 
-*Commissioned check only.*
-
-The register is the primary source and the starting point. It is consulted
-early because it costs minutes and can collapse a construction at once
-([flow.md](flow.md#3--records-and-registries)). An extract is an official
-derivative and carries the date it was issued.
-
-Aggregators of registers and their licence terms are described in
-[registries/international.md](../registries/international.md). What may not be
-collected at all is set out in [admissibility.md](admissibility.md) and is not
-repeated here. Everything cited in the report traces to a source that list
-allows.
+*Commissioned check only.* Set out in
+[commissioned/3-sources.md](../commissioned/3-sources.md).
 
 ## In identification
 
-*Identification only.*
-
-The input is material, not a name, so the first primary source is the material
-itself, and a register comes in only once the material has yielded something
-to search by.
-
-**The material.** The first publication and the original file outrank every
-copy. A repost dates only the repost. Where only copies survive, the origin is
-recorded as unestablished, not inferred from the earliest copy found.
-
-**Accounts.** A profile is primary for what it showed when it was read, and
-only for that. Who holds it is decided under
-[attribution.md](attribution.md); the page itself does not establish it. It is
-captured at once: a subject who notices attention deletes.
-
-**Withdrawn archives.** Content that was public and was later removed may be
-used, with the archive date and the fact of withdrawal stated. Content that was
-never public and reached an archive through someone else's breach is breach
-data.
-
-**The adversary's side.** Official statements, unit pages, military bloggers,
-obituaries, award notices, local press: each is a party's assertion. It is
-primary evidence that the claim was made, and when, not that it is true. It may
-also have been placed to be found
-([flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back)).
-
-**Crowdsourced lists and other researchers' identifications.** Secondary,
-however often repeated. They point to a line of work but do not count as a
-confirmation, and a conclusion is not built on another person's unverified
-conclusion.
-
-**Imagery.** Satellite and other dated imagery is primary for the state of a
-place on the date of capture. The date of capture is not the date of
-publication, and the two are recorded separately.
-
-**Material obtained by active methods.** Used only on the track's basis and
-after approval, or an entry in the decision log, before the start
-([admissibility.md](admissibility.md#active-methods)). Every entity obtained
-through contact is marked explicitly as "obtained by contact / deception" and
-kept apart from what was collected by observation, including in the case notes
-and in the link graph (Maltego). Material from observation under a sock-puppet
-account is marked the same way, as "obtained under a sock-puppet account".
-Anything the subject provided after the cover raised suspicion is marked as
-less reliable. The evidential weight of such material for a court or a
-newsroom may be lower. The methods themselves are not described here.
-
-**Testimony from a source on our side.** The author of the material, an
-eyewitness or a victim who came forward is spoken to openly, without a cover
-story. The person knows that what they say is recorded, and why. The result
-often goes back to the victim, so that they understand how it happened. A
-separate secure channel is usually not needed; the person gets advice on what to
-do next straight away. Follow-up questions about the details of the event are
-acceptable where they give leads, but without pressure. Only what the task needs
-is collected about the victim. A minor is spoken to only with a parent or
-guardian present. Older people are especially vulnerable to manipulation and
-blackmail, so a conversation with them needs particular care. The source is not
-disclosed without need: in the report it is anonymised, and its data are kept
-apart and encrypted and deleted once the case is closed; if the case has gone to
-the authorities, one's own copy is deleted after the handover. There is no open
-conversation with the subject: open contact with the aggressor is impossible and
-dangerous for the researcher. What is said is marked as "testimony" and is
-confirmed by other data before any conclusion: testimony on its own does not
-carry a conclusion.
+*Identification only.* Set out in
+[identification/2-sources.md](../identification/2-sources.md).
 
 ## Independent confirmations
 
@@ -190,7 +119,7 @@ appears:
 
 A confirmation whose origin cannot be traced is not counted as independent.
 This is the count behind the rule of two independent confirmations before a
-person is named publicly ([flow-identification.md](flow-identification.md#b--identification)).
+person is named publicly ([identification/1-track.md](../identification/1-track.md#b--identification)).
 
 ## Discrepancies
 
@@ -220,15 +149,15 @@ Before working with material, I assess the material itself:
 The output is an assessment of the source with its reasons. It is written down
 at the start of the work, so that it is not adjusted to the conclusion later. It
 is not a point
-on the probability scale in [verification.md](verification.md): that scale
+on the probability scale in [2-verification.md](2-verification.md): that scale
 grades a statement, and the reliability of a source is a different quantity.
 
 **Two axes (planned).** The reliability of a source and the credibility of a
 specific item are to be graded separately, as in the Admiralty scale: a
 reliable source can pass on a false item, and an unknown one a true item. Not
 yet applied: the assessment is written out in words, and confidence in
-[verification.md](verification.md) stays single-axis. Listed under
-[Not yet in this method](flow.md#not-yet-in-this-method).
+[2-verification.md](2-verification.md) stays single-axis. Listed under
+[Not yet in this method](1-flow.md#not-yet-in-this-method).
 
 ## Date of checking
 

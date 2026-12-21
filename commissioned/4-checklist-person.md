@@ -1,25 +1,25 @@
 # Person check
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/person.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/commissioned/4-checklist-person.md)
 
 A stricter procedure than the legal entity check, with constraints that do not
 apply there. The reasoning behind it is in
-[method/flow-commissioned.md](../method/flow-commissioned.md) and
-[method/flow.md](../method/flow.md); the route is the commissioned check in the
+[commissioned/1-track.md](1-track.md) and
+[method/1-flow.md](../method/1-flow.md); the route is the commissioned check in the
 [README](../README.md#two-routes-through-the-method).
 
 Checklist steps and the method: before starting is the
-[opening A](../method/flow-commissioned.md#a--commissioned-check); 1 is
-[step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2–5 are
-[step 3](../method/flow.md#3--records-and-registries); 6 is
-[step 2](../method/flow.md#2--discovery-from-the-trace); writing it up is the
-[commissioned report](../method/flow-commissioned.md#commissioned-report).
+[opening A](1-track.md#a--commissioned-check); 1 is
+[step 1](../method/1-flow.md#1--intake-and-verification-of-the-material); 2–5 are
+[step 3](../method/1-flow.md#3--records-and-registries); 6 is
+[step 2](../method/1-flow.md#2--discovery-from-the-trace); writing it up is the
+[commissioned report](1-track.md#commissioned-report).
 
 ---
 
 ## Before starting: lawful basis and scope
 
-- [ ] What the [lawful basis](../method/admissibility.md#three-questions-before-collecting) for this check is
+- [ ] What the [lawful basis](../method/6-admissibility.md#three-questions-before-collecting) for this check is
 - [ ] Which specific fact has to be established
 - [ ] What data is sufficient for that; collect nothing beyond it
 - [ ] Which categories are not collected at all in this task
@@ -44,7 +44,7 @@ This does not stop the search. In Ukrainian sources the tax number is generally
 not published, so steps 2–5 below are run by name regardless. They produce a
 **candidate set**, and the report presents it as one, with its size. What turns
 a candidate into an attribution without a published identifier is set out in
-[method/attribution.md](../method/attribution.md). Where nothing does, the
+[method/4-attribution.md](../method/4-attribution.md). Where nothing does, the
 deliverable is the candidate set and the stated limit.
 
 ## 2. How common the name is
@@ -55,7 +55,7 @@ deliverable is the candidate set and the stated limit.
 
 Several active sole-proprietor records under one name mean different people.
 The check is cheap and removes whole chains of false links:
-[method/attribution.md](../method/attribution.md).
+[method/4-attribution.md](../method/4-attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 
@@ -77,7 +77,7 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 - [ ] National and international databases
 - [ ] Transliteration variants
-- [ ] A [control query](../method/verification.md#the-control-query) in each database
+- [ ] A [control query](../method/2-verification.md#the-control-query) in each database
 - [ ] Date and time of each check
 
 Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
@@ -102,7 +102,7 @@ Only within the scope defined at the start.
 
 - [ ] Accounts whose ownership is confirmed, not assumed
 - [ ] Confirmation through a shared identifier as defined in
-      [method/attribution.md](../method/attribution.md#the-rule): an
+      [method/4-attribution.md](../method/4-attribution.md#the-rule): an
       email address or a phone number, either one confirmed by two independent
       sources; a
       link from another resource is a lead, not an identifier
@@ -131,5 +131,5 @@ shown to anyone else only with the client's consent.
 
 - [ ] Each record marked as attributed or not
 - [ ] For attributed ones, which identifier holds it
-- [ ] [Alternative explanations](../method/hypotheses.md) considered
-- [ ] [Limitations of the research](../method/verification.md#limitations-of-the-research)
+- [ ] [Alternative explanations](../method/5-hypotheses.md) considered
+- [ ] [Limitations of the research](../method/2-verification.md#limitations-of-the-research)

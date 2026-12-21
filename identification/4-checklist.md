@@ -1,16 +1,16 @@
 # Identification check
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/identification.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/identification/4-checklist.md)
 
 A procedure for the identification track: establishing who, which unit, where
 or when, starting from material or an account rather than from a name.
 
 The reasoning behind each step is in
-[method/flow-identification.md](../method/flow-identification.md), and the order and
-its decision points are in [method/flow.md](../method/flow.md). This file is
+[identification/1-track.md](1-track.md), and the order and
+its decision points are in [method/1-flow.md](../method/1-flow.md). This file is
 the working list.
 
-Checklist steps and the method: before starting: [B · Identification](../method/flow-identification.md#b--identification); preparation: [preparation](../method/flow.md#preparation); 1: [step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2 and 4: [step 2](../method/flow.md#2--discovery-from-the-trace), Tiers 1–2; Tier 3 in 4: [Tier 3 and three levels](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels); 3: [2a](../method/flow-identification.md#2a--the-subject-may-be-looking-back); 5: [step 3](../method/flow.md#3--records-and-registries); 5a: [active methods](../method/admissibility.md#active-methods); 6: [step 4](../method/flow.md#4--decision-point-does-it-attach-to-the-subject), [attribution](../method/attribution.md#in-volunteer-identification); 7: [step 6](../method/flow.md#6--competing-hypotheses), [hypotheses](../method/hypotheses.md); 8: [identification dossier](../method/flow-identification.md#identification-dossier), [case template](../templates/case.md), [working with AI](../method/ai-workflow.md).
+Checklist steps and the method: before starting: [B · Identification](1-track.md#b--identification); preparation: [preparation](../method/1-flow.md#preparation); 1: [step 1](../method/1-flow.md#1--intake-and-verification-of-the-material); 2 and 4: [step 2](../method/1-flow.md#2--discovery-from-the-trace), Tiers 1–2; Tier 3 in 4: [Tier 3 and three levels](1-track.md#step-2-identification-only-tier-3-and-three-levels); 3: [2a](1-track.md#2a--the-subject-may-be-looking-back); 5: [step 3](../method/1-flow.md#3--records-and-registries); 5a: [active methods](3-active-methods.md); 6: [step 4](../method/1-flow.md#4--decision-point-does-it-attach-to-the-subject), [attribution](../method/4-attribution.md#in-volunteer-identification); 7: [step 6](../method/1-flow.md#6--competing-hypotheses), [hypotheses](../method/5-hypotheses.md); 8: [identification dossier](1-track.md#identification-dossier), [case template](../cases/template.md), [working with AI](../method/7-ai-workflow.md).
 
 The order is deliberate: quiet steps are done before any step that can reveal
 the researcher, and the material is established before anyone looks for a
@@ -111,7 +111,7 @@ and everything collected afterwards shows their reaction to the check.
       apps a like is contact, no romantic pretext, a sign of a minor means stop
 - [ ] Tier 3 only after all of the above, [step 3](#3-counter-detection) included, and within its
       bounds in
-      [flow-identification.md](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels): a recovery
+      [identification/1-track.md](1-track.md#step-2-identification-only-tier-3-and-three-levels): a recovery
       form is read, never submitted; not taken where the service is known to
       notify the account holder
 - [ ] Lookup by number or handle through a service or bot is also Tier 3: not
@@ -141,7 +141,7 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
 - [ ] Only after Tier 3, the records above and exhausted open sources
       (recorded), when no other axis is left
 - [ ] Approval or a decision-log entry before the start
-      ([admissibility.md](../method/admissibility.md#active-methods))
+      ([identification/3-active-methods.md](3-active-methods.md))
 
 ## 6. Attribution
 
@@ -173,10 +173,10 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
 - [ ] Anyone to be named publicly is a member of the military, an official or
       a person whose activity directly supports the aggression:
       attributed through a shared identifier, high confidence, two
-      [independent confirmations](../method/sources.md#independent-confirmations),
+      [independent confirmations](../method/3-sources.md#independent-confirmations),
       and only after the material has gone to the project or the authorities
 
 The output goes to the project it was made for, or to the authorities; solo
 work without a project goes to the authorities. Nothing about a private
 individual is published; public naming follows the rule in
-[method/flow-identification.md](../method/flow-identification.md#b--identification).
+[identification/1-track.md](1-track.md#b--identification).

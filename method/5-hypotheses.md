@@ -1,6 +1,6 @@
 # Competing hypotheses
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/hypotheses.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/5-hypotheses.md)
 
 Analysis of Competing Hypotheses (ACH, [Richards Heuer](../references.md#analytic-standards)) is a way of reasoning
 that stops you fitting the data to whichever version you liked first.
@@ -20,7 +20,7 @@ against it; the amount of evidence for it does not decide.
 **1. List every hypothesis.** Including the weak-looking ones, and always the
 null one (coincidence, error, technical artefact). Where the subject may be
 aware of the search, also that the material was placed to be found
-([flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back)). A hypothesis missed
+([identification/1-track.md](../identification/1-track.md#2a--the-subject-may-be-looking-back)). A hypothesis missed
 at this step will not appear later.
 
 **2. List every piece of evidence.** Findings, and also significant
@@ -36,7 +36,7 @@ diagnostic value, however much of it there is.
 
 **5. Eliminate.** A hypothesis drops out when it is contradicted by evidence
 that is reliable, by the assessment in
-[sources.md](sources.md#assessing-a-source--before-the-analysis-not-after), and
+[3-sources.md](3-sources.md#assessing-a-source--before-the-analysis-not-after), and
 discriminates between the hypotheses. Weaker contradictions, from a doubtful
 source or from evidence that discriminates little, are weighed: they count
 against a hypothesis but do not remove it on their own. Of the hypotheses left,

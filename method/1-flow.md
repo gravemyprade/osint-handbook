@@ -1,15 +1,15 @@
 # How a case runs
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/1-flow.md)
 
 The shared core of the method. The other files in `method/` set out individual
 rules; this one shows the order they are applied in, where the decisions are,
 and where the two kinds of work this method covers diverge.
 
-Working lists for each track are in `checklists/`:
-[identification](../checklists/identification.md),
-[person](../checklists/person.md),
-[legal entity](../checklists/legal-entity.md). This page is the reasoning
+Working lists for each track are in the track folders:
+[identification](../identification/4-checklist.md),
+[person](../commissioned/4-checklist-person.md),
+[legal entity](../commissioned/5-checklist-legal-entity.md). This page is the reasoning
 behind their order; they are what gets ticked off during a case.
 
 **How to read this page.** The routes for each track, in reading order, are
@@ -28,12 +28,12 @@ track only.
 |---|---|---|
 | **Where the task comes from** | A volunteer project, or a find of my own where the track's basis exists; documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
-| **Admissible sources** | Wider than in commissioned work, within the limits in [admissibility.md](admissibility.md#two-tracks-kept-apart); category by category in [sources.md](sources.md#source-categories-by-track) | The [admissibility.md](admissibility.md) list; category by category in [sources.md](sources.md#source-categories-by-track) |
+| **Admissible sources** | Wider than in commissioned work, within the limits in [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart); category by category in [3-sources.md](3-sources.md#source-categories-by-track) | The [6-admissibility.md](6-admissibility.md) list; category by category in [3-sources.md](3-sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time, or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for, or the authorities; solo work without a project goes to the authorities | The client, within the basis |
 
-Shared across both: the [source hierarchy](sources.md#hierarchy), the [two thresholds](verification.md#two-thresholds),
-[competing hypotheses](hypotheses.md), the [three states of a statement](verification.md#three-states-of-a-statement), the [limitations section](verification.md#limitations-of-the-research),
+Shared across both: the [source hierarchy](3-sources.md#hierarchy), the [two thresholds](2-verification.md#two-thresholds),
+[competing hypotheses](5-hypotheses.md), the [three states of a statement](2-verification.md#three-states-of-a-statement), the [limitations section](2-verification.md#limitations-of-the-research),
 and the three rules below.
 
 ---
@@ -52,11 +52,11 @@ control query is still run and the transliteration variants are added to it.
 The rule has a limit: it needs a subject known in advance to be present in that
 source. A reverse image search, and some of the Tier 1 techniques below, cannot
 be tested with a control query. There the nil is recorded as untested, and the
-report says so. Set out in [verification.md](verification.md).
+report says so. Set out in [2-verification.md](2-verification.md).
 
-**Record the state along with the fact.** A register extract is true [on a date](sources.md#date-of-checking);
+**Record the state along with the fact.** A register extract is true [on a date](3-sources.md#date-of-checking);
 a profile is true at the moment it was read. Every finding carries the time it
-was captured and, where the source can disappear, an [archived copy](sources.md#preservation). Without
+was captured and, where the source can disappear, an [archived copy](3-sources.md#preservation). Without
 this the report may describe a situation that has since changed.
 
 **Keep a search log.** One line per request: source, query, time, result.
@@ -66,7 +66,7 @@ case notes record what was checked, along which axis, in which source, with
 what result and date, but not each query separately. A check whose conclusions will be
 relied on needs the full record all the same; a quick lookup does not. In
 volunteer identification, case notes take its place for now
-([templates/case.md](../templates/case.md)), and the same gap applies there.*
+([cases/template.md](../cases/template.md)), and the same gap applies there.*
 
 ---
 
@@ -78,8 +78,8 @@ come early or wait for the material to yield a name. At the [decision point (4)]
 the material either attaches to the subject or stays a candidate. A [dead end
 (5)](#5--dead-ends) changes the axis and goes back to steps 1–3. [Competing hypotheses (6)](#6--competing-hypotheses) and
 the [assessment (7)](#7--assessment) close the work. Each track has its own diagram, at the start
-of its section: [A · Commissioned check](flow-commissioned.md#a--commissioned-check) and
-[B · Identification](flow-identification.md#b--identification). When the work stops, and what it
+of its section: [A · Commissioned check](../commissioned/1-track.md#a--commissioned-check) and
+[B · Identification](../identification/1-track.md#b--identification). When the work stops, and what it
 produces then, is set out under [What stops the work](#what-stops-the-work). Also:
 [Under time pressure](#under-time-pressure), [Where this breaks](#where-this-breaks),
 [Not yet in this method](#not-yet-in-this-method).
@@ -91,12 +91,12 @@ produces then, is set out under [What stops the work](#what-stops-the-work). Als
 ## A · Commissioned check
 
 The opening of the commissioned track, with its diagram, is in
-[flow-commissioned.md](flow-commissioned.md#a--commissioned-check).
+[commissioned/1-track.md](../commissioned/1-track.md#a--commissioned-check).
 
 ## B · Identification
 
 The opening of identification, with its diagram, is in
-[flow-identification.md](flow-identification.md#b--identification).
+[identification/1-track.md](../identification/1-track.md#b--identification).
 
 ## Preparation
 
@@ -148,17 +148,17 @@ undated is carried forward with the date stated as unestablished.
 ## 2 · Discovery from the trace
 
 *Both tracks, unevenly. A commissioned check uses Tier 1 and the reading in
-Tier 2, within the [admissibility.md](admissibility.md) list. The order by
+Tier 2, within the [commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md) list. The order by
 exposure, Tier 3 and everything after it are identification only.*
 
 Establishes the extent of the public trace, not who the person is.
 
 Passive techniques here are Tiers 1–2: no contact with the subject and no
 other identity. Tier 2 can still leave a trace the subject sees
-([2a](flow-identification.md#2a--the-subject-may-be-looking-back)). *Identification only:* the order in
+([2a](../identification/1-track.md#2a--the-subject-may-be-looking-back)). *Identification only:* the order in
 which techniques are spent and when active methods come are in
-[flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back) (2a) and
-[Tier 3 and three levels](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+[identification/1-track.md](../identification/1-track.md#2a--the-subject-may-be-looking-back) (2a) and
+[Tier 3 and three levels](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels).
 
 The entry point is whatever was given: an account, an address, a number. It
 may be disposable; it is still connected to the subject by something, and the
@@ -181,20 +181,20 @@ work runs from it towards data that is not disposable.
   platform's registration or recovery form is a Tier 3 step
 - whether an address is real and in use; in volunteer identification only,
   the fact of a breach, and its contents only to cross-check a lead found
-  elsewhere ([admissibility.md](admissibility.md))
+  elsewhere ([commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md))
 - public Telegram chats and channels *(identification only)*, searched by
   handle, number or phrase; username history from third-party services is
   secondary, and from a service that runs on leaked data it is leak content,
-  with its bounds; a third-party service is weighed as [sources.md](sources.md)
+  with its bounds; a third-party service is weighed as [3-sources.md](3-sources.md)
   sets out
 - classifieds and marketplaces *(identification only; into a commissioned check
   only by a separate decision,
-  [admissibility.md](admissibility.md#two-tracks-kept-apart))*: a handle,
+  [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart))*: a handle,
   number, photo or address from a listing as a lead; writing to the seller is
-  already contact (Tier 3 and beyond, [in flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels))
+  already contact (Tier 3 and beyond, [in identification/1-track.md](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels))
 - open transport tracking *(identification only; in a commissioned check only a
   vessel's AIS history in a sanctions check,
-  [admissibility.md](admissibility.md#two-tracks-kept-apart))* (ADS-B for
+  [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart))* (ADS-B for
   aircraft, AIS for vessels) and number plates in a frame; a plate on its own
   does not name the owner
   ([registries/ukraine-index.md](../registries/ukraine-index.md))
@@ -206,7 +206,7 @@ work runs from it towards data that is not disposable.
   identifier ([step 4](#4--decision-point-does-it-attach-to-the-subject)). The
   case notes record the service, the date and the pages found, marked "face
   match, unconfirmed"; other people's faces from the results are not kept.
-  The service itself is weighed as [sources.md](sources.md) sets out
+  The service itself is weighed as [3-sources.md](3-sources.md) sets out
 
 **Tier 2 — reading the subject's own surface, leaving a minimal trace.**
 
@@ -218,7 +218,7 @@ work runs from it towards data that is not disposable.
 - **apps with public profiles** *(identification only)*: fitness trackers,
   dating services. What the profile shows to anyone is read. Where viewing
   requires a profile of one's own, it is already observation under a
-  sock-puppet account (Tier 3 and beyond, [in flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels)). In a dating app a like is
+  sock-puppet account (Tier 3 and beyond, [in identification/1-track.md](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels)). In a dating app a like is
   addressed to a person and opens a conversation, so there it is already
   contact under a cover story; a follow or a reaction on a social network is
   not. No romantic or sexual pretext; any sign of a minor means stop. Routes
@@ -237,7 +237,7 @@ work runs from it towards data that is not disposable.
 
 **Tier 3 and beyond** *(identification only)*: queries to services, observation
 under a sock-puppet account and active methods are set out in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+[identification/1-track.md](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels).
 
 In the identification track, mapping the circle around a subject is a route to
 the subject: it produces hypotheses about connections and affiliation, and the
@@ -249,7 +249,7 @@ No conclusions are drawn at this step.
 ## 2a · The subject may be looking back
 
 *Identification only.* Set out in
-[flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back).
+[identification/1-track.md](../identification/1-track.md#2a--the-subject-may-be-looking-back).
 
 ## 3 · Records and registries
 
@@ -257,7 +257,7 @@ No conclusions are drawn at this step.
 
 **Commissioned check.** How common the name is and how many records exist under
 it; sole-proprietor records and their status, where several active records under
-one name mean several different people ([attribution.md](attribution.md));
+one name mean several different people ([4-attribution.md](4-attribution.md));
 shareholdings, directorships, dates of registration actions; litigation, as a
 party or merely mentioned.
 
@@ -294,7 +294,7 @@ free of charge and still require a qualified electronic signature, which binds
 every query to a named person and logs it. In a commissioned check that is
 ordinary. In identification it makes the register one of the loudest steps
 available. It belongs with the techniques in
-[2a](flow-identification.md#2a--the-subject-may-be-looking-back) and is not used as a routine step
+[2a](../identification/1-track.md#2a--the-subject-may-be-looking-back) and is not used as a routine step
 here.
 
 
@@ -302,10 +302,10 @@ here.
 
 The step where the most damage is done.
 
-**[Research threshold](verification.md#two-thresholds)** — a weight of indicators carries a working version
+**[Research threshold](2-verification.md#two-thresholds)** — a weight of indicators carries a working version
 forward. Three independent and non-generic attributes work here.
 
-**Attribution threshold** — a [shared identifier](attribution.md#the-rule) is required. A match on name,
+**Attribution threshold** — a [shared identifier](4-attribution.md#the-rule) is required. A match on name,
 city and year of birth is not an identifier, not even all three together. A
 facial likeness is not an identifier either.
 
@@ -315,7 +315,7 @@ instead of being forced into a false attribution.
 
 In identification a candidate may go to the project as a lead, with its
 probability, its confidence and marked unattributed
-([attribution.md](attribution.md#in-volunteer-identification)).
+([4-attribution.md](4-attribution.md#in-volunteer-identification)).
 
 ## 5 · Dead ends
 
@@ -330,7 +330,7 @@ a
 confirmed node, whichever of these the existing findings actually support. The
 question being answered stays the same; only the route to it changes.
 
-A dead end is [recorded](../templates/case.md#dead-ends) as a dead end: which line was tried, against which
+A dead end is [recorded](../cases/template.md#dead-ends) as a dead end: which line was tried, against which
 sources, and what would reopen it. Without that record, an abandoned line
 reappears later as an assumption whose origin nobody remembers.
 
@@ -340,7 +340,7 @@ else worked.
 ## 6 · Competing hypotheses
 
 Runs whenever more than one explanation fits, which is most of the time.
-Procedure in [hypotheses.md](hypotheses.md).
+Procedure in [5-hypotheses.md](5-hypotheses.md).
 
 Versions are eliminated, not confirmed. Evidence consistent with every version
 discriminates nothing. If several versions survive, they are reported as
@@ -348,11 +348,11 @@ several.
 
 ## 7 · Assessment
 
-Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([verification.md](verification.md#probability-scale)), with reasons. [Confidence stated separately](verification.md#confidence--separate-from-probability),
+Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([2-verification.md](2-verification.md#probability-scale)), with reasons. [Confidence stated separately](2-verification.md#confidence--separate-from-probability),
 set by the authority of the source for that specific fact; where no register
 of record exists, by independent sources that agree, not by how many copies
 of a record there are. Every line marked as an [established fact, a party's
-assertion, or an assumption](verification.md#three-states-of-a-statement).
+assertion, or an assumption](2-verification.md#three-states-of-a-statement).
 
 ---
 
@@ -361,12 +361,12 @@ assertion, or an assumption](verification.md#three-states-of-a-statement).
 ## Commissioned report
 
 *Commissioned check only.* Set out in
-[flow-commissioned.md](flow-commissioned.md#commissioned-report).
+[commissioned/1-track.md](../commissioned/1-track.md#commissioned-report).
 
 ## Identification dossier
 
 *Identification only.* Set out in
-[flow-identification.md](flow-identification.md#identification-dossier).
+[identification/1-track.md](../identification/1-track.md#identification-dossier).
 
 An absence of findings is a result in both tracks, when the extent of the search
 is stated.
@@ -416,7 +416,7 @@ Once the question is answered, there is no basis to keep collecting.
 - a systematically wrong source distorts all the evidence the same way, and
   competing hypotheses will not catch it
 - a hypothesis nobody thought of
-- an aggregator lagging behind the register, so the [multiplicity check](attribution.md#sole-proprietors-the-multiplicity-check) reports a
+- an aggregator lagging behind the register, so the [multiplicity check](4-attribution.md#sole-proprietors-the-multiplicity-check) reports a
   multiplicity that no longer exists
 - the researcher's own trace: where anonymity fails, the subject can learn of
   the check, change behaviour, and from that point the data describes the
@@ -428,18 +428,18 @@ Named here because a method has to state its own gaps.
 
 - **Capture discipline.** Hash, URL, timestamp, tool and operator recorded at
   the moment of capture, with a reference copy and a log of every transfer. The
-  [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) [standard](../references.md#documentation-and-preservation); cited in [sources.md](sources.md) but not practised.
+  [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) [standard](../references.md#documentation-and-preservation); cited in [3-sources.md](3-sources.md) but not practised.
 - **Two-axis source grading.** Source reliability and information credibility
   graded separately, as in the Admiralty scale. Confidence here is single-axis;
   the target is set in
-  [sources.md](sources.md#assessing-a-source--before-the-analysis-not-after).
+  [3-sources.md](3-sources.md#assessing-a-source--before-the-analysis-not-after).
 - **Review by a second person.** No report leaves a serious team until someone
   else has walked the attribution chain. Not available to me, and I say so
   openly.
 - **Retention and disposal.** How long collected data is kept, where, and when
   it is destroyed. The admissibility rules govern collection and say nothing
   about what follows, except for breach data and testimony
-  ([sources.md](sources.md)).
+  ([3-sources.md](3-sources.md)).
 - **Escalation.** What is done when the work surfaces an imminent risk to life,
   material involving minors, or evidence of a crime. This has to be written
   before it is needed.
@@ -448,10 +448,10 @@ Named here because a method has to state its own gaps.
 - **Per-platform notification behaviour** *(identification).* Before a recovery form is used, the
   service's behaviour should be established on an account of my own: whether a
   hint being displayed is logged, and at what point the holder is told. Until
-  then the rule in [step 2](flow-identification.md#step-2-identification-only-tier-3-and-three-levels) covers only services whose behaviour is already known.
+  then the rule in [step 2](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels) covers only services whose behaviour is already known.
 - **Decision log and approval of active methods** *(identification).* My
   earlier practice had neither a decision log nor approval of active methods
   before the start: I made those decisions myself. Reviewing my own work showed
   this to be a weakness of the earlier method, so the rule in
-  [admissibility.md](admissibility.md#active-methods) is new, and no work has
+  [identification/3-active-methods.md](../identification/3-active-methods.md) is new, and no work has
   been done under it yet.

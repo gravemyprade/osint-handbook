@@ -1,6 +1,6 @@
 # Attribution
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/attribution.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/4-attribution.md)
 
 Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
@@ -31,7 +31,7 @@ address or a phone number, either one confirmed by two independent sources. An
 identifier
 taken only from breach contents does not attribute, and two different breaches
 are not counted as independent sources
-([sources.md](sources.md#independent-confirmations)).
+([3-sources.md](3-sources.md#independent-confirmations)).
 
 ## The three-match rule — and why it is incomplete
 
@@ -87,7 +87,7 @@ done with a candidate before it is attributed.
 
 A match on name, city and year of birth makes a candidate. The candidate
 carries a probability from the scale in
-[verification.md](verification.md), with its reasons, and a confidence level of
+[2-verification.md](2-verification.md), with its reasons, and a confidence level of
 its own. The probability follows how common the name is where it was found:
 the same three matches mean less in a large city than in a small one.
 
@@ -96,7 +96,7 @@ project as a lead. Either way it stays marked unattributed.
 
 A member of the military, an official or a person whose activity directly
 supports the aggression is named publicly only under the rule in
-[flow-identification.md](flow-identification.md#b--identification): a shared identifier is necessary there,
+[identification/1-track.md](../identification/1-track.md#b--identification): a shared identifier is necessary there,
 not sufficient.
 
 ## Sole proprietors: the multiplicity check
@@ -184,7 +184,7 @@ Databases: [registries/international.md](../registries/international.md#sources-
 - which identifier holds it
 - in which primary source that identifier is confirmed
 - which alternative explanations were considered, and what ruled them out
-- the probability on the scale in [verification.md](verification.md), and the
+- the probability on the scale in [2-verification.md](2-verification.md), and the
   confidence level
 
 Without those four lines an attribution remains a guess, however confident it
@@ -196,4 +196,4 @@ I do not attribute records to private individuals outside a professional
 context with a lawful purpose: compliance, due diligence, journalism,
 security. Publishing established data about a private individual falls under
 none of those. Volunteer identification is not an exception to this: its
-subject is not a private individual ([flow-identification.md](flow-identification.md#b--identification)).
+subject is not a private individual ([identification/1-track.md](../identification/1-track.md#b--identification)).

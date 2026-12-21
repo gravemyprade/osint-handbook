@@ -1,6 +1,6 @@
 # Admissibility
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/admissibility.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/6-admissibility.md)
 
 Most open-source material written for practitioners answers one question: can I
 find this. The work I do answers a second one first: may I collect it, and will
@@ -9,7 +9,7 @@ the result survive scrutiny.
 The techniques overlap almost entirely. What differs is what is allowed into the
 report, and that difference decides whether the work is usable.
 
-**Contents:** [Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](#active-methods) · [What follows from this](#what-follows-from-this)
+**Contents:** [Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](../commissioned/2-what-stays-out.md) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](../identification/3-active-methods.md) · [What follows from this](#what-follows-from-this)
 
 ## Why the distinction exists
 
@@ -26,9 +26,9 @@ So admissibility is checked before collection begins.
 **On what basis.** What makes this check lawful: a contract, a client mandate, a
 compliance obligation, a published journalistic purpose. Volunteer
 identification has a basis of another kind: its subject, as defined in
-[flow-identification.md](flow-identification.md#b--identification), with the work done for a volunteer project
+[identification/1-track.md](../identification/1-track.md#b--identification), with the work done for a volunteer project
 or solo, with a decision log. It does not make the work a commissioned check,
-and the list below does not govern it; that track's limits are set
+and the [commissioned list](../commissioned/2-what-stays-out.md) does not govern it; that track's limits are set
 [separately](#two-tracks-kept-apart). A task without a stated basis is not
 started. A check of my own, with no client, has one basis: a training check of a
 legal entity in open registries. A person is checked only under a client mandate
@@ -49,86 +49,8 @@ turned up.
 
 ## What stays out of a commissioned check
 
-This list governs commissioned work: compliance, due diligence, counterparty and
-personnel screening, and any other task whose report may be read by a regulator,
-a court or a client's compliance function. The boundary moves with the lawful basis, and
-the three questions above settle that basis before collection starts.
-Documentation carried out on another basis is not governed by this list; for
-volunteer identification the limits are set in [flow-identification.md](flow-identification.md#b--identification)
-and the [identification checklist](../checklists/identification.md). Where material is intended to
-be cited in a commissioned report, the list applies.
-
-**Breach and leak data.** Aggregators of stolen credentials and personal data
-are widely used in hobbyist open-source research. They are closed for compliance
-and due diligence work: the data is unlawfully obtained, its use is restricted
-under data-protection law, and most clients prohibit it outright. A finding
-sourced there cannot be cited in a commissioned report, so collecting it serves
-no purpose in this work. That includes checking only whether an address appears
-in a breach: in commissioned work it is not done. In volunteer identification
-the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, at low confidence at most. Nothing is broken into, and leak
-datasets themselves are not bought.
-
-**Misrepresentation to obtain access.** In commissioned work, registering under
-false particulars to reach a restricted dataset, or circumventing a platform's
-identity verification, converts a research step into a fraudulent one: the data
-obtained cannot be cited in the report, and the method is indefensible. A
-sock-puppet account in volunteer identification has its own bounds, set out in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
-
-**People around the subject.** Relatives, friends and colleagues are not
-collected unless they are themselves the subject of the task. A subject's
-network is often the easiest route to information about them, and that is why
-the boundary has to be set in advance.
-
-**Circumventing access controls.** A login wall, a paywall and a privacy
-setting are the holder's decision about who sees the material. Working around
-them moves the activity outside open-source collection. A robots directive is
-not one of these: under [RFC 9309](https://rfc-editor.org/rfc/rfc9309#section-1) its rules are a request to crawlers, not a
-form of access authorization (section 1).
-
-Three boundaries inside this one need drawing, because they are genuinely
-close.
-
-*What a recovery form displays is not an access attempt, but it is also not
-admissible in a commissioned check.* An account recovery screen shows
-masked fragments of a linked phone or address to anyone who reaches it; reading
-what the service chooses to display is not circumvention, and no access is
-attempted. It is still excluded here, for a different reason: the step touches
-the subject's account infrastructure rather than published material, some
-platforms notify the holder, and if the subject learns about a check, the check
-has in effect contacted them. In identification work I use it, bounded as set out in
-[flow.md](flow.md). In a commissioned check I do not.
-
-*Registration is not misrepresentation.* Creating an ordinary account with
-truthful particulars, where the platform asks for one to show material it
-publishes to any registered user, is not circumvention: the holder set
-registration as the condition, and it was met. What is excluded is false
-particulars, a false identity, or defeating a verification step the platform
-uses to decide who may register.
-
-*Archives are not a workaround, until the holder acts.* A page captured by a
-public archive while it was open is a record of what was public at that time,
-and consulting it is legitimate; [sources.md](sources.md) requires it. What is
-different is material a holder has since withdrawn and asked to have removed, or
-content that was never public and reached an archive through someone else's
-breach of access. Whether the copy is reachable does not decide it. The test is
-whether the original was public when it was taken, and whether the holder has
-since acted to withdraw it. Where that is unclear, the item is reported with its archive date
-and the uncertainty stated.
-
-**Interaction with the subject.** Contacting a subject, under a pretext or
-otherwise, is a different discipline with different rules. Open-source work is
-observation of what is already published. Following an account, joining a
-group or reacting are not interaction in this sense and are permitted. Their
-cost is that they are visible ([flow.md](flow.md)). Joining a closed group under
-true particulars, where an administrator accepts the request, is the holder's
-decision and does not get around a privacy setting. In commissioned work,
-joining under a false identity, or answering a group's admission questions
-falsely, is misrepresentation to obtain access, above. In volunteer
-identification, joining under another identity is observation under a
-sock-puppet account, within the bounds in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+*Commissioned check only.* Set out in
+[commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md).
 
 ## This standard is stricter than the practice around it
 
@@ -155,7 +77,7 @@ days when it is inconvenient.
 
 Commissioned work (compliance, due diligence, reporting for a client) uses
 lawful means only and collects only what concerns the subject of the task. The
-list above binds it without exception, and nothing obtained outside that list
+[list](../commissioned/2-what-stays-out.md) binds it without exception, and nothing obtained outside that list
 is cited in a commissioned report.
 
 The two tracks differ in their basis, not only in their material. Most of what
@@ -175,77 +97,14 @@ case, within the mandate and recorded in the case notes.
 
 Volunteer identification is a separate track with an approach of its own, which
 follows how the investigation develops. Its limits are set in
-[flow-identification.md](flow-identification.md#b--identification), in the
-[identification checklist](../checklists/identification.md) and for each
+[identification/1-track.md](../identification/1-track.md#b--identification), in the
+[identification checklist](../identification/4-checklist.md) and for each
 project, not by this list.
 
 ### Active methods
 
-Active methods here mean only contact with the subject under a cover story; the
-two levels before it are set out in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels). They are permitted only in
-volunteer identification, on that track's basis, and only against the
-adversary's military personnel, officials, participants in its operations, or
-a person without rank or office whose activity directly supports the
-aggression: financing, supply, recruitment, organisation, propaganda from a
-public role with confirmed reach. Never on the strength of citizenship,
-nationality or views alone. Only where that participation or activity is
-documented: a uniform, a unit, an office, a public role whose reach is
-confirmed, or a documented role in financing, supply or recruitment (a
-sanctions entry, a court decision, an official investigation). Without that,
-there is no contact under a cover story; Tier 3 and a sock-puppet account
-follow their usual rules. Never against anyone on
-territory controlled by Ukraine. Unless the material establishes that the
-person is outside that territory, there is no contact. Before contact, the
-place shown in the material and its date, the subject's recent published
-content and, where public, the location of their unit or office are checked;
-one old sign is not enough. In the occupied
-territories, Ukrainian citizenship or nationality is neither a basis nor a
-protection: the basis is only an activity from the list above. Forced work
-under occupation, obtaining the occupation authorities' documents or everyday
-dealings with them are not such an activity. For a person in the occupied
-territories, everything collected before contact goes to the authorities before
-any active method. Active methods are a last resort: open sources have been
-exhausted, and that is recorded in the case notes.
-
-**Approval before the start.** In a team, the project's coordinator or lead
-approves the method before it is used. Working solo, an entry goes into the
-decision log before the start: the subject and the basis, why open sources
-gave no result, the method, its limits, the exit condition, and where the
-result will go. A summary is added when the work ends. Working solo, this is
-self-control, not full approval: the entry is made before acting, with its
-date and time, and whoever later reviews the case can check it. An entry
-made afterwards does not count. A long-term
-presence in the subject's environment is only run in a team; it is not run
-solo.
-
-**Conditions and caution.** Neither a sock-puppet account nor a cover story
-poses as a real person or as a representative of the authorities: the persona is
-only ever invented. Under a cover story there are no threats, no blackmail and
-no provoking the subject into acting. The cover is not kept up with information
-or material that benefits the aggressor, with money or with forged documents; if
-it cannot be kept up otherwise, the contact is closed. Data of third parties who
-responded to a lure are not kept. Tier 3 and everything after it are done with
-maximum caution: one's own trace and data are protected with separate accounts
-and devices. Before an active method is used, its risk is weighed against the
-result it can give.
-
-**Solo, and before the basis is established.** Where the track's basis exists,
-identification can be done alone, with a decision log. At the start, the log
-records the subject and the track's basis; before an active method, the full
-entry above. Before any public naming, the result is handed to a project or
-the authorities ([flow-identification.md](flow-identification.md#b--identification)). Until the track's
-basis is established, only a review of open sources (Tiers 1–2) is done, to
-find out whether it exists: no dossier, nothing kept, nothing passed on. If
-there is no basis, the review ends there.
-
-**If the cover is blown.** Everything collected is archived before the first
-contact. A subject's suspicion gets one attempt at an explanation, prepared in
-advance as part of the cover story. If it fails, the contact is closed.
-Anything the subject provided after the suspicion arose is marked as less
-reliable, and the log records that the subject has been alerted.
-
-The methods themselves are not described here.
+*Identification only.* Set out in
+[identification/3-active-methods.md](../identification/3-active-methods.md).
 
 ## What follows from this
 
