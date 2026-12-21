@@ -163,9 +163,8 @@ The levels are:
   in the subject's environment. In this method, only this counts as active
   methods
 
-Active methods come only after approval or a decision-log entry
-([admissibility.md](admissibility.md#active-methods)). Active methods come
-last, once open sources, the records in
+Active methods come last and only after approval or a decision-log entry
+([admissibility.md](admissibility.md#active-methods)): once open sources, the records in
 [step 3](flow.md#3--records-and-registries) included, Tier 3 queries and any
 sock-puppet observation are exhausted and that is recorded in the case notes.
 The basis, approval before the start, and

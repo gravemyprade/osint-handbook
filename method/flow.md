@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow.md)
 
-The entry point to the method. The other files in `method/` set out individual
+The shared core of the method. The other files in `method/` set out individual
 rules; this one shows the order they are applied in, where the decisions are,
 and where the two kinds of work this method covers diverge.
 
@@ -266,6 +266,8 @@ data; procurement and corporate records where a subject's role connects to one;
 the subject's own side's open publications, treated as a party's assertion
 rather than as fact.
 
+Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
+
 In a commissioned check this step runs early. It costs minutes, it comes from a
 register of record, and it can collapse an entire construction at once. In
 identification it comes once the material has yielded a name or a code to
@@ -346,7 +348,7 @@ several.
 
 ## 7 · Assessment
 
-Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) [scale](verification.md#probability-scale), with reasons. [Confidence stated separately](verification.md#confidence--separate-from-probability),
+Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([verification.md](verification.md#probability-scale)), with reasons. [Confidence stated separately](verification.md#confidence--separate-from-probability),
 set by the authority of the source for that specific fact; where no register
 of record exists, by independent sources that agree, not by how many copies
 of a record there are. Every line marked as an [established fact, a party's

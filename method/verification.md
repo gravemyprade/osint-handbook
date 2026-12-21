@@ -45,7 +45,7 @@ that is what the report says.
 ## Probability scale
 
 Instead of "confirmed / not confirmed", a calibrated scale. I use the wording
-from [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) because it is unambiguous and widely used in [analytic products](../references.md#analytic-standards).
+from [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) because it is unambiguous and widely used in analytic products ([references](../references.md#analytic-standards)).
 
 | Term | Range |
 |---|---|

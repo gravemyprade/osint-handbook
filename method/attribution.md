@@ -177,6 +177,8 @@ findings from "blocked in the EU" or "blocked in the UK". An exact half, and
 any stake reached only by adding different owners together, are where the UK
 result can diverge from the US and EU ones.
 
+Databases: [registries/international.md](../registries/international.md#sources-of-record).
+
 ## What to record for each attribution
 
 - which identifier holds it

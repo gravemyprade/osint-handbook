@@ -177,6 +177,8 @@ shareholdings in a company, unless, for example,» особи тримають �
 точки, де британський результат може розійтися з американським і
 європейським.
 
+Бази: [`registries/international.md`](../registries/international.md#джерела-що-ведуть-факт).
+
 ## Що фіксувати для кожної атрибуції
 
 - який ідентифікатор її тримає

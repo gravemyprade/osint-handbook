@@ -80,7 +80,7 @@ environment, separate accounts and devices.
 
 |  | Commissioned check | Identification |
 |---|---|---|
-| **Registers of record:** corporate, court, sanctions, procurement, wanted | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
+| **Registers of record:** corporate, court, sanctions, procurement, wanted ([registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record)) | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
 | **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
 | **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |

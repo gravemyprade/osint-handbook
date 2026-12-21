@@ -9,6 +9,7 @@ A procedure. The reasoning behind it is in
 
 Checklist steps and the method: steps 1–6 are
 [step 3](../method/flow.md#3--records-and-registries), records and registries;
+step 7 rates the risk, next to the [assessment](../method/flow.md#7--assessment);
 step 8 is the [commissioned report](../method/flow-commissioned.md#commissioned-report).
 
 The order of steps is not arbitrary: each one rests on data confirmed by the
