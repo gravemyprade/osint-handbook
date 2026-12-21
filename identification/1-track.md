@@ -52,7 +52,7 @@ starts.
 - what specifically is to be established: who, which unit, where, when
 - what is not collected: private life, anything concerning minors (a minor who
   came forward as a witness is spoken to only with a parent or guardian
-  present, as [method/3-sources.md](../method/3-sources.md) sets out); relatives,
+  present, as [identification/2-sources.md](2-sources.md) sets out); relatives,
   friends and colleagues are only a route to the subject and are not described
   in the output or published, unless one of them is the channel of the
   activity itself, as below
@@ -112,7 +112,7 @@ that can be changed, and where the subject is likely to be aware, it is changed.
 to be found: a plausible account, a convenient coincidence, a document that
 answers the question too neatly. Evidence that arrives too easily is graded
 down, and the hypothesis "this was left for me" belongs in the
-list at [method/5-hypotheses.md](../method/5-hypotheses.md) alongside the others.
+list at [method/6-hypotheses.md](../method/6-hypotheses.md) alongside the others.
 
 ---
 

@@ -28,12 +28,12 @@ track only.
 |---|---|---|
 | **Where the task comes from** | A volunteer project, or a find of my own where the track's basis exists; documentation of aggression | Client mandate, compliance obligation, contract |
 | **What is given at the start** | Material or an account: photograph, video, post, username | A name, a registration code, a document |
-| **Admissible sources** | Wider than in commissioned work, within the limits in [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart); category by category in [3-sources.md](3-sources.md#source-categories-by-track) | The [6-admissibility.md](6-admissibility.md) list; category by category in [3-sources.md](3-sources.md#source-categories-by-track) |
+| **Admissible sources** | Wider than in commissioned work, within the limits in [2-admissibility.md](2-admissibility.md#two-tracks-kept-apart); category by category in [3-sources.md](3-sources.md#source-categories-by-track) | The [2-admissibility.md](2-admissibility.md) list; category by category in [3-sources.md](3-sources.md#source-categories-by-track) |
 | **What counts as a result** | A person, a unit, a place or a time, or a candidate set with its size | An answer to the client's question, with its limits |
 | **Who receives it** | The project the work was done for, or the authorities; solo work without a project goes to the authorities | The client, within the basis |
 
-Shared across both: the [source hierarchy](3-sources.md#hierarchy), the [two thresholds](2-verification.md#two-thresholds),
-[competing hypotheses](5-hypotheses.md), the [three states of a statement](2-verification.md#three-states-of-a-statement), the [limitations section](2-verification.md#limitations-of-the-research),
+Shared across both: the [source hierarchy](3-sources.md#hierarchy), the [two thresholds](4-verification.md#two-thresholds),
+[competing hypotheses](6-hypotheses.md), the [three states of a statement](4-verification.md#three-states-of-a-statement), the [limitations section](4-verification.md#limitations-of-the-research),
 and the three rules below.
 
 ---
@@ -52,7 +52,7 @@ control query is still run and the transliteration variants are added to it.
 The rule has a limit: it needs a subject known in advance to be present in that
 source. A reverse image search, and some of the Tier 1 techniques below, cannot
 be tested with a control query. There the nil is recorded as untested, and the
-report says so. Set out in [2-verification.md](2-verification.md).
+report says so. Set out in [4-verification.md](4-verification.md).
 
 **Record the state along with the fact.** A register extract is true [on a date](3-sources.md#date-of-checking);
 a profile is true at the moment it was read. Every finding carries the time it
@@ -189,12 +189,12 @@ work runs from it towards data that is not disposable.
   sets out
 - classifieds and marketplaces *(identification only; into a commissioned check
   only by a separate decision,
-  [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart))*: a handle,
+  [2-admissibility.md](2-admissibility.md#two-tracks-kept-apart))*: a handle,
   number, photo or address from a listing as a lead; writing to the seller is
   already contact (Tier 3 and beyond, [in identification/1-track.md](../identification/1-track.md#step-2-identification-only-tier-3-and-three-levels))
 - open transport tracking *(identification only; in a commissioned check only a
   vessel's AIS history in a sanctions check,
-  [6-admissibility.md](6-admissibility.md#two-tracks-kept-apart))* (ADS-B for
+  [2-admissibility.md](2-admissibility.md#two-tracks-kept-apart))* (ADS-B for
   aircraft, AIS for vessels) and number plates in a frame; a plate on its own
   does not name the owner
   ([registries/ukraine-index.md](../registries/ukraine-index.md))
@@ -257,7 +257,7 @@ No conclusions are drawn at this step.
 
 **Commissioned check.** How common the name is and how many records exist under
 it; sole-proprietor records and their status, where several active records under
-one name mean several different people ([4-attribution.md](4-attribution.md));
+one name mean several different people ([5-attribution.md](5-attribution.md));
 shareholdings, directorships, dates of registration actions; litigation, as a
 party or merely mentioned.
 
@@ -302,10 +302,10 @@ here.
 
 The step where the most damage is done.
 
-**[Research threshold](2-verification.md#two-thresholds)** — a weight of indicators carries a working version
+**[Research threshold](4-verification.md#two-thresholds)** — a weight of indicators carries a working version
 forward. Three independent and non-generic attributes work here.
 
-**Attribution threshold** — a [shared identifier](4-attribution.md#the-rule) is required. A match on name,
+**Attribution threshold** — a [shared identifier](5-attribution.md#the-rule) is required. A match on name,
 city and year of birth is not an identifier, not even all three together. A
 facial likeness is not an identifier either.
 
@@ -315,7 +315,7 @@ instead of being forced into a false attribution.
 
 In identification a candidate may go to the project as a lead, with its
 probability, its confidence and marked unattributed
-([4-attribution.md](4-attribution.md#in-volunteer-identification)).
+([5-attribution.md](5-attribution.md#in-volunteer-identification)).
 
 ## 5 · Dead ends
 
@@ -340,7 +340,7 @@ else worked.
 ## 6 · Competing hypotheses
 
 Runs whenever more than one explanation fits, which is most of the time.
-Procedure in [5-hypotheses.md](5-hypotheses.md).
+Procedure in [6-hypotheses.md](6-hypotheses.md).
 
 Versions are eliminated, not confirmed. Evidence consistent with every version
 discriminates nothing. If several versions survive, they are reported as
@@ -348,11 +348,11 @@ several.
 
 ## 7 · Assessment
 
-Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([2-verification.md](2-verification.md#probability-scale)), with reasons. [Confidence stated separately](2-verification.md#confidence--separate-from-probability),
+Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([4-verification.md](4-verification.md#probability-scale)), with reasons. [Confidence stated separately](4-verification.md#confidence--separate-from-probability),
 set by the authority of the source for that specific fact; where no register
 of record exists, by independent sources that agree, not by how many copies
 of a record there are. Every line marked as an [established fact, a party's
-assertion, or an assumption](2-verification.md#three-states-of-a-statement).
+assertion, or an assumption](4-verification.md#three-states-of-a-statement).
 
 ---
 
@@ -416,7 +416,7 @@ Once the question is answered, there is no basis to keep collecting.
 - a systematically wrong source distorts all the evidence the same way, and
   competing hypotheses will not catch it
 - a hypothesis nobody thought of
-- an aggregator lagging behind the register, so the [multiplicity check](4-attribution.md#sole-proprietors-the-multiplicity-check) reports a
+- an aggregator lagging behind the register, so the [multiplicity check](5-attribution.md#sole-proprietors-the-multiplicity-check) reports a
   multiplicity that no longer exists
 - the researcher's own trace: where anonymity fails, the subject can learn of
   the check, change behaviour, and from that point the data describes the
@@ -439,7 +439,7 @@ Named here because a method has to state its own gaps.
 - **Retention and disposal.** How long collected data is kept, where, and when
   it is destroyed. The admissibility rules govern collection and say nothing
   about what follows, except for breach data and testimony
-  ([3-sources.md](3-sources.md)).
+  ([3-sources.md](3-sources.md), [identification/2-sources.md](../identification/2-sources.md)).
 - **Escalation.** What is done when the work surfaces an imminent risk to life,
   material involving minors, or evidence of a crime. This has to be written
   before it is needed.

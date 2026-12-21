@@ -2,13 +2,13 @@
 
 [README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/commissioned/2-what-stays-out.md)
 
-*Commissioned check only.* Part of [admissibility](../method/6-admissibility.md), where the basis of a task,
+*Commissioned check only.* Part of [admissibility](../method/2-admissibility.md), where the basis of a task,
 the three questions before collecting and the boundary between the tracks are set out.
 
 This list governs commissioned work: compliance, due diligence, counterparty and
 personnel screening, and any other task whose report may be read by a regulator,
 a court or a client's compliance function. The boundary moves with the lawful basis, and
-the [three questions](../method/6-admissibility.md#three-questions-before-collecting) settle that basis before collection starts.
+the [three questions](../method/2-admissibility.md#three-questions-before-collecting) settle that basis before collection starts.
 Documentation carried out on another basis is not governed by this list; for
 volunteer identification the limits are set in [identification/1-track.md](../identification/1-track.md#b--identification)
 and the [identification checklist](../identification/4-checklist.md). Where material is intended to

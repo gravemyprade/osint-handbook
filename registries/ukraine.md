@@ -53,7 +53,7 @@ enterprise National Information Systems.
 
 **What I use it for.** Base data on a legal entity, founder structure,
 ultimate beneficial owner, record status, and the sole-proprietor multiplicity
-check ([method/4-attribution.md](../method/4-attribution.md)).
+check ([method/5-attribution.md](../method/5-attribution.md)).
 
 ---
 
@@ -158,7 +158,7 @@ country and the registered address, with a reasoned basis for inclusion.
 Control query: `Ростех` returns the state corporation, taxpayer number
 7704274402, registration number 1077799030847. These can be confirmed in the
 instrument the card links to, so the check does not rest on matching a name
-elsewhere ([method/4-attribution.md](../method/4-attribution.md)).
+elsewhere ([method/5-attribution.md](../method/5-attribution.md)).
 
 **Sanctions are recorded per jurisdiction, with the document.** The card shows
 each jurisdiction separately: a marker with the date of listing and a link to

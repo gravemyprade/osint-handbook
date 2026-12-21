@@ -1,6 +1,6 @@
 # Attribution
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/4-attribution.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/5-attribution.md)
 
 Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
@@ -87,7 +87,7 @@ done with a candidate before it is attributed.
 
 A match on name, city and year of birth makes a candidate. The candidate
 carries a probability from the scale in
-[2-verification.md](2-verification.md), with its reasons, and a confidence level of
+[4-verification.md](4-verification.md), with its reasons, and a confidence level of
 its own. The probability follows how common the name is where it was found:
 the same three matches mean less in a large city than in a small one.
 
@@ -184,7 +184,7 @@ Databases: [registries/international.md](../registries/international.md#sources-
 - which identifier holds it
 - in which primary source that identifier is confirmed
 - which alternative explanations were considered, and what ruled them out
-- the probability on the scale in [2-verification.md](2-verification.md), and the
+- the probability on the scale in [4-verification.md](4-verification.md), and the
   confidence level
 
 Without those four lines an attribution remains a guess, however confident it

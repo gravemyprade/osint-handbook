@@ -19,7 +19,7 @@ Checklist steps and the method: before starting is the
 
 ## Before starting: lawful basis and scope
 
-- [ ] What the [lawful basis](../method/6-admissibility.md#three-questions-before-collecting) for this check is
+- [ ] What the [lawful basis](../method/2-admissibility.md#three-questions-before-collecting) for this check is
 - [ ] Which specific fact has to be established
 - [ ] What data is sufficient for that; collect nothing beyond it
 - [ ] Which categories are not collected at all in this task
@@ -44,7 +44,7 @@ This does not stop the search. In Ukrainian sources the tax number is generally
 not published, so steps 2–5 below are run by name regardless. They produce a
 **candidate set**, and the report presents it as one, with its size. What turns
 a candidate into an attribution without a published identifier is set out in
-[method/4-attribution.md](../method/4-attribution.md). Where nothing does, the
+[method/5-attribution.md](../method/5-attribution.md). Where nothing does, the
 deliverable is the candidate set and the stated limit.
 
 ## 2. How common the name is
@@ -55,7 +55,7 @@ deliverable is the candidate set and the stated limit.
 
 Several active sole-proprietor records under one name mean different people.
 The check is cheap and removes whole chains of false links:
-[method/4-attribution.md](../method/4-attribution.md).
+[method/5-attribution.md](../method/5-attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 
@@ -77,7 +77,7 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 - [ ] National and international databases
 - [ ] Transliteration variants
-- [ ] A [control query](../method/2-verification.md#the-control-query) in each database
+- [ ] A [control query](../method/4-verification.md#the-control-query) in each database
 - [ ] Date and time of each check
 
 Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
@@ -102,7 +102,7 @@ Only within the scope defined at the start.
 
 - [ ] Accounts whose ownership is confirmed, not assumed
 - [ ] Confirmation through a shared identifier as defined in
-      [method/4-attribution.md](../method/4-attribution.md#the-rule): an
+      [method/5-attribution.md](../method/5-attribution.md#the-rule): an
       email address or a phone number, either one confirmed by two independent
       sources; a
       link from another resource is a lead, not an identifier
@@ -131,5 +131,5 @@ shown to anyone else only with the client's consent.
 
 - [ ] Each record marked as attributed or not
 - [ ] For attributed ones, which identifier holds it
-- [ ] [Alternative explanations](../method/5-hypotheses.md) considered
-- [ ] [Limitations of the research](../method/2-verification.md#limitations-of-the-research)
+- [ ] [Alternative explanations](../method/6-hypotheses.md) considered
+- [ ] [Limitations of the research](../method/4-verification.md#limitations-of-the-research)

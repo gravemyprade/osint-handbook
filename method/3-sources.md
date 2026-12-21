@@ -149,14 +149,14 @@ Before working with material, I assess the material itself:
 The output is an assessment of the source with its reasons. It is written down
 at the start of the work, so that it is not adjusted to the conclusion later. It
 is not a point
-on the probability scale in [2-verification.md](2-verification.md): that scale
+on the probability scale in [4-verification.md](4-verification.md): that scale
 grades a statement, and the reliability of a source is a different quantity.
 
 **Two axes (planned).** The reliability of a source and the credibility of a
 specific item are to be graded separately, as in the Admiralty scale: a
 reliable source can pass on a false item, and an unknown one a true item. Not
 yet applied: the assessment is written out in words, and confidence in
-[2-verification.md](2-verification.md) stays single-axis. Listed under
+[4-verification.md](4-verification.md) stays single-axis. Listed under
 [Not yet in this method](1-flow.md#not-yet-in-this-method).
 
 ## Date of checking

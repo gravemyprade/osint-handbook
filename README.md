@@ -25,7 +25,7 @@ approach follows how the investigation develops.
 starts from a name or a registration code. It answers a client's question
 under a stated basis, by lawful means only and only about the subject of the
 task. [method/1-flow.md](method/1-flow.md) sets out where the two diverge, and
-[method/6-admissibility.md](method/6-admissibility.md#two-tracks-kept-apart)
+[method/2-admissibility.md](method/2-admissibility.md#two-tracks-kept-apart)
 where the line between them runs. Most volunteer methods do not carry over
 into a commissioned check: the report has to stand up before a regulator, a
 court and the client's compliance, and what they produce cannot be cited in it.
@@ -108,7 +108,7 @@ it in its own order.
 
 1. [One method, two contexts](method/1-flow.md#one-method-two-contexts) and [rules that run throughout](method/1-flow.md#rules-that-run-throughout)
 2. [Opening: basis and scope](commissioned/1-track.md#a--commissioned-check)
-3. [Three questions before collecting](method/6-admissibility.md#three-questions-before-collecting), [what stays out of a commissioned check](commissioned/2-what-stays-out.md) and [sources in a commissioned check](commissioned/3-sources.md)
+3. [Three questions before collecting](method/2-admissibility.md#three-questions-before-collecting), [what stays out of a commissioned check](commissioned/2-what-stays-out.md) and [sources in a commissioned check](commissioned/3-sources.md)
 4. [Preparation](method/1-flow.md#preparation)
 5. Steps [1–3](method/1-flow.md#1--intake-and-verification-of-the-material), without the parts marked *identification only*; records and registries ([step 3](method/1-flow.md#3--records-and-registries)) come early, before step 2
 6. Steps [4–7](method/1-flow.md#4--decision-point-does-it-attach-to-the-subject)
@@ -119,7 +119,7 @@ it in its own order.
 
 1. [One method, two contexts](method/1-flow.md#one-method-two-contexts) and [rules that run throughout](method/1-flow.md#rules-that-run-throughout)
 2. [Opening: subject and restraint](identification/1-track.md#b--identification)
-3. [Two tracks, kept apart](method/6-admissibility.md#two-tracks-kept-apart), [active methods](identification/3-active-methods.md) and [sources in identification](identification/2-sources.md)
+3. [Two tracks, kept apart](method/2-admissibility.md#two-tracks-kept-apart), [sources in identification](identification/2-sources.md) and [active methods](identification/3-active-methods.md)
 4. [Preparation](method/1-flow.md#preparation)
 5. Steps [1–3](method/1-flow.md#1--intake-and-verification-of-the-material); in step 2, [2a · the subject may be looking back](identification/1-track.md#2a--the-subject-may-be-looking-back) sets the order, and after Tier 2 come [Tier 3 and the three levels](identification/1-track.md#step-2-identification-only-tier-3-and-three-levels)
 6. Steps [4–7](method/1-flow.md#4--decision-point-does-it-attach-to-the-subject)
@@ -133,7 +133,7 @@ For both: [under time pressure](method/1-flow.md#under-time-pressure) and [what 
 | Section | What it holds |
 |---|---|
 | [**`method/1-flow.md`**](method/1-flow.md) | Shared core of both routes; start from the routes above. How a case runs: the order the rules are applied in, where the decisions are, and where identification and a commissioned check diverge |
-| [`method/`](method/) | The rules shared by both tracks, in reading order: [verification](method/2-verification.md), [source hierarchy](method/3-sources.md), [attribution](method/4-attribution.md), [competing hypotheses](method/5-hypotheses.md), [admissibility](method/6-admissibility.md), [working with AI](method/7-ai-workflow.md) |
+| [`method/`](method/) | The rules shared by both tracks, in reading order: [admissibility](method/2-admissibility.md), [source hierarchy](method/3-sources.md), [verification](method/4-verification.md), [attribution](method/5-attribution.md), [competing hypotheses](method/6-hypotheses.md), [working with AI](method/7-ai-workflow.md) |
 | [`commissioned/`](commissioned/) | Track A, commissioned check: [the opening and the report to the client](commissioned/1-track.md), [what stays out of a commissioned check](commissioned/2-what-stays-out.md), [sources in a commissioned check](commissioned/3-sources.md), checklists for [a person](commissioned/4-checklist-person.md) and [a legal entity](commissioned/5-checklist-legal-entity.md) |
 | [`identification/`](identification/) | Track B, identification: [the opening, step 2a, Tier 3 and the three levels of step 2, and the dossier](identification/1-track.md), [sources in identification](identification/2-sources.md), [active methods](identification/3-active-methods.md), [the identification checklist](identification/4-checklist.md) |
 | [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked: [Ukraine](registries/ukraine.md), [international](registries/international.md). Also [an index of what exists but is not checked](registries/ukraine-index.md) |

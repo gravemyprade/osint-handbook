@@ -9,12 +9,12 @@
 
 **ICD 203, Analytic Standards** — Office of the Director of National
 Intelligence. Шкала ймовірності й розділення ймовірності та впевненості в
-[`method/2-verification.md`](method/2-verification.md) походять звідси.
+[`method/4-verification.md`](method/4-verification.md) походять звідси.
 [dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — походження
 аналізу конкурентних гіпотез, застосованого в
-[`method/5-hypotheses.md`](method/5-hypotheses.md). Також класичний розбір когнітивних збоїв, проти
+[`method/6-hypotheses.md`](method/6-hypotheses.md). Також класичний розбір когнітивних збоїв, проти
 яких метод і існує.
 [cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2)
 
@@ -26,7 +26,7 @@ Intelligence. Шкала ймовірності й розділення ймов
 
 **Michael Bazzell, *Open Source Intelligence Techniques*** — стандартний
 практичний довідник. Книга працює на рівні прийомів. Межі допустимості в
-[`method/6-admissibility.md`](method/6-admissibility.md) мої власні й не походять
+[`method/2-admissibility.md`](method/2-admissibility.md) мої власні й не походять
 із цієї книги.
 
 ## Санкційні правила власності
@@ -34,14 +34,14 @@ Intelligence. Шкала ймовірності й розділення ймов
 **Revised Guidance on Entities Owned by Persons Whose Property and Interests in
 Property Are Blocked** — OFAC, Міністерство фінансів США, Federal Register,
 14 серпня 2014 року. Правило 50 відсотків у сукупності, яким користуються
-[`method/4-attribution.md`](method/4-attribution.md) і
+[`method/5-attribution.md`](method/5-attribution.md) і
 [`commissioned/5-checklist-legal-entity.md`](commissioned/5-checklist-legal-entity.md).
 [govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf)
 
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Рада ЄС, документ 11623/24, 3 липня 2024 року.
 Пункт 63 задає критерій власності, яким користується
-[`method/4-attribution.md`](method/4-attribution.md); пункт 66 робить його
+[`method/5-attribution.md`](method/5-attribution.md); пункт 66 робить його
 спростовною презумпцією. Обов'язкової сили не має.
 [data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf)
 
@@ -92,6 +92,6 @@ Human Rights Center, UC Berkeley. Стандарт для матеріалу з 
 Публічні збірки інструментів і порад корисні, щоб дізнатися, що взагалі
 існує. Вони написані для контексту, де обмеженням є те, чи можна щось
 знайти. Тут обмеженням є те, чи можна це збирати і чи витримає результат
-перевірку (див. [`method/6-admissibility.md`](method/6-admissibility.md)). Прийоми з
+перевірку (див. [`method/2-admissibility.md`](method/2-admissibility.md)). Прийоми з
 таких збірок можна використовувати й тут. Те, що збірка містить прийом, не
 означає, що він дозволений у конкретному завданні.

@@ -36,7 +36,7 @@ flowchart TD
 
 Establishes whether the task is taken at all.
 
-- on what [basis](../method/6-admissibility.md#three-questions-before-collecting) this work is lawful
+- on what [basis](../method/2-admissibility.md#three-questions-before-collecting) this work is lawful
 - which specific fact has to be established
 - what data is sufficient for that; nothing beyond it is collected
 - which [categories are excluded](2-what-stays-out.md) regardless of availability
@@ -56,4 +56,4 @@ are entitled to, and those wishes do not move it.
 
 Conclusions in the client's format. [Discrepancies between sources](../method/3-sources.md#discrepancies) recorded with
 both values and both dates. A [date of checking](../method/3-sources.md#date-of-checking) against every source. The [limits
-of the research](../method/2-verification.md#limitations-of-the-research) as a section of its own. [AI involvement](../method/7-ai-workflow.md) disclosed.
+of the research](../method/4-verification.md#limitations-of-the-research) as a section of its own. [AI involvement](../method/7-ai-workflow.md) disclosed.

@@ -5,7 +5,7 @@
 A procedure. The reasoning behind it is in
 [commissioned/1-track.md](1-track.md),
 [method/1-flow.md](../method/1-flow.md) and
-[method/6-admissibility.md](../method/6-admissibility.md).
+[method/2-admissibility.md](../method/2-admissibility.md).
 
 Checklist steps and the method: steps 1–6 are
 [step 3](../method/1-flow.md#3--records-and-registries), records and registries;
@@ -100,7 +100,7 @@ under the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regu
 example, they hold under a joint arrangement ([OFSI FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)), so an exact half and an
 aggregated stake are where the UK finding can differ. The finding is recorded
 per regime and never as one verdict. See
-[method/4-attribution.md](../method/4-attribution.md).
+[method/5-attribution.md](../method/5-attribution.md).
 
 **Transliteration is not always the analyst's job.** Some sanctions sources
 carry the subject's name in several spellings as a field of the record; there,
@@ -109,7 +109,7 @@ nil is still tested with variants: without a record there are no spellings to
 rely on. Fuzzy matching on its own does not remove the need for variants: a
 search that scores names against a threshold, as OFAC's does, can still
 miss a spelling, and there the variants are the test
-([method/2-verification.md](../method/2-verification.md)). What fuzzy matching does
+([method/4-verification.md](../method/4-verification.md)). What fuzzy matching does
 add is noise: a result set is mostly lookalikes, and the
 only thing that separates the subject from them is a registration or tax
 number. The check is identifier-first in either case.
@@ -160,9 +160,9 @@ factors behind it can neither be checked nor challenged.
 
 ## 8. Writing it up
 
-- [ ] Every statement [marked as fact, a party's assertion, or assumption](../method/2-verification.md#three-states-of-a-statement)
+- [ ] Every statement [marked as fact, a party's assertion, or assumption](../method/4-verification.md#three-states-of-a-statement)
 - [ ] Source and date of checking for each statement
 - [ ] Probability and confidence wherever the conclusion is not direct
 - [ ] A section on discrepancies between sources
-- [ ] A section on the [limitations of the research](../method/2-verification.md#limitations-of-the-research)
+- [ ] A section on the [limitations of the research](../method/4-verification.md#limitations-of-the-research)
 - [ ] A note on [which stages used AI](../method/7-ai-workflow.md)

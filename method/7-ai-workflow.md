@@ -40,7 +40,7 @@ model returns it.
 against the primary source. Nothing the model produced enters the report on
 the model's word. A statement it proposed enters as an established fact only
 once I have found it in the named primary source; otherwise it stays out, or
-enters only in one of the other two states in [2-verification.md](2-verification.md),
+enters only in one of the other two states in [4-verification.md](4-verification.md),
 marked as such: as a party's assertion only once I have found who made it,
 where and when (the model is not a party); as an assumption only as my own
 reasoning, flagged.

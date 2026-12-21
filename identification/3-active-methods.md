@@ -2,8 +2,8 @@
 
 [README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/identification/3-active-methods.md)
 
-*Identification only.* Part of [admissibility](../method/6-admissibility.md), where the boundary between
-the tracks is set out ([two tracks, kept apart](../method/6-admissibility.md#two-tracks-kept-apart)).
+*Identification only.* Part of [admissibility](../method/2-admissibility.md), where the boundary between
+the tracks is set out ([two tracks, kept apart](../method/2-admissibility.md#two-tracks-kept-apart)).
 
 Active methods here mean only contact with the subject under a cover story; the
 two levels before it are set out in

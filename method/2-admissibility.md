@@ -1,6 +1,6 @@
 # Admissibility
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/6-admissibility.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/2-admissibility.md)
 
 Most open-source material written for practitioners answers one question: can I
 find this. The work I do answers a second one first: may I collect it, and will
@@ -99,7 +99,7 @@ Volunteer identification is a separate track with an approach of its own, which
 follows how the investigation develops. Its limits are set in
 [identification/1-track.md](../identification/1-track.md#b--identification), in the
 [identification checklist](../identification/4-checklist.md) and for each
-project, not by this list.
+project, not by the [commissioned list](../commissioned/2-what-stays-out.md).
 
 ### Active methods
 

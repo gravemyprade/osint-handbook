@@ -33,15 +33,11 @@ moves here on the day it is first used, not when it is written down.
 | [The search log](method/1-flow.md#rules-that-run-throughout) | Planned |
 | [Recording the state, not just the fact](method/1-flow.md#rules-that-run-throughout) | In practice |
 
-### method/2-verification.md
+### method/2-admissibility.md
 
 | Rule | |
 |---|---|
-| [A control query before reading a nil](method/2-verification.md#the-control-query) | In practice |
-| [Two thresholds: research and attribution](method/2-verification.md#two-thresholds) | In practice |
-| [The ICD 203 probability scale](method/2-verification.md#probability-scale) | Accepted |
-| [Probability and confidence stated separately](method/2-verification.md#confidence--separate-from-probability) | In practice |
-| [Key assumptions checked before the conclusion](method/2-verification.md#key-assumptions-check) | In practice |
+| [Three questions before collecting: basis, sufficiency, exclusions](method/2-admissibility.md#three-questions-before-collecting) | In practice |
 
 ### method/3-sources.md
 
@@ -54,26 +50,30 @@ moves here on the day it is first used, not when it is written down.
 | [Source categories handled per track](method/3-sources.md#source-categories-by-track) | Accepted |
 | [Source reliability and item credibility graded separately](method/3-sources.md#assessing-a-source--before-the-analysis-not-after) | Planned |
 
-### method/4-attribution.md
+### method/4-verification.md
 
 | Rule | |
 |---|---|
-| [No attribution without a shared identifier](method/4-attribution.md#the-rule) | In practice |
-| [The three-match rule, with its caveats](method/4-attribution.md#the-three-match-rule--and-why-it-is-incomplete) | In practice |
-| [A candidate set with its size stated](method/4-attribution.md#when-the-identifier-is-not-published) | In practice |
+| [A control query before reading a nil](method/4-verification.md#the-control-query) | In practice |
+| [Two thresholds: research and attribution](method/4-verification.md#two-thresholds) | In practice |
+| [The ICD 203 probability scale](method/4-verification.md#probability-scale) | Accepted |
+| [Probability and confidence stated separately](method/4-verification.md#confidence--separate-from-probability) | In practice |
+| [Key assumptions checked before the conclusion](method/4-verification.md#key-assumptions-check) | In practice |
 
-### method/5-hypotheses.md
-
-| Rule | |
-|---|---|
-| [Eliminating versions rather than confirming one](method/5-hypotheses.md#procedure) | In practice |
-| [The null hypothesis: coincidence, error, artefact](method/5-hypotheses.md#procedure) | In practice |
-
-### method/6-admissibility.md
+### method/5-attribution.md
 
 | Rule | |
 |---|---|
-| [Three questions before collecting: basis, sufficiency, exclusions](method/6-admissibility.md#three-questions-before-collecting) | In practice |
+| [No attribution without a shared identifier](method/5-attribution.md#the-rule) | In practice |
+| [The three-match rule, with its caveats](method/5-attribution.md#the-three-match-rule--and-why-it-is-incomplete) | In practice |
+| [A candidate set with its size stated](method/5-attribution.md#when-the-identifier-is-not-published) | In practice |
+
+### method/6-hypotheses.md
+
+| Rule | |
+|---|---|
+| [Eliminating versions rather than confirming one](method/6-hypotheses.md#procedure) | In practice |
+| [The null hypothesis: coincidence, error, artefact](method/6-hypotheses.md#procedure) | In practice |
 
 ### commissioned/
 

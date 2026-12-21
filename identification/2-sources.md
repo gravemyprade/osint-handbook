@@ -17,7 +17,7 @@ recorded as unestablished, not inferred from the earliest copy found.
 
 **Accounts.** A profile is primary for what it showed when it was read, and
 only for that. Who holds it is decided under
-[method/4-attribution.md](../method/4-attribution.md); the page itself does not establish it. It is
+[method/5-attribution.md](../method/5-attribution.md); the page itself does not establish it. It is
 captured at once: a subject who notices attention deletes.
 
 **Withdrawn archives.** Content that was public and was later removed may be

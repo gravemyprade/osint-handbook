@@ -1,6 +1,6 @@
 # Verification
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/2-verification.md)
+[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/4-verification.md)
 
 These rules apply in both tracks. Where the text says *report*, it means the
 [commissioned report](../commissioned/1-track.md#commissioned-report) and the
@@ -120,11 +120,11 @@ version to move forward with. What it produces is a candidate or a candidate
 set, not an attribution: each candidate carries a probability on the scale
 above with its reasons, a confidence level of its own, and the mark
 *unattributed*. Further matches raise the probability of a candidate and do not
-attribute it ([4-attribution.md](4-attribution.md#when-the-identifier-is-not-published)).
+attribute it ([5-attribution.md](5-attribution.md#when-the-identifier-is-not-published)).
 
 **Attribution threshold.** When the output is a link between a specific record
 and a specific person, a weight of indicators is not enough. A shared identifier
-is required. See [4-attribution.md](4-attribution.md).
+is required. See [5-attribution.md](5-attribution.md).
 
 The thresholds differ because the two errors cost differently. Missing a true
 match costs time. Attributing a record to the wrong person damages that person's
