@@ -130,8 +130,11 @@ missing is a written setup for each case.
 
 **Collection plan** — *not yet standard.* The question broken into
 sub-questions, each assigned the sources where its answer could be, before any
-searching. At the end it shows which sub-question went unanswered. Without a
-plan, all that is left is a general impression of having looked.
+searching. The plan starts from what is already known, and for each
+sub-question it states what answer will count as sufficient; once that answer
+is reached, the search on that sub-question stops. At the end it shows which
+sub-question went unanswered. Without a plan, all that is left is a general
+impression of having looked.
 
 ---
 
@@ -157,7 +160,9 @@ named above, the material is verified before any person is looked for.
   exists; a reposted frame is not a source
 - place: landmarks, terrain, road layout, signage, vegetation; comparison with
   satellite imagery, with imagery from other periods and with street-level
-  panoramas
+  panoramas. The search narrows from the country to the region, the
+  settlement and only then the point. A place counts as established when at
+  least two independent features match it; until then it is a hypothesis
 - time: shadows and sun position, weather, state of construction or damage
   visible in other dated material
 - integrity: metadata where it survives, signs of editing, whether the frame is
@@ -189,7 +194,8 @@ work runs from it towards data that is not disposable.
 
 **Tier 1 — nothing touches the subject's surface.**
 
-- search operators against indexed content
+- search operators against indexed content; key queries are run in more than
+  one search engine, because indexing, ranking and regional results differ
 - archives, caches and search snapshots
 - reverse image search, on a fragment of a frame rather than the whole image
 - username and pseudonym reuse across platforms

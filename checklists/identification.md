@@ -61,7 +61,8 @@ First establish what the material is, then who is behind it.
 - [ ] Origin: where it was first published and by whom; whether anything
       earlier exists
 - [ ] Place: landmarks, terrain, road layout, signage, vegetation; satellite
-      imagery, and imagery from other periods
+      imagery, and imagery from other periods; from the country down to the
+      point; established only when two independent features match
 - [ ] Time: shadows and sun position, weather, state of construction or damage
       dated elsewhere
 - [ ] Integrity: surviving metadata, signs of editing, whether the frame fits
@@ -73,7 +74,8 @@ carries the date as unestablished.
 
 ## 2. Quiet discovery — nothing touches the subject's surface
 
-- [ ] Search operators against indexed content
+- [ ] Search operators against indexed content; key queries in more than one
+      search engine
 - [ ] Archives, caches, search snapshots
 - [ ] Reverse image search, on a fragment rather than the whole frame
 - [ ] Username and pseudonym reuse across platforms

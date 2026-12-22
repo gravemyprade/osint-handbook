@@ -8,7 +8,7 @@ Which rules in this repository have practice behind them, and which do not.
 Stated because without this separation a method document only lists
 intentions.
 
-**Of forty rules: twenty-five in practice, seven accepted, eight planned.**
+**Of forty-three rules: twenty-six in practice, nine accepted, eight planned.**
 
 - 🟢 **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
@@ -88,6 +88,9 @@ moves here on the day it is first used, not when it is written down.
 | Rule | |
 |---|---|
 | [Two tracks and the five points where they diverge](method/flow.md#one-method-two-contexts) | 🟢 In practice |
+| [Collection plan: what is already known and a sufficient answer for each sub-question](method/flow.md#preparation) | 🟡 Accepted |
+| [Geolocation from the country down; a place established by two independent features](method/flow.md#1--intake-and-verification-of-the-material) | 🟡 Accepted |
+| [Key queries in more than one search engine](method/flow.md#2--discovery-from-the-trace) | 🟢 In practice |
 | [Tiers ordered by how loudly a technique announces itself](method/flow-identification.md#2a--the-subject-may-be-looking-back) | 🟢 In practice |
 | [2a — the subject may be looking back](method/flow-identification.md#2a--the-subject-may-be-looking-back) | 🟢 In practice |
 | [Tier 3 and beyond: three levels by the kind of action](method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels) | 🟡 Accepted |
