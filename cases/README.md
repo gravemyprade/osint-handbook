@@ -2,7 +2,7 @@
 
 [README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/cases/README.md)
 
-Write-ups following [cases/template.md](template.md).
+Write-ups following [templates/case.md](../templates/case.md).
 
 ## What may be published here
 
