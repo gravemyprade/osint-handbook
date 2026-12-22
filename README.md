@@ -24,7 +24,8 @@ approach follows how the investigation develops.
 **A commissioned check** (compliance, due diligence or reporting for a client)
 starts from a name or a registration code. It answers a client's question
 under a stated basis, by lawful means only and only about the subject of the
-task. [method/flow.md](method/flow.md) sets out where the two diverge, and
+task. Identification stays within the law too; what differs between the tracks
+is the basis and what a commissioned report can cite. [method/flow.md](method/flow.md) sets out where the two diverge, and
 [method/admissibility.md](method/admissibility.md#two-tracks-kept-apart)
 where the line between them runs. Most volunteer methods do not carry over
 into a commissioned check: the report has to stand up before a regulator, a
@@ -63,7 +64,8 @@ paid, which sources were not worked.
 **The boundary moves with the basis.** The basis of the task decides what may be
 collected. In commissioned work that is the lawful basis. In volunteer
 identification it is the track's subject and the limits recorded for the project
-or in the decision log. What is technically reachable, or what the person asking
+or in the decision log. Either way the work stays within the law. What is
+technically reachable, or what the person asking
 would like, does not decide it. The same technique can be admissible in one
 context and excluded in another, so the context is settled before collection
 starts.

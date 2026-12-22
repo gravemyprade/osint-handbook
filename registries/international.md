@@ -177,7 +177,9 @@ purpose (alerting the public and seeking information from the public) and
 not for any other purpose or any commercial purpose. Whether a Red Notice
 extract can go into a paid counterparty report therefore has to be settled
 before collecting ([method/admissibility.md](../method/admissibility.md)).
-This file does not settle it.
+This file does not settle it in general. By default, in a paid report a Red
+Notice is used only as a lead: the fact is confirmed in another source, and
+the extract is not copied.
 
 **Other notice types** have their own pages: yellow notices for missing
 persons, and the UN Security Council Special Notices, which correspond to

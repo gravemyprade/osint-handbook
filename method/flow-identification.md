@@ -43,7 +43,8 @@ subject and its restraint, and both have to be settled before collection
 starts.
 
 - the subject is a person's conduct in an armed aggression, an actor in an
-  information operation, or a person without rank or office whose activity
+  information operation (taking part in running or coordinating its accounts
+  or content, as the material establishes), or a person without rank or office whose activity
   directly supports the aggression: financing, supply, recruitment,
   organisation, propaganda from a public role with confirmed reach. Citizenship,
   views or statements
@@ -73,11 +74,19 @@ concerning minors and goes to the project or the authorities. Such a person
 stops being a private individual through that activity, so this dossier does
 not break the refusal above.
 
+**Where the subject is in the EU,** collection is kept to the activity itself:
+posting times as a sign of routine, routes from trackers and face search are
+not used.
+
 A member of the military, an official, or a person whose activity directly
 supports the aggression is named publicly only once attributed through a shared
 identifier, at high confidence and with two
 [independent confirmations](sources.md#independent-confirmations), and
-only after the material has gone to the project or the authorities.
+only after the material has gone to the project or the authorities. Two more
+conditions apply: the recipient has not objected, or an agreed period has
+passed; and the public text says what was established and from what, with no
+legal qualification until one appears in an official decision or notice of
+suspicion.
 
 ---
 
@@ -150,6 +159,12 @@ list at [hypotheses.md](hypotheses.md) alongside the others.
   most. What to weigh before using any third-party service is in
   [sources.md](sources.md).
 
+On a candidate found only through a name match, Tier 3 is used only with
+services whose notification behaviour is known and does not alert the holder.
+The risk accepted above concerns accounts and numbers that came from the
+material or are already tied to the activity, not people who may have nothing
+to do with it.
+
 **Tier 3 and beyond: three levels.** What goes beyond reading open material
 differs in the kind of action: a query to a service, access under another
 identity, approaching a person. Each level has its own exposure to the subject.
@@ -185,7 +200,11 @@ reproducible from the [case notes](../templates/case.md), because the reader of 
 able to take it apart.
 
 The output goes to the project it was made for, or to the authorities; solo
-work without a project goes to the authorities. Nothing about a private
+work without a project goes to the authorities. A handover to the authorities
+goes through an official channel, and its fact and date are recorded in the
+case notes. When the case is closed, data about third parties (people in the
+circle, other faces from face search results, other people's breach records)
+is deleted. Nothing about a private
 individual is published; a member of the military, an official or a person
 whose activity directly supports the aggression is named publicly only under
 the rule in [B · Identification](#b--identification).

@@ -47,7 +47,9 @@ reasoning, flagged.
 
 **No identifiers in the prompt.** Tax numbers, company registration numbers,
 addresses, phone numbers and account identifiers of a case's subjects do not go
-to an external service, ever. The task is reformulated impersonally: only its
+to an external service. A local model is not an external service; a service
+under a data processing agreement may be used with the client's consent,
+recorded in the report. Otherwise the task is reformulated impersonally: only its
 structure is described, and the data stays out.
 
 **Names are the hard case.** A transliteration variant of a subject's name
@@ -68,8 +70,9 @@ differently for names than for identifiers:
 
 The reason for the asymmetry: a name on its own is weak data and frequently
 public. A name attached to a tax number, a role, an address or a suspicion is a
-dossier, and sending that outside is an unauthorised disclosure regardless of
-what the service does with it.
+dossier, and sending that outside without the client's consent and a data
+processing agreement is an unauthorised disclosure regardless of what the
+service does with it.
 
 **Neutral framing.** The prompt does not contain the conclusion I want.
 

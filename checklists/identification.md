@@ -23,11 +23,14 @@ person.
 ## Before starting: subject and restraint
 
 - [ ] The subject is conduct in an armed aggression, an actor in an
-      information operation, or a person without rank or office whose activity
+      information operation (running or coordinating its accounts or content,
+      as the material establishes), or a person without rank or office whose activity
       directly supports the aggression. A private individual is not a subject,
       and citizenship or views alone do not make one
 - [ ] What specifically is to be established: who, which unit, where, when
 - [ ] Which categories stay out of this task regardless of availability
+- [ ] Where the subject is in the EU: no routine from posting times, no routes
+      from trackers, no face search
 - [ ] Where the output goes, and what happens to it afterwards
 - [ ] If active methods may be needed: who approves them before the start
       (coordinator or lead; solo, an entry in the decision log), the limits set
@@ -144,6 +147,8 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
       (recorded), when no other axis is left
 - [ ] Approval or a decision-log entry before the start
       ([admissibility.md](../method/admissibility.md#active-methods))
+- [ ] Solo only where the person is in the occupied territories, Russia or
+      Belarus; in any other country only in a team, with approval
 
 ## 6. Attribution
 
@@ -154,7 +159,8 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
 - [ ] Where no identifier exists, the output is a candidate set with its size
       stated
 - [ ] A candidate goes to the project only as a lead: probability with its
-      reasons, confidence, marked unattributed
+      reasons, confidence, marked "unattributed, not for publication", and
+      only to a project that does not publish unattributed persons
 
 ## 7. Versions
 
@@ -177,6 +183,9 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
       attributed through a shared identifier, high confidence, two
       [independent confirmations](../method/sources.md#independent-confirmations),
       and only after the material has gone to the project or the authorities
+- [ ] The recipient has not objected, or the agreed period has passed; the
+      public text states what was established and from what, with no legal
+      qualification
 
 The output goes to the project it was made for, or to the authorities; solo
 work without a project goes to the authorities. Nothing about a private

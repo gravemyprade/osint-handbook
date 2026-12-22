@@ -39,6 +39,8 @@ Establishes whether the task is taken at all.
 - what data is sufficient for that; nothing beyond it is collected
 - which [categories are excluded](admissibility.md#what-stays-out-of-a-commissioned-check) regardless of availability
 - a deadline matched to the complexity
+- a written agreement: the basis, the scope, confidentiality, where data is
+  held and when it is deleted
 
 **Refused:** private curiosity in place of a professional context. A client who
 wants attribution and will accept a guess in its place.
