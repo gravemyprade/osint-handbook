@@ -13,7 +13,7 @@ apply them, and the point at which each of them stops being reliable.
 **A source may grade its own aliases, and the grading is evidence.** The UN
 consolidated list separates a *good quality* alias, sufficient on its own for
 a positive identification, from a *low quality* one that is not; OFAC marks
-each alias `strong` or weak. Where a source makes that distinction, the
+each alias `strong` or `weak`. Where a source makes that distinction, the
 report keeps it: a match on a weak alias is a
 lead, a match on a strong one is closer to an identifier. Where a source makes
 no such distinction, every alias is treated as the weak kind.
@@ -143,7 +143,7 @@ with a lag, so two records can both show as active when one was terminated and
 the change has not propagated. On stale data the check then reports a
 multiplicity that does not exist.
 
-It also proves that several people exist. It does not show which record
+It proves only that several people exist. It does not show which record
 belongs to the person in question; that still requires an identifier.
 
 ## The 50 percent rule in sanctions screening

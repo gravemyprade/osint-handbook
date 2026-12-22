@@ -80,7 +80,7 @@ moves here on the day it is first used, not when it is written down.
 | [What is done when a cover is blown](method/admissibility.md#active-methods) | 🟢 In practice |
 | [Own checks: also the public role of an official or a PEP, without private life](method/admissibility.md#three-questions-before-collecting) | 🟡 Accepted |
 | [PEP family and close associates in PEP screening under a client mandate](method/admissibility.md#what-stays-out-of-a-commissioned-check) | ⚪ Planned |
-| [A breach check with consent or for the client's domain and employees, not cited](method/admissibility.md#what-stays-out-of-a-commissioned-check) | ⚪ Planned |
+| [A breach check with consent or for addresses on the client's own domain, not cited](method/admissibility.md#what-stays-out-of-a-commissioned-check) | ⚪ Planned |
 | [Open requests to third parties under one's own name in commissioned work](method/admissibility.md#what-stays-out-of-a-commissioned-check) | ⚪ Planned |
 
 ### method/flow.md, flow-commissioned.md, flow-identification.md

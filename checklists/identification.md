@@ -129,6 +129,10 @@ and everything collected afterwards shows their reaction to the check.
       taken where the service is known to show the subject who looked them up;
       a bot that runs on leaked data only to cross-check a lead found
       elsewhere, at low confidence at most
+- [ ] A service or bot built on leaked data: none from Russia or Belarus,
+      passing queries there or under Ukrainian (NSDC), EU, UK or US sanctions,
+      paid or free; an operator of unknown jurisdiction is not paid
+      ([sources.md](../method/sources.md#why-an-aggregator-is-not-evidence))
 - [ ] Observation under a sock-puppet account: reading only, nothing posted and
       nothing asked; the persona is invented, never a real person
 - [ ] The circle around the subject only as a route to them; its people are
