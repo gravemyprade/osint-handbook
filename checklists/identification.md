@@ -16,6 +16,8 @@ The order is deliberate: quiet steps are done before any step that can reveal
 the researcher, and the material is established before anyone looks for a
 person.
 
+**Contents:** [Before starting: subject and restraint](#before-starting-subject-and-restraint) · [Preparation](#preparation) · [1. The material itself](#1-the-material-itself) · [2. Quiet discovery — nothing touches the subject's surface](#2-quiet-discovery--nothing-touches-the-subjects-surface) · [3. Counter-detection](#3-counter-detection) · [4. The subject's own surface — minimal trace](#4-the-subjects-own-surface--minimal-trace) · [5. Records](#5-records) · [5a. Active methods — last](#5a-active-methods--last) · [6. Attribution](#6-attribution) · [7. Versions](#7-versions) · [8. Writing it up](#8-writing-it-up)
+
 ---
 
 ## Before starting: subject and restraint

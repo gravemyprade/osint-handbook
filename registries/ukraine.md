@@ -2,9 +2,10 @@
 
 [README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/registries/ukraine.md)
 
-Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
-not treated as confirmed. That rule comes from
-[method/sources.md](../method/sources.md), and it applies to this file too.
+> [!IMPORTANT]
+> Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
+> not treated as confirmed. That rule comes from
+> [method/sources.md](../method/sources.md), and it applies to this file too.
 
 **State of this file:** seven sources checked by hand, six of them with a
 control query; the company register's search could not be run without a
@@ -15,6 +16,8 @@ What exists beyond these is indexed in
 [ukraine-index.md](ukraine-index.md). Being listed there does not mean being
 checked here, and that difference is the reason the two files are kept
 separate.
+
+**Contents:** [USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations) · [AMCU — Antimonopoly Committee of Ukraine](#amcu--antimonopoly-committee-of-ukraine) · [USRCD — Unified State Register of Court Decisions](#usrcd--unified-state-register-of-court-decisions) · [War and Sanctions — Defence Intelligence of Ukraine](#war-and-sanctions--defence-intelligence-of-ukraine) · [State Register of Sanctions — National Security and Defence Council](#state-register-of-sanctions--national-security-and-defence-council) · [Prozorro — public procurement](#prozorro--public-procurement) · [E-Data — payments from the treasury account](#e-data--payments-from-the-treasury-account) · [Unchecked](#unchecked) · [Entry format](#entry-format)
 
 ---
 

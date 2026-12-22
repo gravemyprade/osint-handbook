@@ -6,9 +6,12 @@ These rules apply in both tracks. Where the text says *report*, it means the
 [commissioned report](flow-commissioned.md#commissioned-report) and the
 [identification dossier](flow-identification.md#identification-dossier) alike.
 
+**Contents:** [The control query](#the-control-query) · [Probability scale](#probability-scale) · [Confidence — separate from probability](#confidence--separate-from-probability) · [Three states of a statement](#three-states-of-a-statement) · [Two thresholds](#two-thresholds) · [Key assumptions check](#key-assumptions-check) · [Limitations of the research](#limitations-of-the-research)
+
 ## The control query
 
-A nil result means nothing until the query itself is shown to work.
+> [!IMPORTANT]
+> A nil result means nothing until the query itself is shown to work.
 
 Before recording "nothing found", I run the same search against a subject known
 to be in that database. If the control query returns a result, the search works

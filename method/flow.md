@@ -15,6 +15,11 @@ behind their order; they are what gets ticked off during a case.
 **How to read this page.** The routes for each track, in reading order, are
 in the [README](../README.md#two-routes-through-the-method).
 
+**Contents:**
+- [One method, two contexts](#one-method-two-contexts) · [Rules that run throughout](#rules-that-run-throughout) · [The sequence](#the-sequence) · [A · Commissioned check](#a--commissioned-check) · [B · Identification](#b--identification) · [Preparation](#preparation)
+- [1 · Intake and verification of the material](#1--intake-and-verification-of-the-material) · [2 · Discovery from the trace](#2--discovery-from-the-trace) · [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back) · [3 · Records and registries](#3--records-and-registries) · [4 · Decision point: does it attach to the subject](#4--decision-point-does-it-attach-to-the-subject) · [5 · Dead ends](#5--dead-ends) · [6 · Competing hypotheses](#6--competing-hypotheses) · [7 · Assessment](#7--assessment)
+- [Commissioned report](#commissioned-report) · [Identification dossier](#identification-dossier) · [Under time pressure](#under-time-pressure) · [What stops the work](#what-stops-the-work) · [Where this breaks](#where-this-breaks) · [Not yet in this method](#not-yet-in-this-method)
+
 ---
 
 ## One method, two contexts
@@ -396,8 +401,9 @@ sooner.
 
 ## What stops the work
 
-A stop does not mean the work failed, and it is never left unreported: every
-stop produces an output whose extent is stated.
+> [!IMPORTANT]
+> A stop does not mean the work failed, and it is never left unreported: every
+> stop produces an output whose extent is stated.
 
 ```mermaid
 flowchart LR

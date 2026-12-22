@@ -253,6 +253,7 @@ Several standard open-source techniques are available to me only in a narrower
 form than they appear in general guides. The narrowing is there to make a
 report usable by the people who commission it.
 
-Where a technique is excluded, the report says what was not done, in the
-limitations section. A reader must be able to see the shape of the search,
-including its deliberate gaps.
+> [!IMPORTANT]
+> Where a technique is excluded, the report says what was not done, in the
+> limitations section. A reader must be able to see the shape of the search,
+> including its deliberate gaps.

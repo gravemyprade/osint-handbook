@@ -6,8 +6,9 @@ Sources whose coverage is global or continental. A national register, however
 useful, is out of scope here: it is opened when a chain of ownership leads to
 that jurisdiction.
 
-The rule from the Ukrainian file applies: an entry without a date of checking
-is not confirmed.
+> [!IMPORTANT]
+> The rule from the Ukrainian file applies: an entry without a date of checking
+> is not confirmed.
 
 **State of this file:** 6 of 18 entries checked (thirteen sources and five
 aggregators in all). A checked entry carries its date and what was seen on the
@@ -18,6 +19,11 @@ on use of the source.
 Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
 look ([method/sources.md](../method/sources.md)).
+
+**Contents:**
+- [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [OFSI Consolidated List](#ofsi-consolidated-list) · [Interpol notices](#interpol-notices) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [IMO GISIS](#imo-gisis) · [Equasis](#equasis) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [EU Transparency Register](#eu-transparency-register) · [CURIA and HUDOC](#curia-and-hudoc) · [UN Comtrade](#un-comtrade) · [WIPO Global Brand Database](#wipo-global-brand-database)
+- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [OCCRP Aleph](#occrp-aleph) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OpenOwnership](#openownership)
+- [Record format](#record-format)
 
 ---
 
