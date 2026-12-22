@@ -198,10 +198,13 @@ work runs from it towards data that is not disposable.
   built from a name, each one tested to see whether it exists, and
   only by a means that does not touch the account; testing through a
   platform's registration or recovery form is a Tier 3 step
-- whether an address is real and in use; in volunteer identification only,
-  the fact of a breach, and its contents only to cross-check a lead found
-  elsewhere ([admissibility.md](admissibility.md))
-- public Telegram chats and channels *(identification only)*, searched by
+- whether an address is real and in use; in volunteer identification, the
+  fact of a breach, and its contents only to cross-check a lead found
+  elsewhere; in a commissioned check only the fact, with the person's consent
+  or for the client's own domain and employees ([admissibility.md](admissibility.md))
+- public Telegram chats and channels *(identification only; in a commissioned
+  check only the subject company's own official channel,
+  [admissibility.md](admissibility.md#two-tracks-kept-apart))*, searched by
   handle, number or phrase; username history from third-party services is
   secondary, and from a service that runs on leaked data it is leak content,
   with its bounds; a third-party service is weighed as [sources.md](sources.md)
@@ -339,7 +342,8 @@ stated. That is an acceptable deliverable, and it is delivered as a set
 instead of being forced into a false attribution.
 
 In identification a candidate may go to the project as a lead, with its
-probability, its confidence and marked unattributed
+probability, its confidence and marked "unattributed, not for publication",
+and only to a project that does not publish unattributed persons
 ([attribution.md](attribution.md#in-volunteer-identification)).
 
 [↑ Top](#how-a-case-runs)
@@ -483,10 +487,14 @@ Named here because a method has to state its own gaps.
 - **Retention and disposal.** How long collected data is kept, where, and when
   it is destroyed. The admissibility rules govern collection and say nothing
   about what follows, except for breach data and testimony
-  ([sources.md](sources.md)).
+  ([sources.md](sources.md)), third parties' data in identification
+  ([flow-identification.md](flow-identification.md#identification-dossier))
+  and the written agreement in a commissioned check
+  ([flow-commissioned.md](flow-commissioned.md)).
 - **Escalation.** What is done when the work surfaces an imminent risk to life,
   material involving minors, or evidence of a crime. This has to be written
-  before it is needed.
+  before it is needed. One part is settled: material showing sexual abuse of a
+  minor is not saved ([sources.md](sources.md#preservation)).
 - **Graphic material** *(identification).* Limits on exposure, rotation, and what is done
   afterwards. Standard in organisations that document atrocities. Absent here.
 - **Per-platform notification behaviour** *(identification).* Before a recovery form is used, the

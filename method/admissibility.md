@@ -30,9 +30,11 @@ identification has a basis of another kind: its subject, as defined in
 or solo, with a decision log. It does not make the work a commissioned check,
 and the list below does not govern it; that track's limits are set
 [separately](#two-tracks-kept-apart). A task without a stated basis is not
-started. A check of my own, with no client, has one basis: a training check of a
-legal entity in open registries. A person is checked only under a client mandate
-or on the volunteer track's basis. A review of open sources to find out whether
+started. A check of my own, with no client, has two bases: a training check of a
+legal entity in open registries, and a check of the public role of an official
+or a PEP from official sources (declarations, registers), without their
+private life. Otherwise a person is checked only under a client mandate or on
+the volunteer track's basis. A review of open sources to find out whether
 that basis exists is not a check of a person: no dossier comes out of it. A
 training case of the types in [cases/README.md](../cases/README.md) is not a
 check of a person: where its target is a person, that person is me or was made
@@ -64,10 +66,18 @@ and due diligence work: the data is unlawfully obtained, its use is restricted
 under data-protection law, and most clients prohibit it outright. A finding
 sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
-in a breach: in commissioned work it is not done. In volunteer identification
+in a breach: in commissioned work it is not done for third parties. With the
+person's consent, or for the client's own domain and the client's employees
+(an exposure assessment), only whether an address appears in a breach is
+checked, and the contents are not collected. The consent allows the check, not
+citing it in a commissioned report. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, at low confidence at most. Nothing is broken into, and leak
-datasets themselves are not bought.
+found elsewhere, at low confidence at most. Nothing is broken into and leak
+datasets themselves are not bought. In volunteer identification, paid and free
+services and bots built on them may be used, and their output counts as breach
+contents. Services that operate from Russia or Belarus, pass queries to them or
+are under sanctions are not used, paid or free; a service whose operator's
+jurisdiction is not established is not paid.
 
 **Misrepresentation to obtain access.** In commissioned work, registering under
 false particulars to reach a restricted dataset, or circumventing a platform's
@@ -79,7 +89,9 @@ sock-puppet account in volunteer identification has its own bounds, set out in
 **People around the subject.** Relatives, friends and colleagues are not
 collected unless they are themselves the subject of the task. A subject's
 network is often the easiest route to information about them, and that is why
-the boundary has to be set in advance.
+the boundary has to be set in advance. In PEP screening under a client mandate,
+family members and close associates of the PEP are part of the subject of the task, to the extent
+of their link to the PEP and their register entries.
 
 **Circumventing access controls.** A login wall, a paywall and a privacy
 setting are the holder's decision about who sees the material. Working around
@@ -115,7 +127,10 @@ content that was never public and reached an archive through someone else's
 breach of access. Whether the copy is reachable does not decide it. The test is
 whether the original was public when it was taken, and whether the holder has
 since acted to withdraw it. Where that is unclear, the item is reported with its archive date
-and the uncertainty stated.
+and the uncertainty stated. Two cases differ here. Where the subject removed a
+post of their own, the boundary above stands. Where a publisher withdrew a
+journalistic article, the withdrawal itself, with the archive date, is a
+finding: the article may be mentioned, marked as withdrawn.
 
 **Interaction with the subject.** Contacting a subject, under a pretext or
 otherwise, is a different discipline with different rules. Open-source work is
@@ -129,6 +144,10 @@ falsely, is misrepresentation to obtain access, above. In volunteer
 identification, joining under another identity is observation under a
 sock-puppet account, within the bounds in
 [flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+In commissioned work, an open request to a third party (a former employer, a
+registrar) under one's own name is permitted within the mandate, and in a
+hiring check with the candidate's consent; a request under a false pretext is
+misrepresentation.
 
 ## This standard is stricter than the practice around it
 
@@ -153,8 +172,8 @@ days when it is inconvenient.
 
 ## Two tracks, kept apart
 
-Commissioned work (compliance, due diligence, reporting for a client) uses
-lawful means only and collects only what concerns the subject of the task. The
+Commissioned work (compliance, due diligence, reporting for a client), like
+identification, uses lawful means only and collects only what concerns the subject of the task. The
 list above binds it without exception, and nothing obtained outside that list
 is cited in a commissioned report.
 
@@ -166,7 +185,9 @@ has to stand up before a regulator, a court and the client's compliance, and
 what these techniques produce cannot be cited in it: a private client's mandate
 gives no basis for them, they affect the rights of the person being checked,
 and they undermine the report's legitimacy. Public Telegram chats are not used
-in commissioned work either, and neither is tracking a specific person's
+in commissioned work either, except the subject company's own official public
+channel, which is its publication in the same way as its website; neither is
+tracking a specific person's
 transport. In a sanctions check, a vessel's movement history from its AIS
 transmissions may be used: the subject there is the vessel and its owners, not
 a person's movements. Classifieds and marketplaces
@@ -196,7 +217,11 @@ sanctions entry, a court decision, an official investigation). Without that,
 there is no contact under a cover story; Tier 3 and a sock-puppet account
 follow their usual rules. Never against anyone on
 territory controlled by Ukraine. Unless the material establishes that the
-person is outside that territory, there is no contact. Before contact, the
+person is outside that territory, there is no contact. Working solo, contact
+is used only where the person is in the occupied territories, Russia or
+Belarus; in any other country only in a team, with the coordinator's approval.
+The conversation is kept as text (screenshots); audio and video are not
+recorded where the person is in a country that forbids it. Before contact, the
 place shown in the material and its date, the subject's recent published
 content and, where public, the location of their unit or office are checked;
 one old sign is not enough. In the occupied
@@ -221,7 +246,8 @@ solo.
 
 **Conditions and caution.** Neither a sock-puppet account nor a cover story
 poses as a real person or as a representative of the authorities: the persona is
-only ever invented. Under a cover story there are no threats, no blackmail and
+only ever invented, with no photographs of real people (a generated image or
+none). Under a cover story there are no threats, no blackmail and
 no provoking the subject into acting. The cover is not kept up with information
 or material that benefits the aggressor, with money or with forged documents; if
 it cannot be kept up otherwise, the contact is closed. Data of third parties who

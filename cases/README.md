@@ -47,7 +47,8 @@ there. The method they follow is the one in
 this repository, and it is corrected here.
 
 The private repository holds my own work and volunteer work. My own checks,
-with no client, cover legal entities only. A commissioned check is there only
+with no client, cover legal entities, and the public role of officials and
+PEPs from official sources, without their private life. A commissioned check is there only
 with the client's consent: its output belongs to the
 client.
 

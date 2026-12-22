@@ -95,7 +95,9 @@ its own. The probability follows how common the name is where it was found:
 the same three matches mean less in a large city than in a small one.
 
 That is enough to keep working the line, or to hand the candidate to the
-project as a lead. Either way it stays marked unattributed.
+project as a lead. Either way it stays marked unattributed. It goes to the
+project marked "unattributed, not for publication", and only to a project that
+does not publish unattributed persons.
 
 A member of the military, an official or a person whose activity directly
 supports the aggression is named publicly only under the rule in

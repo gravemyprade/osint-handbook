@@ -61,7 +61,11 @@ nothing in it traces to a holder who could confirm it. Where its output is used
 at all, it is used as breach contents are: only to cross-check a lead found
 elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
-Nothing is broken into, and leak datasets themselves are not bought.
+Nothing is broken into and leak datasets themselves are not bought; paid and
+free services and bots built on them may be used. Services that operate from
+Russia or Belarus, pass queries to them or are under sanctions are not used,
+paid or free; a service whose operator's jurisdiction is not established is
+not paid.
 
 **Third-party services and bots.** Before any third-party lookup service, the
 same things are weighed. Where the operator is unknown, the query is assumed
@@ -84,9 +88,9 @@ environment, separate accounts and devices.
 | **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
 | **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
-| **Public archives** | A copy captured while the page was public; not material the holder has withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
+| **Public archives** | A copy captured while the page was public; not material the holder has withdrawn, except a withdrawn journalistic article, mentioned with its archive date and marked withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
-| **Breach data and services built on it** | Not used, including whether an address appears in a breach | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
+| **Breach data and services built on it** | Not used, including whether a third party's address appears in a breach; with the person's consent, or for the client's own domain and the client's employees, only whether an address appears, not cited in the report | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
 | **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [below](#in-identification) |
@@ -161,7 +165,12 @@ story. The person knows that what they say is recorded, and why. The result
 often goes back to the victim, so that they understand how it happened. A
 separate secure channel is usually not needed; the person gets advice on what to
 do next straight away. Follow-up questions about the details of the event are
-acceptable where they give leads, but without pressure. Only what the task needs
+acceptable where they give leads, but without pressure. That applies to fraud,
+a fake recruiter and similar cases. A victim of a violent crime (violence,
+torture, sexual violence) is a different case: only what they tell of their
+own accord is recorded, there are no follow-up questions about the details,
+and they are directed to the authorities or a specialised organisation; where
+the case has gone to the authorities, the result is not returned to them. Only what the task needs
 is collected about the victim. A minor is spoken to only with a parent or
 guardian present. Older people are especially vulnerable to manipulation and
 blackmail, so a conversation with them needs particular care. The source is not
@@ -246,6 +255,9 @@ check for an archived version, and where appropriate record the file hash.
 In identification the copy is taken when the item is found, not when the
 dossier is written: an account or a post can be gone by then, and a subject who
 notices attention removes material first.
+
+Material showing sexual abuse of a minor is not saved: its location is
+recorded and reported through an official channel.
 
 For material that may have a legal future this is not enough. There the
 [chain-of-custody requirements](../references.md#documentation-and-preservation) set out in the [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) apply: who
