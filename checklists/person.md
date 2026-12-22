@@ -123,7 +123,7 @@ Not collected and not recorded, regardless of technical availability:
   convictions, except in the narrow cases where this falls directly within the
   lawful basis of the check
 - information about relatives, unless they are the subject of the task; in
-  PEP screening, family members and close associates of the PEP are checked
+  PEP screening under a client mandate, family members and close associates of the PEP are checked
   to the extent of their link to the PEP and their register entries
 - home address and current location
 - anything concerning minors

@@ -201,7 +201,7 @@ work runs from it towards data that is not disposable.
 - whether an address is real and in use; in volunteer identification, the
   fact of a breach, and its contents only to cross-check a lead found
   elsewhere; in a commissioned check only the fact, with the person's consent
-  or for the client's own domain ([admissibility.md](admissibility.md))
+  or for the client's own domain and employees ([admissibility.md](admissibility.md))
 - public Telegram chats and channels *(identification only; in a commissioned
   check only the subject company's own official channel,
   [admissibility.md](admissibility.md#two-tracks-kept-apart))*, searched by

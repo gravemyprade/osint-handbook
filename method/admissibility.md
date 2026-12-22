@@ -67,14 +67,17 @@ under data-protection law, and most clients prohibit it outright. A finding
 sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
 in a breach: in commissioned work it is not done for third parties. With the
-person's consent, or for the client's own domain and staff (an exposure
-assessment), only whether an address appears in a breach is checked, and the
-contents are not collected. In volunteer identification
+person's consent, or for the client's own domain and the client's employees
+(an exposure assessment), only whether an address appears in a breach is
+checked, and the contents are not collected. The consent allows the check, not
+citing it in a commissioned report. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
 found elsewhere, at low confidence at most. Nothing is broken into and leak
-datasets themselves are not bought; paid and free services and bots built on
-them may be used, and their output counts as breach contents. Services from
-Russia or Belarus, or under sanctions, are not paid.
+datasets themselves are not bought. In volunteer identification, paid and free
+services and bots built on them may be used, and their output counts as breach
+contents. Services that operate from Russia or Belarus, pass queries to them or
+are under sanctions are not used, paid or free; a service whose operator's
+jurisdiction is not established is not paid.
 
 **Misrepresentation to obtain access.** In commissioned work, registering under
 false particulars to reach a restricted dataset, or circumventing a platform's
@@ -86,8 +89,8 @@ sock-puppet account in volunteer identification has its own bounds, set out in
 **People around the subject.** Relatives, friends and colleagues are not
 collected unless they are themselves the subject of the task. A subject's
 network is often the easiest route to information about them, and that is why
-the boundary has to be set in advance. In PEP screening, family members and
-close associates of the PEP are part of the subject of the task, to the extent
+the boundary has to be set in advance. In PEP screening under a client mandate,
+family members and close associates of the PEP are part of the subject of the task, to the extent
 of their link to the PEP and their register entries.
 
 **Circumventing access controls.** A login wall, a paywall and a privacy

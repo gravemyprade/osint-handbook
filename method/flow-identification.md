@@ -83,8 +83,8 @@ supports the aggression is named publicly only once attributed through a shared
 identifier, at high confidence and with two
 [independent confirmations](sources.md#independent-confirmations), and
 only after the material has gone to the project or the authorities. Two more
-conditions apply: the recipient has not objected, or an agreed period has
-passed; and the public text says what was established and from what, with no
+conditions apply: the recipient has not objected within an agreed period;
+and the public text says what was established and from what, with no
 legal qualification until one appears in an official decision or notice of
 suspicion.
 
@@ -204,7 +204,8 @@ work without a project goes to the authorities. A handover to the authorities
 goes through an official channel, and its fact and date are recorded in the
 case notes. When the case is closed, data about third parties (people in the
 circle, other faces from face search results, other people's breach records)
-is deleted. Nothing about a private
+is deleted; the case notes keep what was checked and where, so each step can
+still be traced. Nothing about a private
 individual is published; a member of the military, an official or a person
 whose activity directly supports the aggression is named publicly only under
 the rule in [B · Identification](#b--identification).

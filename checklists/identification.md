@@ -183,7 +183,7 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
       attributed through a shared identifier, high confidence, two
       [independent confirmations](../method/sources.md#independent-confirmations),
       and only after the material has gone to the project or the authorities
-- [ ] The recipient has not objected, or the agreed period has passed; the
+- [ ] The recipient has not objected within the agreed period; the
       public text states what was established and from what, with no legal
       qualification
 
