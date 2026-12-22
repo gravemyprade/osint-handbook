@@ -19,6 +19,8 @@ Three states are used here, and the difference matters more than the list:
 
 Registers of other countries are in [international.md](international.md).
 
+**Contents:** [Ministry of Justice](#ministry-of-justice) · [State Service for Personal Data Protection](#state-service-for-personal-data-protection) · [State Tax Service](#state-tax-service) · [On the working list](#on-the-working-list) · [What this file is not](#what-this-file-is-not)
+
 ---
 
 ## Ministry of Justice

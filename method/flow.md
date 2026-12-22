@@ -41,6 +41,8 @@ Shared across both: the [source hierarchy](sources.md#hierarchy), the [two thres
 [competing hypotheses](hypotheses.md), the [three states of a statement](verification.md#three-states-of-a-statement), the [limitations section](verification.md#limitations-of-the-research),
 and the three rules below.
 
+[↑ Top](#how-a-case-runs)
+
 ---
 
 ## Rules that run throughout
@@ -73,6 +75,8 @@ relied on needs the full record all the same; a quick lookup does not. In
 volunteer identification, case notes take its place for now
 ([templates/case.md](../templates/case.md)), and the same gap applies there.*
 
+[↑ Top](#how-a-case-runs)
+
 ---
 
 ## The sequence
@@ -93,15 +97,21 @@ produces then, is set out under [What stops the work](#what-stops-the-work). Als
 
 # Opening
 
+[↑ Top](#how-a-case-runs)
+
 ## A · Commissioned check
 
 The opening of the commissioned track, with its diagram, is in
 [flow-commissioned.md](flow-commissioned.md#a--commissioned-check).
 
+[↑ Top](#how-a-case-runs)
+
 ## B · Identification
 
 The opening of identification, with its diagram, is in
 [flow-identification.md](flow-identification.md#b--identification).
+
+[↑ Top](#how-a-case-runs)
 
 ## Preparation
 
@@ -122,6 +132,8 @@ plan, all that is left is a general impression of having looked.
 ---
 
 # Working
+
+[↑ Top](#how-a-case-runs)
 
 ## 1 · Intake and verification of the material
 
@@ -149,6 +161,8 @@ named above, the material is verified before any person is looked for.
 
 A claim that fails this step does not proceed. Material that is genuine but
 undated is carried forward with the date stated as unestablished.
+
+[↑ Top](#how-a-case-runs)
 
 ## 2 · Discovery from the trace
 
@@ -251,10 +265,14 @@ check it is excluded unless those people are themselves the subject.
 
 No conclusions are drawn at this step.
 
+[↑ Top](#how-a-case-runs)
+
 ## 2a · The subject may be looking back
 
 *Identification only.* Set out in
 [flow-identification.md](flow-identification.md#2a--the-subject-may-be-looking-back).
+
+[↑ Top](#how-a-case-runs)
 
 ## 3 · Records and registries
 
@@ -302,6 +320,8 @@ available. It belongs with the techniques in
 [2a](flow-identification.md#2a--the-subject-may-be-looking-back) and is not used as a routine step
 here.
 
+[↑ Top](#how-a-case-runs)
+
 
 ## 4 · Decision point: does it attach to the subject
 
@@ -321,6 +341,8 @@ instead of being forced into a false attribution.
 In identification a candidate may go to the project as a lead, with its
 probability, its confidence and marked unattributed
 ([attribution.md](attribution.md#in-volunteer-identification)).
+
+[↑ Top](#how-a-case-runs)
 
 ## 5 · Dead ends
 
@@ -342,6 +364,8 @@ reappears later as an assumption whose origin nobody remembers.
 What does not happen here: lowering the attribution threshold because nothing
 else worked.
 
+[↑ Top](#how-a-case-runs)
+
 ## 6 · Competing hypotheses
 
 Runs whenever more than one explanation fits, which is most of the time.
@@ -350,6 +374,8 @@ Procedure in [hypotheses.md](hypotheses.md).
 Versions are eliminated, not confirmed. Evidence consistent with every version
 discriminates nothing. If several versions survive, they are reported as
 several.
+
+[↑ Top](#how-a-case-runs)
 
 ## 7 · Assessment
 
@@ -363,10 +389,14 @@ assertion, or an assumption](verification.md#three-states-of-a-statement).
 
 # Output
 
+[↑ Top](#how-a-case-runs)
+
 ## Commissioned report
 
 *Commissioned check only.* Set out in
 [flow-commissioned.md](flow-commissioned.md#commissioned-report).
+
+[↑ Top](#how-a-case-runs)
 
 ## Identification dossier
 
@@ -375,6 +405,8 @@ assertion, or an assumption](verification.md#three-states-of-a-statement).
 
 An absence of findings is a result in both tracks, when the extent of the search
 is stated.
+
+[↑ Top](#how-a-case-runs)
 
 ---
 
@@ -399,6 +431,8 @@ delivered as a candidate set with the work remaining named. That is a usable
 result; the step that could break the conclusion is not skipped to reach it
 sooner.
 
+[↑ Top](#how-a-case-runs)
+
 ## What stops the work
 
 > [!IMPORTANT]
@@ -417,6 +451,8 @@ flowchart LR
 
 Once the question is answered, there is no basis to keep collecting.
 
+[↑ Top](#how-a-case-runs)
+
 ## Where this breaks
 
 - a systematically wrong source distorts all the evidence the same way, and
@@ -427,6 +463,8 @@ Once the question is answered, there is no basis to keep collecting.
 - the researcher's own trace: where anonymity fails, the subject can learn of
   the check, change behaviour, and from that point the data describes the
   subject's reaction to the check
+
+[↑ Top](#how-a-case-runs)
 
 ## Not yet in this method
 
@@ -461,3 +499,5 @@ Named here because a method has to state its own gaps.
   this to be a weakness of the earlier method, so the rule in
   [admissibility.md](admissibility.md#active-methods) is new, and no work has
   been done under it yet.
+
+[↑ Top](#how-a-case-runs)

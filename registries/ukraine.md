@@ -58,6 +58,8 @@ enterprise National Information Systems.
 ultimate beneficial owner, record status, and the sole-proprietor multiplicity
 check ([method/attribution.md](../method/attribution.md)).
 
+[↑ Top](#registries-and-databases-ukraine)
+
 ---
 
 ## AMCU — Antimonopoly Committee of Ukraine
@@ -96,6 +98,8 @@ through Prozorro, or an appealed decision through the court register.
 **Still open.** Whether decisions of the complaints collegium in public
 procurement belong to this collection at all, or are published only on the
 Prozorro side. Not established.
+
+[↑ Top](#registries-and-databases-ukraine)
 
 
 ---
@@ -140,6 +144,8 @@ judge.
 
 **Not yet looked at.** How personal data appears inside a decision text, and
 what the anonymisation actually removes.
+
+[↑ Top](#registries-and-databases-ukraine)
 
 ---
 
@@ -206,6 +212,8 @@ counts.
 **It indexes individuals as well as legal entities.** Natural persons appear
 in the same result set.
 
+[↑ Top](#registries-and-databases-ukraine)
+
 ---
 
 ## State Register of Sanctions — National Security and Defence Council
@@ -248,6 +256,8 @@ surname returns phonetically similar names belonging to other people. Every hit
 is opened and checked against its identifiers.
 
 **Custodian.** Office of the National Security and Defence Council of Ukraine.
+
+[↑ Top](#registries-and-databases-ukraine)
 
 ---
 
@@ -310,6 +320,8 @@ affected by the text box behaviour described above.
 complaints collegium (the question left open under AMCU), and whether the text
 box accepts a registration code as it claims.
 
+[↑ Top](#registries-and-databases-ukraine)
+
 ---
 
 ## E-Data — payments from the treasury account
@@ -351,6 +363,8 @@ before the code is even reached.
 **Custodian.** Ministry of Finance of Ukraine; the portal is run alongside the
 E-data platform and the state institution Open Public Finances.
 
+[↑ Top](#registries-and-databases-ukraine)
+
 ## Unchecked
 
 Sources from the working list whose availability and access conditions have not
@@ -383,6 +397,8 @@ about this source has no date.
 The state register of medicines is also published by the Ministry of Health,
 separately from this site. **Not checked.**
 
+[↑ Top](#registries-and-databases-ukraine)
+
 ---
 
 ## Entry format
@@ -396,3 +412,5 @@ Each checked source is described as:
 - the custodian
 - known limitations and search pitfalls
 - date of checking
+
+[↑ Top](#registries-and-databases-ukraine)

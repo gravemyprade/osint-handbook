@@ -21,6 +21,8 @@ intentions.
 Updated as the work changes it. A rule that moves from planned to practice
 moves here on the day it is first used, not when it is written down.
 
+**Contents:** [method/verification.md](#methodverificationmd) · [method/sources.md](#methodsourcesmd) · [method/attribution.md](#methodattributionmd) · [method/hypotheses.md](#methodhypothesesmd) · [method/admissibility.md](#methodadmissibilitymd) · [method/flow.md, flow-commissioned.md, flow-identification.md](#methodflowmd-flow-commissionedmd-flow-identificationmd) · [checklists and template](#checklists-and-template)
+
 ---
 
 ### method/verification.md
