@@ -8,7 +8,7 @@ Which rules in this repository have practice behind them, and which do not.
 Stated because without this separation a method document only lists
 intentions.
 
-**Of forty-nine rules: twenty-two in practice, twenty-two accepted, five planned.**
+**Of thirty-four rules: twenty-two in practice, seven accepted, five planned.**
 
 - **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
@@ -47,9 +47,6 @@ moves here on the day it is first used, not when it is written down.
 | [Source reliability and item credibility graded separately](method/sources.md#assessing-a-source--before-the-analysis-not-after) | Planned |
 | [Material from contact or a sock-puppet account marked and kept apart](method/sources.md#in-identification) | Accepted |
 | [Testimony from a source on our side, marked as testimony](method/sources.md#in-identification) | In practice |
-| [Leak-based services in identification: none from Russia, Belarus or under sanctions; an operator of unknown jurisdiction is not paid](method/sources.md#why-an-aggregator-is-not-evidence) | Accepted |
-| [A victim of a violent crime: no follow-up questions, referred onward](method/sources.md#in-identification) | Accepted |
-| [Material showing sexual abuse of a minor is not saved](method/sources.md#preservation) | Accepted |
 
 ### method/attribution.md
 
@@ -58,7 +55,6 @@ moves here on the day it is first used, not when it is written down.
 | [No attribution without a shared identifier](method/attribution.md#the-rule) | In practice |
 | [The three-match rule, with its caveats](method/attribution.md#the-three-match-rule--and-why-it-is-incomplete) | In practice |
 | [A candidate set with its size stated](method/attribution.md#when-the-identifier-is-not-published) | In practice |
-| [An unattributed candidate goes to a project "not for publication"](method/attribution.md#in-volunteer-identification) | Accepted |
 
 ### method/hypotheses.md
 
@@ -75,12 +71,6 @@ moves here on the day it is first used, not when it is written down.
 | [The exclusion list for commissioned work](method/admissibility.md#what-stays-out-of-a-commissioned-check) | In practice |
 | [Decision log and approval before active methods](method/admissibility.md#active-methods) | Accepted |
 | [What is done when a cover is blown](method/admissibility.md#active-methods) | Accepted |
-| [Own checks: also the public role of an official or a PEP, without private life](method/admissibility.md#three-questions-before-collecting) | Accepted |
-| [PEP family and close associates in PEP screening under a client mandate](method/admissibility.md#what-stays-out-of-a-commissioned-check) | Accepted |
-| [A breach check with consent or for the client's domain and employees, not cited](method/admissibility.md#what-stays-out-of-a-commissioned-check) | Accepted |
-| [Open requests to third parties under one's own name in commissioned work](method/admissibility.md#what-stays-out-of-a-commissioned-check) | Accepted |
-| [In commissioned work, only the subject company's own official Telegram channel](method/admissibility.md#two-tracks-kept-apart) | Accepted |
-| [Solo contact under a cover story only in the occupied territories, Russia or Belarus](method/admissibility.md#active-methods) | Accepted |
 
 ### method/flow.md, flow-commissioned.md, flow-identification.md
 
@@ -94,11 +84,6 @@ moves here on the day it is first used, not when it is written down.
 | [Changing the axis at a dead end](method/flow.md#5--dead-ends) | Planned |
 | [The search log](method/flow.md#rules-that-run-throughout) | Planned |
 | [Recording the state, not just the fact](method/flow.md#rules-that-run-throughout) | In practice |
-| [Public naming: no objection within an agreed period, a fact without legal qualification](method/flow-identification.md#b--identification) | Accepted |
-| [Subject in the EU: no routine, routes or face search](method/flow-identification.md#b--identification) | Accepted |
-| [Tier 3 on a name-only candidate only with services whose behaviour is known](method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels) | Accepted |
-| [Third parties' data deleted at closure; the case notes keep what was checked](method/flow-identification.md#identification-dossier) | Accepted |
-| [A written agreement in commissioned work](method/flow-commissioned.md#a--commissioned-check) | Accepted |
 
 ### checklists and template
 
