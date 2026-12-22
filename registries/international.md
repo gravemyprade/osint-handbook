@@ -6,8 +6,9 @@ Sources whose coverage is global or continental. A national register, however
 useful, is out of scope here: it is opened when a chain of ownership leads to
 that jurisdiction.
 
-The rule from the Ukrainian file applies: an entry without a date of checking
-is not confirmed.
+> [!IMPORTANT]
+> The rule from the Ukrainian file applies: an entry without a date of checking
+> is not confirmed.
 
 **State of this file:** 6 of 18 entries checked (thirteen sources and five
 aggregators in all). A checked entry carries its date and what was seen on the
@@ -18,6 +19,11 @@ on use of the source.
 Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
 look ([method/sources.md](../method/sources.md)).
+
+**Contents:**
+- [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [OFSI Consolidated List](#ofsi-consolidated-list) · [Interpol notices](#interpol-notices) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [IMO GISIS](#imo-gisis) · [Equasis](#equasis) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [EU Transparency Register](#eu-transparency-register) · [CURIA and HUDOC](#curia-and-hudoc) · [UN Comtrade](#un-comtrade) · [WIPO Global Brand Database](#wipo-global-brand-database)
+- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [OCCRP Aleph](#occrp-aleph) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OpenOwnership](#openownership)
+- [Record format](#record-format)
 
 ---
 
@@ -67,6 +73,8 @@ formality that is completed, and its result is never a finding.
 **Custodian.** The Security Council committees; the Secretariat maintains the
 consolidated version.
 
+[↑ Top](#registries-and-databases-international)
+
 ### EU Consolidated Financial Sanctions List
 The list itself, published by the Commission as a data file, is the source;
 the EU Sanctions Map explains regimes and is not the list. The ownership
@@ -74,6 +82,8 @@ criterion in the Council's guidance has read "50% or more" since 3 July 2024
 ([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63). This is the same threshold as OFAC's, but in
 the EU it is a presumption that can be rebutted case by case. Before that it
 read "more than 50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### OFAC — SDN and Consolidated lists
 
@@ -128,12 +138,16 @@ prohibit. The Program Code Key is published alongside the search.
 **Custodian.** Office of Foreign Assets Control, US Department of the
 Treasury.
 
+[↑ Top](#registries-and-databases-international)
+
 ### OFSI Consolidated List
 UK Treasury. Issued by one state, global in coverage. The UK ownership
 threshold is worded "more than 50 percent", which is not the same test as
 OFAC's "50 percent or more", and under the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7) OFSI does not
 add different designated owners' stakes together unless, for example, they hold
 under a joint arrangement ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)). **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### Interpol notices
 
@@ -172,17 +186,23 @@ entries on the consolidated list. **Not checked.**
 **Custodian.** INTERPOL General Secretariat, on information supplied by the
 requesting member countries.
 
+[↑ Top](#registries-and-databases-international)
+
 ### World Bank listing of debarred firms
 Firms and individuals barred from Bank-financed contracts, with the ground and
 the period. Cross-debarment agreements extend some entries to the other
 multilateral development banks. A hit is a documented finding of misconduct,
 not an allegation. **Not checked.**
 
+[↑ Top](#registries-and-databases-international)
+
 ### IMO GISIS
 `gisis.imo.org` — IMO numbers, flag history, ownership and management of
 vessels. Registration required. A vessel's IMO number does not change with
 reflagging or renaming, which is what makes it an identifier.
 **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### Equasis
 `equasis.org` — vessel particulars, ownership and management, inspection
@@ -191,9 +211,13 @@ it; the disagreement is recorded, and neither source is preferred to settle
 it.
 **Not checked.**
 
+[↑ Top](#registries-and-databases-international)
+
 ### TED — Tenders Electronic Daily
 `ted.europa.eu` — EU public procurement notices and awards. Continental
 coverage of who sells to European public bodies. **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### EU Transparency Register
 Organisations seeking to influence EU policy, with declared clients and
@@ -202,20 +226,28 @@ the party's own assertion, and the fact the register records is that the
 declaration is there.
 **Not checked.**
 
+[↑ Top](#registries-and-databases-international)
+
 ### CURIA and HUDOC
 `curia.europa.eu` and `hudoc.echr.coe.int` — case law of the Court of Justice
 of the EU and of the European Court of Human Rights. Continental, full text.
 **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### UN Comtrade
 `comtrade.un.org` — official trade statistics by country, commodity and
 partner. It holds aggregated flows and no individual shipments: it shows what
 moved between countries and never shows who shipped it. **Not checked.**
 
+[↑ Top](#registries-and-databases-international)
+
 ### WIPO Global Brand Database
 `branddb.wipo.int` — trademarks across national and international offices.
 Applicant names and addresses link corporate identities that share nothing
 else visible. **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ---
 
@@ -223,6 +255,8 @@ else visible. **Not checked.**
 
 Directions to look. None of these is cited as the origin of a fact; each hit
 is followed to the register or document that holds it.
+
+[↑ Top](#registries-and-databases-international)
 
 ### OpenSanctions
 
@@ -291,6 +325,8 @@ public figures in the associations table, in the same place and style as
 **Custodian.** OpenSanctions Datenbanken GmbH, Berlin, per the site's Impressum. An aggregator: every hit is
 followed to the list that holds it.
 
+[↑ Top](#registries-and-databases-international)
+
 ### OpenCorporates
 
 **Checked: 2026-12-09** · `opencorporates.com`
@@ -333,11 +369,15 @@ no companies in the site's table. Inactive companies are shown by default.
 **Custodian.** OpenCorporates Ltd, registered in England, per the terms of
 use. An aggregator: confirmation returns to the national register.
 
+[↑ Top](#registries-and-databases-international)
+
 ### OCCRP Aleph
 `aleph.occrp.org` — documents, leaks and scraped registers in one index.
 Material of mixed provenance: what it surfaces has to be traced to its origin
 before use, and some of it cannot lawfully enter a commissioned report
 ([method/admissibility.md](../method/admissibility.md)). **Not checked.**
+
+[↑ Top](#registries-and-databases-international)
 
 ### ICIJ Offshore Leaks database
 
@@ -399,6 +439,8 @@ collecting, per task, and this file does not decide it.
 
 **Custodian.** International Consortium of Investigative Journalists.
 
+[↑ Top](#registries-and-databases-international)
+
 ### OpenOwnership
 `openownership.org` — beneficial ownership data compiled from national
 disclosure regimes. The Open Ownership Register, which searched it in one
@@ -409,6 +451,8 @@ absence says more about the jurisdiction than about the company. A declaration
 found here is confirmed in the national register that holds it. **Not
 checked.**
 
+[↑ Top](#registries-and-databases-international)
+
 ---
 
 ## Record format
@@ -416,3 +460,5 @@ checked.**
 As in the Ukrainian file: what it gives without authentication, what it does
 not, what requires payment or an account, the custodian, known traps, whether
 the source identifies the researcher, and the date of checking.
+
+[↑ Top](#registries-and-databases-international)

@@ -232,10 +232,11 @@ yet applied: the assessment is written out in words, and confidence in
 
 ## Date of checking
 
-Every reference to a source carries the date it was checked. Registries close,
-change their access conditions, and start demanding authentication where
-yesterday they did not. A reference without that date does not show which
-state of the source it describes.
+> [!IMPORTANT]
+> Every reference to a source carries the date it was checked. Registries close,
+> change their access conditions, and start demanding authentication where
+> yesterday they did not. A reference without that date does not show which
+> state of the source it describes.
 
 ## Preservation
 

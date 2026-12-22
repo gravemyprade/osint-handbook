@@ -21,6 +21,8 @@
 Оновлюється тоді, коли це робить робота. Правило переходить із плану в
 практику в день, коли його вперше застосовано, а не коли його записано.
 
+**Зміст:** [method/verification.md](#methodverificationmd) · [method/sources.md](#methodsourcesmd) · [method/attribution.md](#methodattributionmd) · [method/hypotheses.md](#methodhypothesesmd) · [method/admissibility.md](#methodadmissibilitymd) · [method/flow.md, flow-commissioned.md, flow-identification.md](#methodflowmd-flow-commissionedmd-flow-identificationmd) · [чеклисти й шаблон](#чеклисти-й-шаблон)
+
 ---
 
 ### method/verification.md

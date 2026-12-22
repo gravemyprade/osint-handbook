@@ -18,9 +18,12 @@ report keeps it: a match on a weak alias is a
 lead, a match on a strong one is closer to an identifier. Where a source makes
 no such distinction, every alias is treated as the weak kind.
 
+**Contents:** [The rule](#the-rule) · [The three-match rule — and why it is incomplete](#the-three-match-rule--and-why-it-is-incomplete) · [When the identifier is not published](#when-the-identifier-is-not-published) · [In volunteer identification](#in-volunteer-identification) · [Sole proprietors: the multiplicity check](#sole-proprietors-the-multiplicity-check) · [The 50 percent rule in sanctions screening](#the-50-percent-rule-in-sanctions-screening) · [What to record for each attribution](#what-to-record-for-each-attribution) · [The boundary](#the-boundary)
+
 ## The rule
 
-No attribution without a shared identifier.
+> [!IMPORTANT]
+> No attribution without a shared identifier.
 
 A matching name, city or year of birth is not an identifier. The three together
 are not an identifier either, however convincing the combination looks.

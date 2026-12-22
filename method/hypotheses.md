@@ -49,13 +49,11 @@ result. That is the point to test next.
 
 ## The matrix
 
-```
-                          | H1  | H2  | H3
---------------------------|-----|-----|-----
-Evidence 1                |  +  |  +  |  -
-Evidence 2                |  +  |  -  |  -
-Evidence 3 (absence of X) |  n  |  +  |  +
-```
+|                           | H1 | H2 | H3 |
+|---------------------------|:--:|:--:|:--:|
+| Evidence 1                | +  | +  | -  |
+| Evidence 2                | +  | -  | -  |
+| Evidence 3 (absence of X) | n  | +  | +  |
 
 `+` consistent · `-` inconsistent · `n` neutral
 
