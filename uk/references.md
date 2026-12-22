@@ -18,17 +18,6 @@ Intelligence. Шкала ймовірності й розділення ймов
 яких метод і існує.
 [cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2)
 
-## Доктрина й техніка відкритих джерел
-
-**ATP 2-22.9, Open-Source Intelligence** — публікація Армії США, відкрита.
-Доктринальний виклад збору з відкритих джерел: планування, оцінка джерел,
-звітність.
-
-**Michael Bazzell, *Open Source Intelligence Techniques*** — стандартний
-практичний довідник. Книга працює на рівні прийомів. Межі допустимості в
-[method/admissibility.md](method/admissibility.md) мої власні й не походять
-із цієї книги.
-
 ## Санкційні правила власності
 
 **Revised Guidance on Entities Owned by Persons Whose Property and Interests in
@@ -53,8 +42,8 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 
 **Директива (ЄС) 2015/849** про запобігання використанню фінансової системи
 для цілей відмивання грошей або фінансування тероризму — Європейський
-парламент і Рада, 20 травня 2015 року. Стаття 3(6)(a)(i): частка 25 % плюс
-одна акція або частка участі понад 25 % як ознака прямої власності;
+парламент і Рада, 20 травня 2015 року. Стаття 3(6)(a)(i): частка 25% плюс
+одна акція або частка участі понад 25% як ознака прямої власності;
 використано в [checklists/legal-entity.md](checklists/legal-entity.md).
 [eur-lex.europa.eu/eli/dir/2015/849/oj](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng)
 
@@ -86,6 +75,20 @@ Human Rights Center, UC Berkeley. Стандарт для матеріалу з 
 призначеного для правових процедур: ланцюг зберігання, збереження,
 документування. Згаданий у [method/sources.md](method/sources.md).
 [digitallibrary.un.org/record/3973652](https://digitallibrary.un.org/record/3973652)
+
+## Для подальшого читання
+
+Метод у цьому репозиторії на ці дві публікації не спирається; вони наведені для
+подальшого читання.
+
+**ATP 2-22.9, Open-Source Intelligence** — публікація Армії США, відкрита.
+Доктринальний виклад збору з відкритих джерел: планування, оцінка джерел,
+звітність.
+
+**Michael Bazzell, *Open Source Intelligence Techniques*** — стандартний
+практичний довідник. Книга працює на рівні прийомів. Межі допустимості в
+[method/admissibility.md](method/admissibility.md) мої власні й не походять
+із цієї книги.
 
 ## Про загальні збірки
 

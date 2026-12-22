@@ -72,7 +72,7 @@ under data-protection law, and most clients prohibit it outright. A finding
 sourced there cannot be cited in a commissioned report, so collecting it serves
 no purpose in this work. That includes checking only whether an address appears
 in a breach: in commissioned work it is not done for third parties. With the
-person's consent, or for the client's own domain and the client's employees
+person's consent, or for addresses on the client's own domain
 (an exposure assessment), only whether an address appears in a breach is
 checked, and the contents are not collected. The consent allows the check, not
 citing it in a commissioned report. In volunteer identification
@@ -81,7 +81,7 @@ found elsewhere, at low confidence at most. Nothing is broken into and leak
 datasets themselves are not bought. In volunteer identification, paid and free
 services and bots built on them may be used, and their output counts as breach
 contents. Services that operate from Russia or Belarus, pass queries to them or
-are under sanctions are not used, paid or free; a service whose operator's
+are under Ukrainian (NSDC), EU, UK or US sanctions are not used, paid or free; a service whose operator's
 jurisdiction is not established is not paid.
 
 > [!CAUTION]
@@ -116,7 +116,7 @@ attempted. It is still excluded here, for a different reason: the step touches
 the subject's account infrastructure rather than published material, some
 platforms notify the holder, and if the subject learns about a check, the check
 has in effect contacted them. In identification work I use it, bounded as set out in
-[flow.md](flow.md). In a commissioned check I do not.
+[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels). In a commissioned check I do not.
 
 *Registration is not misrepresentation.* Creating an ordinary account with
 truthful particulars, where the platform asks for one to show material it
@@ -142,7 +142,8 @@ finding: the article may be mentioned, marked as withdrawn.
 otherwise, is a different discipline with different rules. Open-source work is
 observation of what is already published. Following an account, joining a
 group or reacting are not interaction in this sense and are permitted. Their
-cost is that they are visible (flow.md). Joining a closed group under
+cost is that they are visible (flow-identification.md, "2a · The subject may
+be looking back"). Joining a closed group under
 true particulars, where an administrator accepts the request, is the holder's
 decision and does not get around a privacy setting. In commissioned work,
 joining under a false identity, or answering a group's admission questions
@@ -150,7 +151,9 @@ falsely, is misrepresentation to obtain access, above. In volunteer
 identification, joining under another identity is observation under a
 sock-puppet account, within the bounds in
 flow-identification.md, "Step 2, identification only: Tier 3 and three levels".
-In commissioned work, an open request to a third party (a former employer, a
+
+**Requests to third parties.** In commissioned work, an open request to a
+third party (a former employer, a
 registrar) under one's own name is permitted within the mandate, and in a
 hiring check with the candidate's consent; a request under a false pretext is
 misrepresentation.
@@ -192,7 +195,8 @@ what these techniques produce cannot be cited in it: a private client's mandate
 gives no basis for them, they affect the rights of the person being checked,
 and they undermine the report's legitimacy. Public Telegram chats are not used
 in commissioned work either, except the subject company's own official public
-channel, which is its publication in the same way as its website; neither is
+channel (the one its website or register entry links to), which is its publication
+in the same way as its website; neither is
 tracking a specific person's
 transport. In a sanctions check, a vessel's movement history from its AIS
 transmissions may be used: the subject there is the vessel and its owners, not
@@ -257,7 +261,7 @@ none). Under a cover story there are no threats, no blackmail and
 no provoking the subject into acting. The cover is not kept up with information
 or material that benefits the aggressor, with money or with forged documents; if
 it cannot be kept up otherwise, the contact is closed. Data of third parties who
-responded to a lure are not kept. Tier 3 and everything after it are done with
+responded to a lure is not kept. Tier 3 and everything after it are done with
 maximum caution: one's own trace and data are protected with separate accounts
 and devices. Before an active method is used, its risk is weighed against the
 result it can give.

@@ -37,11 +37,15 @@ what belongs in one does not become acceptable in the other.
 
 A task with no stated basis is not taken on.
 
+My own check of the public role of an official or a PEP, from official
+sources (declarations, registers), also follows this checklist; their private
+life is not covered, and the steps that concern the client are skipped.
+
 ## 1. Starting data
 
 - [ ] What is given: name, date of birth, identifier, contact
 - [ ] Who supplied it and how reliable that source is
-- [ ] Whether a unique identifier is among it
+- [ ] Whether a unique identifier is in it
 
 Without an identifier the check stays at the research level and yields no
 attribution. This is recorded at the start of the check, so that it does not

@@ -109,11 +109,11 @@ likely (80–95%)." and then "Confidence: low, because …".
 Every line in a report belongs to one of three states, and the state is stated
 explicitly.
 
-**Established fact** — confirmed by a named primary source.
-**A party's assertion** — someone claims this. Who, where and when is recorded;
-the truth of it is not assessed here.
-**Assumption** — my own reasoning. Marked as an assumption even when it looks
-obvious.
+- **Established fact** — confirmed by a named primary source.
+- **A party's assertion** — someone claims this. Who, where and when is
+  recorded; the truth of it is not assessed here.
+- **Assumption** — my own reasoning. Marked as an assumption even when it looks
+  obvious.
 
 Blurring these three is the most common failure in analytic writing. A text
 where the line between what is established and what someone said is invisible

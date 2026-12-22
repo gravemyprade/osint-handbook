@@ -146,7 +146,7 @@ commissioned check, only where a claim rests on a photograph, a video or a
 publication.*
 
 What was given, who gave it, how reliable that source is, and whether a unique
-identifier is among it. If there is no identifier, that is recorded at this
+identifier is in it. If there is no identifier, that is recorded at this
 step; otherwise it only comes out at the end. A search by name is discovery,
 and its output is a candidate set.
 
@@ -205,7 +205,7 @@ work runs from it towards data that is not disposable.
 - whether an address is real and in use; in volunteer identification, the
   fact of a breach, and its contents only to cross-check a lead found
   elsewhere; in a commissioned check only the fact, with the person's consent
-  or for the client's own domain and employees (admissibility.md)
+  or for addresses on the client's own domain (admissibility.md)
 - public Telegram chats and channels *(identification only; in a commissioned
   check only the subject company's own official channel,
   admissibility.md, "Two tracks, kept apart")*, searched by
@@ -224,7 +224,8 @@ work runs from it towards data that is not disposable.
   aircraft, AIS for vessels) and number plates in a frame; a plate on its own
   does not name the owner
   ([registries/ukraine-index.md](../registries/ukraine-index.md))
-- **face search** *(identification only).* Face search services show where a
+- **face search** *(identification only; not where the subject is in the EU).*
+  Face search services show where a
   similar face appears. Used only on the subject of the track, never on people
   in their circle, other people in the material or minors, and only to find
   where else the person
@@ -248,7 +249,8 @@ work runs from it towards data that is not disposable.
   addressed to a person and opens a conversation, so there it is already
   contact under a cover story; a follow or a reaction on a social network is
   not. No romantic or sexual pretext; any sign of a minor means stop. Routes
-  and places from trackers are a sign of routine and location; a home address
+  and places from trackers are a sign of routine and location (not used where
+  the subject is in the EU); a home address
   and routes are not described in the dossier unless they are a channel of the
   activity. Kept apart, marked "from a public app profile", with the date and
   a screenshot
@@ -259,6 +261,7 @@ work runs from it towards data that is not disposable.
 - writing style, dialect markers and keyboard-layout artefacts as correlation
   signals, never as proof
 - posting times across a long period, as an indication of time zone and routine
+  (not used as a sign of routine where the subject is in the EU)
 - metadata of published files, where the platform leaves it intact
 
 **Tier 3 and beyond** *(identification only)*: queries to services, observation
@@ -485,7 +488,7 @@ Named here because a method has to state its own gaps.
 
 - **Capture discipline.** Hash, URL, timestamp, tool and operator recorded at
   the moment of capture, with a reference copy and a log of every transfer. The
-  [Berkeley Protocol](https://digitallibrary.un.org/record/3973652) [standard](../references.md#documentation-and-preservation); cited in [sources.md](sources.md) but not practised.
+  [standard](../references.md#documentation-and-preservation) is the [Berkeley Protocol](https://digitallibrary.un.org/record/3973652); cited in [sources.md](sources.md), not practised.
 - **Two-axis source grading.** Source reliability and information credibility
   graded separately, as in the Admiralty scale. Confidence here is single-axis;
   the target is set in

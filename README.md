@@ -36,7 +36,7 @@ court and the client's compliance, and what they produce cannot be cited in it.
 > [!NOTE]
 > No real subjects. No names, photographs, profile links or identifying details of
 > any person or company I have researched.
-> Control queries in the registry entries use listed, state or widely known
+> Control queries in the registry entries use sanctioned, state or widely known
 > companies, public figures, or generic names and words; none of them is a
 > subject of my work. Material from open sources is not automatically
 > publishable. Compiling public fragments into a dossier about a living person
@@ -60,7 +60,7 @@ someone else's record to a person does more harm than finding nothing.
 
 **The absence of a finding is a finding, if the scope of the search is stated.**
 Every report states its own limits: which registries were closed, which data was
-paid, which sources were not worked.
+behind a paywall, which sources were not worked.
 
 **The boundary moves with the basis.** The basis of the task decides what may be
 collected. In commissioned work that is the lawful basis. In volunteer

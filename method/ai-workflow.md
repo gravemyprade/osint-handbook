@@ -51,11 +51,19 @@ addresses, phone numbers and account identifiers of a case's subjects do not go
 to an external service. A local model is not an external service; a service
 under a data processing agreement may be used with the client's consent,
 recorded in the report. Otherwise the task is reformulated impersonally: only its
-structure is described, and the data stays out.
+structure is described, and the data stays out. In volunteer identification
+there is no client. A local model comes first: the data does not leave the
+machine, so a name together with an allegation may go into it. Where a local
+model will not do, a cloud model may be used: a person's data goes into it only
+where the task cannot be done without it, only into a service set not to train
+on the user's data, and the case notes record that the data went to the cloud;
+a name together with an allegation does not go into it. A cloud model from
+Russia or Belarus or under Ukrainian (NSDC), EU, UK or US sanctions (for
+example, GigaChat or YandexGPT) is not used.
 
 **Names are the hard case.** A transliteration variant of a subject's name
 cannot be generated without the name; neither can a draft report about a named
-entity. So the boundary is drawn
+entity. So in commissioned work the boundary is drawn
 differently for names than for identifiers:
 
 - transliteration is done by rule rather than by model wherever the rule is
@@ -71,7 +79,7 @@ differently for names than for identifiers:
 
 The reason for the asymmetry: a name on its own is weak data and frequently
 public. A name attached to a tax number, a role, an address or a suspicion is a
-dossier, and sending that outside without the client's consent and a data
+dossier, and in commissioned work sending that outside without the client's consent and a data
 processing agreement is an unauthorised disclosure regardless of what the
 service does with it.
 

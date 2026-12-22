@@ -69,22 +69,35 @@ elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
 Nothing is broken into and leak datasets themselves are not bought; paid and
 free services and bots built on them may be used. Services that operate from
-Russia or Belarus, pass queries to them or are under sanctions are not used,
+Russia or Belarus, pass queries to them or are under Ukrainian (NSDC), EU, UK or
+US sanctions are not used,
 paid or free; a service whose operator's jurisdiction is not established is
 not paid.
 
 **Third-party services and bots.** Before any third-party lookup service, the
 same things are weighed. Where the operator is unknown, the query is assumed
 to be stored and possibly passed to third parties, so the service is used with
-maximum caution. Services that operate from the aggressor state or pass
-queries to it are not used, paid or free: no accounts, no payments and no
-commercial aggregators from that state. The exception is that state's official
-registers, read without an account or payment, with an entry in the decision
-log. A service that notifies the subject
-of the check is a noticeable Tier 3 query
+maximum caution. Registers, lookup services and bots from Russia, Belarus or
+under Ukrainian (NSDC), EU, UK or US sanctions fall into three tiers:
+
+- **State registers of Russia and Belarus** may be read as a primary source,
+  without an account or payment.
+- **Commercial aggregators** from Russia or Belarus or under these sanctions: no
+  payments and no accounts. Their open free pages serve only as a lead; the
+  report cites the state register.
+- **Services built on leaked data:** none from Russia or Belarus, passing
+  queries there or under these sanctions, paid or free, as set out above.
+
+Any other lookup service or bot that operates from Russia or Belarus, passes
+queries to them or is under these sanctions: no payments and no accounts. Its sites
+may be read and searched without signing in, for example a reverse image
+search in Yandex. What the subject's own side publishes is read as the table
+below sets out. A service that notifies the subject of the check is a
+noticeable Tier 3 query
 ([flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels)), not a passive method. Such
-services and bots are never tied to the researcher: only a separate working
-environment, separate accounts and devices.
+services and bots are not tied to the researcher: only a separate working
+environment, separate accounts and devices; a payment can still create such a
+link, and this limit is weighed before a service is paid.
 
 ## Source categories by track
 
@@ -96,7 +109,7 @@ environment, separate accounts and devices.
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn, except a withdrawn journalistic article, mentioned with its archive date and marked withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
-| **Breach data and services built on it** | Not used, including whether a third party's address appears in a breach; with the person's consent, or for the client's own domain and the client's employees, only whether an address appears, not cited in the report | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
+| **Breach data and services built on it** | Not used, including whether a third party's address appears in a breach; with the person's consent, or for addresses on the client's own domain, only whether an address appears, not cited in the report | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
 | **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [below](#in-identification) |
@@ -176,11 +189,11 @@ a fake recruiter and similar cases. A victim of a violent crime (violence,
 torture, sexual violence) is a different case: only what they tell of their
 own accord is recorded, there are no follow-up questions about the details,
 and they are directed to the authorities or a specialised organisation; where
-the case has gone to the authorities, the result is not returned to them. Only what the task needs
+the case has gone to the authorities, the result is not returned to the victim. Only what the task needs
 is collected about the victim. A minor is spoken to only with a parent or
 guardian present. Older people are especially vulnerable to manipulation and
 blackmail, so a conversation with them needs particular care. The source is not
-disclosed without need: in the report it is anonymised, and its data are kept
+disclosed without need: in the report it is anonymised, and its data is kept
 apart and encrypted and deleted once the case is closed; if the case has gone to
 the authorities, one's own copy is deleted after the handover. There is no open
 conversation with the subject: open contact with the aggressor is impossible and

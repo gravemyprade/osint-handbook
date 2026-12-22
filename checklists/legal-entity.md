@@ -43,7 +43,7 @@ does not count as confirmation.
 ## 2. Verification against the primary registry
 
 - [ ] Name and number match what was claimed
-- [ ] Status is active
+- [ ] Status is registered
 - [ ] Address matches
 - [ ] Director matches
 - [ ] Date of the last registration action
@@ -62,13 +62,13 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 - [ ] Reconcile the declared UBO against the one computed from the stakes
 - [ ] Control without ownership: veto rights, management, de facto influence
 
-In the EU, a shareholding of 25 % plus one share or an ownership interest of
-more than 25 % is an indication of direct ownership ([Directive (EU) 2015/849, Article
+In the EU, a shareholding of 25% plus one share or an ownership interest of
+more than 25% is an indication of direct ownership ([Directive (EU) 2015/849, Article
 3(6)(a)(i)](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng)). In Ukraine, the UBO is defined through decisive influence.
-Direct ownership of at least 25 % of the share capital or voting rights is an
+Direct ownership of at least 25% of the share capital or voting rights is an
 indicator of direct decisive influence, and the same share held through
 related persons, trusts or similar arrangements is an indicator of indirect
-influence. A nominee, agent or mere intermediary holding 25 % or more is not
+influence. A nominee, agent or mere intermediary holding 25% or more is not
 the UBO ([Law of Ukraine No. 361-IX, Article 1(1)(30)](https://zakon.rada.gov.ua/laws/show/361-20)). Either figure defines
 who must be disclosed and is not the point at which the check stops.
 

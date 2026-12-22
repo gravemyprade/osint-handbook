@@ -65,8 +65,9 @@ starts.
   or their life
 - what specifically is to be established: who, which unit, where, when
 - what is not collected: private life, anything concerning minors (a minor who
-  came forward as a witness is spoken to only with a parent or guardian
-  present, as [sources.md](sources.md) sets out); relatives,
+  came forward as a witness gives testimony about the subject only with a
+  parent or guardian present, as [sources.md](sources.md) sets out; nothing
+  about the minor goes into the dossier); relatives,
   friends and colleagues are only a route to the subject and are not described
   in the output or published, unless one of them is the channel of the
   activity itself, as below
