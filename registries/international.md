@@ -1,6 +1,6 @@
 # Registries and databases: international
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/registries/international.md)
+[README](../README.md) · [Українська](../uk/registries/international.md)
 
 Sources whose coverage is global or continental. A national register, however
 useful, is out of scope here: it is opened when a chain of ownership leads to
@@ -20,10 +20,14 @@ Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
 look ([method/sources.md](../method/sources.md)).
 
-**Contents:**
+<details>
+<summary><b>Contents</b></summary>
+
 - [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [OFSI Consolidated List](#ofsi-consolidated-list) · [Interpol notices](#interpol-notices) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [IMO GISIS](#imo-gisis) · [Equasis](#equasis) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [EU Transparency Register](#eu-transparency-register) · [CURIA and HUDOC](#curia-and-hudoc) · [UN Comtrade](#un-comtrade) · [WIPO Global Brand Database](#wipo-global-brand-database)
 - [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [OCCRP Aleph](#occrp-aleph) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OpenOwnership](#openownership)
 - [Record format](#record-format)
+
+</details>
 
 ---
 
@@ -128,7 +132,7 @@ record itself.
 **It grades its own aliases.** Each a.k.a. carries a category: `strong` or
 weak. This is the second source in this file to separate aliases sufficient
 for identification from those that are not; the UN list does the same under
-different words ([method/attribution.md](../method/attribution.md)).
+different words (method/attribution.md).
 
 **Program codes name the instrument, not the country.** `UKRAINE-EO13660`,
 `BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`. One person often sits under
@@ -413,7 +417,7 @@ it does not by itself mean wrongdoing.
 across the British Virgin Islands, Panama and Saint Kitts, linked variously
 to Taiwan, Hong Kong and Argentina. Almost none of them will be the person a
 searcher had in mind. The database is a working example of why a name is not
-an identifier ([method/attribution.md](../method/attribution.md)).
+an identifier (method/attribution.md).
 
 **What an entity card carries, and the trap inside it.** Jurisdiction of
 registration, linked countries, the agent that incorporated it, the date of
@@ -434,7 +438,7 @@ to a live corporate aggregator for the current position.
 
 **An open question, with a default.** The material originates in leaks.
 This repository's exclusion list closes breach and leak aggregators for
-commissioned work ([method/admissibility.md](../method/admissibility.md)),
+commissioned work (method/admissibility.md),
 while published journalistic investigations are routinely cited in that same
 work. By default the database is treated as a journalistic publication: a lead
 confirmed in a register of record, with ICIJ cited rather than the leaked

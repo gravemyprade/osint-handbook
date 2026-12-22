@@ -1,6 +1,6 @@
 # Legal entity check
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/legal-entity.md)
+[README](../README.md) · [Українська](../uk/checklists/legal-entity.md)
 
 A procedure. The reasoning behind it is in
 [method/flow-commissioned.md](../method/flow-commissioned.md),
@@ -17,7 +17,12 @@ one before. In particular, sanctions screening is complete only after ownership
 has been unwound. Screening the name alone checks only the company and leaves
 out the people behind it.
 
-**Contents:** [1. Base data](#1-base-data) · [2. Verification against the primary registry](#2-verification-against-the-primary-registry) · [3. Ownership structure and ultimate beneficial owner](#3-ownership-structure-and-ultimate-beneficial-owner) · [4. Sanctions screening](#4-sanctions-screening) · [5. Litigation history](#5-litigation-history) · [6. Public spending and procurement](#6-public-spending-and-procurement) · [7. Risk assessment](#7-risk-assessment) · [8. Writing it up](#8-writing-it-up)
+<details>
+<summary><b>Contents</b></summary>
+
+[1. Base data](#1-base-data) · [2. Verification against the primary registry](#2-verification-against-the-primary-registry) · [3. Ownership structure and ultimate beneficial owner](#3-ownership-structure-and-ultimate-beneficial-owner) · [4. Sanctions screening](#4-sanctions-screening) · [5. Litigation history](#5-litigation-history) · [6. Public spending and procurement](#6-public-spending-and-procurement) · [7. Risk assessment](#7-risk-assessment) · [8. Writing it up](#8-writing-it-up)
+
+</details>
 
 ---
 

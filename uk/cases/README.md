@@ -1,6 +1,6 @@
 # Кейси
 
-[README](../README.md) · [Маршрути](../README.md#два-маршрути-через-метод) · [English](../../cases/README.md)
+[README](../README.md) · [English](../../cases/README.md)
 
 Розбори за [шаблоном](../templates/case.md).
 

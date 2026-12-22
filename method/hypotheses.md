@@ -1,6 +1,6 @@
 # Competing hypotheses
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/hypotheses.md)
+[README](../README.md) · [Українська](../uk/method/hypotheses.md)
 
 Analysis of Competing Hypotheses (ACH, [Richards Heuer](../references.md#analytic-standards)) is a way of reasoning
 that stops you fitting the data to whichever version you liked first.
@@ -70,6 +70,7 @@ is no way to tell whether alternatives were considered at all.
 
 ## Limits
 
-ACH does not save you from a hypothesis that never occurred to you, or from a
-systematically wrong source that distorts all the evidence the same way. It is
-a discipline for reasoning and does not replace data.
+> [!NOTE]
+> ACH does not save you from a hypothesis that never occurred to you, or from a
+> systematically wrong source that distorts all the evidence the same way. It is
+> a discipline for reasoning and does not replace data.

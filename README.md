@@ -1,6 +1,6 @@
 # OSINT Handbook
 
-**English** · [Українська](uk/README.md) · [Routes](#two-routes-through-the-method)
+**English** · [Українська](uk/README.md)
 
 A working method for open-source research and due diligence: how sources are
 verified, what each registry does and does not give, where attribution stops.
@@ -33,13 +33,14 @@ court and the client's compliance, and what they produce cannot be cited in it.
 
 ## What is not here
 
-No real subjects. No names, photographs, profile links or identifying details of
-any person or company I have researched.
-Control queries in the registry entries use listed, state or widely known
-companies, public figures, or generic names and words; none of them is a
-subject of my work. Material from open sources is not automatically
-publishable. Compiling public fragments into a dossier about a living person
-and putting it on the internet is doxxing, even if every source was public.
+> [!NOTE]
+> No real subjects. No names, photographs, profile links or identifying details of
+> any person or company I have researched.
+> Control queries in the registry entries use listed, state or widely known
+> companies, public figures, or generic names and words; none of them is a
+> subject of my work. Material from open sources is not automatically
+> publishable. Compiling public fragments into a dossier about a living person
+> and putting it on the internet is doxxing, even if every source was public.
 
 Case write-ups here are training cases of five types, each marked with its
 type. Write-ups of real work (structures and work against an operation) are

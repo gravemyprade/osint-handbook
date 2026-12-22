@@ -1,6 +1,6 @@
 # Sources
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/sources.md)
+[README](../README.md) · [Українська](../uk/method/sources.md)
 
 What makes a source worth citing, how far it carries a conclusion, and how it
 is recorded. Which sources may be used at all is a separate question, settled
@@ -12,7 +12,12 @@ identification.
 Sections apply to both tracks unless marked *commissioned check only* or
 *identification only*, as in [flow.md](flow.md).
 
-**Contents:** [Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](#in-a-commissioned-check) · [In identification](#in-identification) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
+<details>
+<summary><b>Contents</b></summary>
+
+[Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](#in-a-commissioned-check) · [In identification](#in-identification) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
+
+</details>
 
 ## Hierarchy
 
@@ -43,10 +48,11 @@ primary one.
 
 ## Why an aggregator is not evidence
 
-An aggregator merges records by an algorithm, and the algorithm usually merges
-on the name. For a Ukrainian dataset this produces systematic false links:
-identical full names are common, and the aggregator does not warn about it:
-it shows one card.
+> [!WARNING]
+> An aggregator merges records by an algorithm, and the algorithm usually merges
+> on the name. For a Ukrainian dataset this produces systematic false links:
+> identical full names are common, and the aggregator does not warn about it:
+> it shows one card.
 
 An aggregator does not always say when it last pulled the data, and where it
 does, the date is its own, not the register's: OpenSanctions records when its
@@ -236,7 +242,7 @@ grades a statement, and the reliability of a source is a different quantity.
 specific item are to be graded separately, as in the Admiralty scale: a
 reliable source can pass on a false item, and an unknown one a true item. Not
 yet applied: the assessment is written out in words, and confidence in
-[verification.md](verification.md) stays single-axis. Listed under
+verification.md stays single-axis. Listed under
 [Not yet in this method](flow.md#not-yet-in-this-method).
 
 ## Date of checking

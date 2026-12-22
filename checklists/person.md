@@ -1,6 +1,6 @@
 # Person check
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/checklists/person.md)
+[README](../README.md) · [Українська](../uk/checklists/person.md)
 
 A stricter procedure than the legal entity check, with constraints that do not
 apply there. The reasoning behind it is in
@@ -15,7 +15,12 @@ Checklist steps and the method: before starting is the
 [step 2](../method/flow.md#2--discovery-from-the-trace); writing it up is the
 [commissioned report](../method/flow-commissioned.md#commissioned-report).
 
-**Contents:** [Before starting: lawful basis and scope](#before-starting-lawful-basis-and-scope) · [1. Starting data](#1-starting-data) · [2. How common the name is](#2-how-common-the-name-is) · [3. Registry roles](#3-registry-roles) · [4. Sanctions screening](#4-sanctions-screening) · [5. Litigation presence](#5-litigation-presence) · [6. Public digital footprint](#6-public-digital-footprint) · [Boundaries](#boundaries) · [Writing it up](#writing-it-up)
+<details>
+<summary><b>Contents</b></summary>
+
+[Before starting: lawful basis and scope](#before-starting-lawful-basis-and-scope) · [1. Starting data](#1-starting-data) · [2. How common the name is](#2-how-common-the-name-is) · [3. Registry roles](#3-registry-roles) · [4. Sanctions screening](#4-sanctions-screening) · [5. Litigation presence](#5-litigation-presence) · [6. Public digital footprint](#6-public-digital-footprint) · [Boundaries](#boundaries) · [Writing it up](#writing-it-up)
+
+</details>
 
 ---
 
@@ -115,18 +120,19 @@ get transferred, and get invented independently.
 
 ## Boundaries
 
-Not collected and not recorded, regardless of technical availability:
-
-- health data, genetic and biometric data, racial or ethnic origin,
-  political, religious or philosophical beliefs, membership in political
-  parties and trade unions, sex life and sexual orientation, criminal
-  convictions, except in the narrow cases where this falls directly within the
-  lawful basis of the check
-- information about relatives, unless they are the subject of the task; in
-  PEP screening under a client mandate, family members and close associates of the PEP are checked
-  to the extent of their link to the PEP and their register entries
-- home address and current location
-- anything concerning minors
+> [!CAUTION]
+> Not collected and not recorded, regardless of technical availability:
+>
+> - health data, genetic and biometric data, racial or ethnic origin,
+>   political, religious or philosophical beliefs, membership in political
+>   parties and trade unions, sex life and sexual orientation, criminal
+>   convictions, except in the narrow cases where this falls directly within the
+>   lawful basis of the check
+> - information about relatives, unless they are the subject of the task; in
+>   PEP screening under a client mandate, family members and close associates of the PEP are checked
+>   to the extent of their link to the PEP and their register entries
+> - home address and current location
+> - anything concerning minors
 
 The result is not published. It is passed to the client within the basis, and
 shown to anyone else only with the client's consent.
