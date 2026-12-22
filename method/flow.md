@@ -202,7 +202,9 @@ work runs from it towards data that is not disposable.
   fact of a breach, and its contents only to cross-check a lead found
   elsewhere; in a commissioned check only the fact, with the person's consent
   or for the client's own domain ([admissibility.md](admissibility.md))
-- public Telegram chats and channels *(identification only)*, searched by
+- public Telegram chats and channels *(identification only; in a commissioned
+  check only the subject company's own official channel,
+  [admissibility.md](admissibility.md#two-tracks-kept-apart))*, searched by
   handle, number or phrase; username history from third-party services is
   secondary, and from a service that runs on leaked data it is leak content,
   with its bounds; a third-party service is weighed as [sources.md](sources.md)

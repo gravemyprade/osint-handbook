@@ -61,7 +61,8 @@ nothing in it traces to a holder who could confirm it. Where its output is used
 at all, it is used as breach contents are: only to cross-check a lead found
 elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
-Nothing is broken into, and leak datasets themselves are not bought.
+Nothing is broken into, leak datasets themselves are not bought, and services
+built on them are not paid for.
 
 **Third-party services and bots.** Before any third-party lookup service, the
 same things are weighed. Where the operator is unknown, the query is assumed

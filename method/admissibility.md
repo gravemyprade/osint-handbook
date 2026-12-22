@@ -71,8 +71,9 @@ person's consent, or for the client's own domain and staff (an exposure
 assessment), only whether an address appears in a breach is checked, and the
 contents are not collected. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, at low confidence at most. Nothing is broken into, and leak
-datasets themselves are not bought.
+found elsewhere, at low confidence at most. Nothing is broken into, leak
+datasets themselves are not bought, and services built on them are not paid
+for.
 
 **Misrepresentation to obtain access.** In commissioned work, registering under
 false particulars to reach a restricted dataset, or circumventing a platform's
@@ -180,7 +181,9 @@ has to stand up before a regulator, a court and the client's compliance, and
 what these techniques produce cannot be cited in it: a private client's mandate
 gives no basis for them, they affect the rights of the person being checked,
 and they undermine the report's legitimacy. Public Telegram chats are not used
-in commissioned work either, and neither is tracking a specific person's
+in commissioned work either, except the subject company's own official public
+channel, which is its publication in the same way as its website; neither is
+tracking a specific person's
 transport. In a sanctions check, a vessel's movement history from its AIS
 transmissions may be used: the subject there is the vessel and its owners, not
 a person's movements. Classifieds and marketplaces
