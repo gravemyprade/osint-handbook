@@ -71,9 +71,9 @@ person's consent, or for the client's own domain and staff (an exposure
 assessment), only whether an address appears in a breach is checked, and the
 contents are not collected. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
-found elsewhere, at low confidence at most. Nothing is broken into, leak
-datasets themselves are not bought, and services built on them are not paid
-for.
+found elsewhere, at low confidence at most. Nothing is broken into and leak
+datasets themselves are not bought; paid and free services and bots built on
+them may be used, and their output counts as breach contents.
 
 **Misrepresentation to obtain access.** In commissioned work, registering under
 false particulars to reach a restricted dataset, or circumventing a platform's
