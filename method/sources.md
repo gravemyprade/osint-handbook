@@ -62,7 +62,8 @@ at all, it is used as breach contents are: only to cross-check a lead found
 elsewhere, at low confidence at most
 ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)).
 Nothing is broken into and leak datasets themselves are not bought; paid and
-free services and bots built on them may be used.
+free services and bots built on them may be used. Services from Russia or
+Belarus, or under sanctions, are not paid.
 
 **Third-party services and bots.** Before any third-party lookup service, the
 same things are weighed. Where the operator is unknown, the query is assumed

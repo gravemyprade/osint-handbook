@@ -73,7 +73,8 @@ contents are not collected. In volunteer identification
 the fact of a breach may be used, and its contents only to cross-check a lead
 found elsewhere, at low confidence at most. Nothing is broken into and leak
 datasets themselves are not bought; paid and free services and bots built on
-them may be used, and their output counts as breach contents.
+them may be used, and their output counts as breach contents. Services from
+Russia or Belarus, or under sanctions, are not paid.
 
 **Misrepresentation to obtain access.** In commissioned work, registering under
 false particulars to reach a restricted dataset, or circumventing a platform's
