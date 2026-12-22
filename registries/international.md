@@ -432,12 +432,14 @@ of the state it describes ([method/flow.md](../method/flow.md), the rules
 that run throughout). The database accounts for this as well: each card offers a link out
 to a live corporate aggregator for the current position.
 
-**An open question, not settled here.** The material originates in leaks.
+**An open question, with a default.** The material originates in leaks.
 This repository's exclusion list closes breach and leak aggregators for
 commissioned work ([method/admissibility.md](../method/admissibility.md)),
 while published journalistic investigations are routinely cited in that same
-work. Which side of the line this database falls on is decided before
-collecting, per task, and this file does not decide it.
+work. By default the database is treated as a journalistic publication: a lead
+confirmed in a register of record, with ICIJ cited rather than the leaked
+documents. A client's prohibition on leak-derived material overrides that
+default, so the question is still settled before collecting, per task.
 
 **Custodian.** International Consortium of Investigative Journalists.
 

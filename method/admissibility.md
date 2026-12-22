@@ -122,7 +122,10 @@ content that was never public and reached an archive through someone else's
 breach of access. Whether the copy is reachable does not decide it. The test is
 whether the original was public when it was taken, and whether the holder has
 since acted to withdraw it. Where that is unclear, the item is reported with its archive date
-and the uncertainty stated.
+and the uncertainty stated. Two cases differ here. Where the subject removed a
+post of their own, the boundary above stands. Where a publisher withdrew a
+journalistic article, the withdrawal itself, with the archive date, is a
+finding: the article may be mentioned, marked as withdrawn.
 
 **Interaction with the subject.** Contacting a subject, under a pretext or
 otherwise, is a different discipline with different rules. Open-source work is
@@ -136,6 +139,10 @@ falsely, is misrepresentation to obtain access, above. In volunteer
 identification, joining under another identity is observation under a
 sock-puppet account, within the bounds in
 [flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+In commissioned work, an open request to a third party (a former employer, a
+registrar) under one's own name is permitted within the mandate, and in a
+hiring check with the candidate's consent; a request under a false pretext is
+misrepresentation.
 
 ## This standard is stricter than the practice around it
 
