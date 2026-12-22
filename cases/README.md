@@ -1,6 +1,6 @@
 # Cases
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/cases/README.md)
+[README](../README.md) · [Українська](../uk/cases/README.md)
 
 Write-ups following [templates/case.md](../templates/case.md).
 

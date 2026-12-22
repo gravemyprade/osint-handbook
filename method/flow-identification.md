@@ -1,15 +1,20 @@
 # Identification
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow-identification.md)
+[README](../README.md) · [Українська](../uk/method/flow-identification.md)
 
 Track B of [How a case runs](flow.md): the opening of identification, step 2a,
 Tier 3 and the three levels of step 2, and the dossier. The rules that run
 throughout, preparation and steps 1–7 are shared with the commissioned check
-and stay in [flow.md](flow.md). The route in reading order is in the
+and stay in flow.md. The route in reading order is in the
 [README](../README.md#two-routes-through-the-method); the working list is the
 [identification checklist](../checklists/identification.md).
 
-**Contents:** [B · Identification](#b--identification) · [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back) · [Step 2, identification only: Tier 3 and three levels](#step-2-identification-only-tier-3-and-three-levels) · [Identification dossier](#identification-dossier)
+<details>
+<summary><b>Contents</b></summary>
+
+[B · Identification](#b--identification) · [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back) · [Step 2, identification only: Tier 3 and three levels](#step-2-identification-only-tier-3-and-three-levels) · [Identification dossier](#identification-dossier)
+
+</details>
 
 ## B · Identification
 
@@ -36,6 +41,14 @@ flowchart TD
     K2 -- no --> M2[7 · Probability and<br/>confidence]
     L2 --> M2
     M2 --> O2([Dossier for the project])
+    classDef start fill:#e0e7ff,stroke:#4338ca,color:#111
+    classDef decide fill:#fef3c7,stroke:#b45309,color:#111
+    classDef stop fill:#fee2e2,stroke:#b91c1c,color:#111
+    classDef out fill:#dcfce7,stroke:#15803d,color:#111
+    class A2 start
+    class B2,H2,F2,R2,K2 decide
+    class X2 stop
+    class O2 out
 ```
 
 There is no client and no mandate. What makes the work legitimate is its
@@ -62,9 +75,10 @@ starts.
   the start (the project's coordinator or lead, or, working solo, an entry in
   the [decision log](admissibility.md#active-methods)) and the limits set for them
 
-**Refused:** a request that is personal dislike wearing a public purpose. A
-subject who is a private individual. Any task whose output would be published
-as a dossier on a private individual.
+> [!WARNING]
+> **Refused:** a request that is personal dislike wearing a public purpose. A
+> subject who is a private individual. Any task whose output would be published
+> as a dossier on a private individual.
 
 **For a person without rank or office,** the dossier describes the activity
 that supports the aggression and the connections it runs through. Private life
@@ -181,12 +195,12 @@ The levels are:
   methods
 
 Active methods come last and only after approval or a decision-log entry
-([admissibility.md](admissibility.md#active-methods)): once open sources, the records in
+(admissibility.md, "Active methods"): once open sources, the records in
 [step 3](flow.md#3--records-and-registries) included, Tier 3 queries and any
 sock-puppet observation are exhausted and that is recorded in the case notes.
 The basis, approval before the start, and
 what is done when a cover is blown are in
-[admissibility.md](admissibility.md#active-methods).
+admissibility.md, "Active methods".
 
 ---
 

@@ -1,12 +1,17 @@
 # Verification
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/verification.md)
+[README](../README.md) · [Українська](../uk/method/verification.md)
 
 These rules apply in both tracks. Where the text says *report*, it means the
 [commissioned report](flow-commissioned.md#commissioned-report) and the
 [identification dossier](flow-identification.md#identification-dossier) alike.
 
-**Contents:** [The control query](#the-control-query) · [Probability scale](#probability-scale) · [Confidence — separate from probability](#confidence--separate-from-probability) · [Three states of a statement](#three-states-of-a-statement) · [Two thresholds](#two-thresholds) · [Key assumptions check](#key-assumptions-check) · [Limitations of the research](#limitations-of-the-research)
+<details>
+<summary><b>Contents</b></summary>
+
+[The control query](#the-control-query) · [Probability scale](#probability-scale) · [Confidence — separate from probability](#confidence--separate-from-probability) · [Three states of a statement](#three-states-of-a-statement) · [Two thresholds](#two-thresholds) · [Key assumptions check](#key-assumptions-check) · [Limitations of the research](#limitations-of-the-research)
+
+</details>
 
 ## The control query
 
@@ -18,10 +23,11 @@ to be in that database. If the control query returns a result, the search works
 and the nil on my subject is a finding. If it does not, the search is broken,
 and the nil says nothing about the subject's history.
 
-What actually breaks in practice: the transliteration does not match the one the
-database uses; the search demands an exact match and I gave a partial one; a
-date filter cuts off the period; the service is down and answers with an empty
-result set instead of an error.
+> [!TIP]
+> What actually breaks in practice: the transliteration does not match the one the
+> database uses; the search demands an exact match and I gave a partial one; a
+> date filter cuts off the period; the service is down and answers with an empty
+> result set instead of an error.
 
 The control query goes into the report together with its result. Without it, the
 line "does not appear on sanctions lists" carries no weight. In the case notes it
@@ -127,7 +133,7 @@ attribute it ([attribution.md](attribution.md#when-the-identifier-is-not-publish
 
 **Attribution threshold.** When the output is a link between a specific record
 and a specific person, a weight of indicators is not enough. A shared identifier
-is required. See [attribution.md](attribution.md).
+is required. See attribution.md.
 
 The thresholds differ because the two errors cost differently. Missing a true
 match costs time. Attributing a record to the wrong person damages that person's

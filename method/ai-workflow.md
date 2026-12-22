@@ -1,6 +1,6 @@
 # Working with AI in research
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/ai-workflow.md)
+[README](../README.md) · [Українська](../uk/method/ai-workflow.md)
 
 A language model speeds up some stages and ruins others. Below is where the
 line runs and the rules I hold it with.
@@ -14,9 +14,10 @@ for hypotheses I have missed.
 
 ## Where I do not
 
-As a source of facts. As an instrument of attribution. As a substitute for a
-primary source. Every statement that goes into a report has its own source,
-checked by me.
+> [!CAUTION]
+> As a source of facts. As an instrument of attribution. As a substitute for a
+> primary source. Every statement that goes into a report has its own source,
+> checked by me.
 
 ## Why: the mechanics of the error
 

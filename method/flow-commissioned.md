@@ -1,10 +1,10 @@
 # Commissioned check
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/flow-commissioned.md)
+[README](../README.md) · [Українська](../uk/method/flow-commissioned.md)
 
 Track A of [How a case runs](flow.md): the opening of a commissioned check
 and its report. The rules that run throughout, preparation and steps 1–7 are
-shared with identification and stay in [flow.md](flow.md). The route in
+shared with identification and stay in flow.md. The route in
 reading order is in the [README](../README.md#two-routes-through-the-method);
 the working lists are the [person](../checklists/person.md) and
 [legal entity](../checklists/legal-entity.md) checklists.
@@ -30,6 +30,14 @@ flowchart TD
     K1 -- no --> M1[7 · Probability and<br/>confidence]
     L1 --> M1
     M1 --> O1([Report to the client])
+    classDef start fill:#e0e7ff,stroke:#4338ca,color:#111
+    classDef decide fill:#fef3c7,stroke:#b45309,color:#111
+    classDef stop fill:#fee2e2,stroke:#b91c1c,color:#111
+    classDef out fill:#dcfce7,stroke:#15803d,color:#111
+    class A1 start
+    class B1,H1,F1,K1 decide
+    class X1 stop
+    class O1 out
 ```
 
 Establishes whether the task is taken at all.
@@ -42,8 +50,9 @@ Establishes whether the task is taken at all.
 - a written agreement: the basis, the scope, confidentiality, where data is
   held and when it is deleted
 
-**Refused:** private curiosity in place of a professional context. A client who
-wants attribution and will accept a guess in its place.
+> [!WARNING]
+> **Refused:** private curiosity in place of a professional context. A client who
+> wants attribution and will accept a guess in its place.
 
 The boundary is set by the basis. A client may state wider limits than they
 are entitled to, and those wishes do not move it.

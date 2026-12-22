@@ -1,6 +1,6 @@
 # What exists: Ukrainian state registers
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/registries/ukraine-index.md)
+[README](../README.md) · [Українська](../uk/registries/ukraine-index.md)
 
 An index of registers that exist, who holds them and what they are for. It is
 not a statement that any of them is usable, open, or useful. That is what
@@ -15,11 +15,16 @@ Three states are used here, and the difference matters more than the list:
 - **On the working list** — I know of it, it is not confirmed against the
   custodian's own page in this pass.
 - **Checked** — opened by hand, access conditions recorded. Those entries live
-  in [ukraine.md](ukraine.md), not here.
+  in ukraine.md, not here.
 
 Registers of other countries are in [international.md](international.md).
 
-**Contents:** [Ministry of Justice](#ministry-of-justice) · [State Service for Personal Data Protection](#state-service-for-personal-data-protection) · [State Tax Service](#state-tax-service) · [On the working list](#on-the-working-list) · [What this file is not](#what-this-file-is-not)
+<details>
+<summary><b>Contents</b></summary>
+
+[Ministry of Justice](#ministry-of-justice) · [State Service for Personal Data Protection](#state-service-for-personal-data-protection) · [State Tax Service](#state-tax-service) · [On the working list](#on-the-working-list) · [What this file is not](#what-this-file-is-not)
+
+</details>
 
 ---
 
@@ -116,8 +121,9 @@ and has no public search by owner.
 
 ## What this file is not
 
-A finding. The entry for a register here means only that the register has a
-name and a holder. Whether it answers a question, what it costs, whether it
-works during martial law, and what its search does with transliterated names:
-none of that is established until the entry moves to
-[ukraine.md](ukraine.md) with a date on it.
+> [!NOTE]
+> A finding. The entry for a register here means only that the register has a
+> name and a holder. Whether it answers a question, what it costs, whether it
+> works during martial law, and what its search does with transliterated names:
+> none of that is established until the entry moves to
+> [ukraine.md](ukraine.md) with a date on it.

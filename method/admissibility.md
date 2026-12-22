@@ -1,6 +1,6 @@
 # Admissibility
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/admissibility.md)
+[README](../README.md) · [Українська](../uk/method/admissibility.md)
 
 Most open-source material written for practitioners answers one question: can I
 find this. The work I do answers a second one first: may I collect it, and will
@@ -9,7 +9,12 @@ the result survive scrutiny.
 The techniques overlap almost entirely. What differs is what is allowed into the
 report, and that difference decides whether the work is usable.
 
-**Contents:** [Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](#active-methods) · [What follows from this](#what-follows-from-this)
+<details>
+<summary><b>Contents</b></summary>
+
+[Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](#active-methods) · [What follows from this](#what-follows-from-this)
+
+</details>
 
 ## Why the distinction exists
 
@@ -79,12 +84,13 @@ contents. Services that operate from Russia or Belarus, pass queries to them or
 are under sanctions are not used, paid or free; a service whose operator's
 jurisdiction is not established is not paid.
 
-**Misrepresentation to obtain access.** In commissioned work, registering under
-false particulars to reach a restricted dataset, or circumventing a platform's
-identity verification, converts a research step into a fraudulent one: the data
-obtained cannot be cited in the report, and the method is indefensible. A
-sock-puppet account in volunteer identification has its own bounds, set out in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+> [!CAUTION]
+> **Misrepresentation to obtain access.** In commissioned work, registering under
+> false particulars to reach a restricted dataset, or circumventing a platform's
+> identity verification, converts a research step into a fraudulent one: the data
+> obtained cannot be cited in the report, and the method is indefensible. A
+> sock-puppet account in volunteer identification has its own bounds, set out in
+> flow-identification.md, "Step 2, identification only: Tier 3 and three levels".
 
 **People around the subject.** Relatives, friends and colleagues are not
 collected unless they are themselves the subject of the task. A subject's
@@ -136,14 +142,14 @@ finding: the article may be mentioned, marked as withdrawn.
 otherwise, is a different discipline with different rules. Open-source work is
 observation of what is already published. Following an account, joining a
 group or reacting are not interaction in this sense and are permitted. Their
-cost is that they are visible ([flow.md](flow.md)). Joining a closed group under
+cost is that they are visible (flow.md). Joining a closed group under
 true particulars, where an administrator accepts the request, is the holder's
 decision and does not get around a privacy setting. In commissioned work,
 joining under a false identity, or answering a group's admission questions
 falsely, is misrepresentation to obtain access, above. In volunteer
 identification, joining under another identity is observation under a
 sock-puppet account, within the bounds in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels).
+flow-identification.md, "Step 2, identification only: Tier 3 and three levels".
 In commissioned work, an open request to a third party (a former employer, a
 registrar) under one's own name is permitted within the mandate, and in a
 hiring check with the candidate's consent; a request under a false pretext is
@@ -204,7 +210,7 @@ project, not by this list.
 
 Active methods here mean only contact with the subject under a cover story; the
 two levels before it are set out in
-[flow-identification.md](flow-identification.md#step-2-identification-only-tier-3-and-three-levels). They are permitted only in
+flow-identification.md, "Step 2, identification only: Tier 3 and three levels". They are permitted only in
 volunteer identification, on that track's basis, and only against the
 adversary's military personnel, officials, participants in its operations, or
 a person without rank or office whose activity directly supports the
@@ -260,7 +266,7 @@ result it can give.
 identification can be done alone, with a decision log. At the start, the log
 records the subject and the track's basis; before an active method, the full
 entry above. Before any public naming, the result is handed to a project or
-the authorities ([flow-identification.md](flow-identification.md#b--identification)). Until the track's
+the authorities (flow-identification.md, "B · Identification"). Until the track's
 basis is established, only a review of open sources (Tiers 1–2) is done, to
 find out whether it exists: no dossier, nothing kept, nothing passed on. If
 there is no basis, the review ends there.

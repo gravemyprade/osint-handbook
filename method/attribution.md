@@ -1,6 +1,6 @@
 # Attribution
 
-[README](../README.md) · [Routes](../README.md#two-routes-through-the-method) · [Українська](../uk/method/attribution.md)
+[README](../README.md) · [Українська](../uk/method/attribution.md)
 
 Attribution is the act of tying a record, an account or an action to a specific
 person. It is where the most damage gets done, and the only place where I hold
@@ -18,7 +18,12 @@ report keeps it: a match on a weak alias is a
 lead, a match on a strong one is closer to an identifier. Where a source makes
 no such distinction, every alias is treated as the weak kind.
 
-**Contents:** [The rule](#the-rule) · [The three-match rule — and why it is incomplete](#the-three-match-rule--and-why-it-is-incomplete) · [When the identifier is not published](#when-the-identifier-is-not-published) · [In volunteer identification](#in-volunteer-identification) · [Sole proprietors: the multiplicity check](#sole-proprietors-the-multiplicity-check) · [The 50 percent rule in sanctions screening](#the-50-percent-rule-in-sanctions-screening) · [What to record for each attribution](#what-to-record-for-each-attribution) · [The boundary](#the-boundary)
+<details>
+<summary><b>Contents</b></summary>
+
+[The rule](#the-rule) · [The three-match rule — and why it is incomplete](#the-three-match-rule--and-why-it-is-incomplete) · [When the identifier is not published](#when-the-identifier-is-not-published) · [In volunteer identification](#in-volunteer-identification) · [Sole proprietors: the multiplicity check](#sole-proprietors-the-multiplicity-check) · [The 50 percent rule in sanctions screening](#the-50-percent-rule-in-sanctions-screening) · [What to record for each attribution](#what-to-record-for-each-attribution) · [The boundary](#the-boundary)
+
+</details>
 
 ## The rule
 
@@ -197,8 +202,9 @@ sounds.
 
 ## The boundary
 
-I do not attribute records to private individuals outside a professional
-context with a lawful purpose: compliance, due diligence, journalism,
-security. Publishing established data about a private individual falls under
-none of those. Volunteer identification is not an exception to this: its
-subject is not a private individual ([flow-identification.md](flow-identification.md#b--identification)).
+> [!CAUTION]
+> I do not attribute records to private individuals outside a professional
+> context with a lawful purpose: compliance, due diligence, journalism,
+> security. Publishing established data about a private individual falls under
+> none of those. Volunteer identification is not an exception to this: its
+> subject is not a private individual ([flow-identification.md](flow-identification.md#b--identification)).
