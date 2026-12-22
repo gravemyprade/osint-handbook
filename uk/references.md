@@ -9,12 +9,12 @@
 
 **ICD 203, Analytic Standards** — Office of the Director of National
 Intelligence. Шкала ймовірності й розділення ймовірності та впевненості в
-[`method/verification.md`](method/verification.md) походять звідси.
+[`method/4-verification.md`](method/4-verification.md) походять звідси.
 [dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — походження
 аналізу конкурентних гіпотез, застосованого в
-[`method/hypotheses.md`](method/hypotheses.md). Також класичний розбір когнітивних збоїв, проти
+[`method/6-hypotheses.md`](method/6-hypotheses.md). Також класичний розбір когнітивних збоїв, проти
 яких метод і існує.
 [cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2](https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2)
 
@@ -26,7 +26,7 @@ Intelligence. Шкала ймовірності й розділення ймов
 
 **Michael Bazzell, *Open Source Intelligence Techniques*** — стандартний
 практичний довідник. Книга працює на рівні прийомів. Межі допустимості в
-[`method/admissibility.md`](method/admissibility.md) мої власні й не походять
+[`method/2-admissibility.md`](method/2-admissibility.md) мої власні й не походять
 із цієї книги.
 
 ## Санкційні правила власності
@@ -34,14 +34,14 @@ Intelligence. Шкала ймовірності й розділення ймов
 **Revised Guidance on Entities Owned by Persons Whose Property and Interests in
 Property Are Blocked** — OFAC, Міністерство фінансів США, Federal Register,
 14 серпня 2014 року. Правило 50 відсотків у сукупності, яким користуються
-[`method/attribution.md`](method/attribution.md) і
-[`checklists/legal-entity.md`](checklists/legal-entity.md).
+[`method/5-attribution.md`](method/5-attribution.md) і
+[`commissioned/5-checklist-legal-entity.md`](commissioned/5-checklist-legal-entity.md).
 [govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf)
 
 **Update of the EU Best Practices for the effective implementation of
 restrictive measures** — Рада ЄС, документ 11623/24, 3 липня 2024 року.
 Пункт 63 задає критерій власності, яким користується
-[`method/attribution.md`](method/attribution.md); пункт 66 робить його
+[`method/5-attribution.md`](method/5-attribution.md); пункт 66 робить його
 спростовною презумпцією. Обов'язкової сили не має.
 [data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf)
 
@@ -55,7 +55,7 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 для цілей відмивання грошей або фінансування тероризму — Європейський
 парламент і Рада, 20 травня 2015 року. Стаття 3(6)(a)(i): частка 25 % плюс
 одна акція або частка участі понад 25 % як ознака прямої власності;
-використано в [`checklists/legal-entity.md`](checklists/legal-entity.md).
+використано в [`commissioned/5-checklist-legal-entity.md`](commissioned/5-checklist-legal-entity.md).
 [eur-lex.europa.eu/eli/dir/2015/849/oj](https://eur-lex.europa.eu/eli/dir/2015/849/oj/eng)
 
 **Закон України № 361-IX «Про запобігання та протидію легалізації (відмиванню)
@@ -63,20 +63,20 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 розповсюдження зброї масового знищення»** — чинна редакція, звірено 18 грудня
 2026 року. Стаття 1 частина 1 пункт 30: кінцевий бенефіціарний власник і
 ознаки 25%; використано в
-[`checklists/legal-entity.md`](checklists/legal-entity.md).
+[`commissioned/5-checklist-legal-entity.md`](commissioned/5-checklist-legal-entity.md).
 [zakon.rada.gov.ua/laws/show/361-20](https://zakon.rada.gov.ua/laws/show/361-20)
 
 ## Доступ і збір
 
 **RFC 9309, Robots Exclusion Protocol** — IETF, вересень 2022 року. Розділ 1:
 правила не є механізмом авторизації доступу; використано в
-[`method/admissibility.md`](method/admissibility.md).
+[`commissioned/2-what-stays-out.md`](commissioned/2-what-stays-out.md).
 [rfc-editor.org/rfc/rfc9309](https://rfc-editor.org/rfc/rfc9309)
 
 **Закон України № 2297-VI «Про захист персональних даних»** — чинна редакція,
 звірено 18 грудня 2026 року. Частина 1 статті 7: особливі категорії
 персональних даних, зокрема засудження до кримінального покарання; використано
-в [`checklists/person.md`](checklists/person.md).
+в [`commissioned/4-checklist-person.md`](commissioned/4-checklist-person.md).
 [zakon.rada.gov.ua/laws/show/2297-17](https://zakon.rada.gov.ua/laws/show/2297-17)
 
 ## Документування й збереження
@@ -84,7 +84,7 @@ restrictive measures** — Рада ЄС, документ 11623/24, 3 липн�
 **Berkeley Protocol on Digital Open Source Investigations** — УВКПЛ ООН і
 Human Rights Center, UC Berkeley. Стандарт для матеріалу з відкритих джерел,
 призначеного для правових процедур: ланцюг зберігання, збереження,
-документування. Згаданий у [`method/sources.md`](method/sources.md).
+документування. Згаданий у [`method/3-sources.md`](method/3-sources.md).
 [digitallibrary.un.org/record/3973652](https://digitallibrary.un.org/record/3973652)
 
 ## Про загальні збірки
@@ -92,6 +92,6 @@ Human Rights Center, UC Berkeley. Стандарт для матеріалу з 
 Публічні збірки інструментів і порад корисні, щоб дізнатися, що взагалі
 існує. Вони написані для контексту, де обмеженням є те, чи можна щось
 знайти. Тут обмеженням є те, чи можна це збирати і чи витримає результат
-перевірку (див. [`method/admissibility.md`](method/admissibility.md)). Прийоми з
+перевірку (див. [`method/2-admissibility.md`](method/2-admissibility.md)). Прийоми з
 таких збірок можна використовувати й тут. Те, що збірка містить прийом, не
 означає, що він дозволений у конкретному завданні.

@@ -4,7 +4,7 @@
 
 Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
 not treated as confirmed. That rule comes from
-[method/sources.md](../method/sources.md), and it applies to this file too.
+[method/3-sources.md](../method/3-sources.md), and it applies to this file too.
 
 **State of this file:** seven sources checked by hand, six of them with a
 control query; the company register's search could not be run without a
@@ -46,14 +46,14 @@ identification happens.
 **What this means for the researcher.** Every query is bound to a certificate
 that names a real person. Queries here are attributable, and they are
 attributed to me. A lookup in this register costs no money, but it leaves a
-record of who looked ([method/flow.md](../method/flow.md), section 2a).
+record of who looked ([method/1-flow.md](../method/1-flow.md), section 2a).
 
 **Custodian.** Ministry of Justice of Ukraine. Technical operator: the state
 enterprise National Information Systems.
 
 **What I use it for.** Base data on a legal entity, founder structure,
 ultimate beneficial owner, record status, and the sole-proprietor multiplicity
-check ([method/attribution.md](../method/attribution.md)).
+check ([method/5-attribution.md](../method/5-attribution.md)).
 
 ---
 
@@ -158,14 +158,14 @@ country and the registered address, with a reasoned basis for inclusion.
 Control query: `Ростех` returns the state corporation, taxpayer number
 7704274402, registration number 1077799030847. These can be confirmed in the
 instrument the card links to, so the check does not rest on matching a name
-elsewhere ([method/attribution.md](../method/attribution.md)).
+elsewhere ([method/5-attribution.md](../method/5-attribution.md)).
 
 **Sanctions are recorded per jurisdiction, with the document.** The card shows
 each jurisdiction separately: a marker with the date of listing and a link to
 the instrument where sanctions exist, an empty marker where they do not yet.
 The link goes to the issuing authority's own publication. The portal points at
 the primary source and does not replace it; the legal entity checklist
-requires exactly that ([checklists/legal-entity.md](../checklists/legal-entity.md)).
+requires exactly that ([commissioned/5-checklist-legal-entity.md](../commissioned/5-checklist-legal-entity.md)).
 
 **It is also a working example of entity disambiguation.** `Молния` returns
 three distinct legal entities sharing the name: a research and production

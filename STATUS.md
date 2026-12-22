@@ -23,71 +23,81 @@ moves here on the day it is first used, not when it is written down.
 
 ---
 
-### method/verification.md
+### method/1-flow.md
 
 | Rule | |
 |---|---|
-| [A control query before reading a nil](method/verification.md#the-control-query) | In practice |
-| [Two thresholds: research and attribution](method/verification.md#two-thresholds) | In practice |
-| [The ICD 203 probability scale](method/verification.md#probability-scale) | Accepted |
-| [Probability and confidence stated separately](method/verification.md#confidence--separate-from-probability) | In practice |
-| [Key assumptions checked before the conclusion](method/verification.md#key-assumptions-check) | In practice |
+| [Two tracks and the five points where they diverge](method/1-flow.md#one-method-two-contexts) | In practice |
+| [Face search only on the subject; a match is not an identifier](method/1-flow.md#2--discovery-from-the-trace) | In practice |
+| [Changing the axis at a dead end](method/1-flow.md#5--dead-ends) | Planned |
+| [The search log](method/1-flow.md#rules-that-run-throughout) | Planned |
+| [Recording the state, not just the fact](method/1-flow.md#rules-that-run-throughout) | In practice |
 
-### method/sources.md
-
-| Rule | |
-|---|---|
-| [A primary source outranks an aggregator](method/sources.md#hierarchy) | In practice |
-| [Source assessed before the work, not to fit the conclusion](method/sources.md#assessing-a-source--before-the-analysis-not-after) | In practice |
-| [A date of checking on every source reference](method/sources.md#date-of-checking) | Planned |
-| [Confirmations counted by origin, not by repetition](method/sources.md#independent-confirmations) | Accepted |
-| [Source categories handled per track](method/sources.md#source-categories-by-track) | Accepted |
-| [Source reliability and item credibility graded separately](method/sources.md#assessing-a-source--before-the-analysis-not-after) | Planned |
-| [Material from contact or a sock-puppet account marked and kept apart](method/sources.md#in-identification) | Accepted |
-| [Testimony from a source on our side, marked as testimony](method/sources.md#in-identification) | In practice |
-
-### method/attribution.md
+### method/2-admissibility.md
 
 | Rule | |
 |---|---|
-| [No attribution without a shared identifier](method/attribution.md#the-rule) | In practice |
-| [The three-match rule, with its caveats](method/attribution.md#the-three-match-rule--and-why-it-is-incomplete) | In practice |
-| [A candidate set with its size stated](method/attribution.md#when-the-identifier-is-not-published) | In practice |
+| [Three questions before collecting: basis, sufficiency, exclusions](method/2-admissibility.md#three-questions-before-collecting) | In practice |
 
-### method/hypotheses.md
+### method/3-sources.md
 
 | Rule | |
 |---|---|
-| [Eliminating versions rather than confirming one](method/hypotheses.md#procedure) | In practice |
-| [The null hypothesis: coincidence, error, artefact](method/hypotheses.md#procedure) | In practice |
+| [A primary source outranks an aggregator](method/3-sources.md#hierarchy) | In practice |
+| [Source assessed before the work, not to fit the conclusion](method/3-sources.md#assessing-a-source--before-the-analysis-not-after) | In practice |
+| [A date of checking on every source reference](method/3-sources.md#date-of-checking) | Planned |
+| [Confirmations counted by origin, not by repetition](method/3-sources.md#independent-confirmations) | Accepted |
+| [Source categories handled per track](method/3-sources.md#source-categories-by-track) | Accepted |
+| [Source reliability and item credibility graded separately](method/3-sources.md#assessing-a-source--before-the-analysis-not-after) | Planned |
 
-### method/admissibility.md
-
-| Rule | |
-|---|---|
-| [Three questions before collecting: basis, sufficiency, exclusions](method/admissibility.md#three-questions-before-collecting) | In practice |
-| [The exclusion list for commissioned work](method/admissibility.md#what-stays-out-of-a-commissioned-check) | In practice |
-| [Decision log and approval before active methods](method/admissibility.md#active-methods) | Accepted |
-| [What is done when a cover is blown](method/admissibility.md#active-methods) | Accepted |
-
-### method/flow.md, flow-commissioned.md, flow-identification.md
+### method/4-verification.md
 
 | Rule | |
 |---|---|
-| [Two tracks and the five points where they diverge](method/flow.md#one-method-two-contexts) | In practice |
-| [Tiers ordered by how loudly a technique announces itself](method/flow-identification.md#2a--the-subject-may-be-looking-back) | In practice |
-| [2a — the subject may be looking back](method/flow-identification.md#2a--the-subject-may-be-looking-back) | In practice |
-| [Tier 3 and beyond: three levels by the kind of action](method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels) | Accepted |
-| [Face search only on the subject; a match is not an identifier](method/flow.md#2--discovery-from-the-trace) | In practice |
-| [Changing the axis at a dead end](method/flow.md#5--dead-ends) | Planned |
-| [The search log](method/flow.md#rules-that-run-throughout) | Planned |
-| [Recording the state, not just the fact](method/flow.md#rules-that-run-throughout) | In practice |
+| [A control query before reading a nil](method/4-verification.md#the-control-query) | In practice |
+| [Two thresholds: research and attribution](method/4-verification.md#two-thresholds) | In practice |
+| [The ICD 203 probability scale](method/4-verification.md#probability-scale) | Accepted |
+| [Probability and confidence stated separately](method/4-verification.md#confidence--separate-from-probability) | In practice |
+| [Key assumptions checked before the conclusion](method/4-verification.md#key-assumptions-check) | In practice |
 
-### checklists and template
+### method/5-attribution.md
 
 | Rule | |
 |---|---|
-| [The identification checklist](checklists/identification.md) | In practice |
-| [The person checklist](checklists/person.md) | In practice |
-| [The legal entity checklist](checklists/legal-entity.md) | In practice |
-| [The case template, with its limits and dead ends sections](templates/case.md) | Planned |
+| [No attribution without a shared identifier](method/5-attribution.md#the-rule) | In practice |
+| [The three-match rule, with its caveats](method/5-attribution.md#the-three-match-rule--and-why-it-is-incomplete) | In practice |
+| [A candidate set with its size stated](method/5-attribution.md#when-the-identifier-is-not-published) | In practice |
+
+### method/6-hypotheses.md
+
+| Rule | |
+|---|---|
+| [Eliminating versions rather than confirming one](method/6-hypotheses.md#procedure) | In practice |
+| [The null hypothesis: coincidence, error, artefact](method/6-hypotheses.md#procedure) | In practice |
+
+### commissioned/
+
+| Rule | |
+|---|---|
+| [The exclusion list for commissioned work](commissioned/2-what-stays-out.md) | In practice |
+| [The person checklist](commissioned/4-checklist-person.md) | In practice |
+| [The legal entity checklist](commissioned/5-checklist-legal-entity.md) | In practice |
+
+### identification/
+
+| Rule | |
+|---|---|
+| [Material from contact or a sock-puppet account marked and kept apart](identification/2-sources.md) | Accepted |
+| [Testimony from a source on our side, marked as testimony](identification/2-sources.md) | In practice |
+| [Decision log and approval before active methods](identification/3-active-methods.md) | Accepted |
+| [What is done when a cover is blown](identification/3-active-methods.md) | Accepted |
+| [Tiers ordered by how loudly a technique announces itself](identification/1-track.md#2a--the-subject-may-be-looking-back) | In practice |
+| [2a — the subject may be looking back](identification/1-track.md#2a--the-subject-may-be-looking-back) | In practice |
+| [Tier 3 and beyond: three levels by the kind of action](identification/1-track.md#step-2-identification-only-tier-3-and-three-levels) | Accepted |
+| [The identification checklist](identification/4-checklist.md) | In practice |
+
+### cases/template.md
+
+| Rule | |
+|---|---|
+| [The case template, with its limits and dead ends sections](cases/template.md) | Planned |

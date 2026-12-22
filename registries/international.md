@@ -17,7 +17,7 @@ on use of the source.
 
 Sources and aggregators are kept apart. A source of record holds the fact and
 can be cited. An aggregator compiles what others hold, and is a direction to
-look ([method/sources.md](../method/sources.md)).
+look ([method/3-sources.md](../method/3-sources.md)).
 
 ---
 
@@ -73,7 +73,7 @@ the EU Sanctions Map explains regimes and is not the list. The ownership
 criterion in the Council's guidance has read "50% or more" since 3 July 2024
 ([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63). This is the same threshold as OFAC's, but in
 the EU it is a presumption that can be rebutted case by case. Before that it
-read "more than 50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
+read "more than 50%" ([method/5-attribution.md](../method/5-attribution.md)). **Not checked.**
 
 ### OFAC — SDN and Consolidated lists
 
@@ -118,7 +118,7 @@ record itself.
 **It grades its own aliases.** Each a.k.a. carries a category: `strong` or
 weak. This is the second source in this file to separate aliases sufficient
 for identification from those that are not; the UN list does the same under
-different words ([method/attribution.md](../method/attribution.md)).
+different words ([method/5-attribution.md](../method/5-attribution.md)).
 
 **Program codes name the instrument, not the country.** `UKRAINE-EO13660`,
 `BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`. One person often sits under
@@ -162,7 +162,7 @@ disclaimer states that the information may only be used for its designated
 purpose (alerting the public and seeking information from the public) and
 not for any other purpose or any commercial purpose. Whether a Red Notice
 extract can go into a paid counterparty report therefore has to be settled
-before collecting ([method/admissibility.md](../method/admissibility.md)).
+before collecting ([method/2-admissibility.md](../method/2-admissibility.md)).
 This file does not settle it.
 
 **Other notice types** have their own pages: yellow notices for missing
@@ -268,7 +268,7 @@ EU list), and the national rows carry no start date.
 
 **It grades aliases.** Name, alias and weak alias are kept apart, each with
 the number of sources behind it. It is the third source in these files to do so,
-after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
+after the UN list and OFAC ([method/5-attribution.md](../method/5-attribution.md)).
 
 **Non-official sources are labelled.** Wikidata and a research institute's
 dataset carry the tag `non-official source` on the card.
@@ -337,7 +337,7 @@ use. An aggregator: confirmation returns to the national register.
 `aleph.occrp.org` — documents, leaks and scraped registers in one index.
 Material of mixed provenance: what it surfaces has to be traced to its origin
 before use, and some of it cannot lawfully enter a commissioned report
-([method/admissibility.md](../method/admissibility.md)). **Not checked.**
+([commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md)). **Not checked.**
 
 ### ICIJ Offshore Leaks database
 
@@ -371,7 +371,7 @@ it does not by itself mean wrongdoing.
 across the British Virgin Islands, Panama and Saint Kitts, linked variously
 to Taiwan, Hong Kong and Argentina. Almost none of them will be the person a
 searcher had in mind. The database is a working example of why a name is not
-an identifier ([method/attribution.md](../method/attribution.md)).
+an identifier ([method/5-attribution.md](../method/5-attribution.md)).
 
 **What an entity card carries, and the trap inside it.** Jurisdiction of
 registration, linked countries, the agent that incorporated it, the date of
@@ -386,13 +386,13 @@ date on a shareholding means the end date was unknown at that moment; it does
 not mean the holding continues. Copying
 either into a present-tense report states something the source never said.
 This is the clearest example in these files of why a finding carries the date
-of the state it describes ([method/flow.md](../method/flow.md), the rules
+of the state it describes ([method/1-flow.md](../method/1-flow.md), the rules
 that run throughout). The database accounts for this as well: each card offers a link out
 to a live corporate aggregator for the current position.
 
 **An open question, not settled here.** The material originates in leaks.
 This repository's exclusion list closes breach and leak aggregators for
-commissioned work ([method/admissibility.md](../method/admissibility.md)),
+commissioned work ([commissioned/2-what-stays-out.md](../commissioned/2-what-stays-out.md)),
 while published journalistic investigations are routinely cited in that same
 work. Which side of the line this database falls on is decided before
 collecting, per task, and this file does not decide it.
