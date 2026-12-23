@@ -480,26 +480,36 @@ Once the question is answered, there is no basis to keep collecting.
 
 Escalation applies when a finding goes beyond the task or means a risk to
 people: a threat to life, material showing sexual abuse of a minor, signs of a
-crime, a leak of the client's data, or a source that turns out to be
-compromised.
+crime that is not the subject of the task, a leak of the client's or the
+project's data, or a source that turns out to be compromised.
 
 1. **Stop.** Collection in that direction stops, and nobody involved is
-   contacted.
-2. **Record.** URL, time, screenshot and hash, with nothing changed. Material
-   showing sexual abuse of a minor is not downloaded or saved: only its address
-   is recorded ([sources.md](sources.md#preservation)).
+   contacted. An approved contact already under way is closed as
+   [admissibility.md](admissibility.md#active-methods) sets out for a blown
+   cover.
+2. **Record.** URL, time, screenshot, a local copy and hash, with nothing
+   changed. Material showing sexual abuse of a minor is not downloaded,
+   screenshotted or saved: only its address is recorded
+   ([sources.md](sources.md#preservation)).
 3. **Hand over** to whoever is responsible for the case: in a commissioned
    check, the client's contact named in the agreement; in identification, the
-   project's coordinator or lead. Where there is a direct threat to life, the
-   police are called at once (102 in Ukraine), without waiting for approval.
-   Material showing sexual abuse of a minor goes to the cyber police (in
-   Ukraine) or another official channel.
+   project's coordinator or lead, or, working solo, the authorities through an
+   official channel. Where the finding concerns the client or its contact, it
+   is not handed to them, and of this step only what goes to the police or an
+   official channel applies. Where there is a direct threat to life, the
+   police are called at once on the local emergency number (102 or 112 in
+   Ukraine), without waiting for approval. Material showing sexual abuse of a
+   minor goes to the cyber police (in Ukraine) or another official channel.
 4. **Write it down.** What was found, to whom it went and when, in the case
    notes.
 5. **Do not publish,** and do not act further alone until there is a decision.
 
-The analyst does not decide alone: the finding is recorded and goes to whoever
-has the authority.
+This is a partial stop: the rest of the work is reported as after any other
+stop.
+
+Apart from calling the police where life is directly at risk, the analyst does
+not decide alone: the finding is recorded and goes to whoever has the
+authority.
 
 [↑ Top](#how-a-case-runs)
 
