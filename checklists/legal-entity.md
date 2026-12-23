@@ -162,6 +162,15 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 - [ ] Proximity to sanctioned persons
 - [ ] Adverse media with a verified primary origin
 
+Adverse media: the company name and the names of its owners and managers, with
+their transliterations, are searched together with risk terms (sanctions,
+court, fraud, corruption) in more than one search engine
+([flow.md](../method/flow.md#2--discovery-from-the-trace)), including older
+publications. Each hit is traced to its first publication, and its source and
+date are recorded. A mention is a signal to check, not a finding: a publication
+that cites no document is recorded as a party's assertion
+([three states](../method/verification.md#three-states-of-a-statement)).
+
 The rating is recorded together with its reasoning. "Medium risk" without the
 factors behind it can neither be checked nor challenged.
 

@@ -87,7 +87,9 @@ and family stay out of it unless they are a channel of that activity, for
 example a company registered to a relative. The dossier contains nothing
 concerning minors and goes to the project or the authorities. Such a person
 stops being a private individual through that activity, so this dossier does
-not break the refusal above.
+not break the refusal above. Whether the activity is established is decided
+from the material before collection starts and recorded in the case notes.
+Where it is not established, the person is treated as a private individual.
 
 **Where the subject is in the EU,** collection is kept to the activity itself:
 posting times as a sign of routine, routes from trackers and face search are

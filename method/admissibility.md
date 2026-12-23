@@ -168,8 +168,7 @@ was often simpler than anything written here: if a thing could be reached, it
 was taken, and it went into the dossier. Questions of basis, proportionality
 and admissible origin came up rarely.
 
-I hold commissioned work to the stricter standard for two reasons, and neither
-of them is caution.
+I hold commissioned work to the stricter standard for two reasons.
 
 The first is that this standard carries over into paid work. In volunteer
 research the absence of a client's basis costs the researcher nothing. In

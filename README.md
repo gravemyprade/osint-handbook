@@ -129,7 +129,7 @@ it in its own order.
 7. [Identification dossier](method/flow-identification.md#identification-dossier)
 8. Checklist: [identification](checklists/identification.md)
 
-For both: [under time pressure](method/flow.md#under-time-pressure) and [what stops the work](method/flow.md#what-stops-the-work).
+For both: [under time pressure](method/flow.md#under-time-pressure), [what stops the work](method/flow.md#what-stops-the-work) and [escalation](method/flow.md#escalation).
 
 ## Contents
 
