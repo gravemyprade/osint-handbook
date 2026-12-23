@@ -20,7 +20,7 @@ in the [README](../README.md#two-routes-through-the-method).
 
 - [One method, two contexts](#one-method-two-contexts) · [Rules that run throughout](#rules-that-run-throughout) · [The sequence](#the-sequence) · [A · Commissioned check](#a--commissioned-check) · [B · Identification](#b--identification) · [Preparation](#preparation)
 - [1 · Intake and verification of the material](#1--intake-and-verification-of-the-material) · [2 · Discovery from the trace](#2--discovery-from-the-trace) · [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back) · [3 · Records and registries](#3--records-and-registries) · [4 · Decision point: does it attach to the subject](#4--decision-point-does-it-attach-to-the-subject) · [5 · Dead ends](#5--dead-ends) · [6 · Competing hypotheses](#6--competing-hypotheses) · [7 · Assessment](#7--assessment)
-- [Commissioned report](#commissioned-report) · [Identification dossier](#identification-dossier) · [Under time pressure](#under-time-pressure) · [What stops the work](#what-stops-the-work) · [Where this breaks](#where-this-breaks) · [Not yet in this method](#not-yet-in-this-method)
+- [Commissioned report](#commissioned-report) · [Identification dossier](#identification-dossier) · [Under time pressure](#under-time-pressure) · [What stops the work](#what-stops-the-work) · [Escalation](#escalation) · [Where this breaks](#where-this-breaks) · [Not yet in this method](#not-yet-in-this-method)
 
 </details>
 
@@ -474,6 +474,45 @@ Once the question is answered, there is no basis to keep collecting.
 
 [↑ Top](#how-a-case-runs)
 
+## Escalation
+
+*Both tracks.*
+
+Escalation applies when a finding goes beyond the task or means a risk to
+people: a threat to life, material showing sexual abuse of a minor, signs of a
+crime that is not the subject of the task, a leak of the client's or the
+project's data, or a source that turns out to be compromised.
+
+1. **Stop.** Collection in that direction stops, and nobody involved is
+   contacted. An approved contact already under way is closed as
+   [admissibility.md](admissibility.md#active-methods) sets out for a blown
+   cover.
+2. **Record.** URL, time, screenshot, a local copy and hash, with nothing
+   changed. Material showing sexual abuse of a minor is not downloaded,
+   screenshotted or saved: only its address is recorded
+   ([sources.md](sources.md#preservation)).
+3. **Hand over** to whoever is responsible for the case: in a commissioned
+   check, the client's contact named in the agreement; in identification, the
+   project's coordinator or lead, or, working solo, the authorities through an
+   official channel. Where the finding concerns the client or its contact, it
+   is not handed to them, and of this step only what goes to the police or an
+   official channel applies. Where there is a direct threat to life, the
+   police are called at once on the local emergency number (102 or 112 in
+   Ukraine), without waiting for approval. Material showing sexual abuse of a
+   minor goes to the cyber police (in Ukraine) or another official channel.
+4. **Write it down.** What was found, to whom it went and when, in the case
+   notes.
+5. **Do not publish,** and do not act further alone until there is a decision.
+
+This is a partial stop: the rest of the work is reported as after any other
+stop.
+
+Apart from calling the police where life is directly at risk, the analyst does
+not decide alone: the finding is recorded and goes to whoever has the
+authority.
+
+[↑ Top](#how-a-case-runs)
+
 ## Where this breaks
 
 > [!WARNING]
@@ -509,10 +548,6 @@ Named here because a method has to state its own gaps.
   ([flow-identification.md](flow-identification.md#identification-dossier))
   and the written agreement in a commissioned check
   ([flow-commissioned.md](flow-commissioned.md)).
-- **Escalation.** What is done when the work surfaces an imminent risk to life,
-  material involving minors, or evidence of a crime. This has to be written
-  before it is needed. One part is settled: material showing sexual abuse of a
-  minor is not saved (sources.md, "Preservation").
 - **Graphic material** *(identification).* Limits on exposure, rotation, and what is done
   afterwards. Standard in organisations that document atrocities. Absent here.
 - **Per-platform notification behaviour** *(identification).* Before a recovery form is used, the

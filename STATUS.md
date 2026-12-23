@@ -8,11 +8,11 @@ Which rules in this repository have practice behind them, and which do not.
 Stated because without this separation a method document only lists
 intentions.
 
-**Of forty-three rules: twenty-six in practice, nine accepted, eight planned.**
+**Of forty-four rules: twenty-six in practice, nine accepted, nine planned.**
 
 - 🟢 **In practice** — applied in my work. As cases are written up, a rule's
   status changes by what a case confirmed or refuted. A public case gets a
-  direct link. Rules for identifying people are confirmed by specific, serious
+  direct link. Rules for identifying people are confirmed by specific
   cases. Those cases and their write-ups are kept in a private repository, and
   the status changes by them too.
 - 🟡 **Accepted** — the rule holds; the occasion to use it has not come up.
@@ -98,6 +98,7 @@ moves here on the day it is first used, not when it is written down.
 | [Changing the axis at a dead end](method/flow.md#5--dead-ends) | ⚪ Planned |
 | [The search log](method/flow.md#rules-that-run-throughout) | ⚪ Planned |
 | [Recording the state, not just the fact](method/flow.md#rules-that-run-throughout) | 🟢 In practice |
+| [Escalation: stop, record, hand over, write down, do not publish](method/flow.md#escalation) | ⚪ Planned |
 
 ### checklists and template
 
