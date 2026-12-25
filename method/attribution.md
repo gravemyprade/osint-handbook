@@ -114,27 +114,29 @@ not sufficient.
 A worked example of a formal match being broken by a structural check.
 
 In practice, the Ukrainian state register shows one active sole-proprietor
-record per natural person, tied to their tax number; a new record appears only
-after the previous one is terminated.
+record per natural person, tied to their tax number; as a rule, a new record
+appears only after the previous one is terminated.
 
 Hence the check: if several **active** sole-proprietor records exist under one
-full name, they belong to different people who share that name, and not to one
-person with several businesses.
+full name, they almost always belong to different people who share that name,
+and not to one person with several businesses.
 
 How to use it: having found an aggregator linking a person to a string of
 companies on a name match, look up every sole-proprietor record under that name
-in the state registry, with its status. Several active ones mean the aggregator
-has merged different people, and the whole chain of links built on it collapses.
+in the state registry, with its status. Several active ones almost always mean
+the aggregator has merged different people, and then the whole chain of links
+built on it collapses.
 
 The check is cheap, takes minutes, and removes entire false constructions.
 
 **Where the check fails.**
 
-It is one-directional. Several active records prove several people. A *single*
-active record proves nothing about whose it is: the subject may never have
-registered as a sole proprietor at all, and the one record found may belong to a
-namesake. The inverse reading ("one record, therefore it is the subject") is the
-error
+It is one-directional. Several active records are a strong sign of several
+people, but not proof: one record per person is the register's practice and not a
+guarantee. A *single* active record proves nothing about whose it is: the
+subject may never have registered as a sole proprietor at all, and the one
+record found may belong to a namesake. The inverse reading ("one record,
+therefore it is the subject") is the error
 this check is supposed to prevent, and the check would then lend that error its
 own weight.
 
@@ -143,7 +145,7 @@ with a lag, so two records can both show as active when one was terminated and
 the change has not propagated. On stale data the check then reports a
 multiplicity that does not exist.
 
-It proves only that several people exist. It does not show which record
+It points only to there being several people. It does not show which record
 belongs to the person in question; that still requires an identifier.
 
 ## The 50 percent rule in sanctions screening

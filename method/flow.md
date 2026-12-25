@@ -296,7 +296,8 @@ No conclusions are drawn at this step.
 
 **Commissioned check.** How common the name is and how many records exist under
 it; sole-proprietor records and their status, where several active records under
-one name mean several different people ([attribution.md](attribution.md));
+one name almost always mean several different people
+([attribution.md](attribution.md));
 shareholdings, directorships, dates of registration actions; litigation, as a
 party or merely mentioned.
 
