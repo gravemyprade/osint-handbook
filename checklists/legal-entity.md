@@ -71,8 +71,9 @@ related persons, trusts or similar arrangements is an indicator of indirect
 influence. So is decisive influence through other rights, such as over the
 composition of governing bodies or over binding decisions, regardless of
 formal ownership. A nominee, agent or mere intermediary holding 25% or more is not
-the UBO ([Law of Ukraine No. 361-IX, Article 1(1)(30)](https://zakon.rada.gov.ua/laws/show/361-20)). Either figure defines
-who must be disclosed and is not the point at which the check stops.
+the UBO ([Law of Ukraine No. 361-IX, Article 1(1)(30)](https://zakon.rada.gov.ua/laws/show/361-20)). Both figures, and
+control without a shareholding, define who must be disclosed and are not the
+point at which the check stops.
 
 Indicators that warrant closer attention: nominee founders with no disclosure
 of whom they act for; a registered address shared with dozens of unrelated
