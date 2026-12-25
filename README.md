@@ -10,6 +10,11 @@ Yaroslav Hlushko, cybersecurity student. I write and maintain this method: [gith
 The Ukrainian tree in [`uk/`](uk/) is a translation of this one. Where the two
 differ, the English text is the current one.
 
+Handbook in PDF: [English](pdf/osint-handbook-en.pdf),
+[Ukrainian](pdf/osint-handbook-uk.pdf). Edition of 25 December 2026. It is
+updated separately from the repository, once every one to two months. Where the
+two differ, the repository is current.
+
 ## What this repository is
 
 This repository describes how I work: the rules I follow and the procedures I
@@ -143,6 +148,7 @@ For both: [under time pressure](method/flow.md#under-time-pressure), [what stops
 | [`checklists/`](checklists/) | Procedures: [identification](checklists/identification.md), [a legal entity check](checklists/legal-entity.md), [a person check](checklists/person.md) |
 | [`cases/`](cases/) | Exercise write-ups |
 | [`templates/`](templates/) | [The case write-up template](templates/case.md) |
+| [`pdf/`](pdf/) | The handbook in PDF: [English](pdf/osint-handbook-en.pdf), [Ukrainian](pdf/osint-handbook-uk.pdf); updated separately from the repository |
 | [`STATUS.md`](STATUS.md) | Which rules have practice behind them |
 | [`references.md`](references.md) | Where the rules come from |
 
@@ -150,3 +156,5 @@ For both: [under time pressure](method/flow.md#under-time-pressure), [what stops
 
 Published for lawful research: compliance, due diligence, journalism, security
 analysis and training. Not a guide to surveilling private individuals.
+
+The handbook PDF is licensed under CC BY-NC-SA 4.0.
