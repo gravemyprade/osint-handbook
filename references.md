@@ -52,7 +52,8 @@ indication of direct ownership; used in
 **Law of Ukraine No. 361-IX «On Prevention and Counteraction to Legalization
 (Laundering) of the Proceeds of Crime, Terrorist Financing and Financing of
 Proliferation of Weapons of Mass Destruction»** — current edition, checked 18
-December 2026. Article 1(1)(30): the UBO and the 25% indicators; used in
+December 2026. Article 1(1)(30): the UBO and the indicators of decisive
+influence; used in
 [checklists/legal-entity.md](checklists/legal-entity.md).
 [zakon.rada.gov.ua/laws/show/361-20](https://zakon.rada.gov.ua/laws/show/361-20)
 
