@@ -63,9 +63,11 @@ deliverable is the candidate set and the stated limit.
 - [ ] How common the surname and given name are
 - [ ] How many registry records exist under this name
 - [ ] Whether several active sole-proprietor records exist
+- [ ] If several, compare them with each other (registration date, place,
+      activity codes) to spot a possible double registration of one person
 
-Several active sole-proprietor records under one name mean different people.
-The check is cheap and removes whole chains of false links:
+Several active sole-proprietor records under one name almost always mean
+different people. The check is cheap and removes whole chains of false links:
 [method/attribution.md](../method/attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
