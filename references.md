@@ -11,7 +11,7 @@ check for themselves where a rule comes from.
 Intelligence. The probability scale and the separation of probability from
 confidence in [method/verification.md](method/verification.md) follow this
 document.
-[dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
+[archive.dni.gov/files/documents/ICD/ICD-203.pdf](https://archive.dni.gov/files/documents/ICD/ICD-203.pdf)
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — the origin of
 Analysis of Competing Hypotheses, used in

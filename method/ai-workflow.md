@@ -46,7 +46,7 @@ marked as such: as a party's assertion only once I have found who made it,
 where and when (the model is not a party); as an assumption only as my own
 reasoning, flagged.
 
-**No identifiers in the prompt.** Tax numbers, company registration numbers,
+**No identifiers in the prompt.** In commissioned work, tax numbers, company registration numbers,
 addresses, phone numbers and account identifiers of a case's subjects do not go
 to an external service. A local model is not an external service; a service
 under a data processing agreement may be used with the client's consent,
