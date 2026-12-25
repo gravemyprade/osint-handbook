@@ -51,8 +51,9 @@ indication of direct ownership; used in
 
 **Law of Ukraine No. 361-IX «On Prevention and Counteraction to Legalization
 (Laundering) of the Proceeds of Crime, Terrorist Financing and Financing of
-Proliferation of Weapons of Mass Destruction»** — current edition, checked 18
-December 2026. Article 1(1)(30): the UBO and the 25% indicators; used in
+Proliferation of Weapons of Mass Destruction»** — current edition, checked 25
+December 2026. Article 1(1)(30): the UBO and the indicators of decisive
+influence; used in
 [checklists/legal-entity.md](checklists/legal-entity.md).
 [zakon.rada.gov.ua/laws/show/361-20](https://zakon.rada.gov.ua/laws/show/361-20)
 
@@ -64,7 +65,7 @@ the rules are not a form of access authorization; used in
 [rfc-editor.org/rfc/rfc9309](https://rfc-editor.org/rfc/rfc9309)
 
 **Law of Ukraine No. 2297-VI «On Protection of Personal Data»** — current
-edition, checked 18 December 2026. Article 7(1): special categories of
+edition, checked 25 December 2026. Article 7(1): special categories of
 personal data, including criminal convictions; used in
 [checklists/person.md](checklists/person.md).
 [zakon.rada.gov.ua/laws/show/2297-17](https://zakon.rada.gov.ua/laws/show/2297-17)
