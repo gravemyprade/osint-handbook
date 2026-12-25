@@ -397,7 +397,7 @@ several.
 
 ## 7 · Assessment
 
-Probability on the [ICD 203](https://www.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([verification.md](verification.md#probability-scale)), with reasons. [Confidence stated separately](verification.md#confidence--separate-from-probability),
+Probability on the [ICD 203](https://archive.dni.gov/files/documents/ICD/ICD-203.pdf) scale ([verification.md](verification.md#probability-scale)), with reasons. [Confidence stated separately](verification.md#confidence--separate-from-probability),
 set by the authority of the source for that specific fact; where no register
 of record exists, by independent sources that agree, not by how many copies
 of a record there are. Every line marked as an [established fact, a party's
@@ -491,13 +491,16 @@ project's data, or a source that turns out to be compromised.
 2. **Record.** URL, time, screenshot, a local copy and hash, with nothing
    changed. Material showing sexual abuse of a minor is not downloaded,
    screenshotted or saved: only its address is recorded
-   ([sources.md](sources.md#preservation)).
+   ([sources.md](sources.md#preservation)). For a leak of the client's or the
+   project's data, only where and when the data appeared is recorded: the
+   contents are not copied or screenshotted.
 3. **Hand over** to whoever is responsible for the case: in a commissioned
    check, the client's contact named in the agreement; in identification, the
    project's coordinator or lead, or, working solo, the authorities through an
-   official channel. Where the finding concerns the client or its contact, it
-   is not handed to them, and of this step only what goes to the police or an
-   official channel applies. Where there is a direct threat to life, the
+   official channel. Where the finding implicates the client or its contact
+   (for example, signs of a crime on their side), it is not handed to them, and
+   of this step only what goes to the police or an official channel applies.
+   Where there is a direct threat to life, the
    police are called at once on the local emergency number (102 or 112 in
    Ukraine), without waiting for approval. Material showing sexual abuse of a
    minor goes to the cyber police (in Ukraine) or another official channel.

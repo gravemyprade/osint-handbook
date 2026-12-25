@@ -10,7 +10,7 @@
 **ICD 203, Analytic Standards** — Office of the Director of National
 Intelligence. Шкала ймовірності й розділення ймовірності та впевненості в
 [method/verification.md](method/verification.md) походять звідси.
-[dni.gov/files/documents/ICD/ICD-203.pdf](https://www.dni.gov/files/documents/ICD/ICD-203.pdf)
+[archive.dni.gov/files/documents/ICD/ICD-203.pdf](https://archive.dni.gov/files/documents/ICD/ICD-203.pdf)
 
 **Richards Heuer, *Psychology of Intelligence Analysis*** — походження
 аналізу конкурентних гіпотез, застосованого в

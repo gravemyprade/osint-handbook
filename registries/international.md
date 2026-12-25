@@ -56,7 +56,7 @@ number does not change when a name is transliterated differently.
 original script, date and place of birth, nationality, passport and national
 identification numbers, address and date of listing, each entry separates
 *good quality a.k.a.* (aliases sufficient for a positive identification) from
-*low quality a.k.a.*, which are not sufficient. Missing information is not
+*low quality a.k.a.*, which are probably not sufficient alone. Missing information is not
 left blank: it is marked `na`, which means the committee has not obtained it.
 
 **The search is scored, and shows the score.** A control query on `Taliban`
