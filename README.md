@@ -12,8 +12,8 @@ differ, the English text is the current one.
 
 Handbook in PDF: [English](pdf/osint-handbook-en.pdf),
 [Ukrainian](pdf/osint-handbook-uk.pdf). Edition of 25 December 2026. It is
-asynchronous with the repository: it is updated separately, once every one to
-two months. Where the two differ, the repository is current.
+updated separately from the repository, once every one to two months. Where the
+two differ, the repository is current.
 
 ## What this repository is
 
@@ -156,3 +156,5 @@ For both: [under time pressure](method/flow.md#under-time-pressure), [what stops
 
 Published for lawful research: compliance, due diligence, journalism, security
 analysis and training. Not a guide to surveilling private individuals.
+
+The handbook PDF is licensed under CC BY-NC-SA 4.0.
