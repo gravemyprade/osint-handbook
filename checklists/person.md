@@ -64,8 +64,8 @@ deliverable is the candidate set and the stated limit.
 - [ ] How many registry records exist under this name
 - [ ] Whether several active sole-proprietor records exist
 
-Several active sole-proprietor records under one name mean different people.
-The check is cheap and removes whole chains of false links:
+Several active sole-proprietor records under one name almost always mean
+different people. The check is cheap and removes whole chains of false links:
 [method/attribution.md](../method/attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
