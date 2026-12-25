@@ -145,6 +145,13 @@ with a lag, so two records can both show as active when one was terminated and
 the change has not propagated. On stale data the check then reports a
 multiplicity that does not exist.
 
+It is not absolute. A double registration of one person cannot be ruled out, so
+several active records are compared with each other: registration date, place,
+activity codes. If the records match in everything except the record number, this
+may be a duplicate of one person, and the conclusion that there are several
+people is withdrawn. Such a match does not prove one person either; that takes a
+shared identifier.
+
 It points only to there being several people. It does not show which record
 belongs to the person in question; that still requires an identifier.
 
