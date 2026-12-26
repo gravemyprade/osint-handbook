@@ -229,7 +229,6 @@ work runs from it towards data that is not disposable.
   admissibility.md, "Two tracks, kept apart")* (ADS-B for
   aircraft, AIS for vessels) and number plates in a frame; a plate on its own
   does not name the owner
-  ([registries/ukraine-index.md](../registries/ukraine-index.md))
 - **face search** *(identification only; not where the subject is in the EU).*
   Face search services show where a
   similar face appears. Used only on the subject of the track, never on people
