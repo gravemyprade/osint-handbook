@@ -34,9 +34,10 @@ The British Virgin Islands and the UAE are added without such a count: a chain
 often ends there, and it helps to know what can be obtained.
 
 **Beneficial owners.** According to the pages read, an outsider sees beneficial
-owners without an application in the United Kingdom and Poland; in Estonia the
-position is unclear. In the other countries of this file an application with
-grounds is needed, or there is no access. There the owner is worked out from the
+owners without an application in the United Kingdom and Poland. In Estonia access
+was also left open in July 2026, but on 27.12 this was not confirmed. In the other
+countries of this file an application with grounds is needed, or there is no
+access. There the owner is worked out from the
 members, the accounts and the company's own documents.
 
 <details>
@@ -91,7 +92,8 @@ Intellectual Property
   an account is needed to pay; whether a person with a legitimate interest can
   apply for beneficial owner data:
   [one intermediary](https://legarithm.io/who-can-access-ubo-register-2026) writes
-  that a 2026 law allowed it, the Registrar's page does not say so.
+  that the law has allowed it since 20.03.2026, the Registrar's page does not say
+  so.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -139,8 +141,11 @@ Intellectual Property
 - **Nuances:**
   - Those who buy or sell property register, and those who bought it earlier: in
     England and Wales since 01.01.1999, in Scotland since 08.12.2014.
-  - Information on trusts is withheld, so a trust in the role of owner is where
-    the open data end.
+  - Information on trusts is not published, but it can be requested from Companies
+    House: 55 pounds per overseas entity, and for a single entity without proving a
+    legitimate interest, except for minors' data
+    ([custodian](https://www.gov.uk/guidance/ask-companies-house-for-information-about-a-trust)).
+    The custodian does not say whether the trust is told of the request.
   - Data are updated once a year; the position between updates is unknown.
 - **Not checked:** how to tell such an entry apart in the general search.
 
@@ -216,7 +221,7 @@ Finance
 
 ### KRZ — register of debtors
 
-**Not checked** · [`krz.ms.gov.pl`](https://prs.ms.gov.pl/krz) · Ministry of Justice
+**Not checked** · [`prs.ms.gov.pl/krz`](https://prs.ms.gov.pl/krz) · Ministry of Justice
 
 - **Why:** bankruptcy and restructuring of a Polish company.
 - **Access:** the register is open, search by KRS, NIP or PESEL
@@ -261,13 +266,15 @@ Registers and Information Systems (RIK)
     "Show history" link.
   - Next to a member of the management board stands a personal code. It is an
     identifier that tells namesakes apart
-    ([method/attribution.md](../method/attribution.md)).
-  - Access to beneficial owners is unclear. The custodian announced that from
-    10.07.2026 only authorised and contractual users see them
-    ([RIK](https://abiinfo.rik.ee/en/node/366)); a developer who follows the
-    register writes that the ministry postponed the change that same day
-    ([OpenCheck](https://github.com/StephenAbbott/opencheck/issues/28)). On 27.12
-    the separate query for beneficial owners led to a sign-in page.
+    ([method/attribution.md](../method/attribution.md)); it is not copied into a
+    report without need ([method/admissibility.md](../method/admissibility.md)).
+  - The custodian announced that from 10.07.2026 only authorised and contractual
+    users see beneficial owners ([RIK](https://abiinfo.rik.ee/en/node/366)), but
+    that same day the Ministry of Finance postponed the change with no new date, and
+    open access stays until then
+    ([ERR, 10.07.2026](https://news.err.ee/1610074816/estonia-s-regulation-to-hide-beneficial-owners-postponed)).
+    Whether this changed after July is not established: on 27.12 the separate query
+    for beneficial owners led to a sign-in page.
 - **Not checked:** whether the card shows beneficial owners without signing in;
   whether every report opens free of charge.
 
@@ -434,12 +441,15 @@ Austrian judiciary
 Austrian Ministry of Finance
 
 - **Why:** the beneficial owner of an Austrian company.
-- **Access:** by online application with grounds and evidence; 4 euros per extract.
+- **Access:** by online application with grounds and evidence; 4 euros per extract
+  ([custodian's prices](https://www.bmf.gv.at/services/wiereg/auszuege-aus-dem-register.html)).
 - **Nuances:** the grounds must concern preventing money laundering or terrorist
-  financing, or enforcing sanctions. A refusal can be appealed in court. The
-  application names the requester and the grounds.
-- **Not checked:** whether the company learns of the application; whether an
-  application from Ukraine is accepted.
+  financing, or enforcing sanctions. The application names the requester and the
+  grounds. A person from outside the EU without electronic identification that the
+  EU recognises applies by email
+  ([custodian's manual, 19.12.2023](https://www.bmf.gv.at/dam/jcr:54b54edf-120a-4b83-a6b9-aa772ca2d98a/2023-12-19%20Handbuch%20zur%20Einsicht%20bei%20berechtigtem%20Interesse.pdf)).
+- **Not checked:** whether the company learns of the application; how a refusal is
+  appealed.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -501,15 +511,17 @@ BVI Financial Services Commission
   ([Kyckr](https://kyckr.com/guides-and-reports/bvi-company-register-search-guide)).
 - **Nuances:**
   - Since 01.04.2026 beneficial owner data can be requested on a legitimate
-    interest, 75 dollars per application. The Registrar notifies the company,
-    **names the requester and the purpose**, and it has five days to object
+    interest, 75 dollars per application. The Registrar notifies the company of the
+    request and its purpose and, if the requester is a legal person, of **its
+    name**; the company has five days to object
     ([custodian's guidance](https://www.bvifsc.vg/sites/default/files/revised_bo_guidelines_final_version_for_publication_02.01.26_0.pdf),
-    section 6). This is a noisy step
-    ([method/flow.md](../method/flow.md#3--records-and-registries)).
+    para 6.13.15). The step is still a noisy one
+    ([method/flow.md](../method/flow.md#3--records-and-registries)): the company
+    learns that it is being checked.
   - Such an application opens only those who hold 25% or more or control in
     another way, although a beneficial owner there starts at 10%. The answer will
     not show a holding between 10% and 25%.
-  - It is cheaper to start with the [ICIJ offshore leaks database](international.md):
+  - It is cheaper to start with the [ICIJ offshore leaks database](international.md#icij-offshore-leaks-database):
     it is free, but shows the position at the time of the leak.
 - **Not checked:** whether there is a free search by name; current prices (the form
   dates from March 2023).
