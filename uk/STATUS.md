@@ -23,7 +23,13 @@
 <details>
 <summary><b>Зміст</b></summary>
 
-[method/verification.md](#methodverificationmd) · [method/sources.md](#methodsourcesmd) · [method/attribution.md](#methodattributionmd) · [method/hypotheses.md](#methodhypothesesmd) · [method/admissibility.md](#methodadmissibilitymd) · [method/flow.md, flow-commissioned.md, flow-identification.md](#methodflowmd-flow-commissionedmd-flow-identificationmd) · [чеклисти й шаблон](#чеклисти-й-шаблон)
+- [method/verification.md](#methodverificationmd)
+- [method/sources.md](#methodsourcesmd)
+- [method/attribution.md](#methodattributionmd)
+- [method/hypotheses.md](#methodhypothesesmd)
+- [method/admissibility.md](#methodadmissibilitymd)
+- [method/flow.md, flow-commissioned.md, flow-identification.md](#methodflowmd-flow-commissionedmd-flow-identificationmd)
+- [чеклисти й шаблон](#чеклисти-й-шаблон)
 
 </details>
 

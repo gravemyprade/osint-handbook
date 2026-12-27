@@ -18,7 +18,15 @@ Checklist steps and the method: before starting is the
 <details>
 <summary><b>Contents</b></summary>
 
-[Before starting: lawful basis and scope](#before-starting-lawful-basis-and-scope) · [1. Starting data](#1-starting-data) · [2. How common the name is](#2-how-common-the-name-is) · [3. Registry roles](#3-registry-roles) · [4. Sanctions screening](#4-sanctions-screening) · [5. Litigation presence](#5-litigation-presence) · [6. Public digital footprint](#6-public-digital-footprint) · [Boundaries](#boundaries) · [Writing it up](#writing-it-up)
+- [Before starting: lawful basis and scope](#before-starting-lawful-basis-and-scope)
+- [1. Starting data](#1-starting-data)
+- [2. How common the name is](#2-how-common-the-name-is)
+- [3. Registry roles](#3-registry-roles)
+- [4. Sanctions screening](#4-sanctions-screening)
+- [5. Litigation presence](#5-litigation-presence)
+- [6. Public digital footprint](#6-public-digital-footprint)
+- [Boundaries](#boundaries)
+- [Writing it up](#writing-it-up)
 
 </details>
 

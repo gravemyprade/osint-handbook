@@ -21,7 +21,14 @@ no such distinction, every alias is treated as the weak kind.
 <details>
 <summary><b>Contents</b></summary>
 
-[The rule](#the-rule) · [The three-match rule — and why it is incomplete](#the-three-match-rule--and-why-it-is-incomplete) · [When the identifier is not published](#when-the-identifier-is-not-published) · [In volunteer identification](#in-volunteer-identification) · [Sole proprietors: the multiplicity check](#sole-proprietors-the-multiplicity-check) · [The 50 percent rule in sanctions screening](#the-50-percent-rule-in-sanctions-screening) · [What to record for each attribution](#what-to-record-for-each-attribution) · [The boundary](#the-boundary)
+- [The rule](#the-rule)
+- [The three-match rule — and why it is incomplete](#the-three-match-rule--and-why-it-is-incomplete)
+- [When the identifier is not published](#when-the-identifier-is-not-published)
+- [In volunteer identification](#in-volunteer-identification)
+- [Sole proprietors: the multiplicity check](#sole-proprietors-the-multiplicity-check)
+- [The 50 percent rule in sanctions screening](#the-50-percent-rule-in-sanctions-screening)
+- [What to record for each attribution](#what-to-record-for-each-attribution)
+- [The boundary](#the-boundary)
 
 </details>
 

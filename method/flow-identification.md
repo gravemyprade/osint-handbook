@@ -12,7 +12,10 @@ and stay in flow.md. The route in reading order is in the
 <details>
 <summary><b>Contents</b></summary>
 
-[B · Identification](#b--identification) · [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back) · [Step 2, identification only: Tier 3 and three levels](#step-2-identification-only-tier-3-and-three-levels) · [Identification dossier](#identification-dossier)
+- [B · Identification](#b--identification)
+- [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back)
+- [Step 2, identification only: Tier 3 and three levels](#step-2-identification-only-tier-3-and-three-levels)
+- [Identification dossier](#identification-dossier)
 
 </details>
 
