@@ -3,7 +3,9 @@
 [README](../README.md) · [Українська](../uk/registries/international.md)
 
 Sources with global or continental coverage. A national register is not
-included: it is opened when a chain of ownership leads to its jurisdiction.
+included: it is opened when a chain of ownership leads to its jurisdiction. The
+exception is the US and UK sanctions lists: one state issues them, but their
+subjects come from all over the world.
 
 > [!IMPORTANT]
 > Only an entry with a date of checking in the line under its heading counts as
@@ -15,7 +17,8 @@ included: it is opened when a chain of ownership leads to its jurisdiction.
 (07.12), OpenSanctions and OpenCorporates (09.12). The other sources are under
 [Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
 [Aggregators](#aggregators) section. Their access conditions were taken from the
-custodians' pages on 27.12.2026; such an entry is not cited as a checked source.
+custodians' pages (read on 27.12.2026, some from stored copies); such an entry is
+not cited as a checked source.
 
 <details>
 <summary><b>Contents</b></summary>
@@ -258,13 +261,12 @@ Entity Identifier Foundation
   by name.
 - **Nuances:**
   - "Invalid" does not always mean invented: the number may not have been
-    activated for transactions within the EU, or the national database is not
-    updated yet ([EU guide](https://europa.eu/youreurope/vies_en)). Such a result
+    activated for transactions within the EU, or the registration is not yet
+    finalised ([EU guide](https://europa.eu/youreurope/vies_en)). Such a result
     is a reason to ask the counterparty.
   - A country's database is sometimes unavailable; an outage is not recorded as
     "invalid".
-- **Not checked:** whether it shows the name and address; the EU guide says
-  national authorities do not supply them.
+- **Not checked:** whether the form shows the name and address.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -297,7 +299,7 @@ Office of the EU
     The company and the registered owner have a permanent number of their own.
   - OFAC advises checking through GISIS whether a vessel flies a false or unknown
     flag
-    ([guidance of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
+    ([guidance on Iranian oil of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
 - **Not checked:** the site itself (not opened on 27.12, described from IMO's
   pages); which fields are visible after registration.
 
@@ -353,8 +355,8 @@ England, per the terms of use
 
 - **Why:** a company in another jurisdiction by number or name: status, type,
   address, other names; 140+ jurisdictions, per the site. By number, a Ukrainian
-  company returned exactly one result matching the USR (Ukraine: 1,824,146
-  companies, 1,657,956 officers).
+  company returned exactly one result, and the fields it shows matched the USR
+  (Ukraine: 1,824,146 companies, 1,657,956 officers).
 - **Access:** free website access is "for personal use only and not for the
   benefit of a corporation or company"; others "must enter into a separate
   contract". Open Database License with attribution ("from OpenCorporates");
@@ -467,8 +469,9 @@ ministry, data from more than 50 providers
   - The database gathers offices' records (90 sources on 27.12), some updated
     years ago; a mark is confirmed at the office that granted it.
   - On 27.12 the list of sources had no offices of Russia, Belarus, China, Poland
-    or Türkiye, while Ukraine was there. A nil on a Russian company means
-    nothing.
+    or Türkiye, while Ukraine was there. A nil on a Russian company does
+    not mean it has no trademarks: the database does not show Russian
+    registrations.
   - A matching name does not prove a link: on 27.12 the owner `Naftogaz` gave six
     records, and the first two belong to an Algerian namesake.
 - **Not checked:** whether the applicant's address is always shown.
