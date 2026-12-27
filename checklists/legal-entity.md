@@ -84,7 +84,7 @@ shortly before a sanctions decision.
 A single indicator does not prove anything on its own; several together are
 grounds for enhanced due diligence.
 
-Databases: [registries/ukraine.md](../registries/ukraine.md); aggregators in [registries/international.md](../registries/international.md#aggregators).
+Databases: [registries/ukraine.md](../registries/ukraine.md); aggregators in [registries/ukraine.md](../registries/ukraine.md#aggregators) and [registries/international.md](../registries/international.md#aggregators).
 
 ## 4. Sanctions screening
 
@@ -151,7 +151,7 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 
 - [ ] Participation in public procurement
 - [ ] Status as a participant: awards, complaints, disqualifications
-- [ ] Decisions of the competition authority
+- [ ] Decisions of the competition authority (AMCU, `amcu.gov.ua`): the search of decisions indexes only titles, which do not name the party, so a nil on a company's name means nothing; search by decision number or date
 - [ ] Budget payments made to the company
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
