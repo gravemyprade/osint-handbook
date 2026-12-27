@@ -14,7 +14,7 @@ prove ownership, and a register entry does not say where the vessel is now.
 > [method/flow.md](../method/flow.md#2--discovery-from-the-trace)). This file
 > describes sources and does not change those limits.
 
-**State of this file:** 13 entries, none checked by hand with a control query.
+**State of this file:** 12 entries, none checked by hand with a control query.
 Access conditions were taken from the custodians' pages on 27.12.2026, and where
 the custodian does not state them, from guides, which is said in the entry. The
 results dated 27.12 were obtained by the AI in its own browser and have not been
@@ -26,7 +26,7 @@ repeated by hand. Such an entry is not cited as a checked source
 
 - [What a signal says and what it does not](#what-a-signal-says-and-what-it-does-not)
 - [Registers: vessels](#registers-vessels): [ITU MARS](#itu-mars--call-signs-and-mmsi) · [Paris MoU](#paris-mou--ship-inspections) · [Tokyo MOU](#tokyo-mou--ship-inspections) · [State Ship Register of Ukraine](#state-ship-register-of-ukraine)
-- [Registers: aircraft](#registers-aircraft): [FAA registry](#faa-registry--united-states) · [G-INFO](#g-info--united-kingdom) · [Civil aircraft register of Ukraine](#civil-aircraft-register-of-ukraine)
+- [Registers: aircraft](#registers-aircraft): [FAA registry](#faa-registry--united-states) · [G-INFO](#g-info--united-kingdom)
 - [Vessel trackers](#vessel-trackers): [MarineTraffic](#marinetraffic) · [VesselFinder](#vesselfinder) · [Global Fishing Watch](#global-fishing-watch)
 - [Aircraft trackers](#aircraft-trackers): [ADS-B Exchange](#ads-b-exchange) · [Flightradar24](#flightradar24) · [OpenSky Network](#opensky-network)
 - [Entry format](#entry-format)
@@ -47,7 +47,7 @@ These limits are common to all the trackers below.
   ([IMO resolution A.1106(29)](https://wwwcdn.imo.org/localresources/en/OurWork/Safety/Documents/AIS/Resolution%20A.1106%2829%29.pdf),
   paragraphs 2, 3 and 22). At the same time OFAC names a long absence of AIS in
   high-risk areas as something to look into
-  ([guidance of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
+  ([guidance on Iranian oil of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
 - A signal can be spoofed
   ([MarineTraffic](https://support.marinetraffic.com/en/articles/12116057-why-do-vessel-positions-and-tracking-data-show-inaccuracies-or-irregularities)).
   The crew enters the destination and draught by hand, so they are the vessel's
@@ -143,11 +143,14 @@ by a centre in Russia
     Coordinating Center on Port and Flag State Control of the Russian Federation".
     The rule for such services applies: no account and no payment
     ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
-    [Equasis](international.md#equasis) also shows the inspection history.
+  - [Equasis](international.md#equasis) first: it shows the inspection history too.
+    Come here only when it has none, and not for a vessel in which interest must
+    not be shown.
   - Commissioned work needs permission: the data "should not be used for any
     commercial purposes… without prior permission by the Tokyo MOU".
   - A record shows the vessel's condition at the time of inspection.
-- **Not checked:** the search was not run; the depth of history.
+- **Not checked:** the search was not run; the depth of history; whether the centre
+  is under Ukrainian, EU, UK or US sanctions.
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -175,8 +178,9 @@ State Service of Maritime, Inland Waterway Transport and Shipping of Ukraine
 
 The first characters of a registration mark point to the state of registry: `N`
 is the United States, `G` the United Kingdom, `UR` Ukraine. The search is run in
-that state's register. Three registers are given here, not a full list. The
-recorded owner is rarely the beneficial owner
+that state's register. Two registers are given here, not a full list. Ukraine's
+register ([avia.gov.ua](https://avia.gov.ua/state-civil-aircraft-register-of-ukraine/))
+answered "403 Forbidden" on 27.12, so it has no entry. The recorded owner is rarely the beneficial owner
 ([OCCRP](https://www.occrp.org/en/project/russian-asset-tracker/faq-what-is-plane-tracking)).
 
 ### FAA registry — United States
@@ -216,19 +220,6 @@ UK Civil Aviation Authority (CAA)
     stays as it was on the day of de-registration.
 - **Not checked:** the registration history; the advanced search, including by
   owner.
-
-[↑ Top](#registries-and-databases-vessels-and-aircraft)
-
-### Civil aircraft register of Ukraine
-
-**Not checked** · [`avia.gov.ua`](https://avia.gov.ua/state-civil-aircraft-register-of-ukraine/) ·
-State Aviation Administration of Ukraine
-
-- **Why:** whether an aircraft with a `UR` mark is recorded in the Ukrainian
-  register.
-- **Access:** unknown: on 27.12 the page answered "403 Forbidden".
-- **Not checked:** everything, including whether the register is published during
-  martial law and whether it holds the owner.
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -296,7 +287,7 @@ State Aviation Administration of Ukraine
   - A "switch-off" here is an algorithm's conclusion, not a fact: the custodian
     writes "likely".
   - Non-commercial use only
-    ([terms](https://globalfishingwatch.org/?p=1592)); commissioned work needs an
+    ([terms](https://globalfishingwatch.org/terms-of-use/)); commissioned work needs an
     arrangement with the custodian.
 - **Not checked:** a search for a cargo vessel by IMO number; what is visible
   without registration.
@@ -361,7 +352,8 @@ For identification only: these services are not used in a commissioned check
 - **Access:** by GIJN's guide, an aircraft's history for 30 days is open; the longer
   archive is for research queries.
 - **Nuances:** the licence covers only non-profit research and education; a
-  commercial organisation needs written permission
+  commercial organisation needs written permission. Using the API in a live
+  service or automated system needs it even from a non-profit
   ([terms](https://opensky-network.org/about/terms-of-use)).
 - **Not checked:** whether volunteer identification falls under this licence; what
   is visible without an account.
