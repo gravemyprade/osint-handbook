@@ -3,23 +3,24 @@
 [README](../README.md) · [Українська](../uk/registries/ukraine.md)
 
 > [!IMPORTANT]
-> Every source above the [Unchecked](#unchecked) section was opened by hand;
-> for the USR only the access conditions were checked. An entry without a date of checking is
+> Every source above the [Unchecked](#unchecked) section was checked with a
+> control query; the date is in the line under its heading. For the
+> USR only the access conditions were checked. An entry without a date of checking is
 > not treated as confirmed. That rule comes from
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** six sources opened by hand, five of them with a
-control query; for the USR only the access conditions were checked, the search
-could not be run without a qualified electronic signature. The rest are under
-[Unchecked](#unchecked): the register exists and has a custodian (except
-EDESSB), but nobody has opened it by hand. Such an entry is not cited
+**State of this file:** ten sources checked with a control query: five on
+07.12 and again on 27.12, five more on 27.12. For the USR only the access
+conditions were checked (06.12), the search could not be run without a qualified electronic signature.
+The rest are under [Unchecked](#unchecked): the register exists and has a
+custodian, but no control query was run, or it did not open. Such an entry is not cited
 as a checked source. Aggregators are in a
 [separate section](#aggregators).
 
 <details>
 <summary><b>Contents</b></summary>
 
-[USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations) · [USRCD — Unified State Register of Court Decisions](#usrcd--unified-state-register-of-court-decisions) · [War and Sanctions — Defence Intelligence of Ukraine](#war-and-sanctions--defence-intelligence-of-ukraine) · [State Register of Sanctions — National Security and Defence Council](#state-register-of-sanctions--national-security-and-defence-council) · [Prozorro — public procurement](#prozorro--public-procurement) · [E-Data — payments from the treasury account](#e-data--payments-from-the-treasury-account) · [Unchecked](#unchecked) · [Aggregators](#aggregators) · [Entry format](#entry-format)
+[USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations) · [USRCD — Unified State Register of Court Decisions](#usrcd--unified-state-register-of-court-decisions) · [War and Sanctions — Defence Intelligence of Ukraine](#war-and-sanctions--defence-intelligence-of-ukraine) · [State Register of Sanctions — National Security and Defence Council](#state-register-of-sanctions--national-security-and-defence-council) · [Prozorro — public procurement](#prozorro--public-procurement) · [E-Data — payments from the treasury account](#e-data--payments-from-the-treasury-account) · [Register of declarations — NACP](#register-of-declarations--nacp) · [Register of persons who committed corruption offences — NACP](#register-of-persons-who-committed-corruption-offences--nacp) · [EDESSB — Unified state electronic system in construction](#edessb--unified-state-electronic-system-in-construction) · [Bank ownership structure — National Bank of Ukraine](#bank-ownership-structure--national-bank-of-ukraine) · [State register of financial institutions — National Bank of Ukraine](#state-register-of-financial-institutions--national-bank-of-ukraine) · [Unchecked](#unchecked) · [Aggregators](#aggregators) · [Entry format](#entry-format)
 
 </details>
 
@@ -58,7 +59,7 @@ Systems
 
 ## USRCD — Unified State Register of Court Decisions
 
-**Checked: 2026-12-07** · `reyestr.court.gov.ua` · State Judicial
+**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
 Administration
 
 - **Why:** court decisions in which a company or person appears; 139,994,802
@@ -66,16 +67,21 @@ Administration
 - **Access:** free, no account; a "Full access" mode sits behind a login, and
   what it adds was not established.
 - **Nuances:**
-  - A two-word query returns nil: `Нафтогаз` gives 397,695 documents,
-    `Нафтогаз України` gives 0. Search one distinctive word and narrow with
-    filters (court, judge, period, category, case number, party status), never
-    with more words.
-  - A nil after a multi-word query is worth nothing.
-  - The register itself warns that access to some decisions may be restricted
+  - The new version of the register searches words separately: on 27.12
+    `Нафтогаз` gave 399,628 and `Нафтогаз України` 398,900. An exact phrase goes
+    in quotes: `"Нафтогаз України"` gave 362,578. AND, OR, NOT and words within
+    a distance work; narrow with filters (court, judge, period, category, case
+    number, party status).
+  - A registration code is searched in decision texts: `20077720` gave 29,111.
+  - The old version, where a two-word query returned nil (07.12: `Нафтогаз
+    України` gave 0), is reachable through the "Return to the old version"
+    link; it was not checked on 27.12.
+  - Selected decisions export to CSV, DOCX and PDF.
+  - The register itself warns that it runs in a test (restricted) mode and that access to some decisions may be restricted
     for the safety of judges and participants or over a cyber threat. A missing
     decision does not prove there was no case.
-- **Not checked:** quoted phrases or other operators; how anonymisation looks
-  inside a decision.
+- **Not checked:** how anonymisation looks inside a decision; how the old
+  version behaved on 27.12.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -83,7 +89,7 @@ Administration
 
 ## War and Sanctions — Defence Intelligence of Ukraine
 
-**Checked: 2026-12-07** · `war-sanctions.gur.gov.ua` · Defence Intelligence
+**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
 (a portal, not a state register)
 
 - **Why:** sanctions on Russian entities and individuals, jurisdiction by
@@ -105,6 +111,9 @@ Administration
     first of ten, the rest similar names. Transliteration variants are still
     tried, and each hit is opened and confirmed by identifier.
   - Individuals appear in the same results.
+  - A search by tax number finds the card itself: on 27.12 `7704274402` gave
+    one result.
+  - A Cloudflare check page may appear before the site.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -112,7 +121,7 @@ Administration
 
 ## State Register of Sanctions — National Security and Defence Council
 
-**Checked: 2026-12-07** · `drs.nsdc.gov.ua` · Office of the NSDC
+**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
 
 - **Why:** whether a subject is under Ukrainian sanctions now, was before, and
   under which decree; an extract that can be cited.
@@ -129,7 +138,9 @@ Administration
     entity: country, registration and tax numbers) and the name in several
     scripts. A nil is still checked with
     variants.
-  - Subjects include vessels and aircraft.
+  - Subjects include vessels (936 on 27.12) and aircraft (0 on 27.12).
+  - A search by tax number also finds other people's records where that number
+    is mentioned: `7704274402` gave "Rostec" and an individual.
   - Matching is fuzzy: a surname in Latin returns similar names of other
     people; a hit is confirmed by identifiers.
 
@@ -139,7 +150,7 @@ Administration
 
 ## Prozorro — public procurement
 
-**Checked: 2026-12-07** · `prozorro.gov.ua`
+**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `prozorro.gov.ua`
 
 - **Why:** procurements where a company was buyer, bidder or supplier:
   contracts, amounts, documents, protocols, with citable identifiers
@@ -150,16 +161,19 @@ Administration
     EU procurements): a query in one says nothing about the others.
   - Search a party with the Buyer, Bidder and Supplier filters: they return the
     legal entity with its registration code. The text field also searches item
-    names (the Ministry of Defence returns stationery bearing its name).
+    names (the Ministry of Defence returns stationery bearing its name). It
+    also takes a registration code: on 27.12 `20077720` gave more than 1,000
+    procurements of Naftogaz and its branches as buyer.
   - The counter is capped at "more than 1,000": volume comes from filters or
     open data.
   - Defence procurements are published (buyer, amount, subject, ground under
     [Cabinet Resolution No. 1275](https://www.kmu.gov.ua/npas/pro-zatverdzhennya-osoblivostej-zdijsnennya-oboro-a1275)),
     but the supplier is hidden as "Оборонний постачальник", code 88888888.
+    In the text field `88888888` returns nil (27.12).
   - A record openly shows the buyer's contact person with name, phones and
     email.
-- **Not checked:** whether the Complaints filter carries board decisions;
-  whether the text field accepts a registration code.
+- **Not checked:** whether the Complaints filter (on terms, on the buyer's
+  decision, on cancellation) carries board decisions.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -167,7 +181,7 @@ Administration
 
 ## E-Data — payments from the treasury account
 
-**Checked: 2026-12-07** · `spending.gov.ua` · Ministry of Finance, state
+**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
 institution Open Public Finances
 
 - **Why:** actual payments from the state budget: who paid whom, how much and
@@ -183,17 +197,116 @@ institution Open Public Finances
     whether the code was wrong or the entity absent: a nil under a code says
     nothing until the code is controlled.
   - Some dates in the payment purpose are redacted as `xxxx`.
+  - Control on 27.12: recipient 34252469 on 24.12 returned a known transaction
+    of UAH 124,091,176.00. The latest date on 27.12 was 24.12.
+  - Transaction details show the accounts (IBAN) of both parties.
 
 [↑ Top](#registries-and-databases-ukraine)
+
+## Register of declarations — NACP
+
+**Checked with a control query: 2026-12-27** · `public.nazk.gov.ua` · NACP
+
+- **Why:** officials' assets, income and ties, including for PEP checks.
+- **Access:** open since 10.12.2023 ([NACP](https://nazk.gov.ua/en/the-nacp-opens-public-access-to-the-register-of-declarations/)); search without signing in.
+- **Nuances:**
+  - Search by full name; filters: type of declaration, year, document type,
+    filing period, position category and type, high risk, responsible position.
+  - Results hold declarations, corrected declarations and notices of
+    significant changes; each document opens in HTML.
+  - Until martial law ends part of the declarations are removed from public
+    access; by Opendatabot's count up to July 2026, 445,536 declarations of
+    99,087 people ([Economichna Pravda](https://epravda.com.ua/biznes/deklaraciji-prihovali-99-tisyach-posadovciv-opendatabot-823916/)).
+  - A nonsense query returns an empty list with no message.
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## Register of persons who committed corruption offences — NACP
+
+**Checked with a control query: 2026-12-27** · `corruptinfo.nazk.gov.ua` · NACP
+
+- **Why:** whether a person or legal entity was held liable for a corruption
+  offence.
+- **Access:** search without signing in; an API exists.
+- **Nuances:**
+  - Separate tabs for a person and a legal entity; a legal entity is searched
+    by name or registration code. Its record gives the article and the
+    offence.
+  - On 27.12 the register held 30,894 records.
+  - Records are removed: administrative ones after a year, criminal ones once
+    the conviction is spent, legal entities after five years
+    ([NACP](https://nazk.gov.ua/en/news/register-of-violators-how-it-works-who-is-included-in-it-and-what-changes-the-new-law-introduces)).
+    No record does not mean no offence.
+- **Not checked:** a search by registration code on a known legal entity.
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## EDESSB — Unified state electronic system in construction
+
+**Checked with a control query: 2026-12-27** · `e-construction.gov.ua`
+
+- **Why:** construction documents for a company or an address.
+- **Access:** search without signing in.
+- **Nuances:**
+  - The search field recognises the query type itself: `20077720` → "company
+    registration code", 15 records (technical survey, design documentation,
+    technical inventory). It also searches by address, cadastral number and
+    document number; a person only by surname.
+- **Not checked:** the custodian (the site does not name it).
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## Bank ownership structure — National Bank of Ukraine
+
+**Checked with a control query: 2026-12-27** · `bank.gov.ua/ua/supervision/institutions` · National Bank of Ukraine
+
+- **Why:** a bank's key participants and ultimate owners with their shares,
+  from the National Bank itself.
+- **Access:** without signing in. A bank is searched by name or code; its card
+  has an "Ultimate owners of a qualifying holding" table and a link to the
+  ownership structure (a PDF as of a date, for example
+  [as of 01.01.2026](https://bank.gov.ua/files/Shareholders/322001/322001_20260101.pdf)).
+- **Nuances:** the National Bank says the directory is not the State Register
+  of Banks and holds no liquidated banks.
+- **Not checked:** how often the PDFs are updated.
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## State register of financial institutions — National Bank of Ukraine
+
+**Checked with a control query: 2026-12-27** · `kis.bank.gov.ua` · National Bank of Ukraine
+
+- **Why:** whether a non-bank financial institution is in the register, with
+  which licence and in what state.
+- **Access:** without signing in; the National Bank says the system runs in a
+  restricted (test) mode.
+- **Nuances:**
+  - A register is chosen first: financial institutions, insurance
+    intermediaries, persons that are not financial institutions but provide
+    certain financial services.
+  - Search by registration code, name, state. Results: type, code, date
+    entered, state, address, contacts, head, licences.
+- **Not checked:** a nil on a nonsense query.
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
 
 ## Unchecked
 
 > [!NOTE]
-> The registers below exist and have a custodian (except EDESSB, where the
-> custodian is not established), but nobody has opened them by
-> hand or run a control query. Access conditions come from the custodian's page
+> The registers below exist and have a custodian, but no control query was
+> run in them: on 27.12 some did not open, some require a login. Access conditions come from the custodian's page
 > or from news and may differ from what the register actually returns. An entry
-> moves up only after a dated check by hand.
+> moves up only after a dated check with a control query.
 
 ### Ministry of Justice
 
@@ -212,6 +325,8 @@ Information Systems, `nais.gov.ua`.
   number; banks with an agreement see everything
   ([Cabinet resolution No. 1737 as reported by LIGA](https://biz.ligazakon.net/news/241206_uryad-obmezhiv-dostup-do-danikh-pro-nerukhomst-yuridichnikh-osb-u-derzhrestr)).
   For a legal entity there is now little data.
+  The Ministry of Justice site links to `rrp.informjust.ua`, a domain that did
+  not exist on 27.12.
 - **Not checked:** price, whether a qualified signature is needed, what is
   shown for an individual.
 
@@ -278,7 +393,9 @@ the custodian, 2026-12-06).
   ([7eminar, 07.05.2026](https://7eminar.ua/news/19853-podatkivci-poyasnili-poryadok-dostupu-do-rejestriv-licenziativ)).
 - **Nuances:** wholesalers and producers are probably not visible (an
   assumption drawn from that exception).
-- **Not checked:** fields and search.
+- **Nuances:** no search, only an xlsx file on the register page (on 27.12 —
+  as of 25.12.2026, 1.6 MB).
+- **Not checked:** fields in the file.
 
 #### VAT payers, single-tax payers, non-profit organisations
 
@@ -290,34 +407,9 @@ the custodian, 2026-12-06).
   ([dtkt, 26.02.2024](https://news.dtkt.ua/accounting/automation/89100-iaki-dani-vidkritix-rejestriv-mozna-pereglianuti-v-e-kabineti));
   in May 2023 the Tax Service required signing in with a qualified signature
   ([LIGA, 25.05.2023](https://biz.ligazakon.net/news/219793_dps-povdomila-pro-vdnovlennya-dostupu-do-nizki-publchnikh-elektronnikh-restrv)).
-- **Not checked:** whether a qualified signature is needed now, fields.
-
-[↑ Top](#registries-and-databases-ukraine)
-
-### National Agency on Corruption Prevention (NACP)
-
-#### Register of declarations
-
-**Not checked** · `public.nazk.gov.ua` · NACP
-
-- **Why:** officials' assets, income and ties, including for PEP checks.
-- **Access:** open since 10.12.2023 ([NACP](https://nazk.gov.ua/en/the-nacp-opens-public-access-to-the-register-of-declarations/)).
-- **Nuances:** until martial law ends part of the declarations are removed
-  from public access; by Opendatabot's count up to July 2026, 445,536
-  declarations of 99,087 people ([Economichna Pravda](https://epravda.com.ua/biznes/deklaraciji-prihovali-99-tisyach-posadovciv-opendatabot-823916/)).
-- **Not checked:** search.
-
-#### Register of persons who committed corruption offences
-
-**Not checked** · `corruptinfo.nazk.gov.ua` · NACP
-
-- **Why:** whether a person or legal entity was held liable for a corruption
-  offence.
-- **Nuances:** records are removed: administrative ones after a year, criminal
-  ones once the conviction is spent, legal entities after five years
-  ([NACP](https://nazk.gov.ua/en/news/register-of-violators-how-it-works-who-is-included-in-it-and-what-changes-the-new-law-introduces)).
-  No record does not mean no offence.
-- **Not checked:** access, search, fields.
+- **Nuances:** on 27.12 "VAT payer register data" redirected to the cabinet
+  login page (Diia.Signature, keys).
+- **Not checked:** fields shown after login.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -335,32 +427,6 @@ the custodian, 2026-12-06).
   If the draft was adopted, almost no data remains there for a company check.
 - **Not checked:** what the map shows now.
 
-#### Unified state electronic system in construction (EDESSB)
-
-**Not checked** · `e-construction.gov.ua`
-
-- **Why:** construction permits and objects at an address.
-- **Not checked:** custodian, access, search.
-
-#### Bank ownership structure
-
-**Not checked** · `bank.gov.ua/files/Shareholders/` · National Bank of Ukraine
-
-- **Why:** a bank's key participants and ultimate owners with their shares,
-  from the National Bank itself.
-- **Access:** a PDF per bank, as of a date, without signing in (for example,
-  [as of 01.01.2026](https://bank.gov.ua/files/Shareholders/322001/322001_20260101.pdf)).
-- **Nuances:** banks only.
-- **Not checked:** whether there is an index of all banks, how often it is
-  updated.
-
-#### State register of financial institutions
-
-**Not checked** · `bank.gov.ua` · National Bank of Ukraine
-
-- **Why:** whether a financial institution is licensed.
-- **Not checked:** access and search.
-
 [↑ Top](#registries-and-databases-ukraine)
 
 ---
@@ -371,7 +437,7 @@ the custodian, 2026-12-06).
 > An aggregator retells primary sources: a fact for the report is checked and
 > cited in the register itself
 > ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
-> None of the aggregators here is checked by hand.
+> None of the aggregators here is checked with a control query.
 
 ### YouControl
 
@@ -379,15 +445,20 @@ the custodian, 2026-12-06).
 
 - **Why:** a combined company profile from state registers, links between
   companies and people, change monitoring.
-- **Access:** paid plans; what is free is not established.
-- **Not checked:** access conditions, which registers and how often it updates.
+- **Access:** without signing in the company card opens, but by the
+  service's own words with only "5% of the information"; the rest is in paid
+  plans.
+- **Nuances:** on 27.12 some fields in the free card were unreadable (a string
+  of letters in place of a shareholder, a share of "211.22%", dates like
+  "21.21.1112"). Such fields are not cited.
+- **Not checked:** which registers and how often it updates.
 
 ### Opendatabot
 
 **Not checked** · `opendatabot.ua` · private company
 
 - **Why:** registers, courts, debts and real estate by company code.
-- **Access:** partly free; what exactly is not established.
+- **Access:** without signing in, 5 free card views ("Test access").
 - **Not checked:** access conditions, which registers and how often it updates.
 
 ### Clarity Project
@@ -396,6 +467,7 @@ the custodian, 2026-12-06).
 
 - **Why:** a company by its code together with its history in Prozorro and
   Prozorro.Sale.
+- **Nuances:** on 27.12 a Cloudflare check with a checkbox stood before the site.
 - **Not checked:** access conditions, which registers and how often it updates.
 
 [↑ Top](#registries-and-databases-ukraine)
