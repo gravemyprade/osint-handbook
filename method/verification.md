@@ -9,7 +9,13 @@ These rules apply in both tracks. Where the text says *report*, it means the
 <details>
 <summary><b>Contents</b></summary>
 
-[The control query](#the-control-query) · [Probability scale](#probability-scale) · [Confidence — separate from probability](#confidence--separate-from-probability) · [Three states of a statement](#three-states-of-a-statement) · [Two thresholds](#two-thresholds) · [Key assumptions check](#key-assumptions-check) · [Limitations of the research](#limitations-of-the-research)
+- [The control query](#the-control-query)
+- [Probability scale](#probability-scale)
+- [Confidence — separate from probability](#confidence--separate-from-probability)
+- [Three states of a statement](#three-states-of-a-statement)
+- [Two thresholds](#two-thresholds)
+- [Key assumptions check](#key-assumptions-check)
+- [Limitations of the research](#limitations-of-the-research)
 
 </details>
 

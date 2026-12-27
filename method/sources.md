@@ -15,7 +15,16 @@ Sections apply to both tracks unless marked *commissioned check only* or
 <details>
 <summary><b>Contents</b></summary>
 
-[Hierarchy](#hierarchy) · [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence) · [Source categories by track](#source-categories-by-track) · [In a commissioned check](#in-a-commissioned-check) · [In identification](#in-identification) · [Independent confirmations](#independent-confirmations) · [Discrepancies](#discrepancies) · [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after) · [Date of checking](#date-of-checking) · [Preservation](#preservation)
+- [Hierarchy](#hierarchy)
+- [Why an aggregator is not evidence](#why-an-aggregator-is-not-evidence)
+- [Source categories by track](#source-categories-by-track)
+- [In a commissioned check](#in-a-commissioned-check)
+- [In identification](#in-identification)
+- [Independent confirmations](#independent-confirmations)
+- [Discrepancies](#discrepancies)
+- [Assessing a source — before the analysis, not after](#assessing-a-source--before-the-analysis-not-after)
+- [Date of checking](#date-of-checking)
+- [Preservation](#preservation)
 
 </details>
 

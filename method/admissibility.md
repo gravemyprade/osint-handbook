@@ -12,7 +12,13 @@ report, and that difference decides whether the work is usable.
 <details>
 <summary><b>Contents</b></summary>
 
-[Why the distinction exists](#why-the-distinction-exists) · [Three questions before collecting](#three-questions-before-collecting) · [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check) · [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it) · [Two tracks, kept apart](#two-tracks-kept-apart) · [Active methods](#active-methods) · [What follows from this](#what-follows-from-this)
+- [Why the distinction exists](#why-the-distinction-exists)
+- [Three questions before collecting](#three-questions-before-collecting)
+- [What stays out of a commissioned check](#what-stays-out-of-a-commissioned-check)
+- [This standard is stricter than the practice around it](#this-standard-is-stricter-than-the-practice-around-it)
+- [Two tracks, kept apart](#two-tracks-kept-apart)
+  - [Active methods](#active-methods)
+- [What follows from this](#what-follows-from-this)
 
 </details>
 

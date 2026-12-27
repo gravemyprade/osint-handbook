@@ -20,7 +20,32 @@ as a checked source. Aggregators are in a
 <details>
 <summary><b>Contents</b></summary>
 
-[USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations) · [USRCD — Unified State Register of Court Decisions](#usrcd--unified-state-register-of-court-decisions) · [War and Sanctions — Defence Intelligence of Ukraine](#war-and-sanctions--defence-intelligence-of-ukraine) · [State Register of Sanctions — National Security and Defence Council](#state-register-of-sanctions--national-security-and-defence-council) · [Prozorro — public procurement](#prozorro--public-procurement) · [E-Data — payments from the treasury account](#e-data--payments-from-the-treasury-account) · [Register of declarations — NACP](#register-of-declarations--nacp) · [Register of persons who committed corruption offences — NACP](#register-of-persons-who-committed-corruption-offences--nacp) · [EDESSB — Unified state electronic system in construction](#edessb--unified-state-electronic-system-in-construction) · [Bank ownership structure — National Bank of Ukraine](#bank-ownership-structure--national-bank-of-ukraine) · [State register of financial institutions — National Bank of Ukraine](#state-register-of-financial-institutions--national-bank-of-ukraine) · [Unchecked](#unchecked) · [Aggregators](#aggregators) · [Entry format](#entry-format)
+- Checked
+  - [USR (access terms only)](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations)
+  - [USRCD (court decisions)](#usrcd--unified-state-register-of-court-decisions)
+  - [War and Sanctions (Defence Intelligence)](#war-and-sanctions--defence-intelligence-of-ukraine)
+  - [Sanctions (NSDC)](#state-register-of-sanctions--national-security-and-defence-council)
+  - [Prozorro](#prozorro--public-procurement)
+  - [E-Data](#e-data--payments-from-the-treasury-account)
+  - [Declarations (NACP)](#register-of-declarations--nacp)
+  - [Corruption offences (NACP)](#register-of-persons-who-committed-corruption-offences--nacp)
+  - [EDESSB (construction)](#edessb--unified-state-electronic-system-in-construction)
+  - [Bank ownership (NBU)](#bank-ownership-structure--national-bank-of-ukraine)
+  - [Financial institutions (NBU)](#state-register-of-financial-institutions--national-bank-of-ukraine)
+- [Unchecked](#unchecked)
+  - [Real property rights (DRRP)](#real-property-rights-register-drrp)
+  - [Movable property encumbrances (DRORM)](#movable-property-encumbrances-register-drorm)
+  - [Debtors](#unified-register-of-debtors)
+  - [Bankruptcy](#register-of-companies-in-bankruptcy-proceedings)
+  - [Public formations](#unified-register-of-public-formations)
+  - [Fuel licensees and sites](#unified-register-of-fuel-licensees-and-fuel-sites)
+  - [VAT, single tax, non-profits](#vat-payers-single-tax-payers-non-profit-organisations)
+  - [Land cadastre and cadastral map](#state-land-cadastre-and-public-cadastral-map)
+- [Aggregators](#aggregators)
+  - [YouControl](#youcontrol)
+  - [Opendatabot](#opendatabot)
+  - [Clarity Project](#clarity-project)
+- [Entry format](#entry-format)
 
 </details>
 

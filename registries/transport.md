@@ -25,10 +25,22 @@ repeated by hand. Such an entry is not cited as a checked source
 <summary><b>Contents</b></summary>
 
 - [What a signal says and what it does not](#what-a-signal-says-and-what-it-does-not)
-- [Registers: vessels](#registers-vessels): [ITU MARS](#itu-mars--call-signs-and-mmsi) · [Paris MoU](#paris-mou--ship-inspections) · [Tokyo MOU](#tokyo-mou--ship-inspections) · [State Ship Register of Ukraine](#state-ship-register-of-ukraine)
-- [Registers: aircraft](#registers-aircraft): [FAA registry](#faa-registry--united-states) · [G-INFO](#g-info--united-kingdom)
-- [Vessel trackers](#vessel-trackers): [MarineTraffic](#marinetraffic) · [VesselFinder](#vesselfinder) · [Global Fishing Watch](#global-fishing-watch)
-- [Aircraft trackers](#aircraft-trackers): [ADS-B Exchange](#ads-b-exchange) · [Flightradar24](#flightradar24) · [OpenSky Network](#opensky-network)
+- [Registers: vessels](#registers-vessels)
+  - [ITU MARS — call signs and MMSI](#itu-mars--call-signs-and-mmsi)
+  - [Paris MoU — ship inspections](#paris-mou--ship-inspections)
+  - [Tokyo MOU — ship inspections](#tokyo-mou--ship-inspections)
+  - [State Ship Register of Ukraine](#state-ship-register-of-ukraine)
+- [Registers: aircraft](#registers-aircraft)
+  - [FAA registry — United States](#faa-registry--united-states)
+  - [G-INFO — United Kingdom](#g-info--united-kingdom)
+- [Vessel trackers](#vessel-trackers)
+  - [MarineTraffic](#marinetraffic)
+  - [VesselFinder](#vesselfinder)
+  - [Global Fishing Watch](#global-fishing-watch)
+- [Aircraft trackers](#aircraft-trackers)
+  - [ADS-B Exchange](#ads-b-exchange)
+  - [Flightradar24](#flightradar24)
+  - [OpenSky Network](#opensky-network)
 - [Entry format](#entry-format)
 
 </details>
