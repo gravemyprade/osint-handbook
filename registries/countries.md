@@ -615,7 +615,7 @@ authorities of both zones
 
 ## If the country is not here
 
-- **An EU country:** BRIS on the
+- **An EU country:** [BRIS](international.md#bris--company-registers-of-eu-countries) on the
   [e-Justice portal](https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en/)
   searches the registers of EU countries by name or number.
 - **Another country:** OpenCorporates, described in

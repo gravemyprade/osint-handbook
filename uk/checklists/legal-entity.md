@@ -83,7 +83,7 @@
 Окрема ознака сама по собі нічого не доводить; кілька разом — підстава для
 поглибленої перевірки.
 
-Бази: [registries/ukraine.md](../registries/ukraine.md); агрегатори — у [registries/ukraine.md](../registries/ukraine.md#агрегатори) і [registries/international.md](../registries/international.md#агрегатори).
+Бази: [registries/ukraine.md](../registries/ukraine.md); агрегатори — у [registries/ukraine.md](../registries/ukraine.md#агрегатори) і [registries/international.md](../registries/international.md#агрегатори); реєстри компаній інших країн, якщо засновник чи власник іноземний, — у [registries/countries.md](../registries/countries.md).
 
 ## 4. Санкційний скринінг
 
