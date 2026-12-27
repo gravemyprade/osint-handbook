@@ -2,30 +2,28 @@
 
 [README](../README.md) · [Українська](../uk/registries/international.md)
 
-Sources whose coverage is global or continental. A national register, however
-useful, is out of scope here: it is opened when a chain of ownership leads to
-that jurisdiction.
+Sources with global or continental coverage. A national register is not
+included: it is opened when a chain of ownership leads to its jurisdiction.
 
 > [!IMPORTANT]
-> The rule from the Ukrainian file applies: an entry without a date of checking
-> is not confirmed.
+> Only an entry with a date of checking in the line under its heading counts as
+> checked. An entry without a date is not treated as confirmed. That rule comes
+> from [method/sources.md](../method/sources.md), and it applies to this file
+> too.
 
-**State of this file:** 6 of 18 entries checked (thirteen sources and five
-aggregators in all). A checked entry carries its date and what was seen on the
-site. The others are on the working list. Until an entry is checked, its
-description comes from working notes and general knowledge and is not based
-on use of the source.
-
-Sources and aggregators are kept apart. A source of record holds the fact and
-can be cited. An aggregator compiles what others hold, and is a direction to
-look ([method/sources.md](../method/sources.md)).
+**State of this file:** 18 entries, six checked: UN, OFAC, Interpol and ICIJ
+(07.12), OpenSanctions and OpenCorporates (09.12). The other sources are under
+[Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
+[Aggregators](#aggregators) section. Their access conditions were taken from the
+custodians' pages on 27.12.2026; such an entry is not cited as a checked source.
 
 <details>
 <summary><b>Contents</b></summary>
 
-- [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [OFSI Consolidated List](#ofsi-consolidated-list) · [Interpol notices](#interpol-notices) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [IMO GISIS](#imo-gisis) · [Equasis](#equasis) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [EU Transparency Register](#eu-transparency-register) · [CURIA and HUDOC](#curia-and-hudoc) · [UN Comtrade](#un-comtrade) · [WIPO Global Brand Database](#wipo-global-brand-database)
-- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [OCCRP Aleph](#occrp-aleph) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OpenOwnership](#openownership)
-- [Record format](#record-format)
+- [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [Interpol notices](#interpol-notices)
+- [Unchecked](#unchecked): [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [UK Sanctions List](#uk-sanctions-list) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [BRIS — company registers of EU countries](#bris--company-registers-of-eu-countries) · [GLEIF — the LEI register](#gleif--the-lei-register) · [VIES — VAT numbers in the EU](#vies--vat-numbers-in-the-eu) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [IMO GISIS](#imo-gisis)
+- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OCCRP Aleph](#occrp-aleph) · [Equasis](#equasis) · [North Data](#north-data) · [WIPO Global Brand Database](#wipo-global-brand-database)
+- [Entry format](#entry-format)
 
 </details>
 
@@ -33,225 +31,275 @@ look ([method/sources.md](../method/sources.md)).
 
 ## Sources of record
 
+The EU and UK sanctions lists are sources of record too, but they are not checked
+yet, so they stand below, under [Unchecked](#unchecked).
+
 ### UN Security Council Consolidated List
 
-**Checked: 2026-12-07** · `scsanctions.un.org/consolidated` ·
-search at `search.sanctions.un.org`
+**Checked: 2026-12-07** · `scsanctions.un.org/consolidated`, search at
+`search.sanctions.un.org` · Security Council committees; the Secretariat keeps
+the consolidated version
 
-**What it gives without authentication.** Everything. No account, no payment,
-no identification of the reader. The published page redirects to
-`main.un.org`; the data itself sits on `scsanctions.un.org` as HTML, XML and
-PDF, in two orderings: by name and by permanent reference number. The XML
-endpoints are the machine-readable version, so bulk work needs no scraping.
-
-**Size and currency.** 733 individuals and 274 entities, last updated
-20 November 2026, stated on the page itself.
-
-**The permanent reference number is an identifier, and it carries the
-regime.** `QDi.001` is an individual under the Al-Qaida regime, `TAe.001` an
-entity under the Taliban regime, and so on across fourteen committees. The
-number does not change when a name is transliterated differently.
-
-**The record grades its own aliases.** Besides four separate name fields, the
-original script, date and place of birth, nationality, passport and national
-identification numbers, address and date of listing, each entry separates
-*good quality a.k.a.* (aliases sufficient for a positive identification) from
-*low quality a.k.a.*, which are probably not sufficient alone. Missing information is not
-left blank: it is marked `na`, which means the committee has not obtained it.
-
-**The search is scored, and shows the score.** A control query on `Taliban`
-returned 90 records banded high, medium and low, each with its numeric score,
-record type, reference number and regime. Because the score is shown, the
-analyst can quote the figure they relied on; with a hidden match threshold
-that is not possible.
-
-**The most important limit here: there is no Russia or Belarus regime.** The fourteen committees cover Al-Qaida and ISIL,
-the Taliban, Iraq, the DRC, Sudan and South Sudan, the DPRK, Iran, Libya,
-Guinea-Bissau, Yemen, Haiti, Somalia and the Central African Republic. A
-subject connected to the war against Ukraine will not appear on this list for
-that conduct, and an absence here says nothing whatever about them. The reason
-is structural: a Russia regime would need a Council resolution, which Russia
-can veto, and the committees list by consensus. For that work this list is a
-formality that is completed, and its result is never a finding.
-
-**Custodian.** The Security Council committees; the Secretariat maintains the
-consolidated version.
-
-[↑ Top](#registries-and-databases-international)
-
-### EU Consolidated Financial Sanctions List
-The list itself, published by the Commission as a data file, is the source;
-the EU Sanctions Map explains regimes and is not the list. The ownership
-criterion in the Council's guidance has read "50% or more" since 3 July 2024
-([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraph 63). This is the same threshold as OFAC's, but in
-the EU it is a presumption that can be rebutted case by case. Before that it
-read "more than 50%" ([method/attribution.md](../method/attribution.md)). **Not checked.**
+- **Why:** whether a subject is under UN sanctions, under which regime and with
+  which permanent reference number (`QDi.001`, `TAe.001`), which does not change
+  with transliteration.
+- **Access:** all free, no account or identification; HTML, PDF and
+  machine-readable XML.
+- **Nuances:**
+  - There is no Russia or Belarus regime: the fourteen committees cover
+    Al-Qaida and ISIL, the Taliban, Iraq, the DRC, Sudan and South Sudan, the
+    DPRK, Iran, Libya, Guinea-Bissau, Yemen, Haiti, Somalia and the CAR. For a
+    subject tied to the war against Ukraine an absence here means nothing: the
+    check is a formality, never a finding.
+  - 733 individuals and 274 entities, updated 20.11.2026, per the page itself.
+  - A record separates *good quality a.k.a.* (enough to identify) from *low
+    quality a.k.a.* (probably not enough alone); missing data is marked `na`.
+  - The search shows its match score: `Taliban` gave 90 records banded high,
+    medium and low, each with a number. That number can be quoted in the report.
 
 [↑ Top](#registries-and-databases-international)
 
 ### OFAC — SDN and Consolidated lists
 
-**Checked: 2026-12-07** · `sanctionssearch.ofac.treas.gov`
+**Checked: 2026-12-07** · `sanctionssearch.ofac.treas.gov` · Office of
+Foreign Assets Control, US Treasury
 
-**What it gives without authentication.** Everything, including bulk download
-of the SDN list and the Consolidated Non-SDN list. No account, no payment, no
-identification of the reader. One search covers the SDN list and the other
-lists OFAC administers: Foreign Sanctions Evaders, the Non-SDN Iran Sanctions
-Act list, Sectoral Sanctions Identifications, the correspondent-account list,
-and the Non-SDN Palestinian Legislative Council list.
-
-**Currency is stated to the second.** The page footer carries the moment each
-list was last updated, separately for SDN and Non-SDN. No other source checked
-here is that precise about its own freshness.
-
-**The result depends on the slider. One query at three thresholds:**
-
-| Minimum name score | Results |
-|---|---|
-| 100 | 166 |
-| 85 | 239 |
-| 50 | 359 |
-
-One query, `Vladimir`, nothing else changed. Dropping the threshold from 100
-to 50 more than doubles the result set. A nil in this source depends on
-where the slider was left, so a report that does not state the threshold does
-not fully describe its search. OFAC says as much itself: the tool uses approximate
-string matching, it **gives no recommendation on what threshold is
-appropriate**, and it is not a substitute for due diligence. The choice, and
-the responsibility for it, are the analyst's.
-
-**Search fields.** Type, name, ID number or digital currency address, program,
-address, city, state, country, list. The digital currency address is a
-search field of its own here.
-
-**What a record carries.** Date and place of birth, nationality, national
-identification number, passport number with its expiry date, gender, and
-addresses. These are identifiers of attribution strength, and they are in the
-record itself.
-
-**It grades its own aliases.** Each a.k.a. carries a category: `strong` or
-weak. This is the second source in this file to separate aliases sufficient
-for identification from those that are not; the UN list does the same under
-different words (method/attribution.md).
-
-**Program codes name the instrument, not the country.** `UKRAINE-EO13660`,
-`BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`. One person often sits under
-several at once, and which one matters: the programmes differ in what they
-prohibit. The Program Code Key is published alongside the search.
-
-**Custodian.** Office of Foreign Assets Control, US Department of the
-Treasury.
-
-[↑ Top](#registries-and-databases-international)
-
-### OFSI Consolidated List
-UK Treasury. Issued by one state, global in coverage. The UK ownership
-threshold is worded "more than 50 percent", which is not the same test as
-OFAC's "50 percent or more", and under the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7) OFSI does not
-add different designated owners' stakes together unless, for example, they hold
-under a joint arrangement ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)). **Not checked.**
+- **Why:** US sanctions in one search: SDN plus the other OFAC lists (Foreign
+  Sanctions Evaders, Iran Sanctions Act, Sectoral Sanctions Identifications,
+  correspondent-account, Palestinian Legislative Council).
+- **Access:** all free, including bulk download, no account or
+  identification. The footer gives each list's last update to the second.
+- **Nuances:**
+  - The result depends on the match-score slider. One query, `Vladimir`: 166
+    results at 100, 239 at 85, 359 at 50. A nil depends on the threshold, so the
+    report states it. OFAC **gives no recommendation on what threshold is
+    appropriate**; the choice is the analyst's.
+  - A record carries date and place of birth, nationality, ID and passport
+    numbers, gender and addresses; each a.k.a. is graded `strong` or weak
+    ([method/attribution.md](../method/attribution.md)). A digital currency
+    address is a search field of its own.
+  - Program codes name the instrument, not the country (`UKRAINE-EO13660`,
+    `BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`); one person often sits under
+    several, and they prohibit different things.
+- **Not checked:** the export-control lists of the US Department of Commerce
+  (the Entity List among them). By the custodians' description they are searched
+  not here but in the
+  [Consolidated Screening List](https://www.trade.gov/consolidated-screening-list).
 
 [↑ Top](#registries-and-databases-international)
 
 ### Interpol notices
 
 **Checked: 2026-12-07** ·
-`interpol.int/How-we-work/Notices/Red-Notices/View-Red-Notices`
+`interpol.int/How-we-work/Notices/Red-Notices/View-Red-Notices` · INTERPOL
+General Secretariat, on information from member countries
 
-**What it gives without authentication.** The public extracts. No account, no
-payment, no identification of the reader. Filters: family name, forename,
-nationality, gender, current age range, wanted by, and a keyword field. A
-result row carries the name, age and nationality; the notice itself adds more.
+- **Why:** whether a person has a public Red Notice; 6,370 public notices in
+  circulation, per the site.
+- **Access:** free, no account or identification; filters by name,
+  nationality, gender, age, wanted by and keyword.
+- **Nuances:**
+  - Most notices are restricted to law enforcement; an extract is public only
+    at the requesting country's request. An absence is not evidence that a
+    person is not wanted, and the report says so in those words.
+  - At most 160 results per search, so a broad filter cannot be listed in
+    full.
+  - The disclaimer allows use only for alerting and seeking information from
+    the public, not for commercial purposes. By default, in a paid report a Red
+    Notice is only a lead: the fact is confirmed in another source and the
+    extract is not copied ([method/admissibility.md](../method/admissibility.md)).
+- **Not checked:** yellow notices and UN Security Council Special Notices.
 
-**Size, stated by the site.** 6,370 public Red Notices in circulation. The
-search displays at most 160 per result set, so the results of a broad filter
-cannot be listed in full: the site gives the number, but not every record
-behind it.
+[↑ Top](#registries-and-databases-international)
 
-**What is published, and what that means for a nil.** Interpol states that the
-majority of Red Notices are restricted to law enforcement, and that extracts
-are published at the request of the member country concerned, where public
-help may be needed or the person may pose a threat. The public set is
-therefore a subset chosen by the requesting state. An absence here is not
-evidence that a person is not wanted, and the report says so in those words.
+---
 
-**A usage restriction.** The site's own
-disclaimer states that the information may only be used for its designated
-purpose (alerting the public and seeking information from the public) and
-not for any other purpose or any commercial purpose. Whether a Red Notice
-extract can go into a paid counterparty report therefore has to be settled
-before collecting ([method/admissibility.md](../method/admissibility.md)).
-This file does not settle it in general. By default, in a paid report a Red
-Notice is used only as a lead: the fact is confirmed in another source, and
-the extract is not copied.
+## Unchecked
 
-**Other notice types** have their own pages: yellow notices for missing
-persons, and the UN Security Council Special Notices, which correspond to
-entries on the consolidated list. **Not checked.**
+> [!NOTE]
+> The sources below hold their own data or serve it straight from the
+> custodian's register, but no control query has been run in them by hand yet.
+> Access conditions come from the custodians' pages; the search may not return
+> everything described there. The results dated 27.12 were obtained by the AI in
+> its own browser and have not been repeated by hand. An entry moves up only after
+> a dated check with a control query.
 
-**Custodian.** INTERPOL General Secretariat, on information supplied by the
-requesting member countries.
+### EU Consolidated Financial Sanctions List
+
+**Not checked** · [`sanctionsmap.eu`](https://www.sanctionsmap.eu/) (the map),
+the list file at `data.europa.eu` · European Commission
+
+- **Why:** whether a subject's assets are frozen in the EU, and under which
+  regime.
+- **Access:** the sanctions map needs no account. The list file (XML, CSV) is
+  open on the EU data portal; the Commission's own file page leads to an EU
+  Login.
+- **Nuances:**
+  - The map searches by name and shows the regimes a subject sits under, but
+    only the act in the Official Journal of the EU is legally binding: "Search
+    results are indicative only". The act goes into the report.
+  - Sectoral measures and an asset freeze are different regimes; a hit on the
+    map does not yet mean a freeze. On 27.12 `Rosoboronexport` sat under both.
+  - The ownership criterion in the Council's guidance has read "50% or more"
+    since 3 July 2024
+    ([document 11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf),
+    paragraph 63). This is the same threshold as OFAC's, but in the EU it is a
+    presumption that can be rebutted case by case. Before that it read "more
+    than 50%" ([method/attribution.md](../method/attribution.md)).
+- **Not checked:** which identifiers a record carries; how far the file lags
+  behind the Official Journal.
+
+[↑ Top](#registries-and-databases-international)
+
+### UK Sanctions List
+
+**Not checked** · `search-uk-sanctions-list.service.gov.uk` · UK Foreign,
+Commonwealth and Development Office (FCDO)
+
+- **Why:** UK sanctions: regime, date of designation, type of prohibition and
+  the record's permanent number.
+- **Access:** search with no account; the list file in formats from CSV to PDF
+  ([custodian's page](https://www.gov.uk/government/publications/the-uk-sanctions-list)).
+- **Nuances:**
+  - This is the only source of UK designations. The OFSI Consolidated List
+    closed on 28.01.2026 and is no longer updated; references to it in older
+    reports and guides are out of date.
+  - The search reads the whole record: on 27.12 `Rostec` gave 29 records, and
+    only one is the corporation itself (`RUS0238`); the rest mention it.
+  - Fuzzy search is off by default: on 27.12 `Rosoboroneksport` gave nil, and
+    `Rosoboronexport` one record, an individual's. A nil is checked with
+    spelling variants and with *fuzzy search* on
+    ([user guide](https://www.gov.uk/government/publications/the-uk-sanctions-list/uk-sanctions-list-search-tool-user-guide)).
+  - A company that a designated person owns or controls may not be on the list,
+    yet the prohibition reaches it too. The UK ownership threshold is "more than
+    50 percent", which is not the same test as OFAC's "50 percent or more"; under
+    the [Russia regulations](https://www.legislation.gov.uk/uksi/2019/855/regulation/7)
+    different designated owners' stakes are not added together unless, for
+    example, they hold under a joint arrangement
+    ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)).
+- **Not checked:** whether delisted subjects stay in the list.
 
 [↑ Top](#registries-and-databases-international)
 
 ### World Bank listing of debarred firms
-Firms and individuals barred from Bank-financed contracts, with the ground and
-the period. Cross-debarment agreements extend some entries to the other
-multilateral development banks. A hit is a documented finding of misconduct,
-not an allegation. **Not checked.**
+
+**Not checked** ·
+[`worldbank.org`, Debarred firms](https://www.worldbank.org/en/projects-operations/procurement/debarred-firms)
+· World Bank
+
+- **Why:** whether a firm or individual is barred from Bank-financed contracts,
+  on what ground and for how long. A hit here is a documented finding of
+  misconduct, not an allegation.
+- **Access:** free, no account; a searchable table and an Excel file; updated
+  every three hours.
+- **Nuances:**
+  - Cross-debarment carries over some entries of other development banks (ADB,
+    EBRD, IDB, AfDB); the Grounds column shows whose decision it is.
+  - The second table lists other actions of the Bank that are not debarment.
+  - Search by part of the name, without accents or "Ltd", as the site itself
+    advises.
+- **Not checked:** whether an entry stays after its term ends. Until that is
+  established, a nil means "not now", not "never".
 
 [↑ Top](#registries-and-databases-international)
 
-### IMO GISIS
-`gisis.imo.org` — IMO numbers, flag history, ownership and management of
-vessels. Registration required. A vessel's IMO number does not change with
-reflagging or renaming, which is what makes it an identifier.
-**Not checked.**
+### BRIS — company registers of EU countries
+
+**Not checked** ·
+[e-Justice Portal](https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en/)
+· European Commission, data from national registers
+
+- **Why:** find a company in another EU country's trade register by name or
+  number without knowing what that register is called.
+- **Access:** no account; an anti-spam check and acceptance of terms come before
+  the search. Paid documents are bought on the national register's site.
+- **Nuances:**
+  - The portal holds no data of its own: by its description it gathers them from
+    national registers at the moment of the query. The report names the national
+    register.
+  - On 27.12 the form listed 29 countries: the 27 EU members, Liechtenstein and
+    Norway. The United Kingdom, Switzerland and Ukraine are not there.
+- **Not checked:** the search itself; what each country gives free of charge,
+  including whether owners and directors are visible.
 
 [↑ Top](#registries-and-databases-international)
 
-### Equasis
-`equasis.org` — vessel particulars, ownership and management, inspection
-history, free with registration. Overlaps GISIS and sometimes disagrees with
-it; the disagreement is recorded, and neither source is preferred to settle
-it.
-**Not checked.**
+### GLEIF — the LEI register
+
+**Not checked** · [`search.gleif.org`](https://search.gleif.org) · Global Legal
+Entity Identifier Foundation
+
+- **Why:** a company's exact name, address and national register number by its
+  LEI code; parent and child companies, if they reported them.
+- **Access:** all free, no account; CC0 licence; export to CSV, JSON, XML, XLSX.
+- **Nuances:**
+  - Only an entity that obtained an LEI has one, so a missing record says
+    nothing about the company.
+  - "Parent" here is the one that consolidates the group's accounts, as reported
+    by the company itself. It is not the beneficial owner. On 27.12 the record of
+    Naftogaz of Ukraine showed the exception `NO_KNOWN_PERSON` in place of a
+    parent, and the owner, the state, is not visible.
+  - `LAPSED` means the record was not renewed on time, so its data may be old.
+    The same record was `LAPSED` on 27.12.
+  - `Registered As` holds the number in the national register: for a Ukrainian
+    company the registration code it is then searched by.
+- **Not checked:** how often issued records are re-verified.
+
+[↑ Top](#registries-and-databases-international)
+
+### VIES — VAT numbers in the EU
+
+**Not checked** · [`ec.europa.eu/taxation_customs/vies`](https://ec.europa.eu/taxation_customs/vies/)
+· European Commission, data from national VAT databases
+
+- **Why:** whether the VAT number an EU counterparty gave in a contract or
+  invoice is valid.
+- **Access:** free, no account; the number itself is needed, there is no search
+  by name.
+- **Nuances:**
+  - "Invalid" does not always mean invented: the number may not have been
+    activated for transactions within the EU, or the national database is not
+    updated yet ([EU guide](https://europa.eu/youreurope/vies_en)). Such a result
+    is a reason to ask the counterparty.
+  - A country's database is sometimes unavailable; an outage is not recorded as
+    "invalid".
+- **Not checked:** whether it shows the name and address; the EU guide says
+  national authorities do not supply them.
 
 [↑ Top](#registries-and-databases-international)
 
 ### TED — Tenders Electronic Daily
-`ted.europa.eu` — EU public procurement notices and awards. Continental
-coverage of who sells to European public bodies. **Not checked.**
+
+**Not checked** · [`ted.europa.eu`](https://ted.europa.eu/en/) · Publications
+Office of the EU
+
+- **Why:** whether a company sold to European public bodies: notices, results
+  and contract modifications.
+- **Access:** search with no account; "All notices" covers the last 10 years.
+- **Nuances:** quick search reads the full text of a notice, so a hit does not
+  mean a win: on 27.12 `"Siemens Mobility"` gave 2,198 notices of various types.
+  The winner is read in the result notice itself.
+- **Not checked:** a search among winners only.
 
 [↑ Top](#registries-and-databases-international)
 
-### EU Transparency Register
-Organisations seeking to influence EU policy, with declared clients and
-budgets. Self-declared data in a register of record: what a declaration says is
-the party's own assertion, and the fact the register records is that the
-declaration is there.
-**Not checked.**
+### IMO GISIS
 
-[↑ Top](#registries-and-databases-international)
+**Not checked** · `gisis.imo.org` · International Maritime Organization (IMO)
 
-### CURIA and HUDOC
-`curia.europa.eu` and `hudoc.echr.coe.int` — case law of the Court of Justice
-of the EU and of the European Court of Human Rights. Continental, full text.
-**Not checked.**
-
-[↑ Top](#registries-and-databases-international)
-
-### UN Comtrade
-`comtrade.un.org` — official trade statistics by country, commodity and
-partner. It holds aggregated flows and no individual shipments: it shows what
-moved between countries and never shows who shipped it. **Not checked.**
-
-[↑ Top](#registries-and-databases-international)
-
-### WIPO Global Brand Database
-`branddb.wipo.int` — trademarks across national and international offices.
-Applicant names and addresses link corporate identities that share nothing
-else visible. **Not checked.**
+- **Why:** identify a vessel by its IMO number when its name or flag has
+  changed.
+- **Access:** part of the data is public; registration required.
+- **Nuances:**
+  - The IMO number "remains unchanged during the entire life of the ship",
+    including a change of flag, name or owner
+    ([IMO](https://www.imo.org/en/OurWork/IIIS/Pages/IMO-Identification-Number-Schemes.aspx)).
+    The company and the registered owner have a permanent number of their own.
+  - OFAC advises checking through GISIS whether a vessel flies a false or unknown
+    flag
+    ([guidance of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
+- **Not checked:** the site itself (not opened on 27.12, described from IMO's
+  pages); which fields are visible after registration.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -259,214 +307,184 @@ else visible. **Not checked.**
 
 ## Aggregators
 
-Directions to look. None of these is cited as the origin of a fact; each hit
-is followed to the register or document that holds it.
-
-[↑ Top](#registries-and-databases-international)
+> [!NOTE]
+> An aggregator retells primary sources: a fact for the report is checked and
+> cited in the register or document itself
+> ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
+> The first three are checked, the rest are not; the results dated 27.12 in the rest
+> were obtained by the AI and have not been repeated by hand.
 
 ### OpenSanctions
 
-**Checked: 2026-12-09** · `opensanctions.org`
+**Checked: 2026-12-09** · `opensanctions.org` · OpenSanctions Datenbanken
+GmbH, Berlin, per the site's Impressum
 
-**What it gives without authentication.** Search and entity pages in the
-browser, with no account. The search page states the date the data is
-current as of. The licence is the condition that matters: Creative Commons
-BY-NC 4.0, and the search page says "free for non-commercial users.
-Businesses must acquire a data license to use the dataset." The page on
-free use is more direct: "Any use inside a for-profit business requires a
-data license", "Compliance screening is a commercial use even though it
-generates no revenue", and the free key programme does not cover "OSINT
-research done as a business or for clients". The commercial FAQ adds that
-the website "is free to use in your browser, but we do not offer it as a
-commercial service". The conclusion is mine: a browser search on this site
-is not a route the publisher offers for commissioned work. Two other sources
-checked in this file carry comparable restrictions: Interpol, above, and
-OpenCorporates, below.
-
-**The search reads the whole record, not the name.** The control query
-`Putin` returned 1,134 results. Among the first twenty-five are people with
-other surnames and an organisation named after the subject: the match can
-sit anywhere in a record, including its relationships, so a hit does not
-mean that the name matched. The search page says so itself:
-"We recommend using the /match API function when implementing a screening
-system." This is the redundant-results
-mechanism from the Defence Intelligence portal, in a stronger form.
-
-**Where each fact comes from.** An entity card lists every sanctions listing
-as a row: country, authority, programme, start and end date. Opening a row
-shows the programme identifier, the scope (asset freeze), the reason in the
-words of the listing, a record number, and links out to the official
-publication. The link is to the legal instrument, not to the act that added
-the name: the EU row on the control record points to the base regulation.
-The aggregator says which list to open; finding the listing act is still the
-analyst's work.
-
-**Several source rows can come from one decision.** The control record shows
-twenty-five sources. One EU designation appears as several rows (the
-Council, a Commission directorate, and two member states that republish the
-EU list), and the national rows carry no start date.
-
-**It grades aliases.** Name, alias and weak alias are kept apart, each with
-the number of sources behind it. It is the third source in these files to do so,
-after the UN list and OFAC ([method/attribution.md](../method/attribution.md)).
-
-**Non-official sources are labelled.** Wikidata and a research institute's
-dataset carry the tag `non-official source` on the card.
-
-**Three dates per record, none of them the date of listing.** First seen,
-last change, last processed. The FAQ: "This marks when the system discovered
-the change, not when published at source" (opensanctions.org/faq/81). On
-the control record the EU row reads start date 2022-02-25 and first seen
-2026-09-15; the likeliest reading is that the dataset was re-imported, which
-is an assumption. Copying first seen into a report as the date of
-designation would be wrong by more than four years.
-
-**A tag that is easy to read the wrong way.** `Counter-sanctioned` marks designation
-by "sanctions lists from non-democratic countries which issue their own
-sanctions designations, often including pro-democracy activists, journalists,
-and human rights proponents". On the control record it sits beside two US
-public figures in the associations table, in the same place and style as
-`Sanctioned`.
-
-**Custodian.** OpenSanctions Datenbanken GmbH, Berlin, per the site's Impressum. An aggregator: every hit is
-followed to the list that holds it.
+- **Why:** one search across many sanctions lists; each listing is a row
+  (country, authority, programme, start and end date, reason, link to the
+  official publication) that says which list to open.
+- **Access:** browser search free with no account; licence CC BY-NC 4.0:
+  "Businesses must acquire a data license to use the dataset"; "Compliance
+  screening is a commercial use even though it generates no revenue"; free
+  keys do not cover "OSINT research done as a business or for clients". My
+  conclusion: browser search is not a route the publisher offers for
+  commissioned work.
+- **Nuances:**
+  - The search reads the whole record: `Putin` returned 1,134 results, among
+    them people with other surnames. The site recommends its /match API for
+    screening.
+  - The link goes to the legal instrument (the EU base regulation), not to the
+    act that added the name; one EU designation can appear as several rows, and
+    national rows have no start date.
+  - First seen, last change and last processed are not the date of listing:
+    "This marks when the system discovered the change, not when published at
+    source" (opensanctions.org/faq/81). Control record: start 2022-02-25,
+    first seen 2026-09-15.
+  - Name, alias and weak alias are kept apart; Wikidata and similar sources
+    are tagged `non-official source`. `Counter-sanctioned` (listed by
+    non-democratic countries, often activists and journalists) looks the same
+    as `Sanctioned`.
 
 [↑ Top](#registries-and-databases-international)
 
 ### OpenCorporates
 
-**Checked: 2026-12-09** · `opencorporates.com`
+**Checked: 2026-12-09** · `opencorporates.com` · OpenCorporates Ltd,
+England, per the terms of use
 
-**What it gives without authentication.** A company search across what the
-home page calls 140+ jurisdictions, and a company card: number, status, type,
-jurisdiction, registered address, alternative names. Two things on the card
-need an account: the officers ("1 officer available, please log in to see
-this data") and the whole "Data source and freshness" block (last update
-from source, last change recorded, next update, source). Without an account
-there is no way to see how old the record is. Search is behind a browser
-verification: on 2026-12-09 a search opened from an automated browser met a
-verification page (HTTP 403) instead of results.
-
-**Terms.** The database is under the Open Database License, with attribution:
-"Use of any data must be accompanied by a hyperlink reading 'from
-OpenCorporates'". Free access through the website is "for personal use only
-and not for the benefit of a corporation or company"; anyone else "must enter
-into a separate contract". The terms also say: "we cannot make any promises
-as to the accuracy or quality of company data." The API is paid only; free
-access for journalists, NGOs and universities is by request. For
-commissioned work, then, free use of the website is not covered, and a
-contract is needed.
-
-**Coverage is uneven, and the site shows it.** Its register table lists 307
-registers; 144 carry a company count, 163 are blank. Russia is listed (the
-Unified State Register of Legal Entities) with no companies. Ukraine: the
-Ministry of Justice register, 1,824,146 companies, 1,657,956 officers, an
-openness score of 75.
-
-**Demonstrated on the control queries.** By number, a Ukrainian company returned exactly one result, and the card
-matched the Ukrainian state register (USR) on the fields it shows. By name, `Ростех` returned three
-companies (in Bulgaria, Belarus and Ukraine, two of them inactive), and `Rostec`
-returned 32 across at least fourteen jurisdictions, some matched on a former
-name. Neither returned the Russian state corporation, and the jurisdiction
-filter had no Russia. A nil would be read as no record. This result looks like an answer, but it
-is a list of namesakes from other jurisdictions in place of the one that has
-no companies in the site's table. Inactive companies are shown by default.
-
-**Custodian.** OpenCorporates Ltd, registered in England, per the terms of
-use. An aggregator: confirmation returns to the national register.
-
-[↑ Top](#registries-and-databases-international)
-
-### OCCRP Aleph
-`aleph.occrp.org` — documents, leaks and scraped registers in one index.
-Material of mixed provenance: what it surfaces has to be traced to its origin
-before use, and some of it cannot lawfully enter a commissioned report
-([method/admissibility.md](../method/admissibility.md)). **Not checked.**
+- **Why:** a company in another jurisdiction by number or name: status, type,
+  address, other names; 140+ jurisdictions, per the site. By number, a Ukrainian
+  company returned exactly one result matching the USR (Ukraine: 1,824,146
+  companies, 1,657,956 officers).
+- **Access:** free website access is "for personal use only and not for the
+  benefit of a corporation or company"; others "must enter into a separate
+  contract". Open Database License with attribution ("from OpenCorporates");
+  API paid only. Commissioned work needs a contract.
+- **Nuances:**
+  - Officers and the data source and freshness block need an account, so the
+    age of a record is unknown without one; no promise on "accuracy or quality
+    of company data".
+  - Search sits behind a browser check (HTTP 403 for an automated browser,
+    2026-12-09).
+  - Coverage is uneven: of 307 registers, 163 have no company count; Russia has
+    none. `Ростех` and `Rostec` returned namesakes from other jurisdictions (3
+    and 32), not the Russian state corporation. Inactive companies are shown by
+    default.
 
 [↑ Top](#registries-and-databases-international)
 
 ### ICIJ Offshore Leaks database
 
-**Checked: 2026-12-07** · `offshoreleaks.icij.org`
+**Checked: 2026-12-07** · `offshoreleaks.icij.org` · International Consortium
+of Investigative Journalists
 
-**What it gives without authentication.** Everything. No account, no payment,
-no identification of the reader. More than 810,000 offshore companies,
-foundations and trusts drawn from the consortium's investigations: Offshore
-Leaks, Bahamas Leaks, Panama Papers, Paradise Papers and Pandora Papers, with
-the Paradise material split further by the firm or corporate registry it came
-from.
-
-**Four categories, counted separately.** Entities, officers, intermediaries
-and addresses. A query returns a count for each, so the shape of a hit is
-visible before any of it is opened: an address match is not an officer match.
-
-**A result row.** Entity, jurisdiction, what it is linked to, and which
-investigation the data came from. The linkage column holds a country and no
-person: it shows where the connection runs and does not show who owns what. Unknown values
-appear as "Not identified" rather than blank.
-
-**The disclaimer states three of this method's own rules, in the source's
-words.** That inclusion is not intended to suggest illegal or improper
-conduct; that many people and entities share the same or similar names, and
-identities should be confirmed through addresses or other identifiable
-information; and that each dataset covers a defined period and some
-information has changed since. So a hit here is a lead: its age is known, and
-it does not by itself mean wrongdoing.
-
-**Demonstrated on the control query.** A common surname returned 37 entities
-across the British Virgin Islands, Panama and Saint Kitts, linked variously
-to Taiwan, Hong Kong and Argentina. Almost none of them will be the person a
-searcher had in mind. The database is a working example of why a name is not
-an identifier (method/attribution.md).
-
-**What an entity card carries, and the trap inside it.** Jurisdiction of
-registration, linked countries, the agent that incorporated it, the date of
-incorporation, and a status. A relationship graph shows typed edges
-(*shareholder of*, *intermediary of*), with an officer table giving role, from
-and to dates, and the investigation each relationship came from.
-
-The trap is the status. A card reading **Active** sits next to a line saying
-the dataset it comes from is current through a year now long past. The status
-was true at the time of the leak and may not be true today. An empty "to"
-date on a shareholding means the end date was unknown at that moment; it does
-not mean the holding continues. Copying
-either into a present-tense report states something the source never said.
-This is the clearest example in these files of why a finding carries the date
-of the state it describes ([method/flow.md](../method/flow.md), the rules
-that run throughout). The database accounts for this as well: each card offers a link out
-to a live corporate aggregator for the current position.
-
-**An open question, with a default.** The material originates in leaks.
-This repository's exclusion list closes breach and leak aggregators for
-commissioned work (method/admissibility.md),
-while published journalistic investigations are routinely cited in that same
-work. By default the database is treated as a journalistic publication: a lead
-confirmed in a register of record, with ICIJ cited rather than the leaked
-documents. A client's prohibition on leak-derived material overrides that
-default, so the question is still settled before collecting, per task.
-
-**Custodian.** International Consortium of Investigative Journalists.
+- **Why:** whether a company or person appears among more than 810,000
+  offshore companies, foundations and trusts from Offshore Leaks, Bahamas
+  Leaks, Panama Papers, Paradise Papers and Pandora Papers.
+- **Access:** all free, no account or identification.
+- **Nuances:**
+  - Results are counted separately for entities, officers, intermediaries and
+    addresses; a card shows the incorporating agent, dates, typed links and the
+    source investigation. The link column in the results shows a country, not a
+    person.
+  - A name is not an identifier: a common surname returned 37 entities across
+    the British Virgin Islands, Panama and Saint Kitts. The disclaimer itself
+    says inclusion does not suggest wrongdoing.
+  - **Active** status and an empty "to" date are true as of the leak, not today
+    ([method/flow.md](../method/flow.md)).
+  - By default the database is treated as a journalistic publication: a lead
+    confirmed in a register of record, with ICIJ cited rather than the leaked
+    documents. A client's prohibition on leak-derived material overrides that,
+    so it is still settled before collecting, per task.
 
 [↑ Top](#registries-and-databases-international)
 
-### OpenOwnership
-`openownership.org` — beneficial ownership data compiled from national
-disclosure regimes. The Open Ownership Register, which searched it in one
-place, closed on 29 November 2024; Open Ownership says the existing data stays
-available as bulk datasets, but the notice does not say whether that data is
-still updated. Coverage follows which countries publish, so an
-absence says more about the jurisdiction than about the company. A declaration
-found here is confirmed in the national register that holds it. **Not
-checked.**
+### OCCRP Aleph
+
+**Not checked** · `aleph.occrp.org` (Aleph Pro) · Organized Crime and Corruption
+Reporting Project
+
+- **Why:** documents, leaks and scraped registers in one index; in an
+  investigation it shows where to look next.
+- **Access:** part of the archive is public; wider access is by application,
+  reviewed individually.
+- **Nuances:**
+  - Not used for a commissioned check: under the
+    [Aleph Pro terms](https://aleph.occrp.org/pages/terms) (version of
+    12.03.2026) the data are "for the sole purposes of journalism", and
+    "know-your-client checks, due diligence checks or insurance-related checks"
+    are not permitted unless agreed with OCCRP in writing.
+  - Mixed provenance: a hit is traced to its origin before use
+    ([method/admissibility.md](../method/admissibility.md)).
+- **Not checked:** which collections are visible without an account; whether
+  the terms cover volunteer identification.
+
+[↑ Top](#registries-and-databases-international)
+
+### Equasis
+
+**Not checked** · [`equasis.org`](https://www.equasis.org) · hosted by a French
+ministry, data from more than 50 providers
+
+- **Why:** a vessel's owner, manager, class and inspection history in one place.
+- **Access:** free, search only after registration.
+- **Nuances:**
+  - The data come from port state control, classification societies and insurers,
+    so the report names the source behind the field.
+  - It overlaps GISIS and sometimes disagrees with it; the disagreement is
+    recorded and neither source is preferred.
+- **Not checked:** the fields after registration; the terms for commissioned
+  work.
+
+[↑ Top](#registries-and-databases-international)
+
+### North Data
+
+**Not checked** · [`northdata.com`](https://www.northdata.com/) · private company
+
+- **Why:** a European company with its history, related people and companies and
+  its national register number; 27 countries, per the site.
+- **Access:** search and a basic card with no account; the rest in paid Premium.
+- **Nuances:**
+  - The site's own terms warn that the data are gathered automatically and "may
+    be partially or even largely erroneous", and prohibit credit assessments
+    based on them ([terms](https://www.northdata.com/_terms)).
+  - Matching is fuzzy: on 27.12 `Siemens Mobility GmbH` gave more than 1,000
+    results, with a Danish branch and the Munich company on top. The right one is
+    identified by its register number.
+- **Not checked:** what exactly sits behind payment; how deep the data on Ukraine
+  are.
+
+[↑ Top](#registries-and-databases-international)
+
+### WIPO Global Brand Database
+
+**Not checked** · `branddb.wipo.int` · World Intellectual Property Organization
+
+- **Why:** trademarks by owner: an applicant's name and address can link
+  companies that share nothing else visible.
+- **Access:** free, no account.
+- **Nuances:**
+  - The database gathers offices' records (90 sources on 27.12), some updated
+    years ago; a mark is confirmed at the office that granted it.
+  - On 27.12 the list of sources had no offices of Russia, Belarus, China, Poland
+    or Türkiye, while Ukraine was there. A nil on a Russian company means
+    nothing.
+  - A matching name does not prove a link: on 27.12 the owner `Naftogaz` gave six
+    records, and the first two belong to an Algerian namesake.
+- **Not checked:** whether the applicant's address is always shown.
 
 [↑ Top](#registries-and-databases-international)
 
 ---
 
-## Record format
+## Entry format
 
-As in the Ukrainian file: what it gives without authentication, what it does
-not, what requires payment or an account, the custodian, known traps, whether
-the source identifies the researcher, and the date of checking.
+Each source is described as:
+
+- date of checking (or "Not checked"), address, custodian
+- **Why:** what answer it gives in a check
+- **Access:** free, account, registration, payment
+- **Nuances:** search pitfalls and limits that change the action or the conclusion
+- **Not checked:** what remains unestablished
 
 [↑ Top](#registries-and-databases-international)
