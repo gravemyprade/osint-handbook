@@ -4,8 +4,8 @@
 
 Sources with global or continental coverage. A national register is not
 included: it is opened when a chain of ownership leads to its jurisdiction. The
-exception is the US and UK sanctions lists: one state issues them, but their
-subjects come from all over the world.
+exception is the US sanctions and export-control lists and the UK sanctions list:
+one state issues them, but their subjects come from all over the world.
 
 > [!IMPORTANT]
 > Only an entry with a date of checking in the line under its heading counts as
@@ -13,7 +13,7 @@ subjects come from all over the world.
 > from [method/sources.md](../method/sources.md), and it applies to this file
 > too.
 
-**State of this file:** 18 entries, six checked: UN, OFAC, Interpol and ICIJ
+**State of this file:** 26 entries, six checked: UN, OFAC, Interpol and ICIJ
 (07.12), OpenSanctions and OpenCorporates (09.12). The other sources are under
 [Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
 [Aggregators](#aggregators) section. Their access conditions were taken from the
@@ -24,8 +24,8 @@ not cited as a checked source.
 <summary><b>Contents</b></summary>
 
 - [Sources of record](#sources-of-record): [UN Security Council Consolidated List](#un-security-council-consolidated-list) · [OFAC — SDN and Consolidated lists](#ofac--sdn-and-consolidated-lists) · [Interpol notices](#interpol-notices)
-- [Unchecked](#unchecked): [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [UK Sanctions List](#uk-sanctions-list) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [BRIS — company registers of EU countries](#bris--company-registers-of-eu-countries) · [GLEIF — the LEI register](#gleif--the-lei-register) · [VIES — VAT numbers in the EU](#vies--vat-numbers-in-the-eu) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [IMO GISIS](#imo-gisis)
-- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OCCRP Aleph](#occrp-aleph) · [Equasis](#equasis) · [North Data](#north-data) · [WIPO Global Brand Database](#wipo-global-brand-database)
+- [Unchecked](#unchecked): [EU Consolidated Financial Sanctions List](#eu-consolidated-financial-sanctions-list) · [UK Sanctions List](#uk-sanctions-list) · [World Bank listing of debarred firms](#world-bank-listing-of-debarred-firms) · [Debarment by other development banks](#debarment-by-other-development-banks) · [BRIS — company registers of EU countries](#bris--company-registers-of-eu-countries) · [Insolvency registers of EU countries](#insolvency-registers-of-eu-countries) · [GLEIF — the LEI register](#gleif--the-lei-register) · [VIES — VAT numbers in the EU](#vies--vat-numbers-in-the-eu) · [EBA — EU register of payment institutions](#eba--eu-register-of-payment-institutions) · [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily) · [IMO GISIS](#imo-gisis) · [ICANN Lookup](#icann-lookup) · [Wayback Machine](#wayback-machine)
+- [Aggregators](#aggregators): [OpenSanctions](#opensanctions) · [OpenCorporates](#opencorporates) · [ICIJ Offshore Leaks database](#icij-offshore-leaks-database) · [OCCRP Aleph](#occrp-aleph) · [Equasis](#equasis) · [North Data](#north-data) · [WIPO Global Brand Database](#wipo-global-brand-database) · [US Consolidated Screening List](#us-consolidated-screening-list) · [StAR Asset Recovery Watch](#star-asset-recovery-watch) · [DPRK Reports Database](#dprk-reports-database)
 - [Entry format](#entry-format)
 
 </details>
@@ -87,7 +87,7 @@ Foreign Assets Control, US Treasury
 - **Not checked:** the export-control lists of the US Department of Commerce
   (the Entity List among them). By the custodians' description they are searched
   not here but in the
-  [Consolidated Screening List](https://www.trade.gov/consolidated-screening-list).
+  [Consolidated Screening List](#us-consolidated-screening-list).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -206,6 +206,30 @@ Commonwealth and Development Office (FCDO)
 
 [↑ Top](#registries-and-databases-international)
 
+### Debarment by other development banks
+
+**Not checked** ·
+[AIIB list](https://www.aiib.org/en/about-aiib/who-we-are/debarment-list/index.html),
+which links to the ADB, EBRD, IDB and AfDB lists · the banks themselves
+
+- **Why:** whether another development bank debarred a company, on what ground and
+  until when. It complements the World Bank listing.
+- **Access:** no account. The AIIB list searches by name and combines its own
+  decisions with those of five other banks: 1,452 entries on 27.12.
+- **Nuances:**
+  - Decisions are mutually recognised only on conditions: the decision is public
+    and longer than one year ([GIR overview](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
+    A shorter debarment may stand only at the bank that made it.
+  - ADB generally does not publish a first debarment, per the same overview. A nil
+    in its public list does not mean there was no decision.
+  - Each bank has its own term. On 27.12 China Railway 20th Bureau Group stood at
+    AfDB from 24.09.2026 and at the World Bank from 16.10.2026. The report names
+    the bank that made the decision.
+- **Not checked:** the search in the ADB, EBRD, IDB and AfDB lists themselves;
+  whether entries stay after the term ends.
+
+[↑ Top](#registries-and-databases-international)
+
 ### BRIS — company registers of EU countries
 
 **Not checked** ·
@@ -224,6 +248,27 @@ Commonwealth and Development Office (FCDO)
     Norway. The United Kingdom, Switzerland and Ukraine are not there.
 - **Not checked:** the search itself; what each country gives free of charge,
   including whether owners and directors are visible.
+
+[↑ Top](#registries-and-databases-international)
+
+### Insolvency registers of EU countries
+
+**Not checked** ·
+[e-Justice Portal](https://e-justice.europa.eu/topics/registers-business-insolvency-land/bankruptcy-insolvency-registers-search-insolvent-debtors-eu_en)
+· European Commission, data from national registers
+
+- **Why:** whether insolvency proceedings were opened against a European company or
+  person: type, date and court.
+- **Access:** the portal says the information should be free.
+- **Nuances:**
+  - Not all countries are connected. A guide for lawyers (2026) names Czechia,
+    Denmark, Greece, Italy, Portugal, Slovakia and Slovenia as missing
+    ([ELF](https://elf-fae.eu/wp-content/uploads/2026/06/European-e-Justice-Portal-A-guide-for-lawyers.pdf)).
+    A nil on a company from there means nothing.
+  - The Commission stores no data: the query goes to national registers, and each
+    sets its own search criteria and how long a record stays visible. The report
+    names the national register.
+- **Not checked:** the search itself; which countries are connected now.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -270,6 +315,26 @@ Entity Identifier Foundation
 
 [↑ Top](#registries-and-databases-international)
 
+### EBA — EU register of payment institutions
+
+**Not checked** ·
+[`eba.europa.eu`](https://www.eba.europa.eu/risk-and-data-analysis/data/registers/payment-institutions-register)
+· European Banking Authority, data from national regulators
+
+- **Why:** whether a payment company or an electronic money issuer is authorised in
+  the EU, by which regulator, and whether it is only an agent.
+- **Access:** the search is open.
+- **Nuances:**
+  - The register "has no legal significance and confers no rights in law": the
+    national regulator answers for accuracy. The authorisation is confirmed there.
+  - Banks are not here; the EBA keeps a
+    [separate register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers)
+    for them.
+  - Search for the legal entity named in the terms of use, not the service's brand.
+- **Not checked:** the search itself; whether withdrawn authorisations are visible.
+
+[↑ Top](#registries-and-databases-international)
+
 ### TED — Tenders Electronic Daily
 
 **Not checked** · [`ted.europa.eu`](https://ted.europa.eu/en/) · Publications
@@ -302,6 +367,44 @@ Office of the EU
     ([guidance on Iranian oil of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
 - **Not checked:** the site itself (not opened on 27.12, described from IMO's
   pages); which fields are visible after registration.
+
+[↑ Top](#registries-and-databases-international)
+
+### ICANN Lookup
+
+**Not checked** · [`lookup.icann.org`](https://lookup.icann.org/) · ICANN, data from
+domain registries and registrars
+
+- **Why:** when a counterparty's domain was registered and through which registrar.
+  A young domain at a company with a "long history" is a reason to ask.
+- **Access:** free, no account; submitting a query accepts the site's terms.
+- **Nuances:**
+  - The data come straight from the domain registry or registrar at the moment of
+    the query; ICANN does not store them. This is the current state, not a history
+    of owners.
+  - Personal data are often redacted, so a missing name is not a sign of
+    concealment.
+- **Not checked:** the query itself; whether it works for country domains, `.ua`
+  among them.
+
+[↑ Top](#registries-and-databases-international)
+
+### Wayback Machine
+
+**Not checked** · [`web.archive.org`](https://web.archive.org/) · Internet Archive
+
+- **Why:** what a company's site showed earlier: addresses, directors and partners
+  that later disappeared.
+- **Access:** free, no account.
+- **Nuances:**
+  - The date in a copy's address is when the archive captured it, not when the text
+    was written. Part of the page may come from another date or from the live site
+    ([archive help](https://help.archive.org/help/using-the-wayback-machine/)).
+  - A site owner can ask for copies to be excluded, and some pages were never
+    captured. A missing copy does not prove the page did not exist.
+  - What may be taken from an archive into commissioned work is decided in
+    [method/admissibility.md](../method/admissibility.md).
+- **Not checked:** whether a given site's history is complete.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -475,6 +578,62 @@ ministry, data from more than 50 providers
   - A matching name does not prove a link: on 27.12 the owner `Naftogaz` gave six
     records, and the first two belong to an Algerian namesake.
 - **Not checked:** whether the applicant's address is always shown.
+
+[↑ Top](#registries-and-databases-international)
+
+### US Consolidated Screening List
+
+**Not checked** · [`trade.gov`](https://www.trade.gov/consolidated-screening-list) ·
+US Department of Commerce, lists of three departments
+
+- **Why:** whether a company is on the US export-control lists (Entity List, Denied
+  Persons, Unverified, Military End-User), which the OFAC search does not have.
+- **Access:** free; search, files and API; updated daily.
+- **Nuances:**
+  - The Entity List is not a sanction: it restricts the supply of goods and does not
+    freeze assets. In a report these are different findings.
+  - A match is checked against the official list and the Federal Register, as the
+    site itself requires.
+  - The US Bureau of Industry and Security advises checking counterparties against
+    it ([guidance for banks](https://www.bis.gov/media/documents/guidance-financial-institutions-best-practices-compliance-export-administration.pdf)).
+- **Not checked:** the search itself and how its fuzzy mode works.
+
+[↑ Top](#registries-and-databases-international)
+
+### StAR Asset Recovery Watch
+
+**Not checked** ·
+[`star.worldbank.org`](https://star.worldbank.org/asset-recovery-watch-database) ·
+World Bank and UNODC
+
+- **Why:** whether an official or a company figures in a case about recovering
+  corruption proceeds across borders.
+- **Access:** open; filters by country, year, stage and amount.
+- **Nuances:**
+  - The database is incomplete: only cases with a foreign element, and the custodian
+    itself says it is not "a comprehensive accounting". A nil proves nothing.
+  - A case may rest on an accusation only; the stage is read in the record, and the
+    fact in the court decision or official release it refers to.
+- **Not checked:** a search by company name.
+
+[↑ Top](#registries-and-databases-international)
+
+### DPRK Reports Database
+
+**Not checked** ·
+[`dprk-reports.org`, RUSI's description](https://rusi.org/explore-our-research/projects/dprk-reports-database)
+· RUSI with NK News
+
+- **Why:** whether a company, person or vessel is mentioned in the reports of the UN
+  Panel of Experts on the DPRK. They describe intermediaries that may not be on the
+  sanctions lists.
+- **Access:** by RUSI's description, search and download in JSON and CSV.
+- **Nuances:**
+  - The reports cover 2010–2023, more than 5,000 entities and their relationships.
+    Later mentions are not here.
+  - A mention in a report is not a sanction or a proven violation. The UN report
+    itself is cited, with its document number and paragraph.
+- **Not checked:** the database site itself; the terms of use.
 
 [↑ Top](#registries-and-databases-international)
 
