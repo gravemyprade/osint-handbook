@@ -227,8 +227,9 @@ work runs from it towards data that is not disposable.
 - open transport tracking *(identification only; in a commissioned check only a
   vessel's AIS history in a sanctions check,
   admissibility.md, "Two tracks, kept apart")* (ADS-B for
-  aircraft, AIS for vessels) and number plates in a frame; a plate on its own
-  does not name the owner
+  aircraft, AIS for vessels; sources in
+  [registries/transport.md](../registries/transport.md)) and number plates in a
+  frame; a plate on its own does not name the owner
 - **face search** *(identification only; not where the subject is in the EU).*
   Face search services show where a
   similar face appears. Used only on the subject of the track, never on people

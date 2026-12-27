@@ -148,7 +148,7 @@
 | [method/flow-commissioned.md](method/flow-commissioned.md) | Трек A: відкриття замовленої перевірки і звіт замовнику |
 | [method/flow-identification.md](method/flow-identification.md) | Трек B: відкриття ідентифікації, крок 2a, ешелон 3 і три рівні кроку 2, досьє |
 | [method/](method/) | Самі правила: [верифікація](method/verification.md), [ієрархія джерел](method/sources.md), [атрибуція](method/attribution.md), [конкурентні гіпотези](method/hypotheses.md), [допустимість](method/admissibility.md), [робота з ШІ](method/ai-workflow.md) |
-| [registries/](registries/) | Довідник джерел: що кожен реєстр дає, чого не дає, умови доступу, дата перевірки: [Україна](registries/ukraine.md), [міжнародні](registries/international.md) |
+| [registries/](registries/) | Довідник джерел: що кожен реєстр дає, чого не дає, умови доступу, дата перевірки: [Україна](registries/ukraine.md), [міжнародні](registries/international.md), [інші країни](registries/countries.md), [судна й літаки](registries/transport.md) |
 | [checklists/](checklists/) | Процедури: [ідентифікація](checklists/identification.md), [перевірка юридичної особи](checklists/legal-entity.md), [перевірка людини](checklists/person.md) |
 | [cases/](cases/) | Розбори вправ |
 | [templates/](templates/) | [Шаблон розбору кейсу](templates/case.md) |

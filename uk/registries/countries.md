@@ -597,7 +597,7 @@
 
 ## Якщо країни тут немає
 
-- **Країна ЄС:** BRIS на
+- **Країна ЄС:** [BRIS](international.md#bris--реєстри-компаній-країн-єс) на
   [порталі e-Justice](https://e-justice.europa.eu/topics/registers-business-insolvency-land/business-registers-search-company-eu_en/)
   шукає в реєстрах країн ЄС за назвою чи номером.
 - **Інша країна:** OpenCorporates, описаний в [international.md](international.md),

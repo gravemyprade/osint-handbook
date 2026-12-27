@@ -84,7 +84,7 @@ shortly before a sanctions decision.
 A single indicator does not prove anything on its own; several together are
 grounds for enhanced due diligence.
 
-Databases: [registries/ukraine.md](../registries/ukraine.md); aggregators in [registries/ukraine.md](../registries/ukraine.md#aggregators) and [registries/international.md](../registries/international.md#aggregators).
+Databases: [registries/ukraine.md](../registries/ukraine.md); aggregators in [registries/ukraine.md](../registries/ukraine.md#aggregators) and [registries/international.md](../registries/international.md#aggregators); company registers of other countries, where a founder or an owner is foreign, in [registries/countries.md](../registries/countries.md).
 
 ## 4. Sanctions screening
 

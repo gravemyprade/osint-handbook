@@ -3,7 +3,8 @@
 [README](../README.md) · [Українська](../uk/registries/international.md)
 
 Sources with global or continental coverage. A national register is not
-included: it is opened when a chain of ownership leads to its jurisdiction. The
+included: it is opened when a chain of ownership leads to its jurisdiction, and
+twelve countries are covered in [countries.md](countries.md). The
 exception is the US sanctions and export-control lists and the UK sanctions list:
 one state issues them, but their subjects come from all over the world.
 
