@@ -59,7 +59,7 @@ Systems
 
 ## USRCD — Unified State Register of Court Decisions
 
-**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
+**Checked with a control query: 2026-12-07, 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
 Administration
 
 - **Why:** court decisions in which a company or person appears; 139,994,802
@@ -69,8 +69,8 @@ Administration
 - **Nuances:**
   - The new version of the register searches words separately: on 27.12
     `Нафтогаз` gave 399,628 and `Нафтогаз України` 398,900. An exact phrase goes
-    in quotes: `"Нафтогаз України"` gave 362,578. AND, OR, NOT and words within
-    a distance work; narrow with filters (court, judge, period, category, case
+    in quotes: `"Нафтогаз України"` gave 362,578. The search hint also names AND,
+    OR, NOT and words within a distance; narrow with filters (court, judge, period, category, case
     number, party status).
   - A registration code is searched in decision texts: `20077720` gave 29,111.
   - The old version, where a two-word query returned nil (07.12: `Нафтогаз
@@ -80,8 +80,8 @@ Administration
   - The register itself warns that it runs in a test (restricted) mode and that access to some decisions may be restricted
     for the safety of judges and participants or over a cyber threat. A missing
     decision does not prove there was no case.
-- **Not checked:** how anonymisation looks inside a decision; how the old
-  version behaved on 27.12.
+- **Not checked:** AND, OR, NOT and words within a distance; how anonymisation
+  looks inside a decision; how the old version behaved on 27.12.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -89,7 +89,7 @@ Administration
 
 ## War and Sanctions — Defence Intelligence of Ukraine
 
-**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
+**Checked with a control query: 2026-12-07, 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
 (a portal, not a state register)
 
 - **Why:** sanctions on Russian entities and individuals, jurisdiction by
@@ -121,7 +121,7 @@ Administration
 
 ## State Register of Sanctions — National Security and Defence Council
 
-**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
+**Checked with a control query: 2026-12-07, 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
 
 - **Why:** whether a subject is under Ukrainian sanctions now, was before, and
   under which decree; an extract that can be cited.
@@ -150,7 +150,7 @@ Administration
 
 ## Prozorro — public procurement
 
-**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `prozorro.gov.ua`
+**Checked with a control query: 2026-12-07, 2026-12-27** · `prozorro.gov.ua`
 
 - **Why:** procurements where a company was buyer, bidder or supplier:
   contracts, amounts, documents, protocols, with citable identifiers
@@ -181,7 +181,7 @@ Administration
 
 ## E-Data — payments from the treasury account
 
-**Checked: 2026-12-07; Checked with a control query: 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
+**Checked with a control query: 2026-12-07, 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
 institution Open Public Finances
 
 - **Why:** actual payments from the state budget: who paid whom, how much and
@@ -391,10 +391,11 @@ the custodian, 2026-12-06).
 - **Access:** under martial law access to the licensee registers is
   restricted; the exception is data on retail fuel licensees
   ([7eminar, 07.05.2026](https://7eminar.ua/news/19853-podatkivci-poyasnili-poryadok-dostupu-do-rejestriv-licenziativ)).
-- **Nuances:** wholesalers and producers are probably not visible (an
-  assumption drawn from that exception).
-- **Nuances:** no search, only an xlsx file on the register page (on 27.12 —
-  as of 25.12.2026, 1.6 MB).
+- **Nuances:**
+  - Wholesalers and producers are probably not visible (an assumption drawn
+    from that exception).
+  - No search, only an xlsx file on the register page (on 27.12 — as of
+    25.12.2026, 1.6 MB).
 - **Not checked:** fields in the file.
 
 #### VAT payers, single-tax payers, non-profit organisations
@@ -459,7 +460,7 @@ the custodian, 2026-12-06).
 
 - **Why:** registers, courts, debts and real estate by company code.
 - **Access:** without signing in, 5 free card views ("Test access").
-- **Not checked:** access conditions, which registers and how often it updates.
+- **Not checked:** paid conditions, which registers and how often it updates.
 
 ### Clarity Project
 
