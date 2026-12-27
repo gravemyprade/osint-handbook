@@ -49,6 +49,8 @@ Systems
   - Since 19.01.2026 the USR is again published as open data, weekly, without
     contacts, exact location or activity codes
     ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/1954918/)).
+  - On 27.12 the site showed an "access restricted" page instead of the form;
+    the reason was not established.
 - **Not checked:** the search itself and what a result contains (not run
   without a signature); whether the open data sets include founders and
   beneficial owners.
@@ -63,7 +65,7 @@ Systems
 Administration
 
 - **Why:** court decisions in which a company or person appears; 139,994,802
-  documents at the time of checking.
+  documents on 07.12.
 - **Access:** free, no account; a "Full access" mode sits behind a login, and
   what it adds was not established.
 - **Nuances:**
@@ -73,9 +75,9 @@ Administration
     OR, NOT and words within a distance; narrow with filters (court, judge, period, category, case
     number, party status).
   - A registration code is searched in decision texts: `20077720` gave 29,111.
-  - The old version, where a two-word query returned nil (07.12: `Нафтогаз
-    України` gave 0), is reachable through the "Return to the old version"
-    link; it was not checked on 27.12.
+  - On 07.12 `Нафтогаз України` gave 0; which version of the register that was
+    is not recorded. The old version is reachable through the "Return to the
+    old version" link; it was not checked on 27.12.
   - Selected decisions export to CSV, DOCX and PDF.
   - The register itself warns that it runs in a test (restricted) mode and that access to some decisions may be restricted
     for the safety of judges and participants or over a cyber threat. A missing
@@ -102,10 +104,11 @@ Administration
     ([method/attribution.md](../method/attribution.md)). The act is cited, not
     the portal ([checklists/legal-entity.md](../checklists/legal-entity.md)).
   - Only identifiers separate namesakes: `Молния` returns three different
-    entities; ТОВ «РУСТЕХ ТД» (taxpayer number 7811631539) is not the state
+    entities (07.12; not repeated on 27.12); ТОВ «РУСТЕХ ТД» (taxpayer number 7811631539) is not the state
     corporation «Ростех».
   - A two-word query floods the results without the target: `Texas
-    Instruments` returns 23 records, none of them Texas Instruments. Search one
+    Instruments` returns 23 records (07.12; not repeated on 27.12), none of them
+    Texas Instruments. Search one
     word.
   - Matching is fuzzy and crosses scripts: `Rostec` returns the Cyrillic card
     first of ten, the rest similar names. Transliteration variants are still
@@ -159,11 +162,11 @@ Administration
 - **Nuances:**
   - Six separate datasets (procurements, contracts, plans, selections, goods,
     EU procurements): a query in one says nothing about the others.
-  - Search a party with the Buyer, Bidder and Supplier filters: they return the
+  - Search a party with the Buyer, Bidder and Procurer filters: they return the
     legal entity with its registration code. The text field also searches item
     names (the Ministry of Defence returns stationery bearing its name). It
     also takes a registration code: on 27.12 `20077720` gave more than 1,000
-    procurements of Naftogaz and its branches as buyer.
+    results, all on the first page with Naftogaz or its branches as buyer.
   - The counter is capped at "more than 1,000": volume comes from filters or
     open data.
   - Defence procurements are published (buyer, amount, subject, ground under
@@ -203,6 +206,8 @@ institution Open Public Finances
 
 [↑ Top](#registries-and-databases-ukraine)
 
+---
+
 ## Register of declarations — NACP
 
 **Checked with a control query: 2026-12-27** · `public.nazk.gov.ua` · NACP
@@ -210,6 +215,9 @@ institution Open Public Finances
 - **Why:** officials' assets, income and ties, including for PEP checks.
 - **Access:** open since 10.12.2023 ([NACP](https://nazk.gov.ua/en/the-nacp-opens-public-access-to-the-register-of-declarations/)); search without signing in.
 - **Nuances:**
+  - Control on 27.12: the full name of the sitting President returned annual
+    declarations, including one of 30.03.2026; a nonsense query returned an
+    empty list.
   - Search by full name; filters: type of declaration, year, document type,
     filing period, position category and type, high risk, responsible position.
   - Results hold declarations, corrected declarations and notices of
@@ -217,7 +225,7 @@ institution Open Public Finances
   - Until martial law ends part of the declarations are removed from public
     access; by Opendatabot's count up to July 2026, 445,536 declarations of
     99,087 people ([Economichna Pravda](https://epravda.com.ua/biznes/deklaraciji-prihovali-99-tisyach-posadovciv-opendatabot-823916/)).
-  - A nonsense query returns an empty list with no message.
+  - An empty list comes with no message.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -231,6 +239,8 @@ institution Open Public Finances
   offence.
 - **Access:** search without signing in; an API exists.
 - **Nuances:**
+  - Control on 27.12: `ТОВАРИСТВО` in the legal-entity tab returned records, a
+    nonsense query returned nil.
   - Separate tabs for a person and a legal entity; a legal entity is searched
     by name or registration code. Its record gives the article and the
     offence.
@@ -239,7 +249,8 @@ institution Open Public Finances
     the conviction is spent, legal entities after five years
     ([NACP](https://nazk.gov.ua/en/news/register-of-violators-how-it-works-who-is-included-in-it-and-what-changes-the-new-law-introduces)).
     No record does not mean no offence.
-- **Not checked:** a search by registration code on a known legal entity.
+- **Not checked:** a search for a person; a search by registration code on a
+  known legal entity.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -254,9 +265,10 @@ institution Open Public Finances
 - **Nuances:**
   - The search field recognises the query type itself: `20077720` → "company
     registration code", 15 records (technical survey, design documentation,
-    technical inventory). It also searches by address, cadastral number and
-    document number; a person only by surname.
-- **Not checked:** the custodian (the site does not name it).
+    technical inventory). By the site's own hints it also searches by address,
+    cadastral number and document number; a person only by surname.
+- **Not checked:** the custodian (the site does not name it); a search by
+  address and by surname.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -272,9 +284,11 @@ institution Open Public Finances
   has an "Ultimate owners of a qualifying holding" table and a link to the
   ownership structure (a PDF as of a date, for example
   [as of 01.01.2026](https://bank.gov.ua/files/Shareholders/322001/322001_20260101.pdf)).
-- **Nuances:** the National Bank says the directory is not the State Register
-  of Banks and holds no liquidated banks.
-- **Not checked:** how often the PDFs are updated.
+- **Nuances:**
+  - Control on 27.12: `Універсал` gave 15 results, the bank and its branches.
+  - The National Bank says the directory is not the State Register of Banks
+    and holds no liquidated banks.
+- **Not checked:** a search by code; how often the PDFs are updated.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -284,17 +298,20 @@ institution Open Public Finances
 
 **Checked with a control query: 2026-12-27** · `kis.bank.gov.ua` · National Bank of Ukraine
 
-- **Why:** whether a non-bank financial institution is in the register, with
-  which licence and in what state.
+- **Why:** whether a non-bank financial institution is in the register and in
+  what state.
 - **Access:** without signing in; the National Bank says the system runs in a
   restricted (test) mode.
 - **Nuances:**
+  - Control on 27.12: `страхова компанія` gave 535 results.
   - A register is chosen first: financial institutions, insurance
     intermediaries, persons that are not financial institutions but provide
     certain financial services.
   - Search by registration code, name, state. Results: type, code, date
-    entered, state, address, contacts, head, licences.
-- **Not checked:** a nil on a nonsense query.
+    entered, state, address, contacts, head, licences issued by the former
+    regulator, Natskomfinposluh (before 01.07.2020).
+- **Not checked:** where current National Bank licences are shown; a search by
+  registration code; a nil on a nonsense query.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -304,7 +321,8 @@ institution Open Public Finances
 
 > [!NOTE]
 > The registers below exist and have a custodian, but no control query was
-> run in them: on 27.12 some did not open, some require a login. Access conditions come from the custodian's page
+> run in them: on 27.12 some did not open, some require a login, for some only
+> a reference page or a file was found. Access conditions come from the custodian's page
 > or from news and may differ from what the register actually returns. An entry
 > moves up only after a dated check with a control query.
 
@@ -326,7 +344,7 @@ Information Systems, `nais.gov.ua`.
   ([Cabinet resolution No. 1737 as reported by LIGA](https://biz.ligazakon.net/news/241206_uryad-obmezhiv-dostup-do-danikh-pro-nerukhomst-yuridichnikh-osb-u-derzhrestr)).
   For a legal entity there is now little data.
   The Ministry of Justice site links to `rrp.informjust.ua`, a domain that did
-  not exist on 27.12.
+  not resolve on 27.12.
 - **Not checked:** price, whether a qualified signature is needed, what is
   shown for an individual.
 
@@ -410,7 +428,8 @@ the custodian, 2026-12-06).
   ([LIGA, 25.05.2023](https://biz.ligazakon.net/news/219793_dps-povdomila-pro-vdnovlennya-dostupu-do-nizki-publchnikh-elektronnikh-restrv)).
 - **Nuances:** on 27.12 "VAT payer register data" redirected to the cabinet
   login page (Diia.Signature, keys).
-- **Not checked:** fields shown after login.
+- **Not checked:** whether single-tax and non-profit data need a login; fields
+  shown after login.
 
 [↑ Top](#registries-and-databases-ukraine)
 

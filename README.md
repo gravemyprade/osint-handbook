@@ -100,7 +100,8 @@ This repository was written with AI assistance, and the commit history shows
 it. What is mine is the method: which questions get asked, where the
 thresholds sit, what may be collected and under what basis, and the practice
 all of that came out of. The registry checks are mine: the control queries
-are run by hand and dated. The AI also re-reads each source's own pages and
+are run by hand and dated. The exception is the queries of 27.12.2026: the AI
+ran them in a browser at my request. The AI also re-reads each source's own pages and
 documentation against my notes; where it met something I did not, such as a
 bot check, the entry says so. The AI contributed structure, editing, the English
 version, and the search for contradictions between files. I state the split
