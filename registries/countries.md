@@ -589,19 +589,25 @@ authorities of both zones
   - **The query goes to a Russian state server.** Do not search here for anything
     in which interest must not be shown.
   - Companies under sanctions can hide their owners and directors. Of 6,513
-    sanctioned companies that OpenSanctions compared, 393 have one of the two or
-    both closed. Such records are marked as restricted, while the PDF extract
-    shows that a record of the owners exists
-    ([OpenSanctions, 30.05.2025](https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia)).
+    companies under Western sanctions that OpenSanctions compared, 393 have one of
+    the two or both closed. Such records are marked as restricted; in the article's
+    example the PDF extract shows that a record of the owners exists
+    ([OpenSanctions, May 2025](https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia)).
     A hidden name does not mean there is no owner: compare with an older extract
     from another source.
+  - Companies not under sanctions can also hide data on application: those at risk
+    of them and those registered in occupied Crimea and the other occupied
+    territories
+    ([Regberry overview](https://www.regberry.ru/registraciya-ooo/ogranichenie-dostupa-k-svedeniyam-egryul)).
+    Closed data does not prove that a company is sanctioned.
   - For a joint-stock company the register names the founders, not the current
-    shareholders: their register is kept by the company itself or a registrar
+    shareholders. Whether a founder is still a shareholder the Tax Service does not
+    know
     ([Tax Service letter of 13.08.2015](https://www.garant.ru/hotlaw/minfin/646068/)).
     A report does not call a founder the owner.
 - **Not checked:** whether the site opens from Ukraine; whether it asks for a code
-  from an image; which fields it searches; whether companies without sanctions
-  hide data too.
+  from an image; which fields it searches; whether the register holds beneficial
+  owners.
 
 [↑ Top](#company-registers-other-countries)
 
