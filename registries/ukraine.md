@@ -3,13 +3,13 @@
 [README](../README.md) · [Українська](../uk/registries/ukraine.md)
 
 > [!IMPORTANT]
-> Every source above the [Unchecked](#unchecked) section was checked with a
-> control query; the date is in the line under its heading. For the
+> Every source above the [Unchecked](#unchecked) section was checked by
+> hand with a control query; the date is in the line under its heading. For the
 > USR only the access conditions were checked. An entry without a date of checking is
 > not treated as confirmed. That rule comes from
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** ten sources checked with a control query: five on
+**State of this file:** ten sources checked by hand with a control query: five on
 07.12 and again on 27.12, five more on 27.12. For the USR only the access
 conditions were checked (06.12), the search could not be run without a qualified electronic signature.
 The rest are under [Unchecked](#unchecked): the register exists and has a
@@ -61,7 +61,7 @@ Systems
 
 ## USRCD — Unified State Register of Court Decisions
 
-**Checked with a control query: 2026-12-07, 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
+**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
 Administration
 
 - **Why:** court decisions in which a company or person appears; 139,994,802
@@ -91,7 +91,7 @@ Administration
 
 ## War and Sanctions — Defence Intelligence of Ukraine
 
-**Checked with a control query: 2026-12-07, 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
+**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
 (a portal, not a state register)
 
 - **Why:** sanctions on Russian entities and individuals, jurisdiction by
@@ -124,7 +124,7 @@ Administration
 
 ## State Register of Sanctions — National Security and Defence Council
 
-**Checked with a control query: 2026-12-07, 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
+**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
 
 - **Why:** whether a subject is under Ukrainian sanctions now, was before, and
   under which decree; an extract that can be cited.
@@ -153,7 +153,7 @@ Administration
 
 ## Prozorro — public procurement
 
-**Checked with a control query: 2026-12-07, 2026-12-27** · `prozorro.gov.ua`
+**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `prozorro.gov.ua`
 
 - **Why:** procurements where a company was buyer, bidder or supplier:
   contracts, amounts, documents, protocols, with citable identifiers
@@ -184,7 +184,7 @@ Administration
 
 ## E-Data — payments from the treasury account
 
-**Checked with a control query: 2026-12-07, 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
+**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
 institution Open Public Finances
 
 - **Why:** actual payments from the state budget: who paid whom, how much and
@@ -210,7 +210,7 @@ institution Open Public Finances
 
 ## Register of declarations — NACP
 
-**Checked with a control query: 2026-12-27** · `public.nazk.gov.ua` · NACP
+**Checked by hand with a control query: 2026-12-27** · `public.nazk.gov.ua` · NACP
 
 - **Why:** officials' assets, income and ties, including for PEP checks.
 - **Access:** open since 10.12.2023 ([NACP](https://nazk.gov.ua/en/the-nacp-opens-public-access-to-the-register-of-declarations/)); search without signing in.
@@ -233,7 +233,7 @@ institution Open Public Finances
 
 ## Register of persons who committed corruption offences — NACP
 
-**Checked with a control query: 2026-12-27** · `corruptinfo.nazk.gov.ua` · NACP
+**Checked by hand with a control query: 2026-12-27** · `corruptinfo.nazk.gov.ua` · NACP
 
 - **Why:** whether a person or legal entity was held liable for a corruption
   offence.
@@ -258,7 +258,7 @@ institution Open Public Finances
 
 ## EDESSB — Unified state electronic system in construction
 
-**Checked with a control query: 2026-12-27** · `e-construction.gov.ua`
+**Checked by hand with a control query: 2026-12-27** · `e-construction.gov.ua`
 
 - **Why:** construction documents for a company or an address.
 - **Access:** search without signing in.
@@ -276,7 +276,7 @@ institution Open Public Finances
 
 ## Bank ownership structure — National Bank of Ukraine
 
-**Checked with a control query: 2026-12-27** · `bank.gov.ua/ua/supervision/institutions` · National Bank of Ukraine
+**Checked by hand with a control query: 2026-12-27** · `bank.gov.ua/ua/supervision/institutions` · National Bank of Ukraine
 
 - **Why:** a bank's key participants and ultimate owners with their shares,
   from the National Bank itself.
@@ -296,7 +296,7 @@ institution Open Public Finances
 
 ## State register of financial institutions — National Bank of Ukraine
 
-**Checked with a control query: 2026-12-27** · `kis.bank.gov.ua` · National Bank of Ukraine
+**Checked by hand with a control query: 2026-12-27** · `kis.bank.gov.ua` · National Bank of Ukraine
 
 - **Why:** whether a non-bank financial institution is in the register and in
   what state.
