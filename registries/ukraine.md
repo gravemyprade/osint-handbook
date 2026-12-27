@@ -3,14 +3,16 @@
 [README](../README.md) · [Українська](../uk/registries/ukraine.md)
 
 > [!IMPORTANT]
-> Every source above the [Unchecked](#unchecked) section is checked by hand. An entry without a date of checking is
+> Every source above the [Unchecked](#unchecked) section was opened by hand;
+> for the USR only the access conditions were checked. An entry without a date of checking is
 > not treated as confirmed. That rule comes from
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** six sources checked by hand, five of them with a
-control query; the USR search could not be run without a qualified electronic
-signature. The rest are under [Unchecked](#unchecked): the register exists and
-has a custodian, but nobody has opened it by hand. Such an entry is not cited
+**State of this file:** six sources opened by hand, five of them with a
+control query; for the USR only the access conditions were checked, the search
+could not be run without a qualified electronic signature. The rest are under
+[Unchecked](#unchecked): the register exists and has a custodian (except
+EDESSB), but nobody has opened it by hand. Such an entry is not cited
 as a checked source. Aggregators are in a
 [separate section](#aggregators).
 
@@ -25,7 +27,7 @@ as a checked source. Aggregators are in a
 
 ## USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations
 
-**Checked: 2026-12-06** · `usr.minjust.gov.ua/content/free-search` ·
+**Access conditions only checked: 2026-12-06** · `usr.minjust.gov.ua/content/free-search` ·
 Ministry of Justice, operated by the state enterprise National Information
 Systems
 
@@ -122,8 +124,10 @@ Administration
     record changed. "Sanctioned subjects" only says who is on the list.
   - Three statuses: sanctioned, term expired, revoked. "Not sanctioned now" and
     "never sanctioned" are different answers.
-  - A record carries identifiers (for an entity: country, registration and tax
-    numbers) and the name in several scripts. A nil is still checked with
+  - A record carries identifiers (for a natural person: date of birth,
+    citizenship, identity document number, tax number where known; for an
+    entity: country, registration and tax numbers) and the name in several
+    scripts. A nil is still checked with
     variants.
   - Subjects include vessels and aircraft.
   - Matching is fuzzy: a surname in Latin returns similar names of other
@@ -185,7 +189,8 @@ institution Open Public Finances
 ## Unchecked
 
 > [!NOTE]
-> The registers below exist and have a custodian, but nobody has opened them by
+> The registers below exist and have a custodian (except EDESSB, where the
+> custodian is not established), but nobody has opened them by
 > hand or run a control query. Access conditions come from the custodian's page
 > or from news and may differ from what the register actually returns. An entry
 > moves up only after a dated check by hand.
@@ -214,7 +219,7 @@ Information Systems, `nais.gov.ua`.
 
 **Not checked** · `minjust.gov.ua` · Ministry of Justice
 
-- **Why:** pledges, arrests and other encumbrances on movable property as a
+- **Why:** pledges, seizures and other encumbrances on movable property as a
   sign of obligations.
 - **Access:** according to the Ministry, anyone can check; search by full name
   and tax number, by name and company code, or by the object (VIN); extract on
@@ -228,19 +233,20 @@ Information Systems, `nais.gov.ua`.
 **Not checked** · `erb.minjust.gov.ua` · Ministry of Justice
 
 - **Why:** whether the subject is a debtor in enforcement proceedings.
-- **Access:** open and free.
+- **Access:** anyone can check
+  ([Ministry of Justice, 17.06.2026](https://www.kmu.gov.ua/news/miniust-avtomatyzovana-systema-vykonavchoho-provadzhennia-ta-iedynyi-reiestr-borzhnykiv-u-chomu-riznytsia)).
 - **Nuances:** the result gives the document date, the enforcement officer,
   the proceedings number and the category of recovery
   ([counterparty check list, dtkt, 2026](https://news.dtkt.ua/law/contractual-relationship/112106-perevirka-kontragenta-u-2026-r-cek-list-dlia-jedr-kabinetu-platnika-podatkiv-ta-insix-derzavnix-rejestriv)).
-- **Not checked:** search by company code, what a zero means.
+- **Not checked:** price, search by company code, what a zero means.
 
 #### Register of companies in bankruptcy proceedings
 
 **Not checked** · `asbn.minjust.gov.ua` · Ministry of Justice
 
 - **Why:** whether the subject is in bankruptcy proceedings.
-- **Access:** certificate free, with a qualified signature, by company code
-  ([dtkt, 2026](https://news.dtkt.ua/law/contractual-relationship/112106-perevirka-kontragenta-u-2026-r-cek-list-dlia-jedr-kabinetu-platnika-podatkiv-ta-insix-derzavnix-rejestriv)).
+- **Access:** the certificate is free, with a qualified signature, by company code
+  ([Ministry of Justice, 09.04.2026](https://www.kmu.gov.ua/news/miniust-roziasniuie-iak-otrymaty-dovidku-pro-perebuvannia-u-protseduri-bankrutstva-onlain)).
 - **Nuances:** rulings in bankruptcy cases are also in the
   [USRCD](#usrcd--unified-state-register-of-court-decisions).
 - **Not checked:** whether it gives a certificate on any legal entity, not
@@ -254,8 +260,6 @@ Information Systems, `nais.gov.ua`.
 - **Nuances:** the custodian also lists the Register of public associations
   separately; here it is one entry.
 - **Not checked:** access and search.
-
-
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -282,10 +286,11 @@ the custodian, 2026-12-06).
 
 - **Why:** whether the subject is a VAT or single-tax payer; whether an
   organisation is non-profit.
-- **Access:** through the registers section of the taxpayer cabinet and the
-  Tax Service open data
-  ([dtkt, 2026](https://news.dtkt.ua/law/contractual-relationship/112106-perevirka-kontragenta-u-2026-r-cek-list-dlia-jedr-kabinetu-platnika-podatkiv-ta-insix-derzavnix-rejestriv)).
-- **Not checked:** whether a qualified signature is needed, fields.
+- **Access:** through the Registers menu of the taxpayer e-cabinet
+  ([dtkt, 26.02.2024](https://news.dtkt.ua/accounting/automation/89100-iaki-dani-vidkritix-rejestriv-mozna-pereglianuti-v-e-kabineti));
+  in May 2023 the Tax Service required signing in with a qualified signature
+  ([LIGA, 25.05.2023](https://biz.ligazakon.net/news/219793_dps-povdomila-pro-vdnovlennya-dostupu-do-nizki-publchnikh-elektronnikh-restrv)).
+- **Not checked:** whether a qualified signature is needed now, fields.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -296,9 +301,11 @@ the custodian, 2026-12-06).
 **Not checked** · `public.nazk.gov.ua` · NACP
 
 - **Why:** officials' assets, income and ties, including for PEP checks.
-- **Access:** open.
-- **Nuances:** part of the declarations are hidden for martial law.
-- **Not checked:** how many are hidden, search.
+- **Access:** open since 10.12.2023 ([NACP](https://nazk.gov.ua/en/the-nacp-opens-public-access-to-the-register-of-declarations/)).
+- **Nuances:** until martial law ends part of the declarations are removed
+  from public access; by Opendatabot's count up to July 2026, 445,536
+  declarations of 99,087 people ([Economichna Pravda](https://epravda.com.ua/biznes/deklaraciji-prihovali-99-tisyach-posadovciv-opendatabot-823916/)).
+- **Not checked:** search.
 
 #### Register of persons who committed corruption offences
 
@@ -325,7 +332,7 @@ the custodian, 2026-12-06).
   numbers and purpose from the map and open data; whether it was adopted is
   not established
   ([LIGA, 20.03.2026](https://jurliga.ligazakon.net/news/243011_obmezhennya-dostupu-do-restrv-u-vonniy-stan-shcho-zmnitsya-dlya-yuristv-ta-bznesu)).
-  For a company check there is almost no data.
+  If the draft was adopted, almost no data remains there for a company check.
 - **Not checked:** what the map shows now.
 
 #### Unified state electronic system in construction (EDESSB)

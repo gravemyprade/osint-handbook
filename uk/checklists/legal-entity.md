@@ -83,7 +83,7 @@
 Окрема ознака сама по собі нічого не доводить; кілька разом — підстава для
 поглибленої перевірки.
 
-Бази: [registries/ukraine.md](../registries/ukraine.md); агрегатори — у [registries/international.md](../registries/international.md#агрегатори).
+Бази: [registries/ukraine.md](../registries/ukraine.md); агрегатори — у [registries/ukraine.md](../registries/ukraine.md#агрегатори) і [registries/international.md](../registries/international.md#агрегатори).
 
 ## 4. Санкційний скринінг
 
@@ -149,7 +149,7 @@
 
 - [ ] Участь у публічних закупівлях
 - [ ] Статус учасника: перемоги, скарги, дискваліфікації
-- [ ] Рішення органу з питань конкуренції
+- [ ] Рішення органу з питань конкуренції (АМКУ, `amcu.gov.ua`): пошук рішень індексує лише заголовки, а сторону в них не називають, тож нуль за назвою компанії нічого не означає; шукати за номером або датою рішення
 - [ ] Бюджетні платежі на користь компанії
 
 Бази: [registries/ukraine.md](../registries/ukraine.md).
