@@ -216,11 +216,11 @@ Foreign Assets Control, Казначейство США
 - **Доступ:** без акаунта. Список AIIB шукає за назвою й зводить власні рішення з
   рішеннями п'яти інших банків: на 27.12 — 1 452 записи.
 - **Нюанси:**
-  - Рішення взаємно визнають лише за умовами: воно публічне й довше за рік
-    ([огляд GIR](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
+  - Рішення взаємно визнають не завжди: серед умов — воно публічне й довше за рік,
+    а банк може й відмовити ([угода банків](https://www.worldbank.org/content/dam/documents/sanctions/other-documents/osd/AgreementforMutualEnforcementofDebarmentDecisions%284.9.2010%29.pdf)).
     Коротше відсторонення може стояти лише в банку, який його ухвалив.
-  - ADB зазвичай не публікує перше відсторонення, за тим самим оглядом. Нуль у
-    його відкритому списку не означає, що рішення не було.
+  - ADB зазвичай не публікує перше відсторонення ([огляд GIR](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
+    Нуль у його відкритому списку не означає, що рішення не було.
   - Строк у кожного банку свій. На 27.12 China Railway 20th Bureau Group стояла в
     AfDB з 24.09.2026, а у Світовому банку — з 16.10.2026. У звіт іде банк, який
     ухвалив рішення.
@@ -604,7 +604,9 @@ Reporting Project
 - **Доступ:** відкрито; фільтри за країною, роком, стадією й сумою.
 - **Нюанси:**
   - База неповна: лише справи з іноземним елементом, і держатель сам каже, що вона
-    не є «a comprehensive accounting». Нуль нічого не доводить.
+    не є «a comprehensive accounting»
+    ([посібник](https://star.worldbank.org/guide-star-asset-recovery-watch-database)).
+    Нуль нічого не доводить.
   - У справі може бути лише обвинувачення; стадію дивляться в записі, а факт — у
     судовому рішенні чи повідомленні органу, на які він посилається.
 - **Не перевірено:** пошук за назвою компанії.

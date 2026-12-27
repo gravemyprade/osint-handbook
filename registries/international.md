@@ -217,11 +217,12 @@ which links to the ADB, EBRD, IDB and AfDB lists · the banks themselves
 - **Access:** no account. The AIIB list searches by name and combines its own
   decisions with those of five other banks: 1,452 entries on 27.12.
 - **Nuances:**
-  - Decisions are mutually recognised only on conditions: the decision is public
-    and longer than one year ([GIR overview](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
+  - Mutual recognition is not automatic: among the conditions, the decision is
+    public and longer than one year, and a bank may decline
+    ([the banks' agreement](https://www.worldbank.org/content/dam/documents/sanctions/other-documents/osd/AgreementforMutualEnforcementofDebarmentDecisions%284.9.2010%29.pdf)).
     A shorter debarment may stand only at the bank that made it.
-  - ADB generally does not publish a first debarment, per the same overview. A nil
-    in its public list does not mean there was no decision.
+  - ADB generally does not publish a first debarment ([GIR overview](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
+    A nil in its public list does not mean there was no decision.
   - Each bank has its own term. On 27.12 China Railway 20th Bureau Group stood at
     AfDB from 24.09.2026 and at the World Bank from 16.10.2026. The report names
     the bank that made the decision.
@@ -611,7 +612,9 @@ World Bank and UNODC
 - **Access:** open; filters by country, year, stage and amount.
 - **Nuances:**
   - The database is incomplete: only cases with a foreign element, and the custodian
-    itself says it is not "a comprehensive accounting". A nil proves nothing.
+    itself says it is not "a comprehensive accounting"
+    ([guide](https://star.worldbank.org/guide-star-asset-recovery-watch-database)).
+    A nil proves nothing.
   - A case may rest on an accusation only; the stage is read in the record, and the
     fact in the court decision or official release it refers to.
 - **Not checked:** a search by company name.
