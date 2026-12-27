@@ -12,7 +12,7 @@ that cover many countries are in [international.md](international.md).
 > as a checked source. That rule comes from
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 22 entries, 11 countries, all "Not checked". Access
+**State of this file:** 23 entries, 12 countries, all "Not checked". Access
 conditions are taken from the custodians' pages and, where a page did not open,
 from the source named next to them; read on 27.12.2026, some from stored copies.
 The search results dated 27.12 were obtained by an AI in its own browser and have
@@ -31,7 +31,8 @@ Foreign investment whose ultimate owner is in fact in Ukraine entered mostly
 through Cyprus, the Netherlands and Switzerland
 ([National Bank of Ukraine, 2010–2024](https://bank.gov.ua/admin_uploads/article/FDI_round_tripping_ICL-DFS_pr.pdf?v=4)).
 The British Virgin Islands and the UAE are added without such a count: a chain
-often ends there, and it helps to know what can be obtained.
+often ends there, and it helps to know what can be obtained. Russia is here for a
+different reason: its register is needed for a sanctions check.
 
 **Beneficial owners.** According to the pages read, an outsider sees beneficial
 owners without an application in the United Kingdom and Poland. In Estonia access
@@ -54,6 +55,7 @@ members, the accounts and the company's own documents.
 - [Germany](#germany): [Handelsregister](#handelsregister-and-unternehmensregister)
 - [British Virgin Islands](#british-virgin-islands): [Registry of Corporate Affairs](#registry-of-corporate-affairs)
 - [UAE](#uae): [National Economic Register](#national-economic-register) · [DIFC and ADGM](#difc-and-adgm--financial-free-zones)
+- [Russia](#russia): [EGRUL](#egrul--register-of-legal-entities)
 - [If the country is not here](#if-the-country-is-not-here) · [Entry format](#entry-format)
 
 </details>
@@ -566,6 +568,40 @@ authorities of both zones
   owners are not published, and family companies can hide shareholders and
   directors (same source).
 - **Not checked:** the search itself; what ADGM shows.
+
+[↑ Top](#company-registers-other-countries)
+
+---
+
+## Russia
+
+### EGRUL — register of legal entities
+
+**Not checked** · `egrul.nalog.ru` · Federal Tax Service of the Russian Federation
+
+- **Why:** a Russian company in a sanctions check: whether it exists, who runs it
+  and who its members are.
+- **Access:** a free extract in PDF, data updated daily; no electronic signature of
+  one's own is needed (service page `egrul.nalog.ru/about.html`). Reading only,
+  without an account or payment
+  ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
+- **Nuances:**
+  - **The query goes to a Russian state server.** Do not search here for anything
+    in which interest must not be shown.
+  - Companies under sanctions can hide their owners and directors. Of 6,513
+    sanctioned companies that OpenSanctions compared, 393 have one of the two or
+    both closed. Such records are marked as restricted, while the PDF extract
+    shows that a record of the owners exists
+    ([OpenSanctions, 30.05.2025](https://www.opensanctions.org/articles/2025-05-30-egrul-amnesia)).
+    A hidden name does not mean there is no owner: compare with an older extract
+    from another source.
+  - For a joint-stock company the register names the founders, not the current
+    shareholders: their register is kept by the company itself or a registrar
+    ([Tax Service letter of 13.08.2015](https://www.garant.ru/hotlaw/minfin/646068/)).
+    A report does not call a founder the owner.
+- **Not checked:** whether the site opens from Ukraine; whether it asks for a code
+  from an image; which fields it searches; whether companies without sanctions
+  hide data too.
 
 [↑ Top](#company-registers-other-countries)
 
