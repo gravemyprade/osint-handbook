@@ -104,7 +104,7 @@ link, and this limit is weighed before a service is paid.
 |  | Commissioned check | Identification |
 |---|---|---|
 | **Registers of record:** corporate, court, sanctions, procurement, wanted ([registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record)) | Primary; consulted early | Primary, once the material yields a name or a code; a register that names the asker is a loud step ([flow.md](flow.md#3--records-and-registries)) |
-| **Aggregators of registers** | A direction to look ([registries/international.md](../registries/international.md)) | The same |
+| **Aggregators of registers** | A direction to look ([registries/ukraine.md](../registries/ukraine.md#aggregators), [registries/international.md](../registries/international.md#aggregators)) | The same |
 | **Photograph, video, post** | Verified where a claim rests on one | Primary is the first publication and the original file; verified before any person is looked for ([flow.md](flow.md#1--intake-and-verification-of-the-material)) |
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn, except a withdrawn journalistic article, mentioned with its archive date and marked withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
@@ -125,7 +125,8 @@ early because it costs minutes and can collapse a construction at once
 derivative and carries the date it was issued.
 
 Aggregators of registers and their licence terms are described in
-[registries/international.md](../registries/international.md). What may not be
+[registries/ukraine.md](../registries/ukraine.md#aggregators) and
+[registries/international.md](../registries/international.md#aggregators). What may not be
 collected at all is set out in [admissibility.md](admissibility.md) and is not
 repeated here. Everything cited in the report traces to a source that list
 allows.
