@@ -3,10 +3,10 @@
 [README](../README.md) · [Українська](../uk/registries/ukraine.md)
 
 > [!IMPORTANT]
-> A date under the heading means a check by hand with a control query. "Qualified
-> signature required" means that no control query was run in that register: it does not
-> open without a qualified electronic signature. An entry without a date is not treated
-> as confirmed. That rule comes from [method/sources.md](../method/sources.md), and it
+> The date after "Checked by hand with a control query" is the day of the last check.
+> "Qualified signature required" means that no control query was run in that register:
+> without a qualified electronic signature no result is shown online. An entry without
+> the "Checked by hand" mark is not treated as confirmed. That rule comes from [method/sources.md](../method/sources.md), and it
 > applies to this file too.
 
 **State of this file:** of 22 sources, 16 were checked by hand with a control query on

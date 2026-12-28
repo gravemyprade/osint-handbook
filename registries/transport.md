@@ -329,6 +329,7 @@ For identification only: these services are not used in a commissioned check
 - **Access:** the map needs no account. History since March 2020 is in the paid
   subscription, for personal use only
   ([custodian](https://store.adsbexchange.com/products/monthly-ad-free-adsbexchange-subscription)).
+  The custodian does not say how much history is visible without payment.
 - **Nuances:**
   - Receivers are run by volunteers: where there are few, an aircraft is not seen.
     In Africa and South America Flightradar24 and FlightAware see more

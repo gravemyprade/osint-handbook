@@ -81,8 +81,8 @@ starts.
 The method changes as I use it. A rule that failed in a case is rewritten from
 that case, a registry entry is replaced when the registry changes, and anything
 I have not actually done stays marked as not done. Every registry entry marked
-checked carries the date; the rest are marked not checked. The state of the
-main rules is in [STATUS.md](STATUS.md). Where the current text contradicts an
+checked carries the date; the rest are marked not checked or as requiring a
+qualified signature. The state of the main rules is in [STATUS.md](STATUS.md). Where the current text contradicts an
 earlier version, the current text applies.
 
 The method does not set one fixed sequence of steps. A sequence applied the

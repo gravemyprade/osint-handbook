@@ -419,8 +419,8 @@ Department of State
   01.01.2005.
 - **Nuances:** an entry is visible for up to six months after the case ends. A nil
   means "not now", not "never". Arrangements with creditors outside bankruptcy
-  (WHOA) are in a separate list. A person is found only by a combination, such as
-  surname and date of birth.
+  (WHOA) are in a separate list (AI). A person is found only by a combination, such as
+  surname and date of birth (AI).
   A nil is checked against a company from the daily lists (Bekendmakingen): on
   28.12 `Select Werk`, from the list of 23.12, gave one record, and `Metinvest`
   gave nil. The search is free.

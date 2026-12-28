@@ -319,6 +319,7 @@ MARS, FAA, G-INFO, VesselFinder, Global Fishing Watch, Flightradar24. Перев
 - **Доступ:** карта без акаунта. Історія з березня 2020 року — у платній
   підписці, лише для особистого використання
   ([держатель](https://store.adsbexchange.com/products/monthly-ad-free-adsbexchange-subscription)).
+  Скільки історії видно без оплати, держатель не пише.
 - **Нюанси:**
   - Приймачі тримають волонтери: де їх мало, літака не видно. В Африці й
     Південній Америці Flightradar24 і FlightAware бачать більше
