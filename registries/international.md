@@ -677,7 +677,7 @@ World Bank and UNODC
 
 Each source is described as:
 
-- date of checking (or "Not checked"), address, custodian
+- date of the last check (or "Not checked"), address, custodian
 - **Why:** what answer it gives in a check
 - **Access:** free, account, registration, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion

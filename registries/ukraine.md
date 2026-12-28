@@ -10,7 +10,8 @@
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
 **State of this file:** ten sources checked by hand with a control query: five on
-07.12 and again on 27.12, five more on 27.12. For the USR only the access
+07.12 and again on 27.12, five more on 27.12, of which the National Bank's financial
+institutions once more on 28.12. An entry carries the last date. For the USR only the access
 conditions were checked (06.12), the search could not be run without a qualified electronic signature.
 The rest are under [Unchecked](#unchecked): the register exists and has a
 custodian, but no control query was run by hand. Such an entry is not cited
@@ -89,7 +90,7 @@ Systems
 
 ## USRCD — Unified State Register of Court Decisions
 
-**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
+**Checked by hand with a control query: 2026-12-27** · `reyestr.court.gov.ua` · State Judicial
 Administration
 
 - **Why:** court decisions in which a company or person appears; 139,994,802
@@ -117,7 +118,7 @@ Administration
 
 ## War and Sanctions — Defence Intelligence of Ukraine
 
-**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
+**Checked by hand with a control query: 2026-12-27** · `war-sanctions.gur.gov.ua` · Defence Intelligence
 (a portal, not a state register)
 
 - **Why:** sanctions on Russian entities and individuals, jurisdiction by
@@ -150,7 +151,7 @@ Administration
 
 ## State Register of Sanctions — National Security and Defence Council
 
-**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
+**Checked by hand with a control query: 2026-12-27** · `drs.nsdc.gov.ua` · Office of the NSDC
 
 - **Why:** whether a subject is under Ukrainian sanctions now, was before, and
   under which decree; an extract that can be cited.
@@ -179,7 +180,7 @@ Administration
 
 ## Prozorro — public procurement
 
-**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `prozorro.gov.ua`
+**Checked by hand with a control query: 2026-12-27** · `prozorro.gov.ua`
 
 - **Why:** procurements where a company was buyer, bidder or supplier:
   contracts, amounts, documents, protocols, with citable identifiers
@@ -208,7 +209,7 @@ Administration
 
 ## E-Data — payments from the treasury account
 
-**Checked by hand with a control query: 2026-12-07, 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
+**Checked by hand with a control query: 2026-12-27** · `spending.gov.ua` · Ministry of Finance, state
 institution Open Public Finances
 
 - **Why:** actual payments from the state budget: who paid whom, how much and
@@ -315,7 +316,7 @@ institution Open Public Finances
 
 ## State register of financial institutions — National Bank of Ukraine
 
-**Checked by hand with a control query: 2026-12-27, 2026-12-28** · `kis.bank.gov.ua` · National Bank of Ukraine
+**Checked by hand with a control query: 2026-12-28** · `kis.bank.gov.ua` · National Bank of Ukraine
 
 - **Why:** whether a non-bank financial institution is in the register and in
   what state.
@@ -597,7 +598,7 @@ State Tax Service
 
 Each source is described as:
 
-- date of checking (or "Not checked"), address, custodian
+- date of the last check (or "Not checked"), address, custodian
 - **Why:** what answer it gives in a check
 - **Access:** free, account, qualified signature, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion
