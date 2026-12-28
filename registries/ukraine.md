@@ -3,28 +3,24 @@
 [README](../README.md) · [Українська](../uk/registries/ukraine.md)
 
 > [!IMPORTANT]
-> Every source above the [Unchecked](#unchecked) section was checked by
-> hand with a control query; the date is in the line under its heading. For the
-> USR only the access conditions were checked. An entry without a date of checking is
-> not treated as confirmed. That rule comes from
-> [method/sources.md](../method/sources.md), and it applies to this file too.
+> A date under the heading means a check by hand with a control query. "Qualified
+> signature required" means that no control query was run in that register: it does not
+> open without a qualified electronic signature. An entry without a date is not treated
+> as confirmed. That rule comes from [method/sources.md](../method/sources.md), and it
+> applies to this file too.
 
-**State of this file:** ten sources checked by hand with a control query: five on
-07.12 and again on 27.12, five more on 27.12, of which the National Bank's financial
-institutions once more on 28.12. An entry carries the last date. For the USR only the access
-conditions were checked (06.12), the search could not be run without a qualified electronic signature.
-The rest are under [Unchecked](#unchecked): the register exists and has a
-custodian, but no control query was run by hand. Such an entry is not cited
-as a checked source. Aggregators are in a
-[separate section](#aggregators); of them YouControl is checked by hand (28.12):
-only that the `20077720` card opens without signing in; a fact marked (AI) was seen
-only by the AI.
+**State of this file:** of 22 sources, 16 were checked by hand with a control query on
+27 and 28.12. Five need a qualified signature: the USR, DRRP, DRORM, the bankruptcy
+register and the taxpayer registers. The cadastral map site was unavailable. All six are
+under [No control query](#no-control-query); such an entry is not cited as a checked
+source. Aggregators are in a [separate section](#aggregators). The check of
+28.12 covers the control query only; a fact marked (AI) was seen only by the AI. In
+YouControl the check covers only that the `20077720` card opens without signing in.
 
 <details>
 <summary><b>Contents</b></summary>
 
 - Checked
-  - [USR (access terms only)](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations)
   - [USRCD (court decisions)](#usrcd--unified-state-register-of-court-decisions)
   - [War and Sanctions (Defence Intelligence)](#war-and-sanctions--defence-intelligence-of-ukraine)
   - [Sanctions (NSDC)](#state-register-of-sanctions--national-security-and-defence-council)
@@ -35,13 +31,14 @@ only by the AI.
   - [EDESSB (construction)](#edessb--unified-state-electronic-system-in-construction)
   - [Bank ownership (NBU)](#bank-ownership-structure--national-bank-of-ukraine)
   - [Financial institutions (NBU)](#state-register-of-financial-institutions--national-bank-of-ukraine)
-- [Unchecked](#unchecked)
-  - [Real property rights (DRRP)](#real-property-rights-register-drrp)
-  - [Movable property encumbrances (DRORM)](#movable-property-encumbrances-register-drorm)
   - [Debtors](#unified-register-of-debtors)
-  - [Bankruptcy](#register-of-companies-in-bankruptcy-proceedings)
   - [Public formations](#unified-register-of-public-formations)
   - [Fuel licensees and sites](#unified-register-of-fuel-licensees-and-fuel-sites)
+- [No control query](#no-control-query)
+  - [USR](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations)
+  - [Real property rights (DRRP)](#real-property-rights-register-drrp)
+  - [Movable property encumbrances (DRORM)](#movable-property-encumbrances-register-drorm)
+  - [Bankruptcy](#register-of-companies-in-bankruptcy-proceedings)
   - [VAT, single tax, non-profits](#vat-payers-single-tax-payers-non-profit-organisations)
   - [Land cadastre and cadastral map](#state-land-cadastre-and-public-cadastral-map)
 - [Aggregators](#aggregators)
@@ -51,40 +48,6 @@ only by the AI.
 - [Entry format](#entry-format)
 
 </details>
-
----
-
-## USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations
-
-**Access conditions only checked: 2026-12-06** · `usr.minjust.gov.ua/content/free-search` ·
-Ministry of Justice, operated by the state enterprise National Information
-Systems
-
-- **Why:** base data on a legal entity or sole proprietor: founders, ultimate
-  beneficial owner, record status, how many sole-proprietor records one person
-  holds ([method/attribution.md](../method/attribution.md)).
-- **Access:** free, but the search and the full extract need a qualified
-  electronic signature, through a web-signature library installed locally.
-  Without it there is only the search form. Legal basis:
-  [Article 11 of Law No. 755-IV](https://zakon.rada.gov.ua/laws/show/755-15),
-  cited on the search page.
-- **Nuances:**
-  - Every query is bound to the certificate, that is, to me: the register
-    knows who looked ([method/flow.md](../method/flow.md), section 2a).
-  - An earlier version of this file wrongly said the search was open: the page
-    had been read and the search not run. An entry written from a register's
-    landing page does not count as checked.
-  - Since 19.01.2026 the USR is again published as open data, weekly, without
-    contacts, exact location or activity codes
-    ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/1954918/)).
-  - On 27.12 the site showed an "access restricted" page instead of the form, the
-    reason was not established; on 28.12 the AI opened the form, and after the query
-    it asked for a qualified signature.
-  - By the AI's query of 28.12, for a public association the code, address and
-    governing bodies are visible without a signature in the
-    [Register of public associations](#unified-register-of-public-formations).
-
-[↑ Top](#registries-and-databases-ukraine)
 
 ---
 
@@ -341,15 +304,103 @@ institution Open Public Finances
 
 ---
 
-## Unchecked
+## Unified register of debtors
+
+**Checked by hand with a control query: 2026-12-28** · [`erb.minjust.gov.ua`](https://erb.minjust.gov.ua/) · Ministry of
+Justice
+
+- **Why:** whether the subject is a debtor in enforcement proceedings.
+- **Access:** free, without signing in; a legal entity is searched by name or
+  company code, a person by full name and date of birth, with the tax number if
+  needed. Anyone can check
+  ([Ministry of Justice, 17.06.2026](https://www.kmu.gov.ua/news/miniust-avtomatyzovana-systema-vykonavchoho-provadzhennia-ta-iedynyi-reiestr-borzhnykiv-u-chomu-riznytsia)).
+- **Nuances:**
+  - The result has the debtor's name, who issued the document, the proceedings
+    number, the category of recovery and the enforcement officer's contacts (AI).
+    There is no sum and no creditor (AI).
+  - **A matching code does not yet prove that this company is the debtor.** On 28.12
+    `20077720` gave three records, and in one the name is different: Rivneteploenergo
+    LLC. By Opendatabot's data, in that one case Naftogaz is the creditor (AI). Read the
+    name in every row. If a court issued the document, look for the case in the
+    [USRCD](#usrcd--unified-state-register-of-court-decisions) by name; otherwise ask
+    the enforcement officer, whose contacts are in the record.
+  - A nil means there is no open record, not that there are no debts: the debt may
+    not have reached an enforcement officer. After repayment of a debt of up to 10
+    minimum wages the record is removed automatically
+    ([dtkt, 01.12.2026](https://news.dtkt.ua/state/other/116876-jedinii-rejestr-borznikiv-u-2026-roci-roziasnennia-miniustu-shhodo-posuku-zapisu)).
+  - A nonsense query gives "no records found"; one that is too broad asks to narrow
+    the terms (AI), and that is not a nil either.
+  - Child-support and wage debts are in separate tabs (AI).
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## Unified register of public formations
+
+**Checked by hand with a control query: 2026-12-28** · [`rgf.minjust.gov.ua`](https://rgf.minjust.gov.ua/) and the Register
+of public associations [`rgo.minjust.gov.ua`](https://rgo.minjust.gov.ua/) · Ministry
+of Justice
+
+- **Why:** who runs a party, a public association or a charity.
+- **Access:** both free, without signing in or a qualified signature.
+- **Nuances:**
+  - **These are two different registers, and a nil in one says nothing about the
+    other.** `rgf` holds parties, charities, creative unions, chambers of commerce,
+    arbitration courts and charters (AI); public associations are not in this list of types,
+    they are in `rgo`.
+  - A party: on 28.12 `Слуга народу` gave 1 record: status, date, address, phone and
+    the governing bodies by name (fields: AI).
+  - A public association: `Трансперенсі Інтернешнл` gave 2 different organisations;
+    they are told apart by company code. The record has the governing bodies, and
+    also the code, address and date of the last change (AI). Search by the code of a
+    founding legal entity is also possible (AI).
+  - Newer charities are probably not in `rgf` (an assumption): `Повернись живим` gave
+    nil, and the latest of 80 `Карітас` records is dated 04.05.2012 (AI). A charity is
+    looked up in the
+    [USR](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations).
+  - Above 500 matches `rgf` shows nothing and asks to narrow the search (AI).
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## Unified register of fuel licensees and fuel sites
+
+**Checked by hand with a control query: 2026-12-28** · `tax.gov.ua` · State Tax Service
+
+- **Why:** fuel licences and the addresses of fuel sites.
+- **Access:** under martial law access to the licensee registers is
+  restricted; the exception is data on retail fuel licensees
+  ([7eminar, 07.05.2026](https://7eminar.ua/news/19853-podatkivci-poyasnili-poryadok-dostupu-do-rejestriv-licenziativ)).
+- **Nuances:**
+  - Wholesalers and producers are probably not visible (an assumption drawn
+    from that exception).
+  - No search, only an xlsx file on the register page. As of 28.12.2026 (AI) it has
+    19,732 rows: licence number, type, term, name of the company or person, code,
+    address of the site, status.
+  - **Only some of the licences are in force:** 5,464 (AI), the rest are terminated or
+    expired. Read the status column.
+  - **Search by code without the leading zeros, not by name.** Ukrnafta's code
+    `00135390` gives nil, `135390` gives 1,117 rows. By name in Cyrillic there are
+    only 540: some of the others contain Latin letters (AI).
+  - In individuals' rows a personal tax number may stand in place of the company
+    code (AI): it is personal data, even though the file is open.
+  - Whether the file has every licence in force is not established: a nil does not
+    prove there is no licence.
+
+[↑ Top](#registries-and-databases-ukraine)
+
+---
+
+## No control query
 
 > [!NOTE]
-> The registers below exist and have a custodian, but no control query was run in
-> them by hand. The results dated 28.12 were obtained by the AI in a browser and
-> have not been repeated by hand; some registers require a login. The other access
-> conditions come from the custodian's page or from news and may differ from what
-> the register actually returns. An entry moves up only after a dated check by hand
-> with a control query.
+> The registers below exist and have a custodian, but no control query was run in them:
+> five need a qualified signature, and the cadastral map site was unavailable. Access
+> conditions come from the custodian's page or from news and may differ from what the
+> register actually returns. An entry moves up only after a dated check by hand with a
+> control query.
 
 ### Ministry of Justice
 
@@ -358,9 +409,33 @@ custodian, 2026-12-06); technical administrator — state enterprise National
 Information Systems, whose [list](https://nais.gov.ua/registers) has the direct
 addresses of the portals.
 
+#### USR — Unified State Register of Legal Entities, Sole Proprietors and Public Formations
+
+**Qualified signature required** · `usr.minjust.gov.ua/content/free-search` ·
+Ministry of Justice, operated by the state enterprise National Information
+Systems
+
+- **Why:** base data on a legal entity or sole proprietor: founders, ultimate
+  beneficial owner, record status, how many sole-proprietor records one person
+  holds ([method/attribution.md](../method/attribution.md)).
+- **Access:** free, but the search and the full extract need a qualified
+  electronic signature, through a web-signature library installed locally.
+  Without it there is only the search form. Legal basis:
+  [Article 11 of Law No. 755-IV](https://zakon.rada.gov.ua/laws/show/755-15),
+  cited on the search page.
+- **Nuances:**
+  - Every query is bound to the certificate, that is, to the person
+    searching: the register knows who looked ([method/flow.md](../method/flow.md), section 2a).
+  - Since 19.01.2026 the USR is again published as open data, weekly, without
+    contacts, exact location or activity codes
+    ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/1954918/)).
+  - For a public association the governing bodies, and also the code and address
+    (AI), are visible without a signature in the
+    [Register of public associations](#unified-register-of-public-formations).
+
 #### Real property rights register (DRRP)
 
-**Not checked** ·
+**Qualified signature required** ·
 [service on Diia](https://diia.gov.ua/services/informaciya-z-derzhavnogo-reyestru-rechovih-prav-na-neruhome-majno)
 · Ministry of Justice, operated by National Information Systems
 
@@ -370,7 +445,7 @@ addresses of the portals.
   qualified signature is needed, and the certificate comes within an hour. Search is
   by person, another person included, or by object. A copy of the page dated 28.12
   said the service was temporarily unavailable; that evening the order button was
-  active, and no order was tried.
+  active.
 - **Nuances:** since 27.12.2025 an electronic extract on a legal entity's real
   estate shows only the country and region, without the address or cadastral
   number; banks with an agreement see everything
@@ -382,7 +457,7 @@ addresses of the portals.
 
 #### Movable property encumbrances register (DRORM)
 
-**Not checked** · [`orm.minjust.gov.ua`](https://orm.minjust.gov.ua/) · Ministry of
+**Qualified signature required** · [`orm.minjust.gov.ua`](https://orm.minjust.gov.ua/) · Ministry of
 Justice
 
 - **Why:** pledges, seizures and other encumbrances on movable property as a
@@ -391,73 +466,20 @@ Justice
   and tax number, by name and company code, or by the object (VIN); extract on
   paper or electronic
   ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/2048495)).
-  There is no search without a qualified signature: on 28.12 the portal asked for a
-  key at once.
-
-#### Unified register of debtors
-
-**Not checked** · [`erb.minjust.gov.ua`](https://erb.minjust.gov.ua/) · Ministry of
-Justice
-
-- **Why:** whether the subject is a debtor in enforcement proceedings.
-- **Access:** free, without signing in; a legal entity is searched by name or
-  company code, a person by full name and date of birth, with the tax number if
-  needed. Anyone can check
-  ([Ministry of Justice, 17.06.2026](https://www.kmu.gov.ua/news/miniust-avtomatyzovana-systema-vykonavchoho-provadzhennia-ta-iedynyi-reiestr-borzhnykiv-u-chomu-riznytsia)).
-- **Nuances:**
-  - The result has the debtor's name, who issued the document, the proceedings
-    number, the category of recovery and the enforcement officer's contacts. There
-    is no sum and no creditor.
-  - **A matching code does not yet prove that this company is the debtor.** On 28.12
-    `20077720` gave three records, and in one the name is different: Rivneteploenergo
-    LLC. By Opendatabot's data, in that one case Naftogaz is the creditor. Read the
-    name in every row. If a court issued the document, look for the case in the
-    [USRCD](#usrcd--unified-state-register-of-court-decisions) by name; otherwise ask
-    the enforcement officer, whose contacts are in the record.
-  - A nil means there is no open record, not that there are no debts: the debt may
-    not have reached an enforcement officer. After repayment of a debt of up to 10
-    minimum wages the record is removed automatically
-    ([dtkt, 01.12.2026](https://news.dtkt.ua/state/other/116876-jedinii-rejestr-borznikiv-u-2026-roci-roziasnennia-miniustu-shhodo-posuku-zapisu)).
-  - A nonsense query gives "no records found"; one that is too broad asks to narrow
-    the terms, and that is not a nil either.
-  - Child-support and wage debts are in separate tabs.
+  There is no search without a qualified signature: the portal asks for a key at
+  once.
 
 #### Register of companies in bankruptcy proceedings
 
-**Not checked** · `asbn.minjust.gov.ua` · Ministry of Justice
+**Qualified signature required** · `asbn.minjust.gov.ua` · Ministry of Justice
 
 - **Why:** whether the subject is in bankruptcy proceedings.
 - **Access:** the certificate is free, with a qualified signature, by company code
   ([Ministry of Justice, 09.04.2026](https://www.kmu.gov.ua/news/miniust-roziasniuie-iak-otrymaty-dovidku-pro-perebuvannia-u-protseduri-bankrutstva-onlain)).
 - **Nuances:** rulings in bankruptcy cases are also in the
   [USRCD](#usrcd--unified-state-register-of-court-decisions). The site calls the
-  certificate "public access", but on 28.12 it led straight to signing in with a key.
-  Whether it gives a certificate on another company is not established.
-
-#### Unified register of public formations
-
-**Not checked** · [`rgf.minjust.gov.ua`](https://rgf.minjust.gov.ua/) and the Register
-of public associations [`rgo.minjust.gov.ua`](https://rgo.minjust.gov.ua/) · Ministry
-of Justice
-
-- **Why:** who runs a party, a public association or a charity.
-- **Access:** both free, without signing in or a qualified signature.
-- **Nuances:**
-  - **These are two different registers, and a nil in one says nothing about the
-    other.** `rgf` holds parties, charities, creative unions, chambers of commerce,
-    arbitration courts and charters; public associations are not in this list of types,
-    they are in `rgo`.
-  - A party: on 28.12 `Слуга народу` gave 1 record: status, date, address, phone and
-    the governing bodies by name.
-  - A public association: `Трансперенсі Інтернешнл` gave 2 different organisations;
-    they are told apart by company code. The record has the code, address, governing
-    bodies and date of the last change. Search by the code of a founding legal
-    entity is also possible.
-  - Newer charities are probably not in `rgf` (an assumption): `Повернись живим` gave
-    nil, and the latest of 80 `Карітас` records is dated 04.05.2012. A charity is
-    looked up in the
-    [USR](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations).
-  - Above 500 matches `rgf` shows nothing and asks to narrow the search.
+  certificate "public access", but it leads straight to signing in with a key.
+  Whether the register gives a certificate on another company is not established.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -466,33 +488,9 @@ of Justice
 List of registers — `tax.gov.ua/dovidniki--reestri--perelik/reestri` (named by
 the custodian, 2026-12-06).
 
-#### Unified register of fuel licensees and fuel sites
-
-**Not checked** · `tax.gov.ua` · State Tax Service
-
-- **Why:** fuel licences and the addresses of fuel sites.
-- **Access:** under martial law access to the licensee registers is
-  restricted; the exception is data on retail fuel licensees
-  ([7eminar, 07.05.2026](https://7eminar.ua/news/19853-podatkivci-poyasnili-poryadok-dostupu-do-rejestriv-licenziativ)).
-- **Nuances:**
-  - Wholesalers and producers are probably not visible (an assumption drawn
-    from that exception).
-  - No search, only an xlsx file on the register page. As of 28.12.2026 it has
-    19,732 rows: licence number, type, term, name of the company or person, code,
-    address of the site, status.
-  - **Only some of the licences are in force:** 5,464, the rest are terminated or
-    expired. Read the status column.
-  - **Search by code without the leading zeros, not by name.** Ukrnafta's code
-    `00135390` gives nil, `135390` gives 1,117 rows. By name in Cyrillic there are
-    only 540: some of the others contain Latin letters.
-  - In individuals' rows a personal tax number may stand in place of the company
-    code: it is personal data, even though the file is open.
-  - Whether the file has every licence in force is not established: a nil does not
-    prove there is no licence.
-
 #### VAT payers, single-tax payers, non-profit organisations
 
-**Not checked** · [`cabinet.tax.gov.ua/registers`](https://cabinet.tax.gov.ua/registers) ·
+**Qualified signature required** · [`cabinet.tax.gov.ua/registers`](https://cabinet.tax.gov.ua/registers) ·
 State Tax Service
 
 - **Why:** whether the subject is a VAT or single-tax payer; whether an
@@ -503,9 +501,8 @@ State Tax Service
   ([LIGA, 25.05.2023](https://biz.ligazakon.net/news/219793_dps-povdomila-pro-vdnovlennya-dostupu-do-nizki-publchnikh-elektronnikh-restrv)).
 - **Nuances:**
   - Without signing in there are no data: the page says that access to the registers
-    is restricted under martial law. The VAT register led to the login page
-    (Diia.Signature, keys) on 27.12, the single-tax and non-profit registers on
-    28.12.
+    is restricted under martial law. The VAT, single-tax and non-profit registers lead
+    to the login page (Diia.Signature, keys).
   - The old address `cabinet.sfs.gov.ua` did not open on 28.12.
 
 [↑ Top](#registries-and-databases-ukraine)
@@ -514,7 +511,8 @@ State Tax Service
 
 #### State land cadastre and public cadastral map
 
-**Not checked** · `map.land.gov.ua` · State Geocadastre
+**Not checked: at the time of the check, 2026-12-28, the site was unavailable** ·
+`map.land.gov.ua` · State Geocadastre
 
 - **Why:** a plot, its boundaries and purpose.
 - **Nuances:** a draft resolution (March 2026) removes owners, cadastral
@@ -522,7 +520,6 @@ State Tax Service
   not established
   ([LIGA, 20.03.2026](https://jurliga.ligazakon.net/news/243011_obmezhennya-dostupu-do-restrv-u-vonniy-stan-shcho-zmnitsya-dlya-yuristv-ta-bznesu)).
   If the draft was adopted, almost no data remains there for a company check.
-  The site did not open on 27.12 and 28.12.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -534,8 +531,7 @@ State Tax Service
 > An aggregator retells primary sources: a fact for the report is checked and
 > cited in the register itself
 > ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
-> Only YouControl is checked by hand; in the other two the queries of 28.12 were run
-> by the AI.
+> All three were checked by hand with a control query on 28.12.
 
 ### YouControl
 
@@ -558,23 +554,23 @@ State Tax Service
 
 ### Opendatabot
 
-**Not checked** · `opendatabot.ua` · private company
+**Checked by hand with a control query: 2026-12-28** · `opendatabot.ua` · private company
 
 - **Why:** registers, courts, debts and real estate by company code.
 - **Access:** without signing in, 5 free card views ("Test access"); then from 399
   hryvnias a month for 100 checks, a USR extract costs 99
   ([prices](https://opendatabot.ua/open/prices), 28.12).
 - **Nuances:**
-  - The card of `20077720` without signing in shows the address, owners, finances,
-    history of changes, tenders and courts. Contacts come after signing in.
+  - The card of `20077720` without signing in shows (AI) the address, owners, finances,
+    history of changes, tenders and courts. Contacts come after signing in (AI).
   - In enforcement proceedings the service shows the creditor, which the
     [register of debtors](#unified-register-of-debtors) itself does not. But it too
     counts all three records under the code against the company, although in one of
-    them the company is the creditor.
+    them the company is the creditor (AI).
 
 ### Clarity Project
 
-**Not checked** · `clarity-project.info` · private project
+**Checked by hand with a control query: 2026-12-28** · `clarity-project.info` · private project
 
 - **Why:** a company by its code together with its history in Prozorro and
   Prozorro.Sale.
@@ -582,8 +578,8 @@ State Tax Service
   and risks are paid ([prices](https://clarity-project.info/info/prices/)). On 28.12
   a card opened without signing in.
 - **Nuances:**
-  - On 28.12 `20077720` without signing in showed the head, founder, capital,
-    subsidiaries and shareholders. The street and contacts are masked with asterisks.
+  - On 28.12 `20077720` without signing in showed (AI) the head, founder, capital,
+    subsidiaries and shareholders. The street and contacts are masked with asterisks (AI).
   - **"Tax debt: none" is not evidence.** Beside it the service itself says that some
     State Tax Service registers have not been published since 2022 and the section is
     not updated.
@@ -598,7 +594,8 @@ State Tax Service
 
 Each source is described as:
 
-- date of the last check (or "Not checked"), address, custodian
+- date of the last check (or "Qualified signature required" or "Not checked"), address,
+  custodian
 - **Why:** what answer it gives in a check
 - **Access:** free, account, qualified signature, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion
