@@ -14,11 +14,13 @@ prove ownership, and a register entry does not say where the vessel is now.
 > [method/flow.md](../method/flow.md#2--discovery-from-the-trace)). This file
 > describes sources and does not change those limits.
 
-**State of this file:** 12 entries, none checked by hand with a control query.
+**State of this file:** 12 entries, six checked by hand with a control query on 28.12:
+ITU MARS, FAA, G-INFO, VesselFinder, Global Fishing Watch, Flightradar24. The check
+covers that query only; what only the AI saw is named in the "Not checked" line.
 Access conditions were taken from the custodians' pages on 27.12.2026, and where
-the custodian does not state them, from guides, which is said in the entry. The
-results dated 27.12 were obtained by the AI in its own browser and have not been
-repeated by hand. Such an entry is not cited as a checked source
+the custodian does not state them, from guides, which is said in the entry. In the
+other six entries the results dated 27.12 and 28.12 were obtained by the AI in its own
+browser and have not been repeated by hand. Such an entry is not cited as a checked source
 ([method/sources.md](../method/sources.md)).
 
 <details>
@@ -104,26 +106,33 @@ portal.
 
 ### ITU MARS — call signs and MMSI
 
-**Not checked** · [`itu.int`, MARS](https://www.itu.int/en/ITU-R/terrestrial/mars) ·
+**Checked by hand with a control query: 2026-12-28** · [`itu.int`, MARS](https://www.itu.int/en/ITU-R/terrestrial/mars) ·
 International Telecommunication Union (ITU), from states' notifications
 
 - **Why:** compare the name, call sign, MMSI and flag in an AIS signal with what
-  the state notified to the ITU.
+  the state notified to the ITU; see the declared owner without paying.
 - **Access:** free, no account; updated daily. Search by name, MMSI, call sign or
   vessel number.
 - **Nuances:**
-  - On 27.12 the IMO number `9811000` gave 1 record: EVER GIVEN, call sign A8AB9,
+  - On 28.12 the IMO number `9811000` gave 1 record: EVER GIVEN, call sign A8AB9,
     MMSI 636026627, Liberia.
   - A missing record means only that the state has not notified the vessel, not
     that it does not exist.
-- **Not checked:** what the full card shows; whether old MMSIs remain after a
-  change of flag.
+  - The full card has an Owner field: on 28.12 EVER GIVEN's read Higaki Sangyo
+    Kaisha and Luster Maritime S.A. This is the owner as the flag state reported
+    it, not proof of title.
+  - The Former Ship Name and Former Call Sign fields in that card were empty,
+    although the vessel earlier sailed under Panama. A previous flag is looked up
+    in another source.
+- **Not checked:** whether other states fill in the Owner field; not repeated by
+  hand, seen only by the AI: the call sign, the MMSI, the names in the Owner
+  field and the empty Former fields (27.12, 28.12).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
 ### Paris MoU — ship inspections
 
-**Not checked** · [`parismou.org`, Inspection search](https://parismou.org/inspection-search/) ·
+**Not checked** · [`parismou.org`](https://parismou.org/), the Inspection Data section ·
 Paris Memorandum of Understanding on Port State Control; the THETIS database is
 run by EMSA
 
@@ -131,13 +140,18 @@ run by EMSA
   and the North Atlantic. The date and port of an inspection show where the
   vessel was, independently of AIS (a conclusion from the purpose of the
   database; the fields have not been checked).
-- **Access:** the search page is open; it says nothing about an account.
+- **Access:** current detentions are on the
+  [Detentions](https://parismou.org/detentions/) page, by its text without signing
+  in. The inspection search did not open on 28.12.
 - **Nuances:**
   - The custodian allows the data to be stored in other systems and passed on only
     with written consent.
-  - On 27.12 an automatic browser check stood before the page, and the search was
-    not run.
-- **Not checked:** the search itself, the fields and the depth of history.
+  - On 28.12 the Inspection Search page answered the AI's browser "Page not found",
+    including from the link in the site's own menu. The EMSA portal with the same
+    inspections asks for a login. While there is no search, the inspection history
+    is taken from [Equasis](international.md#equasis), which needs registration.
+- **Not checked:** whether the search has returned, its fields and depth of history;
+  the table of detentions (on 28.12 it did not load).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -197,7 +211,7 @@ answered "403 Forbidden" on 27.12, so it has no entry. The recorded owner is rar
 
 ### FAA registry — United States
 
-**Not checked** · [`registry.faa.gov`](https://registry.faa.gov/AircraftInquiry/Search/NNumberInquiry) ·
+**Checked by hand with a control query: 2026-12-28** · [`registry.faa.gov`](https://registry.faa.gov/AircraftInquiry/Search/NNumberInquiry) ·
 US Federal Aviation Administration (FAA)
 
 - **Why:** the recorded owner of an aircraft with an `N` number.
@@ -211,13 +225,15 @@ US Federal Aviation Administration (FAA)
     A blank field does not mean there is no owner.
   - A US government notice stands under the form: use of the system is monitored
     and recorded.
-- **Not checked:** the search itself; what a record with a withheld owner shows.
+  - On 28.12 `N249BA` gave a record: owner Boeing Aircraft Holding Co, serial
+    number 24309.
+- **Not checked:** what a record with a withheld owner shows.
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
 ### G-INFO — United Kingdom
 
-**Not checked** · [`caa.co.uk`, G-INFO](https://www.caa.co.uk/aircraft-register/g-info/search-g-info/) ·
+**Checked by hand with a control query: 2026-12-28** · [`caa.co.uk`, G-INFO](https://www.caa.co.uk/aircraft-register/g-info/search-g-info/) ·
 UK Civil Aviation Authority (CAA)
 
 - **Why:** the recorded owner, operator, serial number and the ICAO address by
@@ -230,8 +246,10 @@ UK Civil Aviation Authority (CAA)
     status "Chartered", ICAO address 40688B, two mortgage entries.
   - The owner's address may be out of date; for a de-registered aircraft the owner
     stays as it was on the day of de-registration.
+  - On 28.12 `XLEA`, without "G-", gave an Airbus A380-841, serial number 095.
 - **Not checked:** the registration history; the advanced search, including by
-  owner.
+  owner; not repeated by hand, seen only by the AI: the owner, status, ICAO
+  address and mortgages (27.12).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -266,7 +284,7 @@ UK Civil Aviation Authority (CAA)
 
 ### VesselFinder
 
-**Not checked** · [`vesselfinder.com`](https://www.vesselfinder.com/) · private company
+**Checked by hand with a control query: 2026-12-28** · [`vesselfinder.com`](https://www.vesselfinder.com/) · private company
 
 - **Why:** a second independent source of AIS next to MarineTraffic; changes of
   flag on the vessel's card.
@@ -280,29 +298,39 @@ UK Civil Aviation Authority (CAA)
     and a business may use it only internally
     ([terms](https://www.vesselfinder.com/terms)). For a commissioned report this
     has to be cleared with the custodian.
-- **Not checked:** the depth of the free track; Bellingcat's guide says one day.
+  - On 28.12 the card for `9811000` showed the name, the flag of Liberia and an
+    empty owner field.
+- **Not checked:** the depth of the free track; Bellingcat's guide says one day;
+  not repeated by hand, seen only by the AI: the flag history, the closed
+  manager and port calls (27.12).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
 ### Global Fishing Watch
 
-**Not checked** · [`globalfishingwatch.org`](https://globalfishingwatch.org/) · non-profit
+**Checked by hand with a control query: 2026-12-28** · [`globalfishingwatch.org`](https://globalfishingwatch.org/) · non-profit
 
 - **Why:** a vessel's long history without payment: track, port visits, encounters
   with other vessels and likely AIS switch-offs.
-- **Access:** free; some functions need registration. By Bellingcat's guide, the
-  map holds data from 2012; the custodian shows a vessel's risk signs, AIS
-  switch-offs among them, from 2020.
+- **Access:** on 28.12 the search by IMO worked without registration; the card
+  showed the flag, MMSI, call sign and dates of signals. To see port visits,
+  encounters and switch-offs, the site asks for an account. By Bellingcat's
+  guide, the map holds data from 2012; the custodian shows a vessel's risk signs,
+  AIS switch-offs among them, from 2020.
 - **Nuances:**
-  - It was built to monitor fishing, so cargo vessels may be described less fully
-    (an assumption).
+  - It was built to monitor fishing, but cargo vessels are there too.
+  - **One vessel can have several records:** a change of flag changes the MMSI and
+    splits the history. On 28.12 the IMO number `9811000` gave two records of EVER
+    GIVEN: Panama until 15.09.2026 and Liberia from 14.09.2026. Search by IMO and
+    look at every record.
   - A "switch-off" here is an algorithm's conclusion, not a fact: the custodian
     writes "likely".
   - Non-commercial use only
     ([terms](https://globalfishingwatch.org/terms-of-use/)); commissioned work needs an
     arrangement with the custodian.
-- **Not checked:** a search for a cargo vessel by IMO number; what is visible
-  without registration.
+- **Not checked:** search by name, MMSI and call sign; the map and the vessel's
+  track; what exactly an account opens; not repeated by hand, seen only by the
+  AI: the dates of the records and what is closed without an account (28.12).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -336,7 +364,7 @@ For identification only: these services are not used in a commissioned check
 
 ### Flightradar24
 
-**Not checked** · [`flightradar24.com`](https://www.flightradar24.com/) · Flightradar24 AB
+**Checked by hand with a control query: 2026-12-28** · [`flightradar24.com`](https://www.flightradar24.com/) · Flightradar24 AB
 
 - **Why:** an aircraft's flights by registration mark, with airports and times.
 - **Access:** 7 days of history with no account; 90 days, a year and three years on
@@ -351,7 +379,10 @@ For identification only: these services are not used in a commissioned check
     ([Bellingcat](https://bellingcat.gitbook.io/toolkit/more/all-tools/flightradar24)).
   - Free access is for personal non-commercial use only
     ([terms](https://www.flightradar24.com/terms-of-service)).
-- **Not checked:** what the service shows in place of a hidden aircraft.
+  - On 28.12 `G-XLEA` without payment: British Airways, 7 days of history.
+- **Not checked:** what the service shows in place of a hidden aircraft; not
+  repeated by hand, seen only by the AI: the 10 flights and the ICAO address
+  (27.12).
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -365,8 +396,11 @@ For identification only: these services are not used in a commissioned check
   archive is for research queries.
 - **Nuances:** the licence covers only non-profit research and education; a
   commercial organisation needs written permission. Using the API in a live
-  service or automated system needs it even from a non-profit
-  ([terms](https://opensky-network.org/about/terms-of-use)).
+  service or automated system needs it even from a non-profit. In publications
+  aircraft identifiers must be anonymised, and re-identifying them is prohibited
+  ([terms](https://opensky-network.org/about/terms-of-use)). So a
+  publication that names a particular aircraft is not built on these data without
+  written permission.
 - **Not checked:** whether volunteer identification falls under this licence; what
   is visible without an account.
 

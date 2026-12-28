@@ -13,9 +13,9 @@
 07.12 and again on 27.12, five more on 27.12. For the USR only the access
 conditions were checked (06.12), the search could not be run without a qualified electronic signature.
 The rest are under [Unchecked](#unchecked): the register exists and has a
-custodian, but no control query was run, or it did not open. Such an entry is not cited
+custodian, but no control query was run by hand. Such an entry is not cited
 as a checked source. Aggregators are in a
-[separate section](#aggregators).
+[separate section](#aggregators); of them YouControl is checked by hand (28.12).
 
 <details>
 <summary><b>Contents</b></summary>
@@ -74,8 +74,12 @@ Systems
   - Since 19.01.2026 the USR is again published as open data, weekly, without
     contacts, exact location or activity codes
     ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/1954918/)).
-  - On 27.12 the site showed an "access restricted" page instead of the form;
-    the reason was not established.
+  - On 27.12 the site showed an "access restricted" page instead of the form, the
+    reason was not established; on 28.12 the AI opened the form, and after the query
+    it asked for a qualified signature.
+  - By the AI's query of 28.12, for a public association the code, address and
+    governing bodies are visible without a signature in the
+    [Register of public associations](#unified-register-of-public-formations).
 - **Not checked:** the search itself and what a result contains (not run
   without a signature); whether the open data sets include founders and
   beneficial owners.
@@ -321,7 +325,7 @@ institution Open Public Finances
 
 ## State register of financial institutions — National Bank of Ukraine
 
-**Checked by hand with a control query: 2026-12-27** · `kis.bank.gov.ua` · National Bank of Ukraine
+**Checked by hand with a control query: 2026-12-27, 2026-12-28** · `kis.bank.gov.ua` · National Bank of Ukraine
 
 - **Why:** whether a non-bank financial institution is in the register and in
   what state.
@@ -329,14 +333,20 @@ institution Open Public Finances
   restricted (test) mode.
 - **Nuances:**
   - Control on 27.12: `страхова компанія` gave 535 results.
-  - A register is chosen first: financial institutions, insurance
+  - One of four lists is chosen first: financial institutions, insurance
     intermediaries, persons that are not financial institutions but provide
-    certain financial services.
+    certain financial services, and insurance intermediaries excluded for
+    violations.
   - Search by registration code, name, state. Results: type, code, date
-    entered, state, address, contacts, head, licences issued by the former
-    regulator, Natskomfinposluh (before 01.07.2020).
-- **Not checked:** where current National Bank licences are shown; a search by
-  registration code; a nil on a nonsense query.
+    entered, state, address, contacts, head and licences: those issued by the
+    former regulator, Natskomfinposluh (before 01.07.2020), and by the National
+    Bank (from 01.07.2020), with status, dates and ground.
+  - Annulled licences stand in one table with current ones: read the status of
+    each row, not the mere presence of a licence.
+  - Control on 28.12: code `20474912` gave 1 record, ARX insurance company, with
+    National Bank licences and annulled rows.
+- **Not checked:** not repeated by hand, seen only by the AI: `кварцжумберлікс` gave
+  nil (28.12).
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -345,37 +355,48 @@ institution Open Public Finances
 ## Unchecked
 
 > [!NOTE]
-> The registers below exist and have a custodian, but no control query was
-> run in them: on 27.12 some did not open, some require a login, for some only
-> a reference page or a file was found. Access conditions come from the custodian's page
-> or from news and may differ from what the register actually returns. An entry
-> moves up only after a dated check with a control query.
+> The registers below exist and have a custodian, but no control query was run in
+> them by hand. The results dated 28.12 were obtained by the AI in a browser and
+> have not been repeated by hand; some registers require a login. The other access
+> conditions come from the custodian's page or from news and may differ from what
+> the register actually returns. An entry moves up only after a dated check by hand
+> with a control query.
 
 ### Ministry of Justice
 
 List of registers — `minjust.gov.ua/m/edini-ta-derjavni-reestri` (named by the
 custodian, 2026-12-06); technical administrator — state enterprise National
-Information Systems, `nais.gov.ua`.
+Information Systems, whose [list](https://nais.gov.ua/registers) has the direct
+addresses of the portals.
 
 #### Real property rights register (DRRP)
 
-**Not checked** · `minjust.gov.ua` · Ministry of Justice, operated by National Information Systems
+**Not checked** ·
+[service on Diia](https://diia.gov.ua/services/informaciya-z-derzhavnogo-reyestru-rechovih-prav-na-neruhome-majno)
+· Ministry of Justice, operated by National Information Systems
 
-- **Why:** the subject's real estate.
-- **Access:** paid and tied to the person who asks.
+- **Why:** the subject's real estate, mortgages and bans on alienation.
+- **Access:** paid and tied to the person who asks: by the service page (28.12), 40
+  hryvnias online and 60 offline, the sum may grow with the volume; online a
+  qualified signature is needed, and the certificate comes within an hour. Search is
+  by person, another person included, or by object. A copy of the page dated 28.12
+  said the service was temporarily unavailable; that evening the order button was
+  active, and no order was tried.
 - **Nuances:** since 27.12.2025 an electronic extract on a legal entity's real
   estate shows only the country and region, without the address or cadastral
   number; banks with an agreement see everything
   ([Cabinet resolution No. 1737 as reported by LIGA](https://biz.ligazakon.net/news/241206_uryad-obmezhiv-dostup-do-danikh-pro-nerukhomst-yuridichnikh-osb-u-derzhrestr)).
   For a legal entity there is now little data.
   The Ministry of Justice site links to `rrp.informjust.ua`, a domain that did
-  not resolve on 27.12.
-- **Not checked:** price, whether a qualified signature is needed, what is
-  shown for an individual.
+  not resolve on 27.12. The National Information Systems list has only the status of
+  an application and a document check, with no search.
+- **Not checked:** the certificate itself: what is shown for an individual and for a
+  company.
 
 #### Movable property encumbrances register (DRORM)
 
-**Not checked** · `minjust.gov.ua` · Ministry of Justice
+**Not checked** · [`orm.minjust.gov.ua`](https://orm.minjust.gov.ua/) · Ministry of
+Justice
 
 - **Why:** pledges, seizures and other encumbrances on movable property as a
   sign of obligations.
@@ -383,20 +404,38 @@ Information Systems, `nais.gov.ua`.
   and tax number, by name and company code, or by the object (VIN); extract on
   paper or electronic
   ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/2048495)).
-- **Not checked:** price, whether a qualified signature is needed, whether the
-  search is open without signing in.
+  There is no search without a qualified signature: on 28.12 the portal asked for a
+  key at once.
+- **Not checked:** price and the extract itself.
 
 #### Unified register of debtors
 
-**Not checked** · `erb.minjust.gov.ua` · Ministry of Justice
+**Not checked** · [`erb.minjust.gov.ua`](https://erb.minjust.gov.ua/) · Ministry of
+Justice
 
 - **Why:** whether the subject is a debtor in enforcement proceedings.
-- **Access:** anyone can check
+- **Access:** free, without signing in; a legal entity is searched by name or
+  company code, a person by full name and date of birth, with the tax number if
+  needed. Anyone can check
   ([Ministry of Justice, 17.06.2026](https://www.kmu.gov.ua/news/miniust-avtomatyzovana-systema-vykonavchoho-provadzhennia-ta-iedynyi-reiestr-borzhnykiv-u-chomu-riznytsia)).
-- **Nuances:** the result gives the document date, the enforcement officer,
-  the proceedings number and the category of recovery
-  ([counterparty check list, dtkt, 2026](https://news.dtkt.ua/law/contractual-relationship/112106-perevirka-kontragenta-u-2026-r-cek-list-dlia-jedr-kabinetu-platnika-podatkiv-ta-insix-derzavnix-rejestriv)).
-- **Not checked:** price, search by company code, what a zero means.
+- **Nuances:**
+  - The result has the debtor's name, who issued the document, the proceedings
+    number, the category of recovery and the enforcement officer's contacts. There
+    is no sum and no creditor.
+  - **A matching code does not yet prove that this company is the debtor.** On 28.12
+    `20077720` gave three records, and in one the name is different: Rivneteploenergo
+    LLC. By Opendatabot's data, in that one case Naftogaz is the creditor. Read the
+    name in every row. If a court issued the document, look for the case in the
+    [USRCD](#usrcd--unified-state-register-of-court-decisions) by name; otherwise ask
+    the enforcement officer, whose contacts are in the record.
+  - A nil means there is no open record, not that there are no debts: the debt may
+    not have reached an enforcement officer. After repayment of a debt of up to 10
+    minimum wages the record is removed automatically
+    ([dtkt, 01.12.2026](https://news.dtkt.ua/state/other/116876-jedinii-rejestr-borznikiv-u-2026-roci-roziasnennia-miniustu-shhodo-posuku-zapisu)).
+  - A nonsense query gives "no records found"; one that is too broad asks to narrow
+    the terms, and that is not a nil either.
+  - Child-support and wage debts are in separate tabs.
+- **Not checked:** a search for a person; how long removal takes in practice.
 
 #### Register of companies in bankruptcy proceedings
 
@@ -406,18 +445,37 @@ Information Systems, `nais.gov.ua`.
 - **Access:** the certificate is free, with a qualified signature, by company code
   ([Ministry of Justice, 09.04.2026](https://www.kmu.gov.ua/news/miniust-roziasniuie-iak-otrymaty-dovidku-pro-perebuvannia-u-protseduri-bankrutstva-onlain)).
 - **Nuances:** rulings in bankruptcy cases are also in the
-  [USRCD](#usrcd--unified-state-register-of-court-decisions).
+  [USRCD](#usrcd--unified-state-register-of-court-decisions). The site calls the
+  certificate "public access", but on 28.12 it led straight to signing in with a key.
 - **Not checked:** whether it gives a certificate on any legal entity, not
   only on one's own.
 
 #### Unified register of public formations
 
-**Not checked** · `minjust.gov.ua` · Ministry of Justice
+**Not checked** · [`rgf.minjust.gov.ua`](https://rgf.minjust.gov.ua/) and the Register
+of public associations [`rgo.minjust.gov.ua`](https://rgo.minjust.gov.ua/) · Ministry
+of Justice
 
-- **Why:** associations, parties, trade unions.
-- **Nuances:** the custodian also lists the Register of public associations
-  separately; here it is one entry.
-- **Not checked:** access and search.
+- **Why:** who runs a party, a public association or a charity.
+- **Access:** both free, without signing in or a qualified signature.
+- **Nuances:**
+  - **These are two different registers, and a nil in one says nothing about the
+    other.** `rgf` holds parties, charities, creative unions, chambers of commerce,
+    arbitration courts and charters; public associations are not in this list of types,
+    they are in `rgo`.
+  - A party: on 28.12 `Слуга народу` gave 1 record: status, date, address, phone and
+    the governing bodies by name.
+  - A public association: `Трансперенсі Інтернешнл` gave 2 different organisations;
+    they are told apart by company code. The record has the code, address, governing
+    bodies and date of the last change. Search by the code of a founding legal
+    entity is also possible.
+  - Newer charities are probably not in `rgf` (an assumption): `Повернись живим` gave
+    nil, and the latest of 80 `Карітас` records is dated 04.05.2012. A charity is
+    looked up in the
+    [USR](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations).
+  - Above 500 matches `rgf` shows nothing and asks to narrow the search.
+- **Not checked:** trade unions; the list of founders; whether the governing bodies
+  are up to date.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -437,13 +495,22 @@ the custodian, 2026-12-06).
 - **Nuances:**
   - Wholesalers and producers are probably not visible (an assumption drawn
     from that exception).
-  - No search, only an xlsx file on the register page (on 27.12 — as of
-    25.12.2026, 1.6 MB).
-- **Not checked:** fields in the file.
+  - No search, only an xlsx file on the register page. As of 28.12.2026 it has
+    19,732 rows: licence number, type, term, name of the company or person, code,
+    address of the site, status.
+  - **Only some of the licences are in force:** 5,464, the rest are terminated or
+    expired. Read the status column.
+  - **Search by code without the leading zeros, not by name.** Ukrnafta's code
+    `00135390` gives nil, `135390` gives 1,117 rows. By name in Cyrillic there are
+    only 540: some of the others contain Latin letters.
+  - In individuals' rows a personal tax number may stand in place of the company
+    code: it is personal data, even though the file is open.
+- **Not checked:** whether the file has every licence in force.
 
 #### VAT payers, single-tax payers, non-profit organisations
 
-**Not checked** · `cabinet.sfs.gov.ua/registers` · State Tax Service
+**Not checked** · [`cabinet.tax.gov.ua/registers`](https://cabinet.tax.gov.ua/registers) ·
+State Tax Service
 
 - **Why:** whether the subject is a VAT or single-tax payer; whether an
   organisation is non-profit.
@@ -451,10 +518,13 @@ the custodian, 2026-12-06).
   ([dtkt, 26.02.2024](https://news.dtkt.ua/accounting/automation/89100-iaki-dani-vidkritix-rejestriv-mozna-pereglianuti-v-e-kabineti));
   in May 2023 the Tax Service required signing in with a qualified signature
   ([LIGA, 25.05.2023](https://biz.ligazakon.net/news/219793_dps-povdomila-pro-vdnovlennya-dostupu-do-nizki-publchnikh-elektronnikh-restrv)).
-- **Nuances:** on 27.12 "VAT payer register data" redirected to the cabinet
-  login page (Diia.Signature, keys).
-- **Not checked:** whether single-tax and non-profit data need a login; fields
-  shown after login.
+- **Nuances:**
+  - Without signing in there are no data: the page says that access to the registers
+    is restricted under martial law. The VAT register led to the login page
+    (Diia.Signature, keys) on 27.12, the single-tax and non-profit registers on
+    28.12.
+  - The old address `cabinet.sfs.gov.ua` did not open on 28.12.
+- **Not checked:** fields shown after login.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -470,7 +540,7 @@ the custodian, 2026-12-06).
   not established
   ([LIGA, 20.03.2026](https://jurliga.ligazakon.net/news/243011_obmezhennya-dostupu-do-restrv-u-vonniy-stan-shcho-zmnitsya-dlya-yuristv-ta-bznesu)).
   If the draft was adopted, almost no data remains there for a company check.
-- **Not checked:** what the map shows now.
+- **Not checked:** what the map shows now (the site did not open on 27.12 and 28.12).
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -482,29 +552,49 @@ the custodian, 2026-12-06).
 > An aggregator retells primary sources: a fact for the report is checked and
 > cited in the register itself
 > ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
-> None of the aggregators here is checked with a control query.
+> Only YouControl is checked by hand; in the other two the queries of 28.12 were run
+> by the AI.
 
 ### YouControl
 
-**Not checked** · `youcontrol.com.ua` · private company
+**Checked by hand with a control query: 2026-12-28** · `youcontrol.com.ua` · private company
 
 - **Why:** a combined company profile from state registers, links between
   companies and people, change monitoring.
-- **Access:** without signing in the company card opens, but by the
-  service's own words with only "5% of the information"; the rest is in paid
-  plans.
-- **Nuances:** on 27.12 some fields in the free card were unreadable (a string
-  of letters in place of a shareholder, a share of "211.22%", dates like
-  "21.21.1112"). Such fields are not cited.
-- **Not checked:** which registers and how often it updates.
+- **Access:** without signing in a "demo dossier" opens, the rest is in paid plans;
+  after registration the site promises 10 companies free. The registers and how often
+  they update are on the [sources page](https://youcontrol.com.ua/sources/); some sources there
+  are marked "archive".
+- **Nuances:**
+  - What the card shows without signing in varies. On 27.12 the service called it "5%
+    of the information", and some fields were unreadable (a string of letters in
+    place of a shareholder, a share of "211.22%", dates like "21.21.1112"). On the
+    evening of 28.12 `20077720` and `00135390` showed founders, shareholders and
+    finances without such distortion. Unreadable fields are not cited.
+  - The express analysis and "probable links" are the service's own assessment, not
+    a fact.
+- **Not checked:** whether the stated update frequency is kept; price; not
+  repeated by hand, seen only by the AI: what the card held on 27.12 and 28.12,
+  the `00135390` query; checked by hand: the `20077720` card opens without
+  signing in.
 
 ### Opendatabot
 
 **Not checked** · `opendatabot.ua` · private company
 
 - **Why:** registers, courts, debts and real estate by company code.
-- **Access:** without signing in, 5 free card views ("Test access").
-- **Not checked:** paid conditions, which registers and how often it updates.
+- **Access:** without signing in, 5 free card views ("Test access"); then from 399
+  hryvnias a month for 100 checks, a USR extract costs 99
+  ([prices](https://opendatabot.ua/open/prices), 28.12).
+- **Nuances:**
+  - The card of `20077720` without signing in shows the address, owners, finances,
+    history of changes, tenders and courts. Contacts come after signing in.
+  - In enforcement proceedings the service shows the creditor, which the
+    [register of debtors](#unified-register-of-debtors) itself does not. But it too
+    counts all three records under the code against the company, although in one of
+    them the company is the creditor.
+- **Not checked:** which registers and how often it updates (on 28.12 the card had a
+  USR extract time of that same day).
 
 ### Clarity Project
 
@@ -512,8 +602,19 @@ the custodian, 2026-12-06).
 
 - **Why:** a company by its code together with its history in Prozorro and
   Prozorro.Sale.
-- **Nuances:** on 27.12 a Cloudflare check with a checkbox stood before the site.
-- **Not checked:** access conditions, which registers and how often it updates.
+- **Access:** free, up to 10 views of basic information a day; full data, sanctions
+  and risks are paid ([prices](https://clarity-project.info/info/prices/)). On 28.12
+  a card opened without signing in.
+- **Nuances:**
+  - On 28.12 `20077720` without signing in showed the head, founder, capital,
+    subsidiaries and shareholders. The street and contacts are masked with asterisks.
+  - **"Tax debt: none" is not evidence.** Beside it the service itself says that some
+    State Tax Service registers have not been published since 2022 and the section is
+    not updated.
+  - On 27.12 a Cloudflare check with a checkbox stood before the site, on 28.12 it
+    opened at once.
+- **Not checked:** how often it updates (for the USR the site promises data "as of
+  yesterday").
 
 [↑ Top](#registries-and-databases-ukraine)
 
