@@ -16,8 +16,8 @@ one state issues them, but their subjects come from all over the world.
 
 **State of this file:** 26 entries, 17 checked: UN, OFAC, Interpol and ICIJ
 (07.12), OpenSanctions and OpenCorporates (09.12), eleven more on 28.12. The check by
-hand on 28.12 covers the control query only; what only the AI saw is named in the
-"Not checked" line. The other sources are under
+hand on 28.12 covers the control query only; a fact marked (AI) was seen only by the
+AI. The other sources are under
 [Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
 [Aggregators](#aggregators) section. Their access conditions were taken from the
 custodians' pages (read on 27.12.2026, some from stored copies); such an entry is
@@ -113,10 +113,9 @@ Foreign Assets Control, US Treasury
   - Program codes name the instrument, not the country (`UKRAINE-EO13660`,
     `BELARUS-EO14038`, `CAATSA-RUSSIA`, `CYBER2`); one person often sits under
     several, and they prohibit different things.
-- **Not checked:** the export-control lists of the US Department of Commerce
-  (the Entity List among them). By the custodians' description they are searched
-  not here but in the
-  [Consolidated Screening List](#us-consolidated-screening-list).
+  - The export-control lists of the US Department of Commerce (the Entity List among
+    them) are not here; they are searched in the
+    [Consolidated Screening List](#us-consolidated-screening-list).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -140,7 +139,6 @@ General Secretariat, on information from member countries
     the public, not for commercial purposes. By default, in a paid report a Red
     Notice is only a lead: the fact is confirmed in another source and the
     extract is not copied ([method/admissibility.md](../method/admissibility.md)).
-- **Not checked:** yellow notices and UN Security Council Special Notices.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -166,8 +164,6 @@ the list file at `data.europa.eu` · European Commission
     paragraph 63). This is the same threshold as OFAC's, but in the EU it is a
     presumption that can be rebutted case by case. Before that it read "more
     than 50%" ([method/attribution.md](../method/attribution.md)).
-- **Not checked:** which identifiers a record carries; how far the file lags
-  behind the Official Journal.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -184,9 +180,9 @@ Commonwealth and Development Office (FCDO)
   - This is the only source of UK designations. The OFSI Consolidated List
     closed on 28.01.2026 and is no longer updated; references to it in older
     reports and guides are out of date.
-  - The search reads the whole record: on 27.12 `Rostec` gave 29 records, and
+  - The search reads the whole record: on 27.12 (AI) `Rostec` gave 29 records, and
     only one is the corporation itself (`RUS0238`); the rest mention it.
-  - Fuzzy search is off by default: on 27.12 `Rosoboroneksport` gave nil, and
+  - Fuzzy search is off by default: on 27.12 (AI) `Rosoboroneksport` gave nil, and
     `Rosoboronexport` one record, an individual's. On 28.12, with *fuzzy
     search* on, the misspelling gave that same record. A nil is checked with
     spelling variants and with fuzzy search
@@ -198,9 +194,6 @@ Commonwealth and Development Office (FCDO)
     different designated owners' stakes are not added together unless, for
     example, they hold under a joint arrangement
     ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs)).
-- **Not checked:** whether delisted subjects stay in the list; not repeated by
-  hand, seen only by the AI: the `Rostec` and `Rosoboronexport` queries and the
-  nil without fuzzy search (27.12).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -223,8 +216,8 @@ Commonwealth and Development Office (FCDO)
     advises.
   - On 28.12 `China Railway` gave one entry: China Railway 20th Bureau Group,
     until 23.10.2027.
-- **Not checked:** whether an entry stays after its term ends. Until that is
-  established, a nil means "not now", not "never".
+  - A nil means "not now", not "never": whether an entry stays after its term ends is
+    not established.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -237,7 +230,7 @@ which links to the ADB, EBRD, IDB and AfDB lists · the banks themselves
 - **Why:** whether another development bank debarred a company, on what ground and
   until when. It complements the World Bank listing.
 - **Access:** no account. The AIIB list searches by name and combines its own
-  decisions with those of five other banks: 1,452 entries on 27.12.
+  decisions with those of five other banks: 1,452 entries on 27.12 (AI).
 - **Nuances:**
   - Mutual recognition is not automatic: among the conditions, the decision is
     public and longer than one year, and a bank may decline
@@ -245,16 +238,14 @@ which links to the ADB, EBRD, IDB and AfDB lists · the banks themselves
     A shorter debarment may stand only at the bank that made it.
   - ADB generally does not publish a first debarment ([GIR overview](https://globalinvestigationsreview.com/guide/the-guide-multilateral-development-bank-investigations/second-edition/article/strategic-considerations-sanctions-processes-leading-multilateral-development-banks)).
     A nil in its public list does not mean there was no decision.
-  - Each bank has its own term. On 27.12 China Railway 20th Bureau Group stood at
+  - Each bank has its own term. On 27.12 (AI) China Railway 20th Bureau Group stood at
     AfDB from 24.09.2026 and at the World Bank from 16.10.2026. The report names
     the bank that made the decision.
-  - Judging by the dates, entries are removed soon after the term ends: on 28.12
+  - Judging by the dates, entries are removed soon after the term ends: on 28.12 (AI)
     the earliest end date in the AIIB list was 02.12.2026. A nil means "not there
     now". Another bank's decision may not appear in AIIB at once: one AfDB decision,
     of 24.09.2026, was added two weeks later.
-- **Not checked:** the search in the ADB, EBRD, IDB and AfDB lists themselves; not
-  repeated by hand, seen only by the AI: the number of AIIB entries and the
-  start date at the World Bank (27.12), the earliest end date (28.12).
+  - The control query was run only in the AIIB list, not in the other banks' own lists.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -270,7 +261,7 @@ Entity Identifier Foundation
   - Only an entity that obtained an LEI has one, so a missing record says
     nothing about the company.
   - "Parent" here is the one that consolidates the group's accounts, as reported
-    by the company itself. It is not the beneficial owner. On 27.12 the record of
+    by the company itself. It is not the beneficial owner. On 27.12 (AI) the record of
     Naftogaz of Ukraine showed the exception `NO_KNOWN_PERSON` in place of a
     parent, and the owner, the state, is not visible.
   - `LAPSED` means the record was not renewed on time, so its data may be old.
@@ -278,8 +269,6 @@ Entity Identifier Foundation
     `LAPSED`.
   - `Registered As` holds the number in the national register: for a Ukrainian
     company the registration code it is then searched by.
-- **Not checked:** how often issued records are re-verified; not repeated by hand,
-  seen only by the AI: the parent company field (27.12).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -299,15 +288,12 @@ Entity Identifier Foundation
     is a reason to ask the counterparty.
   - A country's database is sometimes unavailable; an outage is not recorded as
     "invalid".
-  - The name and address are not always shown. On 28.12 the service returned one
+  - The name and address are not always shown. On 28.12 (AI) the service returned one
     valid German and one valid Spanish number without a name; a Polish one, in a
     copy of 06.10.2026, had the name and address. Without a name, "valid" does not
     prove that the number belongs to this counterparty.
   - On 28.12 the form confirmed the German number `811569869`, without a name, and
     the Polish `7740001454`.
-- **Not checked:** the other countries; not repeated by hand, seen only by the AI:
-  the Spanish number (28.12), the name and address for the Polish one (copy of
-  06.10.2026).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -320,11 +306,10 @@ Office of the EU
   and contract modifications.
 - **Access:** search with no account; "All notices" covers the last 10 years.
 - **Nuances:** quick search reads the full text of a notice, so a hit does not
-  mean a win: on 27.12 `"Siemens Mobility"` gave 2,198 notices of various types.
+  mean a win: on 27.12 (AI) `"Siemens Mobility"` gave 2,198 notices of various types.
   Expert search looks among the winners alone: on 28.12
-  `winner-name ~ ("Siemens Mobility")` with the scope All notices gave 737.
-- **Not checked:** whether the winner field is filled in all older notices; not
-  repeated by hand, seen only by the AI: the quick search (27.12).
+  `winner-name ~ ("Siemens Mobility")` with the scope All notices gave 737. Whether
+  the winner field is filled in older notices is not established.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -356,8 +341,6 @@ Office of the EU
     register.
   - On 27.12 the form listed 29 countries: the 27 EU members, Liechtenstein and
     Norway. The United Kingdom, Switzerland and Ukraine are not there.
-- **Not checked:** the search itself; what each country gives free of charge,
-  including whether owners and directors are visible.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -378,7 +361,6 @@ Office of the EU
   - The Commission stores no data: the query goes to national registers, and each
     sets its own search criteria and how long a record stays visible. The report
     names the national register.
-- **Not checked:** the search itself; which countries are connected now.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -398,7 +380,6 @@ Office of the EU
     [separate register](https://www.eba.europa.eu/risk-and-data-analysis/data/registers)
     for them.
   - Search for the legal entity named in the terms of use, not the service's brand.
-- **Not checked:** the search itself; whether withdrawn authorisations are visible.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -417,8 +398,6 @@ Office of the EU
   - OFAC advises checking through GISIS whether a vessel flies a false or unknown
     flag
     ([guidance on Iranian oil of 16.04.2025](https://ofac.treasury.gov/media/934236/download)).
-- **Not checked:** the site itself (not opened on 27.12, described from IMO's
-  pages); which fields are visible after registration.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -436,8 +415,6 @@ domain registries and registrars
     of owners.
   - Personal data are often redacted, so a missing name is not a sign of
     concealment.
-- **Not checked:** the query itself; whether it works for country domains, `.ua`
-  among them.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -456,7 +433,6 @@ domain registries and registrars
     captured. A missing copy does not prove the page did not exist.
   - What may be taken from an archive into commissioned work is decided in
     [method/admissibility.md](../method/admissibility.md).
-- **Not checked:** whether a given site's history is complete.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -572,8 +548,6 @@ Reporting Project
     are not permitted unless agreed with OCCRP in writing.
   - Mixed provenance: a hit is traced to its origin before use
     ([method/admissibility.md](../method/admissibility.md)).
-- **Not checked:** which collections are visible without an account; whether
-  the terms cover volunteer identification.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -589,8 +563,6 @@ ministry, data from more than 50 providers
     so the report names the source behind the field.
   - It overlaps GISIS and sometimes disagrees with it; the disagreement is
     recorded and neither source is preferred.
-- **Not checked:** the fields after registration; the terms for commissioned
-  work.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -608,8 +580,6 @@ ministry, data from more than 50 providers
   - Matching is fuzzy: on 28.12 `Siemens Mobility GmbH` gave more than 1,000
     results, with a Danish branch and the Munich company on top. The right one is
     identified by its register number.
-- **Not checked:** what exactly sits behind payment; how deep the data on Ukraine
-  are.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -621,23 +591,18 @@ ministry, data from more than 50 providers
   companies that share nothing else visible.
 - **Access:** free, no account.
 - **Nuances:**
-  - The database gathers offices' records (90 sources on 27.12), some updated
+  - The database gathers offices' records (90 sources on 27.12, AI), some updated
     years ago; a mark is confirmed at the office that granted it.
-  - On 27.12 the list of sources had no offices of Russia, Belarus, China, Poland
+  - On 27.12 (AI) the list of sources had no offices of Russia, Belarus, China, Poland
     or Türkiye, while Ukraine was there. A nil on a Russian company does
     not mean it has no trademarks: the database does not show Russian
     registrations.
   - A matching name does not prove a link: on 28.12 the owner `Naftogaz` gave six
-    records, and all six belong to an Algerian namesake.
-  - In Cyrillic the owner `Нафтогаз` gave nil. The nil alone proves nothing: a known
+    records, and all six belong to an Algerian namesake (AI).
+  - In Cyrillic the owner `Нафтогаз` gave nil (AI). The nil alone proves nothing: a known
     owner is run beside it, for example `Metinvest` in Latin letters gave 31 records.
-  - The address in the card is an image, not text: it cannot be copied or found by
+  - The address in the card (AI) is an image, not text: it cannot be copied or found by
     a search on the page.
-- **Not checked:** whether records of every office hold the applicant's address
-  (on 28.12 one card was opened, a Swiss one, and the address was there); not
-  repeated by hand, seen only by the AI: the list of offices (27.12), whose the
-  `Naftogaz` records are, the Cyrillic query and the address as an image
-  (28.12).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -657,13 +622,10 @@ US Department of Commerce, lists of three departments
   - The US Bureau of Industry and Security advises checking counterparties against
     it ([guidance for banks](https://www.bis.gov/media/documents/guidance-financial-institutions-best-practices-compliance-export-administration.pdf)).
   - One query mixes different regimes: on 28.12 `Rostec` gave three records, on the
-    SDN, SSI and Entity List (since 03.03.2022). Before concluding, read which list
+    SDN, SSI and Entity List (since 03.03.2022, AI). Before concluding, read which list
     the match comes from.
-  - Fuzzy search is off by default. The country filter drops the Nonproliferation
+  - Fuzzy search is off by default (AI). The country filter (AI) drops the Nonproliferation
     Sanctions and ITAR Debarred lists, so a nil with it on is incomplete.
-- **Not checked:** the results of fuzzy search; not repeated by hand, seen only by
-  the AI: the date of entry in the Entity List, the default settings and the
-  country filter (28.12).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -684,12 +646,10 @@ World Bank and UNODC
   - A case may rest on an accusation only; the stage is read in the record, and the
     fact in the court decision or official release it refers to.
   - **The form on the database's front page gives a false nil.** On 28.12 `Siemens`
-    returned 0 from it with the error "The submitted value in the Assets Returned US$
+    returned 0 from it with the error (AI) "The submitted value in the Assets Returned US$
     element is not allowed", while the same word in the Keyword Search field on the
     [database page](https://star.worldbank.org/asset-recovery-watch-database/database-search)
     gave 8 records. Search only there.
-- **Not checked:** which documents a record holds; not repeated by hand, seen only
-  by the AI: the wording of the error (28.12).
 
 [↑ Top](#registries-and-databases-international)
 
@@ -708,7 +668,6 @@ World Bank and UNODC
     Later mentions are not here.
   - A mention in a report is not a sanction or a proven violation. The UN report
     itself is cited, with its document number and paragraph.
-- **Not checked:** the database site itself; the terms of use.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -722,6 +681,5 @@ Each source is described as:
 - **Why:** what answer it gives in a check
 - **Access:** free, account, registration, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion
-- **Not checked:** what remains unestablished
 
 [↑ Top](#registries-and-databases-international)

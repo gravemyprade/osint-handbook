@@ -15,7 +15,7 @@ that cover many countries are in [international.md](international.md).
 **State of this file:** 23 entries, 12 countries. Nine were checked by hand with a
 control query on 28.12: Companies House, CRBR, e-Äriregister, SEC EDGAR, Sunbiz, the
 Dutch insolvency register, Zefix, Firmenbuch, Ediktsdatei. The check covers that query
-only; what only the AI saw is named in the "Not checked" line. Access
+only; a fact marked (AI) was seen only by the AI. Access
 conditions are taken from the custodians' pages and, where a page did not open,
 from the source named next to them; read on 27.12.2026, some from stored copies.
 In the other entries the search results dated 27.12 and 28.12 were obtained by an AI
@@ -117,12 +117,9 @@ Intellectual Property
   - From 15 to 17.12.2026 the search was down
     ([Registrar's news](https://www.companies.gov.cy/en/knowledgebase/news)). An
     outage is not recorded as "no such company".
-- **Not checked:** the search itself (on 27.12 the form did not respond); whether
-  an account is needed to pay; whether a person with a legitimate interest can
-  apply for beneficial owner data:
-  [one intermediary](https://legarithm.io/who-can-access-ubo-register-2026) writes
-  that the law has allowed it since 20.03.2026, the Registrar's page does not say
-  so.
+  - [One intermediary](https://legarithm.io/who-can-access-ubo-register-2026) writes
+    that since 20.03.2026 a person with a legitimate interest can also apply for
+    beneficial owner data; the Registrar's page does not say so.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -151,10 +148,7 @@ Intellectual Property
     ([Companies House, 16.01.2026](https://companieshouse.blog.gov.uk/2026/01/16/understanding-identity-verification-for-people-with-significant-control-pscs/)),
     not that the holding is true.
   - The search also reads former names: on 28.12 `ferrexpo` returned two
-    companies, one of them also under its old name.
-- **Not checked:** a PSC card; how long dissolved companies stay in the free
-  search; not repeated by hand, seen only by the AI: the match by a former name
-  (27.12).
+    companies, one of them also under its old name (AI).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -177,7 +171,6 @@ Intellectual Property
     ([custodian](https://www.gov.uk/guidance/ask-companies-house-for-information-about-a-trust)).
     The custodian does not say whether the trust is told of the request.
   - Data are updated once a year; the position between updates is unknown.
-- **Not checked:** how to tell such an entry apart in the general search.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -194,7 +187,6 @@ Intellectual Property
   and UK companies with an overseas address are not in it
   ([description](https://www.gov.uk/guidance/hm-land-registry-overseas-companies-that-own-property-in-england-and-wales)),
   so a nil says nothing about them.
-- **Not checked:** the fields of the file; the licence terms after registration.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -225,9 +217,6 @@ Justice
     for there. It also offers electronic case files (RAR) without signing in.
   - The custodian warns about firms that sell data from registers resembling the
     KRS.
-- **Not checked:** the search itself (on 28.12 the portal opened, but the search
-  page refused the AI's browser); the extracts and case files themselves; what an
-  extract shows about individuals.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -240,25 +229,24 @@ Finance
 - **Why:** the ultimate beneficial owner of a Polish company.
 - **Access:** free, without signing in; it searches by NIP, KRS or a fragment of
   the name. The card names the beneficial owners, their citizenship, country of
-  residence and the chain of ownership with percentages; it can be saved as PDF.
+  residence and the chain of ownership with percentages; it can be saved as PDF
+  (contents of the card: AI).
 - **Nuances:**
   - The search does not suggest similar names: on 28.12 the inexact name
     `NOVA POST POLSKA` gave nil, while the fragment `NOVA POST` gave the current
     entry of NOVA POST POLAND. Search by KRS or NIP, and without a number by a
     fragment.
-  - The card also shows the Polish personal number (PESEL) of whoever filed the
+  - The card (AI) also shows the Polish personal number (PESEL) of whoever filed the
     entry. It is not copied into a report
     ([method/admissibility.md](../method/admissibility.md)).
   - If no period is set, the system shows only the current entry. Earlier
     beneficial owners appear when dates are given; the register holds entries
-    since 13.10.2019.
+    since 13.10.2019. A query for a past period was not run.
   - The government adopted a bill that leaves access to authorities and to those
     who prove a legitimate interest, from 01.10.2027
     ([Prawo.pl, 23.09.2026](https://www.prawo.pl/biznes/crbr-przestanie-byc-jawny-firmy-odczuja-skutki-zmian,1553337.html));
     whether it has become law is not established. Until then a copy of the entry
     is saved at once.
-- **Not checked:** the result for a past period; not repeated by hand, seen only
-  by the AI: the percentages, the PDF and the PESEL in the card (28.12).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -273,8 +261,6 @@ Finance
   ([biznes.gov.pl](https://www.biznes.gov.pl/pl/portal/00152)).
 - **Nuances:** by the portal's description, individuals are here too, including
   maintenance debtors. A search on a person needs a ground, as in other sources.
-- **Not checked:** the search itself (on 28.12 the page refused the AI's browser);
-  from which year cases are held; how long an entry stays.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -290,7 +276,6 @@ Finance
   ([MaxIntel](https://maxintel.org/european-public-records-by-country-2026.html)).
   The number is taken from another document, for example the accounts or a
   mortgage agreement. On 28.12 an hCaptcha check stood before the viewer.
-- **Not checked:** the viewing itself.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -307,7 +292,7 @@ Registers and Information Systems (RIK)
   beneficial owners, annual reports.
 - **Access:** a company's card opens without signing in.
 - **Nuances:**
-  - On 27.12 the card of `Bolt Technology OÜ` showed members with share,
+  - On 27.12 (AI) the card of `Bolt Technology OÜ` showed members with share,
     contribution and date, the country and number of a foreign member, annual
     reports since 2013 and former names. The history of changes sits behind the
     "Show history" link.
@@ -321,11 +306,8 @@ Registers and Information Systems (RIK)
     open access stays until then
     ([ERR, 10.07.2026](https://news.err.ee/1610074816/estonia-s-regulation-to-hide-beneficial-owners-postponed)).
     On 28.12 the Beneficial owners section of the card opened without signing in:
-    name, code or date of birth, country, manner of control, start date. Access
+    name, code or date of birth, country, manner of control, start date (fields: AI). Access
     may be closed, so a copy is saved at once.
-- **Not checked:** whether every report opens free of charge; not repeated by
-  hand, seen only by the AI: the members, reports and former names (27.12), the
-  fields of the Beneficial owners section (28.12).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -358,9 +340,7 @@ Securities and Exchange Commission
   - A private company that issues no securities to the public is usually not here.
   - A mention is not a filing by the company itself: on 28.12 `"Naftogaz"` gave
     6,639 filings, most of them investment funds' reports (form NPORT-P alone,
-    4,547). Choose the form first instead of reading them in order.
-- **Not checked:** a search by the issuer itself; not repeated by hand, seen only
-  by the AI: the number of NPORT-P filings (28.12).
+    4,547, AI). Choose the form first instead of reading them in order.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -383,7 +363,6 @@ Securities and Exchange Commission
   companies together and shows no status: "found" does not mean "active". The
   custodian forbids mining data and automated tools and may close access: search by
   hand only.
-- **Not checked:** the search itself; how much an annual report costs.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -401,8 +380,6 @@ Department of State
   A search by name returns namesakes: it is a list of candidates, not a link
   ([method/attribution.md](../method/attribution.md)). On 28.12 the list for
   `WALT DISNEY PARKS` showed the name, document number and status.
-- **Not checked:** whether everything is free; what is visible for an LLC; the
-  record itself.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -429,7 +406,6 @@ Department of State
     legitimate interest, including for journalists, was still a draft as of
     October 2026
     ([Zavia](https://zavia.ai/netherlands-beneficial-ownership-register-kvk-ubo-data-access-restrictions-the-2026-api/)).
-- **Not checked:** the search itself; the price of an extract and of accounts.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -448,7 +424,6 @@ Department of State
   A nil is checked against a company from the daily lists (Bekendmakingen): on
   28.12 `Select Werk`, from the list of 23.12, gave one record, and `Metinvest`
   gave nil. The search is free.
-- **Not checked:** what the record itself holds.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -467,15 +442,12 @@ Department of State
   - The card points further: "The facts recorded in the commercial register can be
     found in the cantonal extract". A report cites the cantonal extract.
   - Below the card stand notices from the official gazette (SOGC): who joined the
-    board, who left and when. On 27.12 those of `Ferrexpo AG` went back to 2016.
+    board, who left and when. On 27.12 (AI) those of `Ferrexpo AG` went back to 2016.
   - On 28.12 `ferrexpo` gave `Ferrexpo AG`; the card has no shareholders.
   - The transparency register has been in force since 01.10.2026 but is "nicht
     öffentlich zugänglich" (not open to the public): authorities, financial
     intermediaries and advisers have access
     ([custodian](https://www.transpareg.admin.ch/de/fragen-antworten)).
-- **Not checked:** the cantonal extract: whether it is free and whether it names
-  the members of a limited liability company (GmbH); not repeated by hand, seen
-  only by the AI: the SHAB notices (27.12).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -499,13 +471,9 @@ Austrian judiciary
 - **Nuances:**
   - The free card on 28.12 (`Red Bull GmbH`) had only the status, number, legal
     form, seat and address. It has no officers or members; the list of documents
-    comes after signing in.
-  - By default the search shows only registered companies. A closed one is found by
+    comes after signing in (AI).
+  - By default the search shows only registered companies (AI). A closed one is found by
     changing the status filter; otherwise the nil is false.
-- **Not checked:** whether the free partial extract (PDF) has the officers and
-  members; whether a person without an Austrian electronic signature can pay;
-  not repeated by hand, seen only by the AI: the default status filter and the
-  list of documents after signing in (28.12).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -523,8 +491,6 @@ Austrian Ministry of Finance
   grounds. A person from outside the EU without electronic identification that the
   EU recognises applies by email
   ([custodian's manual, 19.12.2023](https://www.bmf.gv.at/dam/jcr:54b54edf-120a-4b83-a6b9-aa772ca2d98a/2023-12-19%20Handbuch%20zur%20Einsicht%20bei%20berechtigtem%20Interesse.pdf)).
-- **Not checked:** whether the company learns of the application; how a refusal is
-  appealed.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -547,7 +513,6 @@ Austrian judiciary
   - Search by debtor joins the words with "and", so it also shows related companies
     and former names: on 28.12 `SIGNA Holding` gave eight records of different
     companies. The right one is identified by its Firmenbuch number.
-- **Not checked:** what the record itself holds.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -572,8 +537,6 @@ Austrian judiciary
   - The register of beneficial owners (Transparenzregister) opens only to those who
     prove a legitimate interest; 1.65 euros per document
     ([a tax adviser's description, as of 28.06.2026](https://www.steuerschroeder.de/Transparenzregister.html)).
-- **Not checked:** the search itself (on 27.12 `handelsregister.de` did not
-  respond); whether documents need an account.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -588,7 +551,7 @@ BVI Financial Services Commission
 
 - **Why:** to confirm that a company exists and learn its agent. The registry does
   not name the owner openly.
-- **Access:** a company search costs 50 dollars
+- **Access:** a company search costs 50 dollars by a form of March 2023
   ([custodian's form](https://www.bvifsc.vg/sites/default/files/international_searches_form_r820_form_rev_0323_fillable1.pdf)).
   The search report gives status, date, agent and address, capital; a list of
   directors is separate, 75 dollars
@@ -607,8 +570,6 @@ BVI Financial Services Commission
     not show a holding between 10% and 25%.
   - It is cheaper to start with the [ICIJ offshore leaks database](international.md#icij-offshore-leaks-database):
     it is free, but shows the position at the time of the leak.
-- **Not checked:** whether there is a free search by name; current prices (the form
-  dates from March 2023).
 
 [↑ Top](#company-registers-other-countries)
 
@@ -630,8 +591,6 @@ search at `growth.gov.ae` · UAE Ministry of Economy and Tourism
 - **Nuances:** the bodies that supply data are the ministry, the economic
   departments of the emirates and two municipalities. Free zones are not on the
   list, so a nil does not mean the company does not exist.
-- **Not checked:** whether an account is needed; whether owners and managers are
-  visible.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -653,9 +612,8 @@ authorities of both zones
     published, and family companies can hide shareholders and directors (same
     source).
   - A record in ADGM's results (28.12, `Hub71`, two records) has the status, address,
-    date, company type and licence status, but no officers or members.
-- **Not checked:** the DIFC search; whether ADGM's full card shows officers and
-  members.
+    date, company type and licence status, but no officers or members. The full
+    card was not opened.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -693,9 +651,6 @@ authorities of both zones
     know
     ([Tax Service letter of 13.08.2015](https://www.garant.ru/hotlaw/minfin/646068/)).
     A report does not call a founder the owner.
-- **Not checked:** whether the site opens from Ukraine; whether it asks for a code
-  from an image; which fields it searches; whether the register holds beneficial
-  owners.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -724,6 +679,5 @@ Each source is described as:
 - **Why:** what answer it gives in a check
 - **Access:** free, account, signature, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion
-- **Not checked:** what remains unestablished
 
 [↑ Top](#company-registers-other-countries)

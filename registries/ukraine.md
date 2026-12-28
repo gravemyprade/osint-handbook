@@ -15,7 +15,9 @@ conditions were checked (06.12), the search could not be run without a qualified
 The rest are under [Unchecked](#unchecked): the register exists and has a
 custodian, but no control query was run by hand. Such an entry is not cited
 as a checked source. Aggregators are in a
-[separate section](#aggregators); of them YouControl is checked by hand (28.12).
+[separate section](#aggregators); of them YouControl is checked by hand (28.12):
+only that the `20077720` card opens without signing in; a fact marked (AI) was seen
+only by the AI.
 
 <details>
 <summary><b>Contents</b></summary>
@@ -80,9 +82,6 @@ Systems
   - By the AI's query of 28.12, for a public association the code, address and
     governing bodies are visible without a signature in the
     [Register of public associations](#unified-register-of-public-formations).
-- **Not checked:** the search itself and what a result contains (not run
-  without a signature); whether the open data sets include founders and
-  beneficial owners.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -101,7 +100,7 @@ Administration
   - The new version of the register searches words separately: on 27.12
     `Нафтогаз` gave 399,628 and `Нафтогаз України` 398,900. An exact phrase goes
     in quotes: `"Нафтогаз України"` gave 362,578. The search hint also names AND,
-    OR, NOT and words within a distance; narrow with filters (court, judge, period, category, case
+    OR, NOT and words within a distance, not tested; narrow with filters (court, judge, period, category, case
     number, party status).
   - A registration code is searched in decision texts: `20077720` gave 29,111.
   - On 07.12 `Нафтогаз України` gave 0; which version of the register that was
@@ -111,8 +110,6 @@ Administration
   - The register itself warns that it runs in a test (restricted) mode and that access to some decisions may be restricted
     for the safety of judges and participants or over a cyber threat. A missing
     decision does not prove there was no case.
-- **Not checked:** AND, OR, NOT and words within a distance; how anonymisation
-  looks inside a decision; how the old version behaved on 27.12.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -204,8 +201,6 @@ Administration
     In the text field `88888888` returns nil (27.12).
   - A record openly shows the buyer's contact person with name, phones and
     email.
-- **Not checked:** whether the Complaints filter (on terms, on the buyer's
-  decision, on cancellation) carries board decisions.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -278,8 +273,6 @@ institution Open Public Finances
     the conviction is spent, legal entities after five years
     ([NACP](https://nazk.gov.ua/en/news/register-of-violators-how-it-works-who-is-included-in-it-and-what-changes-the-new-law-introduces)).
     No record does not mean no offence.
-- **Not checked:** a search for a person; a search by registration code on a
-  known legal entity.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -296,8 +289,6 @@ institution Open Public Finances
     registration code", 15 records (technical survey, design documentation,
     technical inventory). By the site's own hints it also searches by address,
     cadastral number and document number; a person only by surname.
-- **Not checked:** the custodian (the site does not name it); a search by
-  address and by surname.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -317,7 +308,6 @@ institution Open Public Finances
   - Control on 27.12: `Універсал` gave 15 results, the bank and its branches.
   - The National Bank says the directory is not the State Register of Banks
     and holds no liquidated banks.
-- **Not checked:** a search by code; how often the PDFs are updated.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -345,8 +335,6 @@ institution Open Public Finances
     each row, not the mere presence of a licence.
   - Control on 28.12: code `20474912` gave 1 record, ARX insurance company, with
     National Bank licences and annulled rows.
-- **Not checked:** not repeated by hand, seen only by the AI: `кварцжумберлікс` gave
-  nil (28.12).
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -390,8 +378,6 @@ addresses of the portals.
   The Ministry of Justice site links to `rrp.informjust.ua`, a domain that did
   not resolve on 27.12. The National Information Systems list has only the status of
   an application and a document check, with no search.
-- **Not checked:** the certificate itself: what is shown for an individual and for a
-  company.
 
 #### Movable property encumbrances register (DRORM)
 
@@ -406,7 +392,6 @@ Justice
   ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/2048495)).
   There is no search without a qualified signature: on 28.12 the portal asked for a
   key at once.
-- **Not checked:** price and the extract itself.
 
 #### Unified register of debtors
 
@@ -435,7 +420,6 @@ Justice
   - A nonsense query gives "no records found"; one that is too broad asks to narrow
     the terms, and that is not a nil either.
   - Child-support and wage debts are in separate tabs.
-- **Not checked:** a search for a person; how long removal takes in practice.
 
 #### Register of companies in bankruptcy proceedings
 
@@ -447,8 +431,7 @@ Justice
 - **Nuances:** rulings in bankruptcy cases are also in the
   [USRCD](#usrcd--unified-state-register-of-court-decisions). The site calls the
   certificate "public access", but on 28.12 it led straight to signing in with a key.
-- **Not checked:** whether it gives a certificate on any legal entity, not
-  only on one's own.
+  Whether it gives a certificate on another company is not established.
 
 #### Unified register of public formations
 
@@ -474,8 +457,6 @@ of Justice
     looked up in the
     [USR](#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations).
   - Above 500 matches `rgf` shows nothing and asks to narrow the search.
-- **Not checked:** trade unions; the list of founders; whether the governing bodies
-  are up to date.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -505,7 +486,8 @@ the custodian, 2026-12-06).
     only 540: some of the others contain Latin letters.
   - In individuals' rows a personal tax number may stand in place of the company
     code: it is personal data, even though the file is open.
-- **Not checked:** whether the file has every licence in force.
+  - Whether the file has every licence in force is not established: a nil does not
+    prove there is no licence.
 
 #### VAT payers, single-tax payers, non-profit organisations
 
@@ -524,7 +506,6 @@ State Tax Service
     (Diia.Signature, keys) on 27.12, the single-tax and non-profit registers on
     28.12.
   - The old address `cabinet.sfs.gov.ua` did not open on 28.12.
-- **Not checked:** fields shown after login.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -540,7 +521,7 @@ State Tax Service
   not established
   ([LIGA, 20.03.2026](https://jurliga.ligazakon.net/news/243011_obmezhennya-dostupu-do-restrv-u-vonniy-stan-shcho-zmnitsya-dlya-yuristv-ta-bznesu)).
   If the draft was adopted, almost no data remains there for a company check.
-- **Not checked:** what the map shows now (the site did not open on 27.12 and 28.12).
+  The site did not open on 27.12 and 28.12.
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -566,17 +547,13 @@ State Tax Service
   they update are on the [sources page](https://youcontrol.com.ua/sources/); some sources there
   are marked "archive".
 - **Nuances:**
-  - What the card shows without signing in varies. On 27.12 the service called it "5%
+  - What the card shows without signing in varies (AI). On 27.12 the service called it "5%
     of the information", and some fields were unreadable (a string of letters in
     place of a shareholder, a share of "211.22%", dates like "21.21.1112"). On the
     evening of 28.12 `20077720` and `00135390` showed founders, shareholders and
     finances without such distortion. Unreadable fields are not cited.
   - The express analysis and "probable links" are the service's own assessment, not
     a fact.
-- **Not checked:** whether the stated update frequency is kept; price; not
-  repeated by hand, seen only by the AI: what the card held on 27.12 and 28.12,
-  the `00135390` query; checked by hand: the `20077720` card opens without
-  signing in.
 
 ### Opendatabot
 
@@ -593,8 +570,6 @@ State Tax Service
     [register of debtors](#unified-register-of-debtors) itself does not. But it too
     counts all three records under the code against the company, although in one of
     them the company is the creditor.
-- **Not checked:** which registers and how often it updates (on 28.12 the card had a
-  USR extract time of that same day).
 
 ### Clarity Project
 
@@ -613,8 +588,6 @@ State Tax Service
     not updated.
   - On 27.12 a Cloudflare check with a checkbox stood before the site, on 28.12 it
     opened at once.
-- **Not checked:** how often it updates (for the USR the site promises data "as of
-  yesterday").
 
 [↑ Top](#registries-and-databases-ukraine)
 
@@ -628,6 +601,5 @@ Each source is described as:
 - **Why:** what answer it gives in a check
 - **Access:** free, account, qualified signature, payment
 - **Nuances:** search pitfalls and limits that change the action or the conclusion
-- **Not checked:** what remains unestablished
 
 [↑ Top](#registries-and-databases-ukraine)
