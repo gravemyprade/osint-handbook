@@ -14,9 +14,9 @@ one state issues them, but their subjects come from all over the world.
 > from [method/sources.md](../method/sources.md), and it applies to this file
 > too.
 
-**State of this file:** 26 entries, 17 checked: UN, OFAC, Interpol and ICIJ
-(07.12), OpenSanctions and OpenCorporates (09.12), eleven more on 28.12. The check by
-hand on 28.12 covers the control query only; a fact marked (AI) was seen only by the
+**State of this file:** 26 entries, 19 checked: UN, OFAC, Interpol and ICIJ
+(07.12), OpenSanctions and OpenCorporates (09.12), eleven more on 28.12, Wayback
+Machine and DPRK Reports on 02.01.2027. The check by hand on 28.12 and 02.01 covers the control query only; a fact marked (AI) was seen only by the
 AI. The other sources are under
 [Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
 [Aggregators](#aggregators) section. Their access conditions were taken from the
@@ -37,13 +37,13 @@ not cited as a checked source.
   - [GLEIF — the LEI register](#gleif--the-lei-register)
   - [VIES — VAT numbers in the EU](#vies--vat-numbers-in-the-eu)
   - [TED — Tenders Electronic Daily](#ted--tenders-electronic-daily)
+  - [Wayback Machine](#wayback-machine)
 - [Unchecked](#unchecked)
   - [BRIS — company registers of EU countries](#bris--company-registers-of-eu-countries)
   - [Insolvency registers of EU countries](#insolvency-registers-of-eu-countries)
   - [EBA — EU register of payment institutions](#eba--eu-register-of-payment-institutions)
   - [IMO GISIS](#imo-gisis)
   - [ICANN Lookup](#icann-lookup)
-  - [Wayback Machine](#wayback-machine)
 - [Aggregators](#aggregators)
   - [OpenSanctions](#opensanctions)
   - [OpenCorporates](#opencorporates)
@@ -313,6 +313,25 @@ Office of the EU
 
 [↑ Top](#registries-and-databases-international)
 
+### Wayback Machine
+
+**Checked by hand with a control query: 2027-01-02** · [`web.archive.org`](https://web.archive.org/) · Internet Archive
+
+- **Why:** what a company's site showed earlier: addresses, directors and partners
+  that later disappeared.
+- **Access:** free, no account. On 30.12 `naftogaz.com` had about 4,184 copies, the
+  earliest dated 30.05.2002.
+- **Nuances:**
+  - The date in a copy's address is when the archive captured it, not when the text
+    was written. Part of the page may come from another date or from the live site
+    ([archive help](https://help.archive.org/help/using-the-wayback-machine/)).
+  - A site owner can ask for copies to be excluded, and some pages were never
+    captured. A missing copy does not prove the page did not exist.
+  - What may be taken from an archive into commissioned work is decided in
+    [method/admissibility.md](../method/admissibility.md).
+
+[↑ Top](#registries-and-databases-international)
+
 ---
 
 ## Unchecked
@@ -321,8 +340,8 @@ Office of the EU
 > The sources below hold their own data or serve it straight from the
 > custodian's register, but no control query has been run in them by hand yet.
 > Access conditions come from the custodians' pages; the search may not return
-> everything described there. The results dated 27.12 and 28.12 here were obtained by the AI in
-> its own browser and have not been repeated by hand. An entry moves up only after
+> everything described there. The results dated 27.12 and 28.12 and the facts marked (AI)
+> here were obtained by the AI in a browser and have not been repeated by hand. An entry moves up only after
 > a dated check with a control query.
 
 ### BRIS — company registers of EU countries
@@ -352,12 +371,15 @@ Office of the EU
 
 - **Why:** whether insolvency proceedings were opened against a European company or
   person: type, date and court.
-- **Access:** the portal says the information should be free.
+- **Access:** the portal says the information should be free. Before a query the
+  characters from a picture have to be typed in and the terms accepted (30.12, AI).
 - **Nuances:**
-  - Not all countries are connected. A guide for lawyers (2026) names Czechia,
-    Denmark, Greece, Italy, Portugal, Slovakia and Slovenia as missing
-    ([ELF](https://elf-fae.eu/wp-content/uploads/2026/06/European-e-Justice-Portal-A-guide-for-lawyers.pdf)).
-    A nil on a company from there means nothing.
+  - Not all countries are connected. On 30.12 (AI) the search form had 21 countries,
+    without Czechia, Denmark, Greece, Italy, Portugal and Slovenia. A nil on a
+    company from there means nothing. A guide for lawyers (2026) names Slovakia as
+    missing too
+    ([ELF](https://elf-fae.eu/wp-content/uploads/2026/06/European-e-Justice-Portal-A-guide-for-lawyers.pdf)),
+    but the form already has it.
   - The Commission stores no data: the query goes to national registers, and each
     sets its own search criteria and how long a record stays visible. The report
     names the national register.
@@ -418,24 +440,6 @@ domain registries and registrars
 
 [↑ Top](#registries-and-databases-international)
 
-### Wayback Machine
-
-**Not checked** · [`web.archive.org`](https://web.archive.org/) · Internet Archive
-
-- **Why:** what a company's site showed earlier: addresses, directors and partners
-  that later disappeared.
-- **Access:** free, no account.
-- **Nuances:**
-  - The date in a copy's address is when the archive captured it, not when the text
-    was written. Part of the page may come from another date or from the live site
-    ([archive help](https://help.archive.org/help/using-the-wayback-machine/)).
-  - A site owner can ask for copies to be excluded, and some pages were never
-    captured. A missing copy does not prove the page did not exist.
-  - What may be taken from an archive into commissioned work is decided in
-    [method/admissibility.md](../method/admissibility.md).
-
-[↑ Top](#registries-and-databases-international)
-
 ---
 
 ## Aggregators
@@ -444,8 +448,8 @@ domain registries and registrars
 > An aggregator retells primary sources: a fact for the report is checked and
 > cited in the register or document itself
 > ([method/sources.md](../method/sources.md#why-an-aggregator-is-not-evidence)).
-> Seven are checked: OpenSanctions, OpenCorporates, ICIJ, North Data, WIPO, CSL and
-> StAR. Aleph, Equasis and DPRK Reports are not.
+> Eight are checked: OpenSanctions, OpenCorporates, ICIJ, North Data, WIPO, CSL, StAR
+> and DPRK Reports. Aleph and Equasis are not.
 
 ### OpenSanctions
 
@@ -655,19 +659,23 @@ World Bank and UNODC
 
 ### DPRK Reports Database
 
-**Not checked** ·
+**Checked by hand with a control query: 2027-01-02** ·
 [`dprk-reports.org`, RUSI's description](https://rusi.org/explore-our-research/projects/dprk-reports-database)
 · RUSI with NK News
 
 - **Why:** whether a company, person or vessel is mentioned in the reports of the UN
   Panel of Experts on the DPRK. They describe intermediaries that may not be on the
   sanctions lists.
-- **Access:** by RUSI's description, search and download in JSON and CSV.
+- **Access:** without signing in: search, a graph of relationships, download in JSON
+  and CSV (30.12).
 - **Nuances:**
-  - The reports cover 2010–2023, more than 5,000 entities and their relationships.
-    Later mentions are not here.
-  - A mention in a report is not a sanction or a proven violation. The UN report
-    itself is cited, with its document number and paragraph.
+  - The reports cover 2010–2023; later mentions are not here. On 30.12 the
+    database held 2,306 companies, 2,090 persons and 753 vessels.
+  - A mention in a report is not a sanction or a proven violation. The card marks a
+    UN sanction separately.
+  - The card gives the UN document number and the page, not the paragraph (30.12,
+    `Ocean Maritime Management`). The report itself is cited, so the paragraph is
+    found there.
 
 [↑ Top](#registries-and-databases-international)
 

@@ -104,8 +104,9 @@ carries the date as unestablished.
       on leaked data it is leak content
 - [ ] Classifieds and marketplaces: a handle, number, photo or address from a
       listing as a lead; writing to the seller is already contact
-- [ ] Open transport tracking (ADS-B, AIS) and number plates in a frame; a
-      plate on its own does not name the owner
+- [ ] Open transport tracking (ADS-B, AIS; sources in
+      [registries/transport.md](../registries/transport.md)) and number plates in
+      a frame; a plate on its own does not name the owner
 
 Every hit in this step is a hypothesis and does not yet establish a link.
 

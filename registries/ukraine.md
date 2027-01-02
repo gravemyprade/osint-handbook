@@ -104,6 +104,10 @@ Administration
     first of ten, the rest similar names. Transliteration variants are still
     tried, and each hit is opened and confirmed by identifier.
   - Individuals appear in the same results.
+  - Vessels are separate, under "Logistics of war": "Marine vessels", "Shadow fleet",
+    "Masters" (from the portal's menu, 30.12, AI; no query was run there). "Marine
+    vessels", by [Defence Intelligence's notice of 03.10.2024](https://gur.gov.ua/content/vkradeni-relikvii-tinovyi-flot-usi-fihuranty-sanktsii-novi-rozdily-pro-zlochyny-rosii-na-portali-war-sanctions.html),
+    are those used to carry weapons, stolen grain and fuel in breach of sanctions.
   - A search by tax number finds the card itself: on 27.12 `7704274402` gave
     one result.
   - A Cloudflare check page may appear before the site.
@@ -425,7 +429,7 @@ Systems
   cited on the search page.
 - **Nuances:**
   - Every query is bound to the certificate, that is, to the person
-    searching: the register knows who looked ([method/flow.md](../method/flow.md), section 2a).
+    searching: the register knows who looked ([method/flow.md](../method/flow.md#3--records-and-registries)).
   - Since 19.01.2026 the USR is again published as open data, weekly, without
     contacts, exact location or activity codes
     ([Ministry of Justice on court.gov.ua](https://court.gov.ua/press/news/1954918/)).
@@ -511,7 +515,7 @@ State Tax Service
 
 #### State land cadastre and public cadastral map
 
-**Not checked: at the time of the check, 2026-12-28, the site was unavailable** ·
+**Not checked: at the time of the check, 2026-12-30 (AI), the site was unavailable** ·
 `map.land.gov.ua` · State Geocadastre
 
 - **Why:** a plot, its boundaries and purpose.

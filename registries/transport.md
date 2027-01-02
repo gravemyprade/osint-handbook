@@ -14,13 +14,14 @@ prove ownership, and a register entry does not say where the vessel is now.
 > [method/flow.md](../method/flow.md#2--discovery-from-the-trace)). This file
 > describes sources and does not change those limits.
 
-**State of this file:** 12 entries, six checked by hand with a control query on 28.12:
-ITU MARS, FAA, G-INFO, VesselFinder, Global Fishing Watch, Flightradar24. The check
+**State of this file:** 12 entries, nine checked by hand with a control query. On 28.12:
+ITU MARS, FAA, G-INFO, VesselFinder, Global Fishing Watch, Flightradar24. On
+02.01.2027: MarineTraffic, ADS-B Exchange, OpenSky. The check
 covers that query only; a fact marked (AI) was seen only by the AI.
 Access conditions were taken from the custodians' pages on 27.12.2026, and where
 the custodian does not state them, from guides, which is said in the entry. In the
-other six entries the results dated 27.12 and 28.12 were obtained by the AI in its own
-browser and have not been repeated by hand. Such an entry is not cited as a checked source
+other three entries the results dated 27.12 and 28.12 and the facts marked (AI) were obtained by
+the AI in a browser and have not been repeated by hand. Such an entry is not cited as a checked source
 ([method/sources.md](../method/sources.md)).
 
 <details>
@@ -137,16 +138,17 @@ run by EMSA
   and the North Atlantic. The date and port of an inspection show where the
   vessel was, independently of AIS (a conclusion from the purpose of the
   database; the fields have not been checked).
-- **Access:** current detentions are on the
-  [Detentions](https://parismou.org/detentions/) page, by its text without signing
-  in. The inspection search did not open on 28.12.
+- **Access:** current detentions
+  ([Detentions](https://parismou.org/detentions/)) need no sign-in; whether the
+  inspection search does is not established. On 30.12 neither worked: on both
+  pages the custodian writes "Due to technical issues".
 - **Nuances:**
   - The custodian allows the data to be stored in other systems and passed on only
     with written consent.
-  - On 28.12 the Inspection Search page answered the AI's browser "Page not found",
-    including from the link in the site's own menu. The EMSA portal with the same
-    inspections asks for a login. While there is no search, the inspection history
-    is taken from [Equasis](international.md#equasis), which needs registration.
+  - The EMSA portal with the same inspections asks for a login (28.12, AI). While the
+    search is down, the inspection history is taken from
+    [Equasis](international.md#equasis), which needs registration. An outage is not
+    recorded as "no inspections".
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -252,7 +254,7 @@ UK Civil Aviation Authority (CAA)
 
 ### MarineTraffic
 
-**Not checked** · `marinetraffic.com` · private company
+**Checked by hand with a control query: 2027-01-02** · `marinetraffic.com` · private company
 
 - **Why:** where a vessel is now and the route it took.
 - **Access:** the map needs no account. The past track is free for one day, 7 days
@@ -263,7 +265,12 @@ UK Civil Aviation Authority (CAA)
     observed on that stretch.
   - History costs money, so without payment the track is saved on the day it is
     seen.
-  - On 27.12 a Cloudflare check stood before the site, and no query was run.
+  - Without an account, on 30.12 the EVER GIVEN card (`9811000`) showed the flag, MMSI,
+    the ports of the voyage and a track of about a day. Coordinates, owner and port of
+    registry are paid, and the last position was 21 hours old.
+  - On 30.12 a search by IMO number added other vessels whose MMSI starts with the
+    same digits.
+    The row marked IMO is the one to take.
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -322,15 +329,17 @@ For identification only: these services are not used in a commissioned check
 
 ### ADS-B Exchange
 
-**Not checked** · [`globe.adsbexchange.com`](https://globe.adsbexchange.com/) · owned by JETNET
+**Checked by hand with a control query: 2027-01-02** · [`globe.adsbexchange.com`](https://globe.adsbexchange.com/) · owned by JETNET
 
 - **Why:** aircraft that other services do not show: the custodian says it does not
   filter or hide flights, and GIJN recommends it for that reason.
-- **Access:** the map needs no account. History since March 2020 is in the paid
-  subscription, for personal use only
-  ([custodian](https://store.adsbexchange.com/products/monthly-ad-free-adsbexchange-subscription)).
-  The custodian does not say how much history is visible without payment.
+- **Access:** the map needs no account. The custodian sells a subscription with
+  history since March 2020, for personal use only
+  ([custodian](https://store.adsbexchange.com/products/monthly-ad-free-adsbexchange-subscription)),
+  but on 30.12 the history of `G-XLEA` opened without it, back to 11.06.2016.
 - **Nuances:**
+  - The history has gaps: `G-XLEA` has no day at all for December 2024 and January 2025
+    (30.12). An empty day does not mean the aircraft did not fly.
   - Receivers are run by volunteers: where there are few, an aircraft is not seen.
     In Africa and South America Flightradar24 and FlightAware see more
     ([GIJN, 2023](https://gijn.org/resource/planespotting-an-updated-guide-to-tracking-aircraft-around-the-world/)).
@@ -363,12 +372,16 @@ For identification only: these services are not used in a commissioned check
 
 ### OpenSky Network
 
-**Not checked** · [`opensky-network.org`](https://opensky-network.org/) · non-profit, Switzerland
+**Checked by hand with a control query: 2027-01-02** · [`opensky-network.org`](https://opensky-network.org/) · non-profit, Switzerland
 
 - **Why:** an archive of raw signals against which another tracker's result is
   checked.
-- **Access:** by GIJN's guide, an aircraft's history for 30 days is open; the longer
-  archive is for research queries.
+- **Access:** the [map](https://map.opensky-network.org/) needs no account; the longer
+  archive is for research queries. GIJN's guide speaks of 30 days of open history,
+  but on 30.12 the map showed one aircraft for the current day only and "No Data
+  available" for the six days before. The cause is not established, so an empty day
+  does not mean the aircraft did not fly. The aircraft database can no longer be
+  searched: the custodian writes that the dataset is out of date (30.12).
 - **Nuances:** the licence covers only non-profit research and education; a
   commercial organisation needs written permission. Using the API in a live
   service or automated system needs it even from a non-profit. In publications
