@@ -149,7 +149,7 @@ cases and no connection to personal accounts. Set up before the first request
 reaches the subject's infrastructure. The practice is in place; what is
 missing is a written setup for each case.
 
-**Collection plan** — *not yet standard.* The question broken into
+**Collection plan** — *accepted, not yet used in a case.* The question broken into
 sub-questions, each assigned the sources where its answer could be, before any
 searching. The plan starts from what is already known, and for each
 sub-question it states what answer will count as sufficient; once that answer
@@ -245,8 +245,8 @@ work runs from it towards data that is not disposable.
   admissibility.md, "Two tracks, kept apart")*: a handle,
   number, photo or address from a listing as a lead; writing to the seller is
   already contact (Tier 3 and beyond, in flow-identification.md, "Step 2, identification only: Tier 3 and three levels")
-- open transport tracking *(identification only; in a commissioned check only a
-  vessel's AIS history in a sanctions check,
+- open transport tracking *(identification only; in a commissioned check only an
+  aircraft's owner record and, in a sanctions check, a vessel's AIS history,
   admissibility.md, "Two tracks, kept apart")* (ADS-B for
   aircraft, AIS for vessels; sources in
   [registries/transport.md](../registries/transport.md)) and number plates in a
@@ -315,8 +315,11 @@ No conclusions are drawn at this step.
 
 *Both tracks. Which registers depends on the track; the logic is the same.*
 
-**Commissioned check.** How common the name is and how many records exist under
-it; sole-proprietor records and their status, where several active records under
+**Commissioned check.** For a company: registration data, ownership down to
+natural persons, sanctions on the company, its director, founders and beneficial
+owners, litigation, procurement and budget payments, debts, insolvency and
+debarment. For a person: how common the
+name is and how many records exist under it; sanctions; public office; sole-proprietor records and their status, where several active records under
 one name almost always mean several different people
 ([attribution.md](attribution.md));
 shareholdings, directorships, dates of registration actions; litigation, as a
@@ -330,7 +333,8 @@ rather than as fact.
 Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record), [registries/countries.md](../registries/countries.md).
 
 In a commissioned check this step runs early. It costs minutes, it comes from a
-register of record, and it can collapse an entire construction at once. In
+register of record, and it can show at once that a claim does not
+match the record, or that a link rests on a name alone. In
 identification it comes once the material has yielded a name or a code to
 search by, because the input in that track is the material itself.
 
@@ -395,8 +399,7 @@ often than it closes, and when it does, the next step is decided explicitly;
 the work does not just wait.
 
 What changes is the axis of the search; the same data is not pushed harder.
-From a person to an object, an event, a place, a document, or the network around
-a
+From a person to an object, an event, a place, a document, or the network around a
 confirmed node, whichever of these the existing findings actually support. The
 question being answered stays the same; only the route to it changes.
 

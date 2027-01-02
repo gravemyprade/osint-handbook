@@ -63,6 +63,16 @@ are entitled to, and those wishes do not move it.
 
 *Commissioned check only.*
 
-Conclusions in the client's format. [Discrepancies between sources](sources.md#discrepancies) recorded with
-both values and both dates. A [date of checking](sources.md#date-of-checking) against every source. The [limits
-of the research](verification.md#limitations-of-the-research) as a section of its own. [AI involvement](ai-workflow.md) disclosed.
+The client's format, with a fixed content:
+
+1. the question, and the basis on which it was answered
+2. conclusions, each with its [probability](verification.md#probability-scale) and,
+   in a separate sentence, its [confidence](verification.md#confidence--separate-from-probability)
+3. the findings under them, each marked with one of the
+   [three states](verification.md#three-states-of-a-statement), with its source
+   and [date of checking](sources.md#date-of-checking)
+4. every nil with its [control query](verification.md#the-control-query)
+5. [discrepancies between sources](sources.md#discrepancies), with both values and both dates
+6. the [versions considered](hypotheses.md#how-it-shows-in-the-work) and why each was ruled out
+7. the [limits of the research](verification.md#limitations-of-the-research), as a section of its own
+8. [where AI was used](ai-workflow.md)

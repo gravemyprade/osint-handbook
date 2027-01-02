@@ -4,14 +4,21 @@
 
 A register says who is recorded as the owner of a vessel or an aircraft; a
 tracker says where its signal was. These are different facts: movement does not
-prove ownership, and a register entry does not say where the vessel is now.
+prove ownership, and a register entry does not say where the vessel is now. A
+tracker does not show who was on board.
 
 > [!IMPORTANT]
-> Transport tracking is for identification only. In a commissioned check only a
-> vessel's AIS history may be used, and only in a sanctions check; a specific
-> person's transport is not tracked there
+> Transport tracking is for identification only. The only tracking allowed in a
+> commissioned check is a vessel's AIS history, and only in a sanctions check; a
+> specific person's transport is not tracked there
 > ([method/admissibility.md](../method/admissibility.md#two-tracks-kept-apart),
-> [method/flow.md](../method/flow.md#2--discovery-from-the-trace)). This file
+> [method/flow.md](../method/flow.md#2--discovery-from-the-trace)). Free access to
+> VesselFinder and Global Fishing Watch does not cover commissioned work; an
+> arrangement with the custodian is needed; MarineTraffic's terms have not been
+> checked. From the aircraft registers, FAA and G-INFO, a commissioned check takes
+> only the owner record of an aircraft that concerns the subject of the task,
+> without the address where the owner is a person; the aircraft's flights are not
+> tracked there. This file
 > describes sources and does not change those limits.
 
 **State of this file:** 12 entries, nine checked by hand with a control query. On 28.12:
@@ -90,6 +97,7 @@ These limits are common to all the trackers below.
 - The registration mark and ICAO address can change with the owner or the state
   of registry; the manufacturer's serial number does not
   ([OCCRP](https://www.occrp.org/en/project/russian-asset-tracker/faq-what-is-plane-tracking)).
+  It identifies an aircraft only together with the manufacturer and model.
 
 [↑ Top](#registries-and-databases-vessels-and-aircraft)
 
@@ -278,8 +286,11 @@ UK Civil Aviation Authority (CAA)
 
 **Checked by hand with a control query: 2026-12-28** · [`vesselfinder.com`](https://www.vesselfinder.com/) · private company
 
-- **Why:** a second independent source of AIS next to MarineTraffic; changes of
-  flag on the vessel's card.
+- **Why:** another receiver network next to MarineTraffic: it may show a stretch
+  the other missed; changes of flag on the vessel's card. It is not an independent
+  confirmation: both show what the vessel itself transmits, so a false position
+  looks the same in both. A port record, an inspection or a satellite image is
+  independent.
 - **Access:** the card and the map need no account. The archive since 2009 is on
   request and paid ([custodian](https://www.vesselfinder.com/historical-ais-data)).
 - **Nuances:**

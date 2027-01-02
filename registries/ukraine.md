@@ -6,8 +6,9 @@
 > The date after "Checked by hand with a control query" is the day of the last check.
 > "Qualified signature required" means that no control query was run in that register:
 > without a qualified electronic signature no result is shown online. An entry without
-> the "Checked by hand" mark is not treated as confirmed. That rule comes from [method/sources.md](../method/sources.md), and it
-> applies to this file too.
+> the "Checked by hand" mark is not treated as confirmed. That is the rule of this directory; the
+> requirement to date every check is in
+> [method/sources.md](../method/sources.md#date-of-checking).
 
 **State of this file:** of 22 sources, 16 were checked by hand with a control query on
 27 and 28.12. Five need a qualified signature: the USR, DRRP, DRORM, the bankruptcy
@@ -454,7 +455,9 @@ Systems
   estate shows only the country and region, without the address or cadastral
   number; banks with an agreement see everything
   ([Cabinet resolution No. 1737 as reported by LIGA](https://biz.ligazakon.net/news/241206_uryad-obmezhiv-dostup-do-danikh-pro-nerukhomst-yuridichnikh-osb-u-derzhrestr)).
-  For a legal entity there is now little data.
+  By the same report, the restriction lasts for the period of martial law and one
+  year after it; the text of the resolution has not been read. For a legal entity
+  there is now little data.
   The Ministry of Justice site links to `rrp.informjust.ua`, a domain that did
   not resolve on 27.12. The National Information Systems list has only the status of
   an application and a document check, with no search.
@@ -578,8 +581,8 @@ State Tax Service
 
 - **Why:** a company by its code together with its history in Prozorro and
   Prozorro.Sale.
-- **Access:** free, up to 10 views of basic information a day; full data, sanctions
-  and risks are paid ([prices](https://clarity-project.info/info/prices/)). On 28.12
+- **Access:** free, up to 10 views of basic information a day; full data and
+  sanctions are paid ([prices](https://clarity-project.info/info/prices/)). On 28.12
   a card opened without signing in.
 - **Nuances:**
   - On 28.12 `20077720` without signing in showed (AI) the head, founder, capital,

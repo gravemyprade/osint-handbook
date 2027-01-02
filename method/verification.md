@@ -115,7 +115,8 @@ likely (80–95%)." and then "Confidence: low, because …".
 Every line in a report belongs to one of three states, and the state is stated
 explicitly.
 
-- **Established fact** — confirmed by a named primary source.
+- **Established fact** — confirmed by the named primary source that holds
+  this very fact.
 - **A party's assertion** — someone claims this. Who, where and when is
   recorded; the truth of it is not assessed here.
 - **Assumption** — my own reasoning. Marked as an assumption even when it looks
