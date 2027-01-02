@@ -115,4 +115,4 @@ moves here on the day it is first used, not when it is written down.
 | [The legal entity checklist](checklists/legal-entity.md) | 🟢 In practice |
 | [The case template, with its limits and dead ends sections](templates/case.md) | ⚪ Planned |
 
-The steps added on 31 December 2026 and 2 January 2027 are accepted; they count as in practice once a case has used them.
+The steps added on 31 December 2026 and 2 January 2027 are accepted; they count as in practice once a case has used them. Step 7a of the identification checklist counts the same way, except for describing a group by roles, which I have already done in my work.

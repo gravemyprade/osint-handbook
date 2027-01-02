@@ -298,7 +298,10 @@ flow-identification.md, "Step 2, identification only: Tier 3 and three levels".
 In the identification track, mapping the circle around a subject is a route to
 the subject: it produces hypotheses about connections and affiliation, and the
 people in it are not described in the output or published. In a commissioned
-check it is excluded unless those people are themselves the subject.
+check it is excluded unless those people are themselves the subject. Where, in
+identification, such a person's own role in the activity is established, they are
+a participant in a group, described under flow-identification.md, "About a
+group".
 
 No conclusions are drawn at this step.
 

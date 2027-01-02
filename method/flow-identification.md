@@ -16,6 +16,9 @@ and stay in flow.md. The route in reading order is in the
 - [2a · The subject may be looking back](#2a--the-subject-may-be-looking-back)
 - [Step 2, identification only: Tier 3 and three levels](#step-2-identification-only-tier-3-and-three-levels)
 - [Identification dossier](#identification-dossier)
+- [What the dossier describes: a subject and a group](#what-the-dossier-describes-a-subject-and-a-group)
+  - [About the subject](#about-the-subject)
+  - [About a group](#about-a-group)
 
 </details>
 
@@ -66,14 +69,17 @@ starts.
   views or statements
   without such activity are not a subject, and neither is a private individual
   or their life
-- what specifically is to be established: who, which unit, where, when
+- what specifically is to be established: who, which unit, where, when; where
+  several people run the activity together, also what is described
+  [about a group](#about-a-group)
 - what is not collected: private life, anything concerning minors (a minor who
   came forward as a witness gives testimony about the subject only with a
   parent or guardian present, as [sources.md](sources.md) sets out; nothing
   about the minor goes into the dossier); relatives,
   friends and colleagues are only a route to the subject and are not described
   in the output or published, unless one of them is the channel of the
-  activity itself, as below
+  activity itself, as below, or has an established role of their own in it
+  ([about a group](#about-a-group))
 - where the output goes, and what happens to it afterwards
 - whether active methods may be needed, and if so who approves them before
   the start (the project's coordinator or lead, or, working solo, an entry in
@@ -110,6 +116,10 @@ conditions apply: the recipient has not objected within an agreed period;
 and the public text says what was established and from what, with no
 legal qualification until one appears in an official decision or notice of
 suspicion.
+
+A [description of a group](#about-a-group) without names is also published only
+after the material has gone to the project or the authorities: in a small group a
+person is recognised by their role, and early publication warns the rest.
 
 ---
 
@@ -232,3 +242,173 @@ still be traced. Nothing about a private
 individual is published; a member of the military, an official or a person
 whose activity directly supports the aggression is named publicly only under
 the rule in [B · Identification](#b--identification).
+
+---
+
+## What the dossier describes: a subject and a group
+
+*Identification only.*
+
+The diagram shows what the dossier says about a subject, and what it says about
+a group where several people run the activity together. "Results of the case" is
+everything collected in it, however it was obtained. An item the material did
+not answer stays empty, with a note of whether it was looked for: nothing beyond
+the task is collected to fill the diagram in. The working list is step 7a in the
+[identification
+checklist](../checklists/identification.md#7a-description-subject-and-group).
+
+```mermaid
+%%{init: {'flowchart': {'nodeSpacing': 10, 'rankSpacing': 24, 'padding': 5}}}%%
+flowchart LR
+    S["Results of<br/>the case"] --> P["Information on<br/>the subject"]
+    S --> G["Information on<br/>the group"]
+    P --> P1["Social media pages"]
+    P --> P2["Family ties*"]
+    P --> P3["Place of study"]
+    P --> P4["Place of residence*"]
+    P --> P5["Date of birth and age"]
+    P --> P6["Name and aliases"]
+    P --> P7["Role in the community"]
+    P --> P8["Interests and hobbies"]
+    G --> G1["Potential victims"]
+    G --> G2["Unlawful activity"]
+    G --> G3["Structure and members"]
+    G --> G4["Communication channels"]
+    G --> G5["History and scale<br/>of activity"]
+    G --> G6["Other resources"]
+    classDef start fill:#e0e7ff,stroke:#4338ca,color:#111
+    classDef cond fill:#fef3c7,stroke:#b45309,color:#111
+    class S,P,G start
+    class P2,P4 cond
+```
+
+\* Only on a condition: family ties, only a relative who is a channel of the
+activity; place of residence, the city, without the address unless the address
+is itself such a channel.
+
+The other items have limits too. Date of birth, study, city and interests: only
+as a feature that separates candidates, or as part of the activity. Members
+means roles, with names only after an attribution of their own. Victims means a
+category and a scale, not people.
+
+**Every item carries:**
+
+- what was established
+- the source and the [date of the check](sources.md#date-of-checking)
+- the mark of origin where the method requires one: "obtained under a
+  sock-puppet account", "obtained by contact / deception", "testimony"
+  ([sources.md](sources.md#in-identification)), a face match, a profile from an
+  app ([step 2](flow.md#2--discovery-from-the-trace)), breach contents
+  ([verification.md](verification.md#confidence--separate-from-probability))
+- the state: [established fact, a party's assertion or assumption](verification.md#three-states-of-a-statement)
+- [probability](verification.md#probability-scale) and, separately,
+  [confidence](verification.md#confidence--separate-from-probability)
+
+What a subject says in a conversation under a cover story is a party's
+assertion. The subject may be mistaken, may lie, or may have guessed who is
+asking. It becomes a fact only once the primary source that holds this very fact
+confirms it.
+
+### About the subject
+
+**The identifier is not in the diagram, but it comes first in the dossier.** The
+rest rests on it: without one this is a description of a candidate, marked
+"unattributed, not for publication"
+([attribution.md](attribution.md#in-volunteer-identification)). Each account and
+alias says what ties it to the subject.
+
+**Role in the community** is the role in the activity: unit, post or function.
+
+**Date of birth, study, city, interests.** They are recorded where they separate
+the subject from other candidates, or where they belong to the activity
+themselves, such as a military academy. They then stand among the reasons for
+the probability. None of them is an identifier, nor are all of them together.
+Health, religion and sexual orientation are not interests: they are private
+life.
+
+**Family and home address.** A relative is described only where they are
+themselves a channel of the activity, for example a company is registered to
+them ([B · Identification](#b--identification)), and only once that record is
+attributed to that relative ([attribution.md](attribution.md#the-rule)): a
+shared surname is not enough. Until then nothing is written about the relative.
+A home address, likewise, is recorded only where it is itself a channel of the
+activity ([step 2](flow.md#2--discovery-from-the-trace)). The dossier holds
+nothing else of private life. It holds nothing about minors, without exception.
+
+### About a group
+
+A group here is several people or accounts that together run an activity that is
+a subject of this track: a unit, a network of accounts in an information
+operation, a network for financing, supply or recruitment. This does not widen
+the subject: shared views, citizenship or subscriptions do not make people a
+group.
+
+**First, whether this is one group.** A shared chat, mutual follows or similar
+posts show a circle and interests, not a joint activity. What points to one, for
+example the same administrators or the same fundraiser, is set against the other
+explanations: coincidence, copying, supporters who spread the content on their
+own, one person behind all the accounts ([hypotheses.md](hypotheses.md)). The
+same administrators do not rule out the last one, so the dossier says how many
+people behind the accounts are established, or that this is not established.
+
+**Participant and circle.** Relatives, friends, colleagues and followers are the
+circle: only a route to the subject. The line is drawn by the role in the
+activity, not by the tie to the subject: a relative or a fellow serviceman can
+be a participant too. A participant is a person who, as the material
+establishes, personally does what makes a subject under B · Identification: runs
+or coordinates accounts or content, finances, supplies, recruits, organises,
+spreads propaganda from a public role with confirmed reach. For a member of the
+military or an official it is the post or the act the task asks about. The role
+is an [established fact](verification.md#three-states-of-a-statement), not a
+party's assertion. Membership of a chat, a repost, a single transfer, an
+acquaintance or service in the same unit does not give a role by itself.
+
+The decision that a role is established is recorded in the case notes, or,
+working solo, in the decision log; in a project the coordinator or lead approves
+it. Until then the person stays in the circle and is not in the dossier. People
+in the circle are not checked in order to find them a role: the material on the
+activity shows it. Separate collection on a person, face search included, starts
+only after this decision, within the question of the task and under the same
+limits as for a subject.
+
+A participant is described by role, for example "administers the channel" or
+"collects the money". A role that is only assumed is recorded as an assumption
+and tied to no one.
+
+**A participant's name.** It is in the dossier where that person meets the
+definition of a subject in [B · Identification](#b--identification) and is
+attributed through an identifier of their own: the attribution of one
+participant does not carry over to the others. Until then the description also
+leaves out whatever names the person another way: a family tie to the subject, a
+personal page, a photograph.
+
+A candidate participant is a person to whom matching features point for a role
+already established, with no identifier. They are handed over apart from the
+description of the group, under the same rule as a candidate subject
+([attribution.md](attribution.md#in-volunteer-identification)). A participant is
+named publicly only under the rule in B · Identification.
+
+**Minors.** The ban holds here too: a minor is not described even by role and is
+not handed over as a candidate. Where the material shows that a child or a
+teenager was drawn into the activity, it is an [escalation](flow.md#escalation).
+
+**Unlawful activity.** The dossier describes what was done and what establishes
+it. The word "unlawful" in the diagram names the subject of the track and gives
+no legal qualification: the public text carries none until one appears in an
+official decision or notice of suspicion ([B ·
+Identification](#b--identification)).
+
+**Potential victims** are a category of people and the scale, as far as it can
+be seen, with no data on individual victims. The category is named broadly
+enough that no person can be recognised from it. A conversation with a victim
+who came forward follows [sources.md](sources.md#in-identification); a threat to
+life is an [escalation](flow.md#escalation).
+
+**History and scale.** The earliest trace found dates only itself, not the
+creation of the group. Scale says what exactly was counted: participants with an
+established role, accounts or posts. The number of followers is not the number
+of participants.
+
+**Channels and other resources** are accounts, chats, domains, fundraisers,
+companies, equipment. They are tied to the group the way an account is tied to a
+person: each one says what ties it.

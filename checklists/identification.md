@@ -10,7 +10,7 @@ The reasoning behind each step is in
 its decision points are in [method/flow.md](../method/flow.md). This file is
 the working list.
 
-Checklist steps and the method: before starting: [B · Identification](../method/flow-identification.md#b--identification); preparation: [preparation](../method/flow.md#preparation); 1: [step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2 and 4: [step 2](../method/flow.md#2--discovery-from-the-trace), Tiers 1–2; Tier 3 in 4: [Tier 3 and three levels](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels); 3: [2a](../method/flow-identification.md#2a--the-subject-may-be-looking-back); 5: [step 3](../method/flow.md#3--records-and-registries); 5a: [active methods](../method/admissibility.md#active-methods); 6: [step 4](../method/flow.md#4--decision-point-does-it-attach-to-the-subject), [attribution](../method/attribution.md#in-volunteer-identification); 7: [step 6](../method/flow.md#6--competing-hypotheses), [hypotheses](../method/hypotheses.md); 8: [identification dossier](../method/flow-identification.md#identification-dossier), [case template](../templates/case.md), [working with AI](../method/ai-workflow.md).
+Checklist steps and the method: before starting: [B · Identification](../method/flow-identification.md#b--identification); preparation: [preparation](../method/flow.md#preparation); 1: [step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2 and 4: [step 2](../method/flow.md#2--discovery-from-the-trace), Tiers 1–2; Tier 3 in 4: [Tier 3 and three levels](../method/flow-identification.md#step-2-identification-only-tier-3-and-three-levels); 3: [2a](../method/flow-identification.md#2a--the-subject-may-be-looking-back); 5: [step 3](../method/flow.md#3--records-and-registries); 5a: [active methods](../method/admissibility.md#active-methods); 6: [step 4](../method/flow.md#4--decision-point-does-it-attach-to-the-subject), [attribution](../method/attribution.md#in-volunteer-identification); 7: [step 6](../method/flow.md#6--competing-hypotheses), [hypotheses](../method/hypotheses.md); 7a: [what the dossier describes](../method/flow-identification.md#what-the-dossier-describes-a-subject-and-a-group); 8: [identification dossier](../method/flow-identification.md#identification-dossier), [case template](../templates/case.md), [working with AI](../method/ai-workflow.md).
 
 The order is deliberate: quiet steps are done before any step that can reveal
 the researcher, and the material is established before anyone looks for a
@@ -29,6 +29,7 @@ person.
 - [5a. Active methods — last](#5a-active-methods--last)
 - [6. Attribution](#6-attribution)
 - [7. Versions](#7-versions)
+- [7a. Description: subject and group](#7a-description-subject-and-group)
 - [8. Writing it up](#8-writing-it-up)
 
 </details>
@@ -42,7 +43,8 @@ person.
       as the material establishes), or a person without rank or office whose activity
       directly supports the aggression. A private individual is not a subject,
       and citizenship or views alone do not make one
-- [ ] What specifically is to be established: who, which unit, where, when
+- [ ] What specifically is to be established: who, which unit, where, when;
+      whether a group is described ([step 7a](#7a-description-subject-and-group))
 - [ ] Which categories stay out of this task regardless of availability
 - [ ] Where the subject is in the EU: no routine from posting times, no routes
       from trackers, no face search
@@ -149,7 +151,8 @@ and everything collected afterwards shows their reaction to the check.
 - [ ] Observation under a sock-puppet account: reading only, nothing posted and
       nothing asked; the persona is invented, never a real person
 - [ ] The circle around the subject only as a route to them; its people are
-      not described in the output
+      not described in the output, except a participant with an established role
+      of their own ([step 7a](#7a-description-subject-and-group))
 - [ ] Material from contact or from a sock-puppet account is marked and kept
       apart, including in the link graph
 
@@ -192,6 +195,53 @@ Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/intern
 - [ ] Which evidence discriminates between versions, and which is consistent
       with all of them
 - [ ] What finding would overturn the conclusion
+
+## 7a. Description: subject and group
+
+The diagram and the conditions are in
+[flow-identification.md](../method/flow-identification.md#what-the-dossier-describes-a-subject-and-a-group).
+
+- [ ] Every item of the description has a source, a date and a state; the mark of
+      origin is there where the method requires one
+- [ ] Empty items left empty, with a note of whether they were looked for; nothing
+      beyond the task collected to fill them
+
+**Subject**
+
+- [ ] The identifier the attribution rests on, or the mark "unattributed, not
+      for publication"
+- [ ] Name, aliases, handles and accounts; for each, what ties it to the subject
+- [ ] Role: unit, post or function in the activity
+- [ ] Activity: what, where, when
+- [ ] Date of birth, place of study, city and interests only where they separate
+      the subject from other candidates or belong to the activity
+- [ ] No family, private life or home address, except what is itself a channel
+      of the activity; a record held in a relative's name is attributed to that
+      relative; nothing concerning minors
+
+**Group**
+
+- [ ] What shows a joint activity, and which other explanations were considered,
+      one person behind all the accounts among them
+- [ ] The activity, and the material that establishes it; no legal qualification
+      until one appears in an official decision or notice of suspicion
+- [ ] Whom it targets: category and scale, with no data on individual victims
+- [ ] Structure: roles, established and assumed ones kept apart; an assumed role is
+      tied to no one
+- [ ] Each participant has a role of their own established by the material, and
+      that decision is recorded; the rest are the circle, are not in the
+      description, and no role was looked for on their behalf
+- [ ] A participant's name only after an attribution of their own; until then no
+      family tie to the subject, personal page or photograph either; a candidate
+      is handed over apart, under [step 6](#6-attribution)
+- [ ] No minors, not even by role; a minor drawn in is an
+      [escalation](../method/flow.md#escalation)
+- [ ] Channels, accounts and resources; for each, what ties it to the group
+- [ ] The earliest trace given as the earliest found, not as the date of creation
+- [ ] What exactly the scale counts is stated; followers are not counted as
+      participants
+- [ ] The description of the group, even without names, is published only after the
+      material has gone to the project or the authorities
 
 ## 8. Writing it up
 
