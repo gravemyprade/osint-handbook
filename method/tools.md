@@ -43,6 +43,7 @@ Prices, versions and terms change: check them on the tool's site before use.
 - [Links and capture](#links-and-capture)
   - [Maltego](#maltego)
   - [Wayback Machine](#wayback-machine)
+  - [archive.today](#archivetoday)
   - [SingleFile](#singlefile)
 - [Tools to use with caution](#tools-to-use-with-caution)
   - [WhatsMyName and Blackbird](#whatsmyname-and-blackbird)
@@ -52,7 +53,6 @@ Prices, versions and terms change: check them on the tool's site before use.
   - [TGStat](#tgstat)
   - [FotoForensics](#fotoforensics)
   - [SpiderFoot](#spiderfoot)
-  - [archive.today](#archivetoday)
   - [Face search and services built on breaches](#face-search-and-services-built-on-breaches)
 - [Entry format](#entry-format)
 
@@ -97,7 +97,7 @@ Prices, versions and terms change: check them on the tool's site before use.
 | [2](flow.md#2--discovery-from-the-trace) | Where else this trace appears | Maigret, phonenumbers, Have I Been Pwned, Telegago |
 | [2](flow.md#2--discovery-from-the-trace) | What stands behind a website | ICANN Lookup, crt.sh, urlscan.io |
 | [4](flow.md#4--decision-point-does-it-attach-to-the-subject) | What is linked to what, and what confirms it | Maltego |
-| Throughout | [Preserving](sources.md#preservation) what is cited | Wayback Machine, SingleFile, export in Telegram Desktop |
+| Throughout | [Preserving](sources.md#preservation) what is cited | Wayback Machine, archive.today, SingleFile, export in Telegram Desktop |
 
 The table has only the main ones. [Tools to use with caution](#tools-to-use-with-caution)
 are taken when a main one was not enough, and within the limits named in the entry.
@@ -494,6 +494,17 @@ a third party that records its own date. A saved copy is public.
 
 [↑ Top](#tools)
 
+### archive.today
+
+[`archive.today`](https://archive.today/) · both tracks
+
+- **Why:** finding a saved copy of a page that the [Wayback Machine](#wayback-machine) does
+  not have, or saving one.
+- **Access:** free, no specific requirements
+  ([Bellingcat](https://bellingcat.gitbook.io/toolkit/more/all-tools/archive.today)).
+
+[↑ Top](#tools)
+
 ### SingleFile
 
 [browser extension](https://addons.mozilla.org/en-US/firefox/addon/single-file/) · gildas
@@ -649,32 +660,6 @@ company's own official channel
     spiderfoot-ng 4.4.10 dozens of modules log an empty reply from a source as "nothing
     found", not as a failure (from the code).
   - Each result is opened at its source.
-
-[↑ Top](#tools)
-
-### archive.today
-
-[review](https://signpost.news/2026-03-10/Technology_report) · who runs it has not been
-established · both tracks; in a commissioned check, [only a hint where to
-look](admissibility.md#two-tracks-kept-apart)
-
-- **Why:** learning that a page existed and what to look for on it, when the [Wayback
-  Machine](#wayback-machine) has no copy.
-- **Caution:**
-  - A copy is a hint, not evidence. English Wikipedia abandoned the service in February
-    2026: it ran a DDoS attack on someone else's blog, and some copies had been altered
-    ([Signpost](https://signpost.news/2026-03-10/Technology_report)). An archive that
-    changes copies attests nothing.
-  - What is seen is confirmed by a copy in another archive or by [one's own
-    capture](sources.md#preservation) of the live page. With neither, a statement does not
-    rest on this copy.
-  - In a commissioned check the service only suggests where to look and does not go into
-    the report as a source. The operator is unknown, so this is an
-    [exception](admissibility.md#two-tracks-kept-apart) to the rule.
-  - The site used visitors' computers for the attack
-    ([Signpost](https://signpost.news/2026-03-10/Technology_report)), so it is opened only
-    in an isolated environment. For copies of one's own there are the Wayback Machine and
-    [SingleFile](#singlefile).
 
 [↑ Top](#tools)
 
