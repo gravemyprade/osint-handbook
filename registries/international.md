@@ -537,8 +537,9 @@ of Investigative Journalists
   - In commissioned work this is an exception to the rule on leaks
     ([method/admissibility.md](../method/admissibility.md#what-stays-out-of-a-commissioned-check)):
     the database is treated as a journalistic publication, a lead. What a register
-    confirms is cited from the register; the rest stays unconfirmed, citing ICIJ
-    and not the leaked documents. A client's prohibition on leak-derived material overrides that,
+    confirms is cited from the register; the rest stays unconfirmed: the report
+    gives the period of the data and cites ICIJ, not the leaked documents. A client's
+    prohibition on leak-derived material overrides that,
     so it is still settled before collecting, per task.
 
 [↑ Top](#registries-and-databases-international)
