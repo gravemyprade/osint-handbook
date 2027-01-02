@@ -144,6 +144,7 @@ For both: [under time pressure](method/flow.md#under-time-pressure), [what stops
 | [`method/flow-commissioned.md`](method/flow-commissioned.md) | Track A: the opening of a commissioned check and the report to the client |
 | [`method/flow-identification.md`](method/flow-identification.md) | Track B: the opening of identification, step 2a, Tier 3 and the three levels of step 2, and the dossier |
 | [`method/`](method/) | The rules themselves: [verification](method/verification.md), [source hierarchy](method/sources.md), [attribution](method/attribution.md), [competing hypotheses](method/hypotheses.md), [admissibility](method/admissibility.md), [working with AI](method/ai-workflow.md) |
+| [`method/tools.md`](method/tools.md) | Tools tied to the steps of the method: what each answers, access, and how its output misleads. A small set, not a catalogue. A reference drawn from documentation and reviews |
 | [`registries/`](registries/) | Source reference: what each registry gives, what it does not, access conditions, date checked: [Ukraine](registries/ukraine.md), [international](registries/international.md), [other countries](registries/countries.md), [vessels and aircraft](registries/transport.md) |
 | [`checklists/`](checklists/) | Procedures: [identification](checklists/identification.md), [a legal entity check](checklists/legal-entity.md), [a person check](checklists/person.md) |
 | [`cases/`](cases/) | Exercise write-ups |

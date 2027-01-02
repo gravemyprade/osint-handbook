@@ -206,7 +206,11 @@ third-party bots and services with an unknown operator. A commissioned report
 has to stand up before a regulator, a court and the client's compliance, and
 what these techniques produce cannot be cited in it: a private client's mandate
 gives no basis for them, they affect the rights of the person being checked,
-and they undermine the report's legitimacy. Public Telegram chats are not used
+and they undermine the report's legitimacy. The exception is
+[archive.today](tools.md#archivetoday), whose operator has not been established: in a
+commissioned check it only suggests where to look and does not go into the report as a
+source, even though it is a public archive. The exception covers no other service with
+an unknown operator. Public Telegram chats are not used
 in commissioned work either, except the subject company's own official public
 channel (the one its website or register entry links to), which is its publication
 in the same way as its website; neither is
