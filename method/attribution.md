@@ -147,7 +147,13 @@ therefore it is the subject") is the error
 this check is supposed to prevent, and the check would then lend that error its
 own weight.
 
-It must be run against the state register, not an aggregator. Aggregators update
+It must be run against the state register, not an aggregator. The search there
+needs a qualified electronic signature, and every query is tied to the person who
+runs it
+([registries/ukraine.md](../registries/ukraine.md#usr--unified-state-register-of-legal-entities-sole-proprietors-and-public-formations)),
+so in identification this is a loud step and not a routine one
+([flow.md](flow.md#3--records-and-registries)): without it the multiplicity is
+recorded as not checked. Aggregators update
 with a lag, so two records can both show as active when one was terminated and
 the change has not propagated. On stale data the check then reports a
 multiplicity that does not exist.

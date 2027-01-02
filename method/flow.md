@@ -327,7 +327,7 @@ data; procurement and corporate records where a subject's role connects to one;
 the subject's own side's open publications, treated as a party's assertion
 rather than as fact.
 
-Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
+Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record), [registries/countries.md](../registries/countries.md).
 
 In a commissioned check this step runs early. It costs minutes, it comes from a
 register of record, and it can collapse an entire construction at once. In
@@ -338,7 +338,8 @@ search by, because the input in that track is the material itself.
 the Ukrainian sources in registries/ukraine.md, a
 multi-word query failed in three different ways on three different sites: one
 returned nothing for a two-word name while returning hundreds of thousands for
-one word of it; one split the name into words and returned other parties that
+one word of it (07.12; on 27.12 the new version of that register searched the
+words separately); one split the name into words and returned other parties that
 carried one of them; one matched the words in the wrong field, returning products whose
 titles carried the name of the organisation being searched for. All three look
 like answers. A nil looks like an absence and a long list looks like
@@ -346,7 +347,10 @@ confirmation.
 
 So: search a multi-word name one distinctive token at a time, use the
 structured filters to narrow rather than adding words, and open every hit
-before counting it. Where a register offers a party filter that resolves to a
+before counting it. Where the register supports an exact phrase in quotation
+marks, the phrase is used first, with a control query. A nil on the phrase is not
+yet a nil: the name may stand in another form in the text, so the single word is
+searched next. Where a register offers a party filter that resolves to a
 registered entity with its code, the search is run through that filter
 instead of the text box.
 

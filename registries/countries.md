@@ -12,14 +12,15 @@ that cover many countries are in [international.md](international.md).
 > as a checked source. That rule comes from
 > [method/sources.md](../method/sources.md), and it applies to this file too.
 
-**State of this file:** 23 entries, 12 countries. Nine were checked by hand with a
-control query on 28.12: Companies House, CRBR, e-Äriregister, SEC EDGAR, Sunbiz, the
-Dutch insolvency register, Zefix, Firmenbuch, Ediktsdatei. The check covers that query
+**State of this file:** 23 entries, 12 countries. Twelve were checked by hand with a
+control query. On 28.12: Companies House, CRBR, e-Äriregister, SEC EDGAR, Sunbiz, the
+Dutch insolvency register, Zefix, Firmenbuch, Ediktsdatei. On 02.01.2027: KVK,
+Handelsregister, DIFC and ADGM. The check covers that query
 only; a fact marked (AI) was seen only by the AI. Access
 conditions are taken from the custodians' pages and, where a page did not open,
 from the source named next to them; read on 27.12.2026, some from stored copies.
-In the other entries the search results dated 27.12 and 28.12 were obtained by an AI
-in its own browser and have not been repeated by hand.
+In the other entries the search results dated 27.12 and 28.12 and the facts marked (AI) were
+obtained by an AI in a browser and have not been repeated by hand.
 
 **Why these countries.** Nine come from three counts. Owners of Ukrainian
 companies with revenue from UAH 100 million: Cyprus (694), Germany (300), the US
@@ -100,7 +101,8 @@ Intellectual Property
 - **Why:** who runs the Cypriot company that founded the Ukrainian one, and who
   its shareholders are.
 - **Access:** search by name or number is free: name, date, status, address,
-  current directors and secretary, list of filed documents. Shareholders,
+  current directors and secretary, list of filed documents, date of the last
+  annual report. Shareholders,
   capital, charges (registered after 2000) and the full history are in the
   company's file for 10 euros
   ([custodian's page](https://www.companies.gov.cy/en/company-lifecycle/search-for-company-information)).
@@ -115,8 +117,9 @@ Intellectual Property
     authorities and institutions with anti-money-laundering duties can search it
     ([Registrar](https://www.companies.gov.cy/en/knowledgebase/faq-s-ubo-s/e-search)).
   - From 15 to 17.12.2026 the search was down
-    ([Registrar's news](https://www.companies.gov.cy/en/knowledgebase/news)). An
-    outage is not recorded as "no such company".
+    ([Registrar's news](https://www.companies.gov.cy/en/knowledgebase/news)); on 27, 28
+    and 30.12 (AI) the search page did not open either. An outage is not recorded as "no such
+    company".
   - [One intermediary](https://legarithm.io/who-can-access-ubo-register-2026) writes
     that since 20.03.2026 a person with a legitimate interest can also apply for
     beneficial owner data; the Registrar's page does not say so.
@@ -212,6 +215,8 @@ Justice
     joint-stock company, the shareholder only when there is a single one
     ([Article 38 of the KRS Act](https://arslege.pl/ustawa-o-krajowym-rejestrze-sadowym/k21/s1901/)).
     An unnamed member may exist.
+  - On 28.12 and 30.12 the search itself answered "Access denied, Error 16"; the
+    cause is not established. Such a refusal is not recorded as "no such company".
   - By the [portal's description](https://prs.ms.gov.pl/krs), a full extract, unlike
     a current one, also holds deleted data: former officers and members are looked
     for there. It also offers electronic case files (RAR) without signing in.
@@ -259,8 +264,11 @@ Finance
 - **Access:** the public part (Portal Publiczny) is free, without signing in; search
   by KRS, NIP or PESEL
   ([biznes.gov.pl](https://www.biznes.gov.pl/pl/portal/00152)).
-- **Nuances:** by the portal's description, individuals are here too, including
-  maintenance debtors. A search on a person needs a ground, as in other sources.
+- **Nuances:**
+  - By the portal's description, individuals are here too, including maintenance
+    debtors. A search on a person needs a ground, as in other sources.
+  - On 28.12 and 30.12 the search answered "Access denied, Error 16", as in the
+    KRS.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -269,7 +277,7 @@ Finance
 **Not checked** · `ekw.ms.gov.pl` · Ministry of Justice
 
 - **Why:** the owner, mortgage and encumbrances of property in Poland.
-- **Access:** viewing without signing in, without personal data and without
+- **Access:** viewing without signing in, without giving personal data and without
   payment; an extract is paid
   ([biznes.gov.pl](https://www.biznes.gov.pl/pl/portal/00152)).
 - **Nuances:** the search is by register number, there is no search by owner
@@ -389,14 +397,20 @@ Department of State
 
 ### KVK — Business Register
 
-**Not checked** · [`kvk.nl`](https://www.kvk.nl/en/about-the-business-register/what-information-does-the-dutch-business-register-contain/)
+**Checked by hand with a control query: 2027-01-02** · [`kvk.nl`](https://www.kvk.nl/en/about-the-business-register/what-information-does-the-dutch-business-register-contain/)
 · Netherlands Chamber of Commerce
 
 - **Why:** a Dutch holding company (B.V.) above a Ukrainian one: who runs it and
   whether it has a sole shareholder.
-- **Access:** search by name, address or KVK number is free; an extract and
-  financial statements are paid.
+- **Access:** search by name, address or KVK number is free and needs no sign-in:
+  number, legal form, address, activity. Prices on 30.12: an extract on screen
+  2.95 euros, a certified one 9.60, the history of names and officers since
+  23.05.2010 2.95, group relations 3.40, accounts from 3.90.
 - **Nuances:**
+  - On 30.12 each of the three `Metinvest` companies appeared twice: as an
+    establishment and as a legal person.
+  - The Registered filter is on from the start (30.12), so companies removed from
+    the register are most likely hidden until it is taken off.
   - The register names a shareholder only when there is a single one. If there are
     two or more, the extract will not have them, and that does not mean the owner
     is hidden.
@@ -522,18 +536,25 @@ Austrian judiciary
 
 ### Handelsregister and Unternehmensregister
 
-**Not checked** · `handelsregister.de` — joint portal of the federal states;
+**Checked by hand with a control query: 2027-01-02** · `handelsregister.de` — joint portal of the federal states;
 [`unternehmensregister.de`](https://www.unternehmensregister.de/de/so-gehts/registerinformationen)
 — company register
 
 - **Why:** a German company: officers, the list of members of a GmbH
   (Gesellschafterliste), accounts.
-- **Access:** commercial register data in the company register have been free since
+- **Access:** on `handelsregister.de` the search and the documents need no sign-in
+  (30.12). Commercial register data in the company register have been free since
   01.08.2022; annual accounts that were only deposited cost 1 euro plus VAT
   ([custodian's prices](https://www.unternehmensregister.de/de/so-gehts/kosten)).
 - **Nuances:**
   - The list of members lies among the filed documents (section DK), not in the
-    extract itself. Whoever opens only the extract may not see the members.
+    extract itself. Whoever opens only the extract may not see the members. The
+    path: DK → Dokumente zur Registernummer → Liste der Gesellschafter. On 30.12
+    `Siemens Mobility GmbH` had four lists there, from 2017 to 11.09.2025, in PDF at
+    no charge; the files themselves were not opened.
+  - Closed companies appear only with the "Auch geschlossene Registerblätter oder
+    gelöschte Zweigniederlassungen finden" box ticked
+    ([Implisense](https://implisense.com/de/blog/firma-geloescht-pruefen)).
   - The register of beneficial owners (Transparenzregister) opens only to those who
     prove a legitimate interest; 1.65 euros per document
     ([a tax adviser's description, as of 28.06.2026](https://www.steuerschroeder.de/Transparenzregister.html)).
@@ -587,7 +608,9 @@ their own registers. First establish from the licence or contract who issued it.
 search at `growth.gov.ae` · UAE Ministry of Economy and Tourism
 
 - **Why:** whether the licence of a mainland company is real and in force.
-- **Access:** search of licences, activities and names.
+- **Access:** search of licences, activities and names. On 30.12 the licence
+  search did not open without an account: the button leads to the ministry portal's
+  login.
 - **Nuances:** the bodies that supply data are the ministry, the economic
   departments of the emirates and two municipalities. Free zones are not on the
   list, so a nil does not mean the company does not exist.
@@ -596,24 +619,31 @@ search at `growth.gov.ae` · UAE Ministry of Economy and Tourism
 
 ### DIFC and ADGM — financial free zones
 
-**Not checked** · [`difc.com`](https://www.difc.com/business/public-register)
+**Checked by hand with a control query: 2027-01-02** · [`difc.com`](https://www.difc.com/business/public-register)
 (Dubai) · [`adgm.com`](https://www.adgm.com/public-registers) (Abu Dhabi) · the
 authorities of both zones
 
 - **Why:** a holding company or fund registered in the zone: status, officers,
   members.
-- **Access:** in DIFC, without signing in; most cards show directors and
-  shareholders
-  ([Atlas Corp, 30.10.2026](https://www.atlascorp.ae/insights/difc-public-register-search/)).
-  In ADGM, the Search Public Register button on the
-  [portal's login page](https://newreg.adgm.com/s), also without signing in.
+- **Access:** without signing in, in both zones.
+  - DIFC: most cards show directors and shareholders
+    ([Atlas Corp, 30.10.2026](https://www.atlascorp.ae/insights/difc-public-register-search/)).
+    The card opened on 30.12 (`One Foods Holdings Limited`) also had the secretary, auditor, capital and former
+    directors with dates.
+  - ADGM: the Search Public Register button on the
+    [portal's login page](https://newreg.adgm.com/s). The card that opens from the
+    name shows the shareholder and current and former directors, with sections for
+    the secretary and filings (30.12, `Hub71`).
 - **Nuances:**
   - A shareholder in a DIFC card is the owner on paper; beneficial owners are not
     published, and family companies can hide shareholders and directors (same
     source).
-  - A record in ADGM's results (28.12, `Hub71`, two records) has the status, address,
-    date, company type and licence status, but no officers or members. The full
-    card was not opened.
+  - On 30.12 the DIFC register page had no field for searching by name: only a
+    list and the site's general search, which gave news for `Julius Baer`. A company
+    that was not found proves nothing.
+  - ADGM's results show no officers or shareholders; they are only in the card. The
+    shareholder is named without a holding, and the beneficial owners section gives
+    only the date of the last update, without names (30.12).
 
 [↑ Top](#company-registers-other-countries)
 
