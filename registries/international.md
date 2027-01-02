@@ -10,14 +10,14 @@ one state issues them, but their subjects come from all over the world.
 
 > [!IMPORTANT]
 > Only an entry with a date of checking in the line under its heading counts as
-> checked. An entry without a date is not treated as confirmed. That rule comes
-> from [method/sources.md](../method/sources.md), and it applies to this file
-> too.
+> checked. An entry without a date is not treated as confirmed. That is the rule of
+> this directory; the requirement to date every check is in
+> [method/sources.md](../method/sources.md#date-of-checking).
 
 **State of this file:** 26 entries, 19 checked: UN, OFAC, Interpol and ICIJ
 (07.12), OpenSanctions and OpenCorporates (09.12), eleven more on 28.12, Wayback
-Machine and DPRK Reports on 02.01.2027. The check by hand on 28.12 and 02.01 covers the control query only; a fact marked (AI) was seen only by the
-AI. The other sources are under
+Machine and DPRK Reports on 02.01.2027. The check by hand covers the control
+query only; a fact marked (AI) was seen only by the AI. The other sources are under
 [Unchecked](#unchecked); the other aggregators are marked "Not checked" in the
 [Aggregators](#aggregators) section. Their access conditions were taken from the
 custodians' pages (read on 27.12.2026, some from stored copies); such an entry is
@@ -68,7 +68,7 @@ has a date of checking. The rest are below, under [Unchecked](#unchecked).
 
 ### UN Security Council Consolidated List
 
-**Checked: 2026-12-07** · `scsanctions.un.org/consolidated`, search at
+**Checked by hand with a control query: 2026-12-07** · `scsanctions.un.org/consolidated`, search at
 `search.sanctions.un.org` · Security Council committees; the Secretariat keeps
 the consolidated version
 
@@ -93,7 +93,7 @@ the consolidated version
 
 ### OFAC — SDN and Consolidated lists
 
-**Checked: 2026-12-07** · `sanctionssearch.ofac.treas.gov` · Office of
+**Checked by hand with a control query: 2026-12-07** · `sanctionssearch.ofac.treas.gov` · Office of
 Foreign Assets Control, US Treasury
 
 - **Why:** US sanctions in one search: SDN plus the other OFAC lists (Foreign
@@ -106,6 +106,10 @@ Foreign Assets Control, US Treasury
     results at 100, 239 at 85, 359 at 50. A nil depends on the threshold, so the
     report states it. OFAC **gives no recommendation on what threshold is
     appropriate**; the choice is the analyst's.
+  - A company owned 50 percent or more by blocked persons is itself blocked and may
+    not be on the list; indirect ownership counts
+    ([FAQ 401](https://ofac.treasury.gov/faqs/401)). A nil on the name closes nothing
+    until the owners are checked.
   - A record carries date and place of birth, nationality, ID and passport
     numbers, gender and addresses; each a.k.a. is graded `strong` or weak
     ([method/attribution.md](../method/attribution.md)). A digital currency
@@ -121,7 +125,7 @@ Foreign Assets Control, US Treasury
 
 ### Interpol notices
 
-**Checked: 2026-12-07** ·
+**Checked by hand with a control query: 2026-12-07** ·
 `interpol.int/How-we-work/Notices/Red-Notices/View-Red-Notices` · INTERPOL
 General Secretariat, on information from member countries
 
@@ -453,7 +457,7 @@ domain registries and registrars
 
 ### OpenSanctions
 
-**Checked: 2026-12-09** · `opensanctions.org` · OpenSanctions Datenbanken
+**Checked by hand with a control query: 2026-12-09** · `opensanctions.org` · OpenSanctions Datenbanken
 GmbH, Berlin, per the site's Impressum
 
 - **Why:** one search across many sanctions lists; each listing is a row
@@ -485,7 +489,7 @@ GmbH, Berlin, per the site's Impressum
 
 ### OpenCorporates
 
-**Checked: 2026-12-09** · `opencorporates.com` · OpenCorporates Ltd,
+**Checked by hand with a control query: 2026-12-09** · `opencorporates.com` · OpenCorporates Ltd,
 England, per the terms of use
 
 - **Why:** a company in another jurisdiction by number or name: status, type,
@@ -511,13 +515,15 @@ England, per the terms of use
 
 ### ICIJ Offshore Leaks database
 
-**Checked: 2026-12-07** · `offshoreleaks.icij.org` · International Consortium
+**Checked by hand with a control query: 2026-12-07** · `offshoreleaks.icij.org` · International Consortium
 of Investigative Journalists
 
 - **Why:** whether a company or person appears among more than 810,000
   offshore companies, foundations and trusts from Offshore Leaks, Bahamas
   Leaks, Panama Papers, Paradise Papers and Pandora Papers.
-- **Access:** all free, no account or identification.
+- **Access:** all free, no account or identification. The database is under the Open
+  Database License and its contents under CC BY-SA, with ICIJ always cited
+  ([custodian](https://offshoreleaks.icij.org/pages/database)).
 - **Nuances:**
   - Results are counted separately for entities, officers, intermediaries and
     addresses; a card shows the incorporating agent, dates, typed links and the
@@ -528,9 +534,12 @@ of Investigative Journalists
     says inclusion does not suggest wrongdoing.
   - **Active** status and an empty "to" date are true as of the leak, not today
     ([method/flow.md](../method/flow.md)).
-  - By default the database is treated as a journalistic publication: a lead
-    confirmed in a register of record, with ICIJ cited rather than the leaked
-    documents. A client's prohibition on leak-derived material overrides that,
+  - In commissioned work this is an exception to the rule on leaks
+    ([method/admissibility.md](../method/admissibility.md#what-stays-out-of-a-commissioned-check)):
+    the database is treated as a journalistic publication, a lead. What a register
+    confirms is cited from the register; the rest stays unconfirmed: the report
+    gives the period of the data and cites ICIJ, not the leaked documents. A client's
+    prohibition on leak-derived material overrides that,
     so it is still settled before collecting, per task.
 
 [↑ Top](#registries-and-databases-international)
@@ -566,7 +575,7 @@ ministry, data from more than 50 providers
   - The data come from port state control, classification societies and insurers,
     so the report names the source behind the field.
   - It overlaps GISIS and sometimes disagrees with it; the disagreement is
-    recorded and neither source is preferred.
+    recorded with both values, and where the field comes from is checked.
 
 [↑ Top](#registries-and-databases-international)
 
@@ -628,6 +637,8 @@ US Department of Commerce, lists of three departments
   - One query mixes different regimes: on 28.12 `Rostec` gave three records, on the
     SDN, SSI and Entity List (since 03.03.2022, AI). Before concluding, read which list
     the match comes from.
+  - A company owned by a listed person or company may not be here, so its owners are
+    checked separately.
   - Fuzzy search is off by default (AI). The country filter (AI) drops the Nonproliferation
     Sanctions and ITAR Debarred lists, so a nil with it on is incomplete.
 

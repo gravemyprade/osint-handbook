@@ -29,12 +29,12 @@ absences: what is not there where it should be.
 **3. Build the matrix.** Hypotheses as columns, evidence as rows. In each cell:
 consistent, inconsistent, neutral.
 
-**4. Read across rows, not down columns.** This step matters most. The question
+**4. Read across the rows first.** This step matters most. The question
 is not "what supports hypothesis A" but "which piece of evidence discriminates
 between the hypotheses". Evidence consistent with every hypothesis has no
 diagnostic value, however much of it there is.
 
-**5. Eliminate.** A hypothesis drops out when it is contradicted by evidence
+**5. Then down the columns, and eliminate.** A hypothesis drops out when it is contradicted by evidence
 that is reliable, by the assessment in
 [sources.md](sources.md#assessing-a-source--before-the-analysis-not-after), and
 discriminates between the hypotheses. Weaker contradictions, from a doubtful

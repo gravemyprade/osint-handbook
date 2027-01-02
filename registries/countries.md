@@ -9,8 +9,8 @@ that cover many countries are in [international.md](international.md).
 > [!IMPORTANT]
 > Only an entry with a date of checking in the line under its heading counts as
 > checked. An entry without a date is not treated as confirmed and is not cited
-> as a checked source. That rule comes from
-> [method/sources.md](../method/sources.md), and it applies to this file too.
+> as a checked source. That is the rule of this directory; the requirement to date
+> every check is in [method/sources.md](../method/sources.md#date-of-checking).
 
 **State of this file:** 23 entries, 12 countries. Twelve were checked by hand with a
 control query. On 28.12: Companies House, CRBR, e-Äriregister, SEC EDGAR, Sunbiz, the
@@ -590,7 +590,8 @@ BVI Financial Services Commission
     another way, although a beneficial owner there starts at 10%. The answer will
     not show a holding between 10% and 25%.
   - It is cheaper to start with the [ICIJ offshore leaks database](international.md#icij-offshore-leaks-database):
-    it is free, but shows the position at the time of the leak.
+    it is free, but shows the position at the time of the leak. In commissioned work
+    it is only a lead, on the terms in its entry.
 
 [↑ Top](#company-registers-other-countries)
 
@@ -693,7 +694,7 @@ authorities of both zones
   searches the registers of EU countries by name or number.
 - **Another country:** OpenCorporates, described in
   [international.md](international.md), will suggest whether the company exists and
-  under what number.
+  under what number. For commissioned work it needs a contract.
 
 The answer for a report comes from the national register, not from them.
 

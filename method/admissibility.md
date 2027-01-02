@@ -90,6 +90,14 @@ contents. Services that operate from Russia or Belarus, pass queries to them or
 are under Ukrainian (NSDC), EU, UK or US sanctions are not used, paid or free; a service whose operator's
 jurisdiction is not established is not paid.
 
+The exception is the [ICIJ offshore leaks database](../registries/international.md#icij-offshore-leaks-database).
+Journalists published it, so in commissioned work it gives a lead. What a register
+confirms is cited from the register. What a register does not show, such as the
+owner of a company in the British Virgin Islands, stays unconfirmed: the report
+says so, with the period of the data, and cites ICIJ, never the leaked documents.
+Where the client prohibits leak-derived material, there is no exception. The
+exception does not cover leak datasets themselves or the services and bots built on them.
+
 > [!CAUTION]
 > **Misrepresentation to obtain access.** In commissioned work, registering under
 > false particulars to reach a restricted dataset, or circumventing a platform's
@@ -188,8 +196,8 @@ days when it is inconvenient.
 
 Commissioned work (compliance, due diligence, reporting for a client), like
 identification, uses lawful means only and collects only what concerns the subject of the task. The
-list above binds it without exception, and nothing obtained outside that list
-is cited in a commissioned report.
+list above binds it in full, with the exceptions the list itself names, and nothing
+obtained outside that list is cited in a commissioned report.
 
 The two tracks differ in their basis, not only in their material. Most of what
 is permitted in volunteer identification does not carry over into commissioned
@@ -205,7 +213,9 @@ in the same way as its website; neither is
 tracking a specific person's
 transport. In a sanctions check, a vessel's movement history from its AIS
 transmissions may be used: the subject there is the vessel and its owners, not
-a person's movements. Classifieds and marketplaces
+a person's movements. From the aircraft registers, FAA and G-INFO, only the owner
+record of an aircraft that concerns the subject of the task is taken, without the
+address where the owner is a person; its flights are not tracked. Classifieds and marketplaces
 can be taken into a commissioned check only by a separate decision during the
 case, within the mandate and recorded in the case notes.
 

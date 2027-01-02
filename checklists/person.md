@@ -10,8 +10,9 @@ apply there. The reasoning behind it is in
 
 Checklist steps and the method: before starting is the
 [opening A](../method/flow-commissioned.md#a--commissioned-check); 1 is
-[step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2–5 are
-[step 3](../method/flow.md#3--records-and-registries); 6 is
+[step 1](../method/flow.md#1--intake-and-verification-of-the-material); 2–5 and
+the public office in 5a are [step 3](../method/flow.md#3--records-and-registries);
+step 6 and the adverse media in 5a are
 [step 2](../method/flow.md#2--discovery-from-the-trace); writing it up is the
 [commissioned report](../method/flow-commissioned.md#commissioned-report).
 
@@ -24,6 +25,7 @@ Checklist steps and the method: before starting is the
 - [3. Registry roles](#3-registry-roles)
 - [4. Sanctions screening](#4-sanctions-screening)
 - [5. Litigation presence](#5-litigation-presence)
+- [5a. Public office and adverse media](#5a-public-office-and-adverse-media)
 - [6. Public digital footprint](#6-public-digital-footprint)
 - [Boundaries](#boundaries)
 - [Writing it up](#writing-it-up)
@@ -47,7 +49,8 @@ A task with no stated basis is not taken on.
 
 My own check of the public role of an official or a PEP, from official
 sources (declarations, registers), also follows this checklist; their private
-life is not covered, and the steps that concern the client are skipped.
+life is not covered, and the steps that concern the client and the adverse media
+in step 5a are skipped.
 
 ## 1. Starting data
 
@@ -75,7 +78,7 @@ deliverable is the candidate set and the stated limit.
       activity codes) to spot a possible double registration of one person
 
 Several active sole-proprietor records under one name almost always mean
-different people. The check is cheap and removes whole chains of false links:
+different people. The check is cheap and shows which links rest only on a name:
 [method/attribution.md](../method/attribution.md).
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
@@ -99,6 +102,11 @@ Databases: [registries/ukraine.md](../registries/ukraine.md).
 - [ ] National and international databases
 - [ ] Transliteration variants
 - [ ] A [control query](../method/verification.md#the-control-query) in each database
+- [ ] Every hit opened and checked against a document or tax number in the
+      record; a hit on name and date of birth alone stays a candidate, and the
+      report says so
+- [ ] The state recorded: currently listed, never listed, expired, cancelled, or
+      history not established
 - [ ] Date and time of each check
 
 Databases: [registries/ukraine.md](../registries/ukraine.md), [registries/international.md](../registries/international.md#sources-of-record).
@@ -117,6 +125,21 @@ criminal proceedings were not examined.
 
 Databases: [registries/ukraine.md](../registries/ukraine.md).
 
+## 5a. Public office and adverse media
+
+- [ ] Whether the person holds or held a public office (declarations register,
+      official sites), with the dates
+- [ ] Adverse media: the person's name with its transliterations, searched together
+      with risk terms as in step 7 of the
+      [legal entity checklist](legal-entity.md#7-risk-assessment); a mention tied to
+      the person only by a name match is recorded as unattributed
+
+A mention of a conviction or of criminal proceedings is recorded only under the
+rule in step 5. Family members and close associates of a PEP are checked only
+under a client mandate (see [Boundaries](#boundaries)).
+
+Databases: [registries/ukraine.md](../registries/ukraine.md).
+
 ## 6. Public digital footprint
 
 Only within the scope defined at the start.
@@ -124,8 +147,8 @@ Only within the scope defined at the start.
 - [ ] Accounts whose ownership is confirmed, not assumed
 - [ ] Confirmation through a shared identifier as defined in
       [method/attribution.md](../method/attribution.md#the-rule): an
-      email address or a phone number, either one confirmed by two independent
-      sources; a
+      email address or a phone number that two independent sources tie to the
+      same person for the same period; a
       link from another resource is a lead, not an identifier
 - [ ] What the person publishes about themselves
 
@@ -155,5 +178,9 @@ shown to anyone else only with the client's consent.
 
 - [ ] Each record marked as attributed or not
 - [ ] For attributed ones, which identifier holds it
+- [ ] Every statement [marked as fact, a party's assertion, or assumption](../method/verification.md#three-states-of-a-statement), with its source and date of checking
+- [ ] Every nil with its [control query](../method/verification.md#the-control-query)
+- [ ] Probability and confidence wherever the conclusion is not direct
 - [ ] [Alternative explanations](../method/hypotheses.md) considered
 - [ ] [Limitations of the research](../method/verification.md#limitations-of-the-research)
+- [ ] A note on [which stages used AI](../method/ai-workflow.md)

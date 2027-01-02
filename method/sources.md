@@ -34,8 +34,11 @@ Sections apply to both tracks unless marked *commissioned check only* or
 appeared. In a commissioned check: the registry that holds the record, the
 court decision itself, the document as issued by the authority. In
 identification: the original file of a photograph or a video, its first
-publication, an account as it stood at the moment it was read. Such a source
-*is* the fact; the kinds below report it.
+publication, an account as it stood at the moment it was read. Such a source is
+the record or the material itself, not a report of it; the kinds below report it.
+It proves that the entry was made or the material was published; whether the
+content is true is a separate question, above all where the register holds what a
+company declared about itself.
 
 **2. Derivative.** Built on the primary source and not the same as it. An
 extract, a certificate or an official publication built on a record may lag
@@ -118,7 +121,7 @@ link, and this limit is weighed before a service is paid.
 | **Accounts and profiles** | Within the [admissibility.md](admissibility.md) list | Primary for what the account showed when it was read, not for who holds it |
 | **Public archives** | A copy captured while the page was public; not material the holder has withdrawn, except a withdrawn journalistic article, mentioned with its archive date and marked withdrawn | Also content later withdrawn, if the original was public, with the archive date and the provenance limitation stated |
 | **Publications of the subject's own side** | A party's assertion | A party's assertion, including the adversary's official and unit publications, military bloggers, obituaries and award notices |
-| **Breach data and services built on it** | Not used, including whether a third party's address appears in a breach; with the person's consent, or for addresses on the client's own domain, only whether an address appears, not cited in the report | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
+| **Breach data and services built on it** | Not used, including whether a third party's address appears in a breach; with the person's consent, or for addresses on the client's own domain, only whether an address appears, not cited in the report. The exception is the ICIJ database, as a lead ([admissibility.md](admissibility.md#what-stays-out-of-a-commissioned-check)) | The fact of a breach; its contents only to cross-check a lead found elsewhere, at low confidence at most. Only the record used to cross-check the lead goes into the case notes, with the name of the database and the date; the dataset itself is not kept |
 | **Crowdsourced lists, other researchers' identifications** | Secondary | Secondary; never counted as an independent confirmation |
 | **Satellite and other dated imagery** | Where a claim about a place rests on it | Primary for the state of a place on the date of capture |
 | **Material obtained by active methods** | Not used | Only on the track's basis and with approval before the start; marked separately, [below](#in-identification) |
@@ -129,7 +132,8 @@ link, and this limit is weighed before a service is paid.
 *Commissioned check only.*
 
 The register is the primary source and the starting point. It is consulted
-early because it costs minutes and can collapse a construction at once
+early because it costs minutes and can show at once that a claim does not
+match the record, or that a link rests on a name alone
 ([flow.md](flow.md#3--records-and-registries)). An extract is an official
 derivative and carries the date it was issued.
 

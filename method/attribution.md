@@ -40,11 +40,16 @@ no such distinction, every alias is treated as the weak kind.
 A matching name, city or year of birth is not an identifier. The three together
 are not an identifier either, however convincing the combination looks.
 
-An identifier is something unique by design: a tax number, a company
-registration number, a registry entry number, a case number, an email
-address or a phone number, either one confirmed by two independent sources. An
-identifier
-taken only from breach contents does not attribute, and two different breaches
+An identifier is something unique by design, and it identifies one thing. A
+person's tax number or document number identifies the person. A company
+registration number identifies the company, a registry entry number the record
+and a case number the case; they reach a person only through a document that
+carries an identifier of that person. An email address or a phone number
+identifies a person only when two independent sources tie it to the same person
+for the same period: operators reissue numbers, and a shared mailbox belongs to
+an organisation.
+
+An identifier taken only from breach contents does not attribute, and two different breaches
 are not counted as independent sources
 ([sources.md](sources.md#independent-confirmations)).
 
@@ -131,10 +136,12 @@ and not to one person with several businesses.
 How to use it: having found an aggregator linking a person to a string of
 companies on a name match, look up every sole-proprietor record under that name
 in the state registry, with its status. Several active ones almost always mean
-the aggregator has merged different people, and then the whole chain of links
-built on it collapses.
+the aggregator has merged different people, and then every link built on the name
+alone loses its support. Such a link goes back to unattributed; it is not shown
+to be false, and one of the companies may still be the subject's.
 
-The check is cheap, takes minutes, and removes entire false constructions.
+The check is cheap, takes minutes, and shows which links rest on nothing but a
+name.
 
 **Where the check fails.**
 
@@ -176,12 +183,23 @@ Under [OFAC's rule](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-1
 blocked persons is itself blocked, even if it appears on no list. In the
 aggregate means the stakes of several blocked owners are added together.
 
+Ownership also counts when it is indirect, and the stakes are not multiplied.
+Under [OFAC FAQ 401](https://ofac.treasury.gov/faqs/401), an entity owned 50
+percent or more by blocked persons is itself blocked, and its whole stake in the
+next entity counts: X holds 50 percent of A, A holds 50 percent of B, so B is
+blocked, although the product of the stakes is 25 percent. A stake held through
+an entity in which blocked persons have less than 50 percent does not count at
+all. So the test is run level by level, from the blocked person down.
+
 The practical consequence: checking a company name against a sanctions list is
 not sufficient. Ownership has to be unwound and the owners checked.
 
-A stake below 50 percent creates no automatic block, but control can be
-exercised by other means: through management, veto rights, or de facto
-influence. That is recorded as a risk, not as a fact of blocking.
+Under OFAC, a stake below 50 percent creates no automatic block, and control by
+other means (management, veto rights, de facto influence) is recorded as a risk,
+not as a fact of blocking. In the EU and the UK, control is a ground of its own:
+an entity that a listed person controls can be covered even below the ownership
+threshold ([11623/24](https://data.consilium.europa.eu/doc/document/ST-11623-2024-INIT/en/pdf), paragraphs 64 and 65; [regulation 7](https://www.legislation.gov.uk/uksi/2019/855/regulation/7)).
+There, control is assessed and reported as a separate finding.
 
 **The threshold is not the same across regimes, and they must not be merged.**
 [OFAC's rule](https://www.govinfo.gov/content/pkg/FR-2014-08-14/pdf/2014-19252.pdf) is 50 percent or more, in the aggregate. The EU's is now the same:
@@ -200,7 +218,9 @@ company, unless, for example," the persons hold them under a joint arrangement
 or one controls the other's rights ([UK financial sanctions FAQ 4](https://www.gov.uk/government/publications/uk-financial-sanctions-faqs/uk-financial-sanctions-faqs), page updated
 24 November 2026). Two designated owners with 30 and 25 percent make a company
 owned under OFAC and EU guidance, and not owned under the UK ownership test.
-Evidence of control can still bring it under UK sanctions, as the same FAQ
+The UK test counts indirect stakes too: shares held by a company count as held by
+a person who has a majority stake in it ([Schedule 1, paragraph 9](https://www.legislation.gov.uk/uksi/2019/855/schedule/1/paragraph/9)).
+Evidence of control can still bring a company under UK sanctions, as the same FAQ
 says.
 
 Practical consequence: a screening result is stated per regime, never as a
